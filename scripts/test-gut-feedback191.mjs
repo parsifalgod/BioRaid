@@ -1,0 +1,23 @@
+import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict'; import crypto from 'node:crypto';
+const root=new URL('../',import.meta.url),h=fs.readFileSync(new URL('source/base.html',root),'utf8'),manifest=JSON.parse(fs.readFileSync(new URL('REAL-VISUAL-SOURCES-29DEC.json',root),'utf8'));
+const id='realhuman191-gut-feedback',key='human-gut-feedback191';
+const clip=(a,b)=>{const i=h.indexOf(a), j=h.indexOf(b,i+a.length);assert(i>=0&&j>i,[a,b].join(' → '));return h.slice(i,j)};const d=JSON.parse(clip('const data22=',';\n').slice('const data22='.length));
+const {mark26,type26,olympCandidate73,olympExamQuestion73,olympScore73}=vm.runInNewContext([clip('const norm22=','function cofactor22('),clip('function realText22(','const tracks22='),clip('function type26(','function picture26('),clip('const olympBank73=','function startOlymp73('),'({mark26,type26,olympCandidate73,olympExamQuestion73,olympScore73})'].join('\n'),{isPlantCabinet88:q=>q.track==='botany'});
+const by=new Map(d.tasks.map(q=>[q.id,q])),q=by.get(id),F=q.fields;assert(q.realData&&q.photo?.license==='CC BY 4.0');assert.equal(d.tasks.filter(x=>x.id===id).length,1);assert.equal(F.length,6);
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');const m=manifest.find(a=>a.photo?.id==='h4052');assert(m&&m.sha256===sha(new URL('source/histo/h4052.jpg',root)));
+const bank=JSON.parse(clip('const olympBank73=',';\n').slice('const olympBank73='.length));const projs=bank.filter(c=>c.id===id);assert.equal(projs.length,5);
+const grades=JSON.parse(clip('const olympProjectedGrades154=',';\n').slice('const olympProjectedGrades154='.length));let tests=0;
+function cartesian(n,r,callback,prefix=[]){if(n===0){callback(prefix);return}for(let i=0;i<r;i++)cartesian(n-1,r,callback,[...prefix,i]);}
+for(const f of F){assert(f.explanation.length>70);const t=type26(f);if(t==='num'){for(const v of [String(f.value),String(f.value).replace('.',','),f.value.toFixed(2),f.value.toFixed(1),f.value.toFixed(0),f.value.toExponential(3)]){assert(mark26(f,v,f.unit),v);tests++;}assert(!mark26(f,'-100000',f.unit));assert(!mark26(f,String(f.value),'мл'));tests+=2;}else if(t==='tf'||t==='match'){assert(t!=='tf'||f.options.length===5&&f.answer.length===5);cartesian(f.answer.length,t==='match'?f.right.length:2,x=>{assert.equal(mark26(f,x),x.every((v,i)=>v===f.answer[i]));tests++;});assert(!mark26(f,f.answer.slice(1)));tests++;}else throw Error('unhandled '+t);}
+for(const c of projs){assert(olympCandidate73(by,c));assert.equal(grades[`${id}:${c.part}:${c.index}`],c.index===1?'A':'B');const ex=olympExamQuestion73(q,{ids:[q.id],selection73:{[q.id]:c},tfBank95:true,tfBank98:true});assert.equal(ex.title,'Задание 1');assert.equal(ex.fields.length,1);assert.equal(ex.photo.id,q.photo.id);assert.equal(ex.table,q.table);const f=ex.fields[0],v=f.answer??String(f.value);assert.equal(olympScore73(c.part,f,v,f.unit).score,olympScore73(c.part,f,v,f.unit).max);tests++;}
+const peak=(block,col)=>q.table.filter(r=>r[0]===block).reduce((a,b)=>a[col]>b[col]?a:b)[1];
+const a=peak('a',2), am=peak('a',3), an=peak('a · следующий пик',2),b=peak('b',2),bm=peak('b',3),bn=peak('b · следующий пик',2);
+assert.deepEqual([a,am,an,b,bm,bn],[235.993,237.166,244.178,238.535,238.535,259.557]);
+assert(Math.abs(360*(am-a)/(an-a)-F[0].value)<1e-10);
+// Evaluate all extreme corners of the independent-error cube (bounds attainable).
+const max=Math.max(...[-.6,.6].flatMap(ei=>[-.6,.6].flatMap(es=>[-.6,.6].map(en=>360*Math.abs((bm+es)-(b+ei))/((bn+en)-(b+ei))))));assert(Math.abs(max-F[1].value)<1e-10);
+assert.deepEqual(F[2].answer,[0,1,0,1,1]);assert.deepEqual(F[3].answer,[1,5,4,0,3]);assert.deepEqual(F[4].answer,[1,0,1,1,0]);assert.deepEqual(F[5].answer,[2,3,5,0,4]);
+for(const [i,v] of [[0,'51,59'],[0,'52'],[1,'21,79'],[1,'22']])assert(mark26(F[i],v,F[i].unit),`${i}:${v}`);
+for(const [i,v] of [[0,'-51,59'],[0,'1.173'],[0,'0.1433'],[1,'0'],[1,'1.2'],[1,'20.55'],[1,'10.9']])assert(!mark26(F[i],v,F[i].unit),`${i}:${v}`);
+assert.match(h,/scienceLesson\("human-gut-feedback191",/);assert.match(h,/humanTerms64\["human-gut-feedback191"\]/);const camps=JSON.parse(fs.readFileSync(new URL('SCIENCE-CAMPS-29DEC.json',root),'utf8'));assert.equal(camps.filter(x=>x.key===key).length,1);const w=fs.readFileSync(new URL('worker/index.js',root),'utf8');const list=JSON.parse(w.match(/^const LESSON_KEYS=(.*?);$/m)[1]);assert.equal(list.filter(x=>x===key).length,1);
+console.log(`PASS ${id}: 6 fields, ${projs.length} independent projections, ${tests} production grader checks, source panel SHA, exact sample peaks, attainable error-bound arithmetic, rationale keys and registered camp.`);

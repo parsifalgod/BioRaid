@@ -78,7 +78,7 @@ for(const q of real){
 }
 console.log('PASS: all station canonical keys and blank answers; complete dental variations remain accepted.');
 const kz=real.filter(q=>q.kuznetsovPack);
-assert.equal(kz.length,574);for(const n of [810,811,812,813,814,815,816,817,818,819,820,821,822,823,824,825,826,827,828,829,830,831,832])assert(kz.some(q=>q.id==='zoo-b'+n));
+assert.equal(kz.length,579);for(const n of [810,811,812,813,814,815,816,817,818,819,820,821,822,823,824,825,826,827,828,829,830,831,832])assert(kz.some(q=>q.id==='zoo-b'+n));
 const kzLatest=new Map(kz.filter(q=>q.group==='bird').slice(0,2).map(q=>[q.id,{score:6,total:6}]));
 const kzQueue=ctxReal.module.exports.mixedZooQueue84(kzLatest,kz);
 assert.equal(kzQueue.length,12);assert(kzQueue.every(id=>kz.some(q=>q.id===id)));assert(kzQueue.every(id=>!kzLatest.has(id)));

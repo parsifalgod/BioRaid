@@ -3893,7 +3893,13 @@
         "supersededPartialStationIds": [
           "amph-019"
         ],
-        "reviewNote": "Видимая длиннохвостая стройная морфология рода с характерным пятнистым рисунком + предъявленная география первичной записи (верховья Уссури, центральная часть научно подтверждённого ареала O. fischeri); исключение ныне отделённых корейских и китайских видов по географии. Не диагноз по фотографии без места."
+        "reviewNote": "Видимая длиннохвостая стройная морфология рода с характерным пятнистым рисунком + предъявленная география первичной записи (верховья Уссури, центральная часть научно подтверждённого ареала O. fischeri); исключение ныне отделённых корейских и китайских видов по географии. Не диагноз по фотографии без места.",
+        "museumReferenceStationIds": [
+          "amph-095"
+        ],
+        "museumReferenceNotes": [
+          "Новый подлинный музейный типовой материал NHMUK 1946.9.6.71, три ракурса CC BY4; catalogue Syntype, родовой учебный эталон. География старого типа спорна."
+        ]
       },
       {
         "historicalName": "Triturus vulgaris",
@@ -4203,6 +4209,12 @@
         "speciesStationIds": [],
         "partialStationIds": [
           "amph-052"
+        ],
+        "museumReferenceStationIds": [
+          "amph-096"
+        ],
+        "museumReferenceNotes": [
+          "Новый NHMUK014561634 CC BY4, две фотографии взрослой P. lessonae, одного родительского таксона для сравнения с историческим гибридным комплексом. Только genus reference, не гибрид и не новый исторический охват; способ фиксации неизвестен."
         ]
       },
       {
@@ -4360,6 +4372,12 @@
         "partialStationIds": [],
         "supersededPartialStationIds": [
           "amph-046"
+        ],
+        "museumReferenceStationIds": [
+          "amph-097"
+        ],
+        "museumReferenceNotes": [
+          "Новый подлинный EWNHM-ANIMAL 5296, формалиновый музейный ваучер, Shin et al. 2020 Fig.2B CC BY4. Один дорсальный ракурс, родовой учебный эталон."
         ]
       }
     ],
@@ -5492,6 +5510,22 @@
         "page": 54,
         "status": "family-only",
         "reviewNote": "Два CC0 ракурса ZMA.MAM.8490.a из Франции, современный европейский таксон одного широкого исторического концепта; прежнее семейство Vespertilionidae, современное Miniopteridae. Не доказывает тождество всех популяций СССР или строгий вид."
+      },
+      {
+        "stationId": "skull-kuz-126",
+        "historicalName": "Rhinolophus bocharicus",
+        "modernName": "Rhinolophus bocharicus",
+        "page": 46,
+        "status": "genus-only",
+        "reviewNote": "CC0 Naturalis ZMA.MAM.12957.a, Узбекистан, два ракурса + деталь. Родовой учебный диагноз, нормальные полные формулы 32 и 30 по видовому очерку; точное наличие малого премоляра/вид не следуют из фото."
+      },
+      {
+        "stationId": "skull-kuz-127",
+        "historicalName": "Vespertilio superans",
+        "modernName": "Vespertilio sinensis",
+        "page": 59,
+        "status": "family-only",
+        "reviewNote": "CC0 Naturalis RMNH.MAM.28735.a, Хоккайдо, два ракурса + деталь, современный синоним по Horáček (1997). Семейство, норматив 32; вид требует морфометрии и внешних признаков."
       }
     ],
     "strictCountLowerBound": 5

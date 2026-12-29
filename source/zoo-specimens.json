@@ -92239,5 +92239,656 @@
         "Белоглазка — Zosterops erythropleura"
       ]
     }
+  },
+  {
+    "id": "skull-kuz-126",
+    "group": "skull",
+    "name": "Подковоносы (род Rhinolophus)",
+    "latin": "Rhinolophus bocharicus",
+    "acceptedNames": [
+      "Подковоносы",
+      "Подковонос",
+      "Rhinolophus",
+      "Род Rhinolophus",
+      "Rhinolophidae",
+      "Подковоносые",
+      "Подковонос бухарский",
+      "Бухарский подковонос",
+      "Rhinolophus bocharicus"
+    ],
+    "formula": {
+      "upper": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "lower": [
+        2,
+        1,
+        3,
+        3
+      ]
+    },
+    "diet": "Преимущественно беспозвоночные",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "dietExplanation": "Бухарский подковонос охотится на беспозвоночных, в первую очередь ночных насекомых: особенно чешуекрылых, также жесткокрылых. Острые клыки удерживают добычу, многобугорчатые коронки щёчных зубов разрезают и дробят покровы. Форму зубов нельзя считать прямым измерением долей видов добычи.",
+    "images": [
+      {
+        "file": "skulls/kuz-126a.webp",
+        "view": "Основание черепа и отделённая нижняя челюсть; линейка",
+        "url": "https://www.gbif.org/occurrence/2432528608",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_pal/format/large",
+        "credit": "Naturalis Biodiversity Center, ZMA.MAM.12957.a; кадрирование без этикеток и дорисовки, перекодирование WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-126b.webp",
+        "view": "Тот же препарат, боковая косая проекция; линейка",
+        "url": "https://www.gbif.org/occurrence/2432528608",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_lat/format/large",
+        "credit": "Naturalis Biodiversity Center, ZMA.MAM.12957.a; кадрирование без этикеток и дорисовки, перекодирование WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-126c.webp",
+        "view": "Деталь зубов из второго снимка, тот же экземпляр; без шкалы",
+        "url": "https://www.gbif.org/occurrence/2432528608",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_lat/format/large",
+        "credit": "Naturalis Biodiversity Center, ZMA.MAM.12957.a; кадрирование без этикеток и дорисовки, перекодирование WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Мелкий череп с хорошо выраженными скулами; нижняя челюсть отделена",
+        "correct": true,
+        "explanation": "На первом ракурсе видно основание черепа и дугообразную нижнюю челюсть отдельно; масштаб подтверждает малый размер."
+      },
+      {
+        "label": "Щёчные зубы и клыки имеют острые вершины",
+        "correct": true,
+        "explanation": "На втором и увеличенном кадрах видны острые коронки, хотя резцы и крошечный верхний премоляр различимы не полностью."
+      },
+      {
+        "label": "Отсутствие заметной коронки малого верхнего премоляра само по себе доказывает, что зуб никогда не формировался",
+        "correct": false,
+        "explanation": "Зуб может быть очень мал, смещён к наружной стороне ряда, скрыт поворотом или утрачен; в этом виде его отсутствие действительно известно, но фото не различает причины."
+      },
+      {
+        "label": "Вид можно строго определить по форме кожистого носового седла на этих фотографиях",
+        "correct": false,
+        "explanation": "Носовые выросты — мягкие ткани; сухой череп их не сохраняет. Род определяют по сочетанию костных признаков, а вид требует дополнительных измерений/признаков."
+      }
+    ],
+    "features": [],
+    "explanation": "Подлинный музейный экземпляр ZMA.MAM.12957.a, Naturalis, старая этикетка Zoologisch Museum Amsterdam; Узбекистан, пещера под Самаркандом, сбор 1963 г. На снимках видны маленький череп с относительно широким скуловым отделом, отделённая нижняя челюсть и острые зубы. В ключе Кузнецова подковоносов отделяют от гладконосых по строению носовой области, малым верхним резцам и другим признакам; для бухарского вида важны форма носового седла и положение крошечного верхнего премоляра. Мягкое седло не сохраняется, а косой снимок не позволяет точно посчитать каждый зуб: достаточно рода и семейства. После фиксации определения открывается каталожный вид. Норматив взрослых R. bocharicus: I 1/2, C 1/1, P 2/3, M 3/3, всего 2 × (7 + 9) = 32; документирована и полная формула I 1/2, C 1/1, P 1/3, M 3/3, всего 30 при отсутствии малого верхнего премоляра. Оба биологических варианта допустимы, произвольные изменения нижнего ряда — нет. Сравни с эталоном большого подковоноса: редукция премоляров не даёт сама по себе видового определения. Рацион преимущественно насекомоядный.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1975), ч. 3, с. 46: Rhinolophus bocharicus и положение малого премоляра",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Mammal Diversity Database — Rhinolophus bocharicus",
+        "url": "https://www.mammaldiversity.org/taxon/1004662/"
+      },
+      {
+        "title": "Csorba и др. (2019), Handbook of the Mammals of the World 9: видовой очерк, варианты зубной формулы, морфология и питание",
+        "url": "https://tb.plazi.org/GgServer/html/885887A2FFDF8A39FF6AF7FEF4D7DD69/6"
+      },
+      {
+        "title": "Каталог или публикация — Основание черепа и отделённая нижняя челюсть; линейка",
+        "url": "https://www.gbif.org/occurrence/2432528608"
+      },
+      {
+        "title": "Каталог или публикация — Тот же препарат, боковая косая проекция; линейка",
+        "url": "https://www.gbif.org/occurrence/2432528608"
+      },
+      {
+        "title": "Каталог или публикация — Деталь зубов из второго снимка, тот же экземпляр; без шкалы",
+        "url": "https://www.gbif.org/occurrence/2432528608"
+      },
+      {
+        "title": "Исходное изображение — Основание черепа и отделённая нижняя челюсть; линейка",
+        "url": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_pal/format/large"
+      },
+      {
+        "title": "Исходное изображение — Тот же препарат, боковая косая проекция; линейка",
+        "url": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_lat/format/large"
+      },
+      {
+        "title": "Исходное изображение — Деталь зубов из второго снимка, тот же экземпляр; без шкалы",
+        "url": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_lat/format/large"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Rhinolophus bocharicus",
+    "studyOnly": true,
+    "referenceAfterIdentity": true,
+    "showPhotoContext": true,
+    "kuznetsovPack": true,
+    "formulaAlternatives": [
+      {
+        "upper": [
+          1,
+          1,
+          1,
+          3
+        ],
+        "lower": [
+          2,
+          1,
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skull-kuz-127",
+    "group": "skull",
+    "name": "Гладконосые летучие мыши (эталон: восточный кожан)",
+    "latin": "Vespertilio sinensis",
+    "acceptedNames": [
+      "Гладконосые",
+      "Гладконосые летучие мыши",
+      "Vespertilionidae",
+      "Vespertilio",
+      "Двуцветные кожаны",
+      "Кожан",
+      "Кожаны",
+      "Восточный кожан",
+      "Кожан восточный",
+      "Vespertilio sinensis",
+      "Vespertilio superans"
+    ],
+    "formula": {
+      "upper": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "lower": [
+        3,
+        1,
+        2,
+        3
+      ]
+    },
+    "diet": "Преимущественно беспозвоночные",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "dietExplanation": "Преимущественно беспозвоночные: в анализе помёта восточного кожана Fukui и Agetsuma (2010) найдены насекомые восьми отрядов; часто встречались чешуекрылые, двукрылые и жесткокрылые, а их доли менялись в течение сезона. Это данные о рационе вида, не о содержимом желудка показанного черепа.",
+    "images": [
+      {
+        "file": "skulls/kuz-127a.webp",
+        "view": "Основание черепа и отдельная нижняя челюсть; линейка",
+        "url": "https://www.gbif.org/occurrence/2432575257",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_pal/format/large",
+        "credit": "Naturalis Biodiversity Center, RMNH.MAM.28735.a; кадрирование без этикеток и дорисовки, перекодирование WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-127b.webp",
+        "view": "Тот же препарат, боковой вид; линейка",
+        "url": "https://www.gbif.org/occurrence/2432575257",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_lat/format/large",
+        "credit": "Naturalis Biodiversity Center, RMNH.MAM.28735.a; кадрирование без этикеток и дорисовки, перекодирование WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-127c.webp",
+        "view": "Деталь верхнего и нижнего зубных рядов из второго снимка; без шкалы",
+        "url": "https://www.gbif.org/occurrence/2432575257",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_lat/format/large",
+        "credit": "Naturalis Biodiversity Center, RMNH.MAM.28735.a; кадрирование без этикеток и дорисовки, перекодирование WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Глубокая передняя вырезка твёрдого нёба хорошо различима между левым и правым передними рядами зубов",
+        "correct": true,
+        "explanation": "На первом снимке передний край нёба разделён широкой выемкой, доходящей назад между основаниями передних зубов."
+      },
+      {
+        "label": "Клыки и бугорчатые коронки щёчных зубов видны в боковой проекции",
+        "correct": true,
+        "explanation": "Это отличает зубной аппарат от травоядного с беззубой диастемой и высокими плоскими жевательными поверхностями."
+      },
+      {
+        "label": "Нижняя челюсть отсутствует",
+        "correct": false,
+        "explanation": "Она отделена на первом ракурсе и установлена рядом с черепом на боковой проекции."
+      },
+      {
+        "label": "Совпадение числа постоянных зубов с поздним кожаном доказывает, что это один вид",
+        "correct": false,
+        "explanation": "Норматив 32 одинаков у разных гладконосых; форму нёбной вырезки и зубов необходимо дополнять сравнительной морфометрией и внешними признаками."
+      }
+    ],
+    "features": [],
+    "explanation": "Подлинный эталон Naturalis RMNH.MAM.28735.a, Кита-ку, Саппоро, Хоккайдо, Япония, 25.08.1979; старая этикетка Vespertilio orientalis, оцифрованный каталог — V. sinensis orientalis. В закреплённой ныне номенклатуре название Vespertilio sinensis имеет приоритет над Vespertilio superans: это показал Horáček сравнением типовых черепов в 1997 г. У Кузнецова историческое имя V. superans. На первом ракурсе заметна глубокая передняя вырезка твёрдого нёба, на втором — сравнительно низкий профиль черепа и острые клыки/щёчные зубы. Эти особенности поддерживают гладконосых и подсказывают двуцветных кожанов, но по двум фотографиям нельзя надёжно отделить их от всех близких родов и видов. Старый ключ использовал также калиброванную кондилобазальную длину, длину верхнего зубного ряда, размеры предплечья и двухцветную шерсть; переносить границы измерений на косой кадр без поправки нельзя. После фиксации семейства откроется каталог. Постоянная зубная формула нормального взрослого Vespertilio: I 2/3, C 1/1, P 1/2, M 3/3 — 2 × (7 + 9) = 32. Передние зубы на снимках мелкие, число не выдаём за прямой подсчёт всех коронок. Рацион — летающие насекомые.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1975), ч. 3, с. 59: Vespertilio superans, сравнение с V. murinus",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Mammal Diversity Database — Vespertilio sinensis, современные и исторические имена",
+        "url": "https://www.mammaldiversity.org/taxon/1005793/"
+      },
+      {
+        "title": "Horáček (1997): сравнение типового материала и синонимизация",
+        "url": "https://netopiere.sk/media/upload/2_05.pdf"
+      },
+      {
+        "title": "Naturalis, Bats of the Indian Subcontinent: род Vespertilio, формула постоянных зубов",
+        "url": "https://bats-india.linnaeus.naturalis.nl/linnaeus_ng/app/views/highertaxa/taxon.php?epi=152&id=112916"
+      },
+      {
+        "title": "Fukui & Agetsuma (2010), Mammal Study 35: 227–233: первичные данные о рационе",
+        "url": "https://doi.org/10.3106/041.035.0402"
+      },
+      {
+        "title": "Каталог или публикация — Основание черепа и отдельная нижняя челюсть; линейка",
+        "url": "https://www.gbif.org/occurrence/2432575257"
+      },
+      {
+        "title": "Каталог или публикация — Тот же препарат, боковой вид; линейка",
+        "url": "https://www.gbif.org/occurrence/2432575257"
+      },
+      {
+        "title": "Каталог или публикация — Деталь верхнего и нижнего зубных рядов из второго снимка; без шкалы",
+        "url": "https://www.gbif.org/occurrence/2432575257"
+      },
+      {
+        "title": "Исходное изображение — Основание черепа и отдельная нижняя челюсть; линейка",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_pal/format/large"
+      },
+      {
+        "title": "Исходное изображение — Тот же препарат, боковой вид; линейка",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_lat/format/large"
+      },
+      {
+        "title": "Исходное изображение — Деталь верхнего и нижнего зубных рядов из второго снимка; без шкалы",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_lat/format/large"
+      }
+    ],
+    "identificationRank": "family",
+    "referenceSpecies": "Vespertilio sinensis",
+    "studyOnly": true,
+    "referenceAfterIdentity": true,
+    "showPhotoContext": true,
+    "kuznetsovPack": true
+  },
+  {
+    "id": "amph-095",
+    "group": "amphibian",
+    "name": "Когтистые тритоны (род Onychodactylus)",
+    "latin": "Onychodactylus sp.",
+    "order": "Хвостатые (Caudata)",
+    "family": "Углозубовые (Hynobiidae)",
+    "genus": "Когтистые тритоны (Onychodactylus)",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Когтистые тритоны",
+      "Когтистый тритон",
+      "Onychodactylus",
+      "Род Onychodactylus",
+      "Уссурийский когтистый тритон",
+      "Уссурийский когтистый углозуб",
+      "Onychodactylus fischeri"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-095a.webp",
+        "view": "Типовой музейный материал: спинная и боковая поверхности, линейка",
+        "url": "https://www.gbif.org/occurrence/1057322694",
+        "originalUrl": "https://data.nhm.ac.uk/media/027a3b91-fa09-4ca9-8b6b-7759355f1119",
+        "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · 1946.9.6.70-71; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-095b.webp",
+        "view": "Тот же экземпляр: брюшная поверхность и хвост",
+        "url": "https://www.gbif.org/occurrence/1057322694",
+        "originalUrl": "https://data.nhm.ac.uk/media/f0f5a502-b9fc-46c5-8d97-0c68b08a2238",
+        "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · 1946.9.6.70-71; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-095c.webp",
+        "view": "Тот же экземпляр: голова, спина, лапы и хвост",
+        "url": "https://www.gbif.org/occurrence/1057322694",
+        "originalUrl": "https://data.nhm.ac.uk/media/67fb60fc-4295-4f54-8489-7cbd0f5b8b27",
+        "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · 1946.9.6.70-71; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "У взрослого сохраняется длинный хорошо развитый хвост",
+        "correct": true,
+        "explanation": "Хвост свернут и виден во всех трёх ракурсах; это признак хвостатых, но не уникальный видовой признак."
+      },
+      {
+        "label": "На верхней поверхности заметен пятнистый рисунок; нижняя поверхность головы светлее",
+        "correct": true,
+        "explanation": "Сравни первую и вторую фотографии одного фиксированного экземпляра: цвета различны даже после консервации."
+      },
+      {
+        "label": "На фотографиях можно надёжно измерить длину всего тела, сложив видимые линейные расстояния без учёта изгиба",
+        "correct": false,
+        "explanation": "Туловище и хвост сильно изогнуты; действительные стандартные длины требуют соответствующей методики измерения."
+      },
+      {
+        "label": "По отсутствию видимых наружных жабр можно установить наличие или отсутствие лёгких",
+        "correct": false,
+        "explanation": "Взрослые наружные жабры здесь не видны. Лёгкие — внутренние органы, и их наличие не устанавливают по внешней фотографии."
+      }
+    ],
+    "features": [
+      {
+        "label": "Род Onychodactylus относится к углозубовым, взрослые безлёгочные",
+        "correct": true,
+        "explanation": "Это таксономический/анатомический признак рода, известный из научных описаний, а не наблюдение внутренних органов на фото."
+      },
+      {
+        "label": "Все прежние корейские и японские записи под именем O. fischeri относятся к одному современному виду",
+        "correct": false,
+        "explanation": "Ревизия Poyarkov и соавт. (2012) разделила комплекс; современный узкий O. fischeri ограничен российским Дальним Востоком."
+      }
+    ],
+    "explanation": "Три настоящие музейные фотографии одного из экземпляров NHMUK: GBIF 1057322694, каталог 1946.9.6.70–71, снимки 1946.9.6.71; в карточке статус Syntype. Определитель Кузнецова (с. 104) содержит историческое имя Onychodactylus fischeri. На фотографиях длинный узкий хвост изгибается вокруг туловища, голова и спина пятнистые, конечности небольшие; это помогает распознать типичный облик когтистых тритонов. Коготки/ороговевшие концы пальцев не на каждом снимке различимы; отсутствие лёгких по поверхности тела не проверяется. Каталожная идентификация типового материала известна, но близкие виды без сравнительных измерений и происхождения по трем ракурсам не гарантируются. Поэтому учебный ответ до рода; не увеличиваем число строго распознаваемых видов. Первоначальная этикетка упоминает «Chaborowska, River Ussuri, Manchuria»; AMNH и ревизия 2012 г. считают точное указание населённого пункта спорным и обсуждают другую нумерацию старых типов. Не переносим старую географию и таксономию на современные популяции автоматически.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 104 — Onychodactylus fischeri",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — современный таксон, типовая местность и её обсуждение",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Hynobiidae/Onychodactylinae/Onychodactylus/Onychodactylus-fischeri"
+      },
+      {
+        "title": "Poyarkov и соавт. (2012): систематическая и морфологическая ревизия рода Onychodactylus",
+        "url": "https://zmmu.msu.ru/dbs/pdf/poyarkov_et_al_2012.pdf"
+      },
+      {
+        "title": "Каталог или публикация — Типовой музейный материал: спинная и боковая поверхности, линейка",
+        "url": "https://www.gbif.org/occurrence/1057322694"
+      },
+      {
+        "title": "Каталог или публикация — Тот же экземпляр: брюшная поверхность и хвост",
+        "url": "https://www.gbif.org/occurrence/1057322694"
+      },
+      {
+        "title": "Каталог или публикация — Тот же экземпляр: голова, спина, лапы и хвост",
+        "url": "https://www.gbif.org/occurrence/1057322694"
+      },
+      {
+        "title": "Исходное изображение — Типовой музейный материал: спинная и боковая поверхности, линейка",
+        "url": "https://data.nhm.ac.uk/media/027a3b91-fa09-4ca9-8b6b-7759355f1119"
+      },
+      {
+        "title": "Исходное изображение — Тот же экземпляр: брюшная поверхность и хвост",
+        "url": "https://data.nhm.ac.uk/media/f0f5a502-b9fc-46c5-8d97-0c68b08a2238"
+      },
+      {
+        "title": "Исходное изображение — Тот же экземпляр: голова, спина, лапы и хвост",
+        "url": "https://data.nhm.ac.uk/media/67fb60fc-4295-4f54-8489-7cbd0f5b8b27"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Onychodactylus fischeri",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": true,
+    "studyOnly": true
+  },
+  {
+    "id": "amph-096",
+    "group": "amphibian",
+    "name": "Зелёные лягушки (род Pelophylax)",
+    "latin": "Pelophylax sp.",
+    "order": "Бесхвостые (Anura)",
+    "family": "Настоящие лягушки (Ranidae)",
+    "genus": "Зелёные лягушки (Pelophylax)",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Зеленые лягушки",
+      "Зелёные лягушки",
+      "Pelophylax",
+      "Род Pelophylax",
+      "Прудовая лягушка",
+      "Pelophylax lessonae",
+      "Rana lessonae"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-096a.webp",
+        "view": "Музейный экземпляр, дорсальный вид",
+        "url": "https://www.gbif.org/occurrence/3783634393",
+        "originalUrl": "https://data.nhm.ac.uk/media/f498ff53-e87c-4bcd-8421-78f3ee3caf38",
+        "credit": "The Trustees of the Natural History Museum, London · The Trustees of the Natural History Museum, London · NHMUK014561634; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-096b.webp",
+        "view": "Тот же экземпляр, вентральный вид; брюшная область вскрыта при подготовке",
+        "url": "https://www.gbif.org/occurrence/3783634393",
+        "originalUrl": "https://data.nhm.ac.uk/media/683fb8ed-a5ba-4cb2-a4be-f5479628056f",
+        "credit": "The Trustees of the Natural History Museum, London · The Trustees of the Natural History Museum, London · NHMUK014561634; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "На спине виден продольный срединный светлый рисунок и дорсолатеральные складки",
+        "correct": true,
+        "explanation": "Они различимы на тёмном дорсальном снимке; полезно сравнить со спинным рисунком бурых лягушек."
+      },
+      {
+        "label": "Длинные задние конечности с развитыми пальцами приспособлены для прыжков и плавания",
+        "correct": true,
+        "explanation": "Задние конечности значительно длиннее передних; сохранение водных перепонок и поза частично зависят от препарирования."
+      },
+      {
+        "label": "По вентральной фотографии можно доказать диплоидность и гибридный генотип LR",
+        "correct": false,
+        "explanation": "Хромосомные наборы и геномный состав не видны. Вскрытие брюшной области не является естественным внешним признаком вида."
+      },
+      {
+        "label": "Родительские виды и гибрид всегда строго различимы только по наличию светлой линии на спине",
+        "correct": false,
+        "explanation": "Этот рисунок вариабелен и перекрывается; важны пяточный бугорок, соотношения размеров, рисунок окраски, голос и при необходимости молекулярная проверка."
+      }
+    ],
+    "features": [
+      {
+        "label": "Pelophylax lessonae — один из двух классических родительских таксонов гибридогенного комплекса P. kl. esculentus",
+        "correct": true,
+        "explanation": "Второй родитель — P. ridibundus. Родительская тушка не доказывает наличие гибрида."
+      },
+      {
+        "label": "Поэтому музейный Pelophylax lessonae нужно засчитать как строго определённого гибрида исторической Rana esculenta",
+        "correct": false,
+        "explanation": "Это разные биологические объекты; музейный экземпляр нужен для сравнительной практики, не для увеличения строгого исторического покрытия."
+      }
+    ],
+    "explanation": "Две настоящие фотографии NHMUK014561634, Natural History Museum London; взрослая самка, Slimbridge, Великобритания, запись 22.12.2021, GBIF 3783634393; каталог Pelophylax lessonae. Дорсально заметны продольный рисунок, пятнистость и складки, вентрально — светлая испещрённая поверхность; брюшная область вскрыта при музейной подготовке, не трактуй её как природный видовой признак. Это подлинный коллекционный препарат, однако точный способ фиксации в карточке не назван, поэтому не относим его к подтверждённым влажным станциям. Достаточно рода Pelophylax; точный вид известен из каталога. У Кузнецова историческое имя Rana esculenta связано с нынешним гибридогенным комплексом водяных лягушек. P. lessonae — один из родительских таксонов, а не сам гибрид; сравни размеры внутреннего пяточного бугорка и отношения длины голени/первого пальца с данными других экзаменационных станций. Изолированные снимки без полной морфометрии не устанавливают ни гибридность, ни плоидность. Этот новый представитель не закрывает отсутствующий исторический гибрид.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 113 — историческая Rana esculenta",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — Pelophylax lessonae и гибридогенный комплекс",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Pelophylax/Pelophylax-lessonae"
+      },
+      {
+        "title": "Population genomics of an exceptional hybridogenetic system of Pelophylax water frogs (2019)",
+        "url": "https://doi.org/10.1186/s12862-019-1482-4"
+      },
+      {
+        "title": "Сравнительное морфологическое исследование центральноевропейских водяных лягушек (2015)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6661365/"
+      },
+      {
+        "title": "Каталог или публикация — Музейный экземпляр, дорсальный вид",
+        "url": "https://www.gbif.org/occurrence/3783634393"
+      },
+      {
+        "title": "Каталог или публикация — Тот же экземпляр, вентральный вид; брюшная область вскрыта при подготовке",
+        "url": "https://www.gbif.org/occurrence/3783634393"
+      },
+      {
+        "title": "Исходное изображение — Музейный экземпляр, дорсальный вид",
+        "url": "https://data.nhm.ac.uk/media/f498ff53-e87c-4bcd-8421-78f3ee3caf38"
+      },
+      {
+        "title": "Исходное изображение — Тот же экземпляр, вентральный вид; брюшная область вскрыта при подготовке",
+        "url": "https://data.nhm.ac.uk/media/683fb8ed-a5ba-4cb2-a4be-f5479628056f"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Pelophylax lessonae",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": false,
+    "studyOnly": true
+  },
+  {
+    "id": "amph-097",
+    "group": "amphibian",
+    "name": "Морщинистые лягушки (род Glandirana)",
+    "latin": "Glandirana sp.",
+    "order": "Бесхвостые (Anura)",
+    "family": "Настоящие лягушки (Ranidae)",
+    "genus": "Морщинистые лягушки (Glandirana)",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Морщинистые лягушки",
+      "Морщинистая лягушка",
+      "Glandirana",
+      "Род Glandirana",
+      "Бугорчатая лягушка",
+      "Лягушка Емельянова",
+      "Glandirana emeljanovi"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-097a.webp",
+        "view": "Одна музейная фотография, спинная поверхность, измерительная линейка",
+        "url": "https://doi.org/10.3897/zookeys.965.52976",
+        "originalUrl": "https://yucheols.github.io/assets/publications/Shin_et_al_2020.pdf#page=29",
+        "credit": "Yucheol Shin et al., ZooKeys 965 (2020), Fig. 2B, EWNHM-ANIMAL 5296; рендер PDF с исходным цветом, панель кадрирована без этикетки, перекодирована в WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Спина имеет продольные гребнеобразные неровности и мелкую бугристость",
+        "correct": true,
+        "explanation": "На тёмной дорсальной поверхности заметны несколько продольных рельефных складок и мелкие бугорки; это полезный признак рода морщинистых лягушек."
+      },
+      {
+        "label": "Ноги вытянуты и по отношению к передним конечностям очень развиты",
+        "correct": true,
+        "explanation": "Ракурс показывает сложенные наружу задние конечности, типичную форму бесхвостого земноводного."
+      },
+      {
+        "label": "По фото можно проверить окраску брюха, внутреннее строение глотки и физиологию",
+        "correct": false,
+        "explanation": "Доступна исключительно спинная поверхность. Брюхо не показано; внутреннюю анатомию и функцию эта фотография не измеряет."
+      },
+      {
+        "label": "Сохранённая тёмная окраска обязательно точно повторяет окраску живого животного",
+        "correct": false,
+        "explanation": "В фиксированном материале цвет меняется. Структурный рельеф и пропорции полезнее, но тоже требуют сравнения."
+      }
+    ],
+    "features": [
+      {
+        "label": "Glandirana emeljanovi и японская G. rugosa — разные современные таксоны",
+        "correct": true,
+        "explanation": "Старое широкое Rana rugosa разделено; каталог EWNHM исправил историческое имя музейной серии на G. emeljanovi."
+      },
+      {
+        "label": "Одна морфологическая характеристика без происхождения гарантирует различение всех видов комплекса",
+        "correct": false,
+        "explanation": "Рельеф похож у близких видов; нужны сравнительная диагностика, морфометрия и география, иногда ДНК."
+      }
+    ],
+    "explanation": "Настоящий музейный ваучер EWNHM-ANIMAL 5296 (Ewha Womans University Natural History Museum), серия собрана Ёнхва-ри, Чхорвон-гун, Канвондо, Южная Корея, 25.08.1977; опубликован в Shin et al. (2020), фиг. 2B. Авторы прямо описывают хранение коллекции в 1%-ном формалине. Показываем только один реально опубликованный дорсальный кадр с линейкой, без имитации второго ракурса; подпись с видом вырезана. Сравни продольные дорсальные бороздки и бугорки с более гладкой спиной бурых и зелёных лягушек. Это хорошие признаки для родовой учебной идентификации, однако вариабельность окраски и неполная сохранность не позволяют проверить все диагностические признаки конкретного вида. Каталожный вид Glandirana emeljanovi установлен авторами; оригинальная этикетка серии Rana rugosa. У Кузнецова (с. 115) тоже употреблялось старое широкое имя. Дальневосточный континентальный таксон в современной системе отделён от японского G. rugosa; AMNH ссылается на надёжную публикацию о находке в российском Приморье. Фото — не доказательство происхождения экземпляра из России: это корейский музейный ваучер для сравнительной практики.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 115 — Rana rugosa sensu Kuznetsov",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "Shin et al. (2020), ZooKeys 965:103–139. Настоящий музейный каталог, Fig. 2B, методика хранения, запись серии 5296–5323",
+        "url": "https://doi.org/10.3897/zookeys.965.52976"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — Glandirana emeljanovi, современные границы и литература",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Glandirana/Glandirana-emeljanovi"
+      },
+      {
+        "title": "Каталог или публикация — Одна музейная фотография, спинная поверхность, измерительная линейка",
+        "url": "https://doi.org/10.3897/zookeys.965.52976"
+      },
+      {
+        "title": "Исходное изображение — Одна музейная фотография, спинная поверхность, измерительная линейка",
+        "url": "https://yucheols.github.io/assets/publications/Shin_et_al_2020.pdf#page=29"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Glandirana emeljanovi",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": true,
+    "studyOnly": true
   }
 ]

@@ -1,0 +1,312 @@
+{
+  "skullLedger": [
+    {
+      "stationId": "skull-kuz-126",
+      "historicalName": "Rhinolophus bocharicus",
+      "modernName": "Rhinolophus bocharicus",
+      "page": 46,
+      "status": "genus-only",
+      "reviewNote": "CC0 Naturalis ZMA.MAM.12957.a, Узбекистан, два ракурса + деталь. Родовой учебный диагноз, нормальные полные формулы 32 и 30 по видовому очерку; точное наличие малого премоляра/вид не следуют из фото."
+    },
+    {
+      "stationId": "skull-kuz-127",
+      "historicalName": "Vespertilio superans",
+      "modernName": "Vespertilio sinensis",
+      "page": 59,
+      "status": "family-only",
+      "reviewNote": "CC0 Naturalis RMNH.MAM.28735.a, Хоккайдо, два ракурса + деталь, современный синоним по Horáček (1997). Семейство, норматив 32; вид требует морфометрии и внешних признаков."
+    }
+  ],
+  "amphRefs": [
+    {
+      "stationId": "amph-095",
+      "historicalName": "Onychodactylus fischeri",
+      "note": "Новый подлинный музейный типовой материал NHMUK 1946.9.6.71, три ракурса CC BY4; catalogue Syntype, родовой учебный эталон. География старого типа спорна."
+    },
+    {
+      "stationId": "amph-096",
+      "historicalName": "Rana esculenta",
+      "note": "Новый NHMUK014561634 CC BY4, две фотографии взрослой P. lessonae, одного родительского таксона для сравнения с историческим гибридным комплексом. Только genus reference, не гибрид и не новый исторический охват; способ фиксации неизвестен."
+    },
+    {
+      "stationId": "amph-097",
+      "historicalName": "Rana rugosa sensu Kuznetsov",
+      "note": "Новый подлинный EWNHM-ANIMAL 5296, формалиновый музейный ваучер, Shin et al. 2020 Fig.2B CC BY4. Один дорсальный ракурс, родовой учебный эталон."
+    }
+  ],
+  "assets": [
+    {
+      "file": "skulls/kuz-126a.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_pal/format/large",
+      "rawSHA256": "a6db84e6541ef2c76bdc6e6c8e3eb07b8e5511111f9747f73a148b3d16f8766f",
+      "rawSize": [
+        1760,
+        1920
+      ],
+      "crop": [
+        0,
+        0,
+        1190,
+        600
+      ],
+      "outputSize": [
+        1190,
+        600
+      ],
+      "sha256": "a09e3c5db12b8b23be0b9e34ce0f5407da33c7c3ae9ad84f4cef6c5f5744b726",
+      "bytes": 52156,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-126b.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_lat/format/large",
+      "rawSHA256": "42c4ce1b9cbd74e3ff96b72d718b707c409ab19d61cddb983ff1556ee354321c",
+      "rawSize": [
+        1760,
+        1920
+      ],
+      "crop": [
+        0,
+        0,
+        1190,
+        600
+      ],
+      "outputSize": [
+        1190,
+        600
+      ],
+      "sha256": "d7c9b0e82f6e2c106fba31ac7460be468cdc78f65cfd36d37babe0a04d847892",
+      "bytes": 47190,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-126c.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/ZMA.MAM.12957.a_lat/format/large",
+      "rawSHA256": "42c4ce1b9cbd74e3ff96b72d718b707c409ab19d61cddb983ff1556ee354321c",
+      "rawSize": [
+        1760,
+        1920
+      ],
+      "crop": [
+        660,
+        265,
+        1030,
+        560
+      ],
+      "outputSize": [
+        370,
+        295
+      ],
+      "sha256": "78fb5b2b441038a907a04a4491e246fbea69a0755468d1eb14141cec3e89d1a6",
+      "bytes": 14950,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-127a.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_pal/format/large",
+      "rawSHA256": "c714ec3dc410300c08c08dfbd4b742a3041f7b9bab2406de26d9a98ac1dd52e2",
+      "rawSize": [
+        1920,
+        1344
+      ],
+      "crop": [
+        0,
+        0,
+        800,
+        800
+      ],
+      "outputSize": [
+        800,
+        800
+      ],
+      "sha256": "3b9ad16be5553cc685f9ee27044f977ad5023977fe68131e2d8acd529d1c412f",
+      "bytes": 93926,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-127b.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_lat/format/large",
+      "rawSHA256": "55cc75cde791767cc58c38e4eff8328e565b238974b073465873f53ddaac707f",
+      "rawSize": [
+        1920,
+        1344
+      ],
+      "crop": [
+        0,
+        0,
+        800,
+        800
+      ],
+      "outputSize": [
+        800,
+        800
+      ],
+      "sha256": "3c6b75eaa0f802fcb6ad3376f3a00dcf2b71b82ab7a1acfc000088293084f6dd",
+      "bytes": 90048,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-127c.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.MAM.28735.a_lat/format/large",
+      "rawSHA256": "55cc75cde791767cc58c38e4eff8328e565b238974b073465873f53ddaac707f",
+      "rawSize": [
+        1920,
+        1344
+      ],
+      "crop": [
+        290,
+        320,
+        720,
+        660
+      ],
+      "outputSize": [
+        430,
+        340
+      ],
+      "sha256": "677aa0af42b90d96fca5cf89164b1024466a81340f72a4202acbed9ecb1d8ac2",
+      "bytes": 28698,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "amphibians/kuz-095a.webp",
+      "rawSource": "https://data.nhm.ac.uk/media/027a3b91-fa09-4ca9-8b6b-7759355f1119",
+      "rawSHA256": "0b6aa566a0a2af07e71b3e761791eef8bb346516d7652f2fc18e439c651df453",
+      "rawSize": [
+        1251,
+        1544
+      ],
+      "crop": null,
+      "outputSize": [
+        1215,
+        1500
+      ],
+      "sha256": "8a020ffe41360728ad2a4573f1497c20b8b71487bccedc9b9502eb8789d44c37",
+      "bytes": 304936,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "amphibians/kuz-095b.webp",
+      "rawSource": "https://data.nhm.ac.uk/media/f0f5a502-b9fc-46c5-8d97-0c68b08a2238",
+      "rawSHA256": "7f251090f757307188c581ee0b51b35bfbc677fd9302fb8d34e6ea0d0d1e3b7a",
+      "rawSize": [
+        1068,
+        1949
+      ],
+      "crop": null,
+      "outputSize": [
+        822,
+        1500
+      ],
+      "sha256": "9ec14aa9ddb7ad37bc634f11270fc9f479cc1a131a0fb120d4674766595359ff",
+      "bytes": 212854,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "amphibians/kuz-095c.webp",
+      "rawSource": "https://data.nhm.ac.uk/media/67fb60fc-4295-4f54-8489-7cbd0f5b8b27",
+      "rawSHA256": "c149bee55f20d87820b6c6e743c731d9b02516997e790ef1dc00f3c58ae7336e",
+      "rawSize": [
+        1207,
+        1855
+      ],
+      "crop": null,
+      "outputSize": [
+        976,
+        1500
+      ],
+      "sha256": "0bdf97d15b227ad5595e679dd0f4847a04cff164dae855cd4016ee911ba69447",
+      "bytes": 241204,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "amphibians/kuz-096a.webp",
+      "rawSource": "https://data.nhm.ac.uk/media/f498ff53-e87c-4bcd-8421-78f3ee3caf38",
+      "rawSHA256": "89aa3a6de2f65ba26c3472d9c94aabbd91727828b1d00bb699745d23fd244c2c",
+      "rawSize": [
+        1440,
+        1080
+      ],
+      "crop": [
+        420,
+        100,
+        1310,
+        970
+      ],
+      "outputSize": [
+        890,
+        870
+      ],
+      "sha256": "8a0434e693140d53ce61355cd94675b6513aab153413be4c9824f1cc60fca9fb",
+      "bytes": 100044,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "amphibians/kuz-096b.webp",
+      "rawSource": "https://data.nhm.ac.uk/media/683fb8ed-a5ba-4cb2-a4be-f5479628056f",
+      "rawSHA256": "eb986dcb3f43f875ba1ebb478f98aa2875a12208295ac5bc5a575026aa1bfde5",
+      "rawSize": [
+        1440,
+        1080
+      ],
+      "crop": [
+        400,
+        180,
+        1360,
+        900
+      ],
+      "outputSize": [
+        960,
+        720
+      ],
+      "sha256": "9c8e91a71a85b512b4a5bfee1610d704f3bad2d8604b433d584e67afad64980d",
+      "bytes": 103128,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "amphibians/kuz-097a.webp",
+      "rawSource": "https://yucheols.github.io/assets/publications/Shin_et_al_2020.pdf#page=29",
+      "rawSHA256": "4f5411f6e724df76b3bfa9dba33dea3378d6483930035e6d89e4d9fb4790c8c5",
+      "rawSize": [
+        1949,
+        2835
+      ],
+      "crop": [
+        1004,
+        263,
+        1458,
+        879
+      ],
+      "outputSize": [
+        454,
+        616
+      ],
+      "sha256": "df30295a0be535f16cada7d6613cba17f561c77adc052d8d45e3b9df2798cde4",
+      "bytes": 74230,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "pdfSHA256": "7c8d8edf628ffb5af15921671370288e0bd10f4047365d06b4d49be5f062aca4",
+      "pdfPage": 29,
+      "figure": "2B",
+      "renderDpi": 300
+    }
+  ],
+  "strictCoverageIncrement": 0,
+  "stations": [
+    "skull-kuz-126",
+    "skull-kuz-127",
+    "amph-095",
+    "amph-096",
+    "amph-097"
+  ]
+}

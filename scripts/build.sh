@@ -6,6 +6,7 @@ dist_root="$project_root/dist"
 
 node "$project_root/scripts/test-question-bank.mjs"
 node "$project_root/scripts/test-projection-priority154.mjs"
+node "$project_root/scripts/test-level-calibration.mjs"
 node "$project_root/scripts/test-verified-mini189.mjs"
 node "$project_root/scripts/test-sprint.mjs"
 python3 "$project_root/build-game.py"

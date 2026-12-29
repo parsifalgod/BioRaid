@@ -6069,5 +6069,372 @@
         "sha256": "539912bf35cfaf77c58eda443d4b35cd8c63e05bd6f56b8f5b2c71dfd44ba45b"
       }
     ]
+  },
+  {
+    "taskId": "realeco191-bee-social-learning",
+    "photo": {
+      "id": "h4050",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.3002019",
+      "author": "Alice D Bridges, HaDi MaBouDi, Olga Procenko, Charlotte Lockwood, Yaseen Mohammed, Amelia Kowalewska, José Eric Romero González, Joseph L Woodgate, Lars Chittka (2023)",
+      "alt": "Подлинные кадры открывания кормушки шмелями, фотографии установки, схемы экспериментального дизайна, графики обучения и ежедневных открываний в отдельных колониях и у отдельных особей.",
+      "adaptation": "Fig. 1, 4, 5 использованы целиком; Fig. 2 разделена на исходные A/B без удаления элементов. Из S1/S2 Video взяты настоящие кадры на отметках 1, 4 и 7 с (обрезано чёрное поле и вторая кормушка, сохранена нижняя действующая кормушка). Добавлены внешние русские заголовки и номера кадров. JPEG, изменение масштаба, без дорисовки объектов и чисел.",
+      "width": 2220,
+      "height": 4700
+    },
+    "path": "source/histo/h4050.jpg",
+    "sha256": "77287d89c902f2a968afa9a13e5e5d6891ddd70fcff60b89da55f7b7bce72652",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.g001",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3002019.g001",
+        "sha256": "f5ef8365e015e0fa9515a3470eb0625dd31555dc565cfd353975f0b2bc583d15"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.g002",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3002019.g002",
+        "sha256": "edc96e1cd4127b77fad3029304ca327a97a1d40ee155642c4e8046df9e15d3f2"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.g004",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3002019.g004",
+        "sha256": "f4b868ce5c640b131d5a6801c332a0bacdd7358d0ea76874d5cb40a5a0e79c78"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.g005",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3002019.g005",
+        "sha256": "eb8931e9b8d1f21bd8f6bd56c446318a137b5eb5325e0828c472c79b1ec894ec"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.s001",
+        "download": "https://journals.plos.org/plosbiology/article/file?type=supplementary&id=10.1371/journal.pbio.3002019.s001",
+        "sha256": "7620e1e126a739e6cc1e0c0c16d6487c345730e6baa08142e6d693ff755e019e",
+        "timestamps": [
+          1,
+          4,
+          7
+        ],
+        "crop": "610x525 at 655,550 in 1920x1080"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.s002",
+        "download": "https://journals.plos.org/plosbiology/article/file?type=supplementary&id=10.1371/journal.pbio.3002019.s002",
+        "sha256": "e39b59b08a592f70754bbec8cab7422e4a697032337ddb226f9c205e47b87380",
+        "timestamps": [
+          1,
+          4,
+          7
+        ],
+        "crop": "610x525 at 655,550 in 1920x1080"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.t003",
+        "download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9990933/fullTextXML",
+        "sha256": "af2ab3b4dc40b3a58e852be10c5c427911a4cb921e5eab43929a854320a1ecc2"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.s010",
+        "sha256": "6485529601c154ba647dcce1f0ebe35f491c820018d78e1bf22b27d9965e6898"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3002019.s011",
+        "sha256": "79a24d9057e75cb5425df72a93dc069bd1d1e390d1440a75b1ba4cc6e62143f9"
+      }
+    ]
+  },
+  {
+    "taskId": "realplant191-astaxanthin-psii",
+    "photo": {
+      "id": "h4051",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Xu P, Chukhutsina VU, Nawrocki WJ, Schansker G, Bielczynski LW, Lu Y, Karcher D, Bock R, Croce R (2020)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.58984",
+      "alt": "Подлинные фотографии табака WT и Asta, хроматограммы пигментов, нативные и денатурирующие гели комплексов, оптические кинетические данные.",
+      "adaptation": "Восемь опубликованных фигур версии 2 целиком скомпонованы с внешними русскими названиями; масштаб и формат изменены. Оригинальные спектры, шкалы, полосы гелей и данные не перерисованы.",
+      "width": 2464,
+      "height": 2555
+    },
+    "path": "source/histo/h4051.jpg",
+    "sha256": "7808c7761ca26e73b0a345021f8517fca2bbf20cb0327e606607b75f0579637b",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig1-v2.tif/full/full/0/default.jpg",
+        "sha256": "5259899712408b72ac8ba9b7625f611cccbd6c4a0b017d01fff76cdc4a15d214"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig2-v2.tif/full/full/0/default.jpg",
+        "sha256": "e2260f8a7c253cd6947f70fab60821ee0e12c473aa7f6f9e8ee3cd08cb645501"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig4-v2.tif/full/full/0/default.jpg",
+        "sha256": "ce28424a554a87f3e618ef7661566c9477b35bf9ef2b643b9b758252b08fb1b7"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig4-figsupp2-v2.tif/full/full/0/default.jpg",
+        "sha256": "8d2341465561dd4e01ed4c896c441a1a245ebfb4104df3adb731a1354d5b9d01"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig5-v2.tif/full/full/0/default.jpg",
+        "sha256": "4aadf6a82f709656d0802b1d2ec69fac5fc9bf73d5efb6f24a9208c18b7fcc03"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig5-figsupp5-v2.tif/full/full/0/default.jpg",
+        "sha256": "8f9655dafb5734bcbe3d1b5f05353f9e4cca4ef4ed5131ba1386aa79003c3835"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig5-figsupp7-v2.tif/full/full/0/default.jpg",
+        "sha256": "4d8aa6e07da821dcbbcef510c17adee50d49fac20c452f61fc5ecca1e93951fb"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/58984%2Felife-58984-fig3-v2.tif/full/full/0/default.jpg",
+        "sha256": "cd1e03035c2c51686505d864208a117bd970041c26290f9bcc6b4c00600e5e55"
+      }
+    ]
+  },
+  {
+    "taskId": "realmicro191-ldh-etfab",
+    "photo": {
+      "id": "h4053",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Kanwal Kayastha, Alexander Katsyv, Christina Himmrich, Sonja Welsch, Jan M. Schuller, Ulrich Ermler, Volker Müller (2022), eLife",
+      "url": "https://doi.org/10.7554/eLife.77095",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1800,
+      "height": 2325,
+      "alt": "Подлинные исходные гели, флавиновая хроматограмма, карта крио-ЭМ, экспериментальная D-структура Ldh-EtfAB, предсказанная B-структура и электронная микрофотография с усреднёнными 2D-классами частиц.",
+      "adaptation": "Fig.2, Fig.4, Fig.5, Fig.7—supplement 1 полностью; Fig.4—supplement 1 панели A и B (кроп без иных панелей); равномерное масштабирование, нейтральные русские подписи. Fig.5B — опубликованная гипотетическая структура, не вторая измеренная конформация. Микрофотографии, полосы и карта плотности не ретушированы."
+    },
+    "path": "source/histo/h4053.jpg",
+    "sha256": "ceaf413ff6481e29690bc7688f414952d0fac2eca79a33f22ba607fb13d432b7",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax/77095%2Felife-77095-fig2-v1.tif/full/full/0/default.jpg",
+        "sha256": "ad454835748573dbf4c9d0f7b9de48c097a6a77aeda6e43dc0497fc92ad55285"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/77095%2Felife-77095-fig4-v1.tif/full/full/0/default.jpg",
+        "sha256": "b2d8ea4ddcefd4c3941f6aecf730bebbb6d946538c353e29def978830c6590db"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/77095%2Felife-77095-fig4-figsupp1-v1.tif/full/full/0/default.jpg",
+        "sha256": "006bd6e4c1fbd6c3c08af2ba82f81b8dda484d080f17ce549536bb3b97a8a616"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/77095%2Felife-77095-fig5-v1.tif/full/full/0/default.jpg",
+        "sha256": "7b6cbc8c0a169bff1cb1f542e447b95c5d8b1bd4238e89693ac29dd2494d8a02"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/77095%2Felife-77095-fig7-figsupp1-v1.tif/full/full/0/default.jpg",
+        "sha256": "70059a21b1da00e3a95aebadb5bf8cf10776920e2e9c000a666b95c714207e4c"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman191-gut-feedback",
+    "photo": {
+      "id": "h4052",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Rei Yagasaki, Ryo Nakamura, Yuuki Shikaya, Ryosuke Tadokoro, Ruolin Hao, Zhe Wang, Mototsugu Eiraku, Masafumi Inaba, Yoshiko Takahashi (2025), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.97860",
+      "width": 3172,
+      "height": 5007,
+      "alt": "I: микрофотографии органоидов с иммунометками; II/III: контрасты фармакологических условий, Ca-сигналы и сокращения; IV/V: кинетика сокращений и кальциевых транзиентов при двух вмешательствах; VI: реальные флуоресцентные изображения и Ca-сигналы отдельных органоидов в гидрогеле.",
+      "adaptation": "Fig.3 A, Fig.5 A–D, Fig.5 supplement 1 A–E, Fig.6 A/B/E/F, Fig.7 A–C, Fig.9 E–H. Оригинальные изображения и экспериментальные кривые, включая авторские схемы ROI и гидрогеля; внешние русские заголовки, кадрирование и пропорциональное масштабирование. Не сгенерированные изображения."
+    },
+    "path": "source/histo/h4052.jpg",
+    "sha256": "64eff24a7b1a0cbeb17f83d643394dbd83193dc1727129bf67d8ff08ad595260",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig3-v1.jpg",
+        "sha256": "3292be215566a0ac2c0e5b14ab0f7c8f3399fbd8539ff526e5bbb5293a5d7822"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig5-v1.jpg",
+        "sha256": "ca426d4474ede14fd03a1780cb4cb78bf3d0290bb8d89e3adb0741ace6cf91f2"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig5-figsupp1-v1.jpg",
+        "sha256": "992cf46472252b8b72f05bd42df224ec777d92bfbfc2501a50a29c82b84ba3de"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig6-v1.jpg",
+        "sha256": "585861c68ddfbe0403d6fe302ba68b00b22d8b18d0a2286d56ab8dbe6626e3b1"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig7-v1.jpg",
+        "sha256": "36bd5279bf70448fbb1a377ea77834b20976bf116cf991899fdce706b494bb4c"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig9-v1.jpg",
+        "sha256": "88b30f4a1060341d150448da20c9de6faf29c7dddde9a90885ffd42f6feeb0b9"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig5-data1-v1.xlsx",
+        "sha256": "57cdadeb8155ceef22588abb756727ebf587dbd1482f1f0e80fdd5dd0432bb22"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig5-figsupp1-data1-v1.xlsx",
+        "sha256": "e30b5a0cc4d2277459c567018029f49b33419e143eff4be8e3ea54a0758b258f"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig6-data1-v1.xlsx",
+        "sha256": "8c8686b0b99d497b5f6ddb6633623dc9021465a43ef6787f7876854c26f12fee"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig7-data1-v1.xlsx",
+        "sha256": "939903fdb6bf5287f29c304a6e0c8e5eeb46ece27836e6036159297716f4510d"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/97860/elife-97860-fig9-data1-v1.xlsx",
+        "sha256": "365560893da97283f18e47b8290360901042501b9052238857a5beb967d22ace"
+      }
+    ]
+  },
+  {
+    "taskId": "realzoo193-finch-beak",
+    "photo": {
+      "id": "h4060",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0129479",
+      "author": "Joris Soons, Annelies Genbrugge, Jeffrey Podos, Dominique Adriaens, Peter Aerts, Joris Dirckx, Anthony Herrel (2015)",
+      "alt": "Микро-КТ-реконструкция головы дарвинова вьюрка; исходная геометрия верхних клювов 13 видов, схемы граничных условий и карты рассчитанных методом конечных элементов напряжений; столбчатый график максимальных расчётных напряжений.",
+      "adaptation": "Оригинальные Fig. 1–4 (без вырезания легенд, осей, названий, карт и шкал) собраны в один JPEG, масштабированы; добавлены русские внешние заголовки и перевод обозначений. Цветовые карты II/IV и график III — опубликованные расчётные результаты на реальной анатомической геометрии, а не микрофотографии, не наблюдения разрушения.",
+      "width": 2220,
+      "height": 3440
+    },
+    "path": "source/histo/h4060.jpg",
+    "sha256": "b20affbf737117d838b9dd98ad027cc788a853a784c1c5bb4e45a7dc98b4a755",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0129479.g001",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129479.g001",
+        "sha256": "eec422003ae020c852bc8e01d87bf5b5ec87406fb2be274d75a8505843532380"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0129479.g002",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129479.g002",
+        "sha256": "ecfc2c53ca4bfcfc002f198a5a4417113ed31a555d6b6b931cfe0201d9ddb948"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0129479.g003",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129479.g003",
+        "sha256": "d0198f154a58be3c989207b182cc9755c8fdc4bca0656884b37d4e73ed19b189"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0129479.g004",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129479.g004",
+        "sha256": "50ac9a925c92a01d2d8dfe63198343d2bbb9eb4c545120f68c73290944508f99"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0129479.t002",
+        "download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4466803/fullTextXML",
+        "sha256": "bc9e79bb475284542c010b498060630fdb5c83d08fdcc52685e81db0f6a7461b"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0129479.t005",
+        "download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4466803/fullTextXML",
+        "sha256": "bc9e79bb475284542c010b498060630fdb5c83d08fdcc52685e81db0f6a7461b"
+      }
+    ]
+  },
+  {
+    "taskId": "realbotany193-pin3-ovule",
+    "photo": {
+      "id": "h4061",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Hu L-Q, Chang J-H, Yu S-X, Jiang Y-T, Li R-H, Zheng J-X, Zhang Y-J, Xue H-W, Lin W-H (2022)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1010077",
+      "alt": "Подлинные ДИК-микрофотографии развивающихся пестиков арабидопсиса, конфокальные микрофотографии репортёров PIN1 и DR5, фотографии пестиков, графики морфометрии и qRT-PCR.",
+      "adaptation": "Опубликованные Fig. 1, 3, 4, 5, S3 и 6 целиком размещены в двух колонках с внешними русскими заголовками, пересчитаны размеры и формат. Оригинальные шкалы, стрелки, метки и графики не изменены.",
+      "width": 2584,
+      "height": 3116
+    },
+    "path": "source/histo/h4061.jpg",
+    "sha256": "1535925b9c86d2cbb019979fce543387cbd7ec5fd309b625abc727536aa70ad3",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1010077.g001",
+        "sha256": "e98ff6fd391b7400d500b74b9047618f8360e37f3ba03c113fda0ab3e67cc6f8"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1010077.g003",
+        "sha256": "ecbabbbeea1acf473d727a0004151b28ab9303d807eed8759d3b9df9237c6025"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1010077.g004",
+        "sha256": "bb307c43207c14aff297f35ae5a91509651243215655a9e8ed457c94f54accbf"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1010077.g005",
+        "sha256": "13645e0b8c4774a85f3a7d99f27c6f4cba750e303abec3f9f60b820dca10dae3"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1010077.s003",
+        "sha256": "42cd6f55905f4fdc833b41cf9edcf4f7b65ef80ec48158d41aa68daab6178651"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1010077.g006",
+        "sha256": "6d85572ab188e8581d642b91690762511eaf661a8a2f22a940630f58ee04c8ba"
+      }
+    ]
+  },
+  {
+    "taskId": "realgen193-dl49-inversion",
+    "photo": {
+      "id": "h4062",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Haosheng Li, Erica Berent, Savannah Hadjipanteli, Miranda Galey, Nigel Muhammad-Lahbabi, Danny E. Miller, K. Nicole Crown (2023), PLOS Genetics",
+      "url": "https://doi.org/10.1371/journal.pgen.1010702",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1800,
+      "height": 2260,
+      "alt": "Оригинальные карты маркеров и скрещиваний X-инверсии дрозофилы, распределение CO и NCOGC и реальные конфокальные изображения гермариев с γH2AV, C(3)G, DAPI и графиком фокусов.",
+      "adaptation": "Fig.2, Fig.3, Fig.4, Fig.5 полностью, равномерное масштабирование, нейтральные внешние подписи. Fig.2 — опубликованные экспериментальные схемы, Fig.3–4 и 5B — реальные измерения, Fig.5A — реальные микрофотографии. Графические данные не изменены."
+    },
+    "path": "source/histo/h4062.jpg",
+    "sha256": "34d2912d7e9e815ffa8ad37bfbf570fffd3064e42c751faea230f63dd7cd587b",
+    "originals": [
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1010702.g002",
+        "sha256": "8dd1461b61012eeea61732444e0d6ad55e89667ee2693be7b0f863feccddc087"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1010702.g003",
+        "sha256": "202b43512da8b645633ed6d163a6fe305b12aac71c25c4b2ba025b2dc0ff73da"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1010702.g004",
+        "sha256": "cfb358693d7a36ec51ead5f459a1336d2b6ad157a48159e1425f4999a2b6ecce"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1010702.g005",
+        "sha256": "6dbbaf49328b6d12afae618fd8d6a7fab4d82106366cfe538aa15b20b85de0d5"
+      }
+    ]
   }
 ]

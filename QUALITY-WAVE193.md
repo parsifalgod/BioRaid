@@ -1,0 +1,7 @@
+# Wave 193 — comparative anatomy and chromosomal inference
+Three primary-source cases, 15 fields, 12 timed (1 independently A, 11 B), three study-camp lessons.
+- `realzoo193-finch-beak` h4060: Soons et al. PLOS ONE e0129479 CC BY4, authentic µCT-based anatomy plus explicitly modelled FE stresses, independent measured bite forces. 91 primary cells, 1377 grading checks, four B timed. Distinguish borrowed Padda tissue parameters and estimated limit from observed fractures; correct C. pallida tip-biting group and explain Table2/5 rounding.
+- `realbotany193-pin3-ovule` h4061: Hu et al. PLOS Genetics 1010077 CC BY4, actual DIC cleared isolated pistils/confocal microscopy, ovule initiation, auxin response reporters, hormonal/transgenic rescue. 5 fields, three B timed, 364 checks, strict expression means vs p-values, dose/time control. No optical picture labelled as histological section.
+- `realgen193-dl49-inversion` h4062: Li et al. PLOS Genetics 1010702 CC BY4 true germarium confocal micrographs and experimental CO/NCOGC maps and raw data. Five timed B/B/B/A/B. Independent S1/S2, 7858 grading checks; A for Poisson detection correction + feasible lower transmission bound. Three printed source inconsistencies addressed; explicit mixed phenotype/NDJ denominator, 450 kb window and means/source labels. Original records retained.
+
+Named panel jumps for all three real composites and linked camp lessons. A/B grading is expert rubric of exact projected fields, not certification as official tasks.
