@@ -1,0 +1,1224 @@
+{
+  "audit": "part2-audit-wave28",
+  "scope": "26 current fresh Part II exact 5-statement TF projections, two per 13 tracks, first SHA then risk-priority; only projected field is rated. No whole-bank inference or task-wide calibration claim. Ratings prepatch.",
+  "rubric": [
+    "evidence_inference",
+    "novel_transfer",
+    "multi_step_reasoning",
+    "distractor_quality",
+    "partial_scoring_fit",
+    "no_answer_leak"
+  ],
+  "reference": "Same six axes and strict A rule as wave19; official Part II is ordinary five-component 0.5 point per correct, unlike progressive III. A stricter independent-evidence rubric is not a requirement for every legitimate Part II recall question.",
+  "labels": [
+    {
+      "id": "bot6-08",
+      "track": "botany",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "239431f752355d56e9661a2acd24b9bb968ae31d1f5379cb7628aea1cf8190e8",
+      "field_sha256": "002c7a7819abe19a8dc652a01dfb4960510eeaf109989a460e0f076db6df0185",
+      "stratum": "random",
+      "riskPriority": 11,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 4,
+      "label": "C",
+      "evidence": "No projected picture; directly named schizocarp with obvious impossible distractors, basic mericarp/vitta recall.",
+      "independentKey": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "assertionReasoning": [
+        "Витта — секреторный канал плодовой ткани; семязачаток — отдельная репродуктивная структура.",
+        "Карпофор поддерживает отделяющиеся мерикарпии у рассматриваемого типичного вислоплодника; он не возникает преобразованием венчика в пыльцу.",
+        "При разделении вислоплодника отпадают замкнутые мерикарпии с околоплодником, а не только свободные семена.",
+        "Число и положение секреторных каналов и рёбер изменяются у разных таксонов и используются в сравнительной морфологии.",
+        "Мерикарпий — отделившийся плодик схизокарпия, обычно несущий семя внутри плодовой стенки."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "bot6-08",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot6-06",
+      "track": "botany",
+      "fieldIndex": 2,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "c4205e9b6e702470844ae3e677d261e3b228070824a89266ef793b4fc6ac73d0",
+      "field_sha256": "86922594d8ffaf4829dd4be4575431977dcd13ad671160dabe9935a8214c8ee3",
+      "stratum": "risk",
+      "riskPriority": 17,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 4,
+      "label": "C",
+      "evidence": "No projected picture, diagram would not be required; fixed count already declared as model, simplistic topology and universal distractors.",
+      "independentKey": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "При антезисе лодикулы могут увеличить объём за счёт воды и отодвинуть цветковые чешуи, облегчая выход пыльников и рылец.",
+        "Зерновка — сухой односемянный плод, у которого стенка плода обычно тесно связана с семенной кожурой.",
+        "В условии ровно три цветка лишь в данном модельном колоске; число фертильных цветков варьирует у злаков.",
+        "Число, форма, жилкование и расположение колосковых и цветковых чешуй входят в диагностические признаки.",
+        "Колосковые чешуи находятся у основания оси колоска; нижняя и верхняя цветковые чешуи принадлежат конкретному цветку, а не занимают одинаковый уровень всей оси."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "bot6-06",
+          "index": 2,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbnew20",
+      "track": "carbon",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "ad64984ac099b366c0deee972e29bfe6fbab22dbae4d225e0d52fae437379cc4",
+      "field_sha256": "3cbed9bdd22341ba6c0e5cbc8c9f3441fb94c8ac8361d6778cbbe0cf09a030ab",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Biochemical knowledge (isomer formula, BCKDH, ketogenic classification) without independent structure or data; valid broad II reinforcement.",
+      "independentKey": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "Лейцин и лизин в стандартном катаболизме млекопитающих дают исключительно кетогенные углеродные продукты.",
+        "У валина боковая цепь изопропильная –CH(CH₃)₂.",
+        "Лейцин и изолейцин имеют формулу C₆H₁₃NO₂, но различную конституцию боковой цепи.",
+        "После трансаминирования комплекс дегидрогеназы разветвлённых α-кетокислот осуществляет окислительное декарбоксилирование.",
+        "Кетогенность относится к углеродным продуктам катаболизма, а не к наличию кетогруппы в исходной аминокислоте."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "carbnew20",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbnew03",
+      "track": "carbon",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "7bf493244040cb82041a6e77dccd4e34f8eb08890ece84ce588586b3ea415e21",
+      "field_sha256": "683435973f59cf291ebe31ca69094932d26a73cd45705982bccfd6349e931b18",
+      "stratum": "risk",
+      "riskPriority": 11,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Real side-chain formulas support disulfide/deamidation, but remaining statements are factual and easy universal distractors; projected diagram barely needed.",
+      "independentKey": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "assertionReasoning": [
+        "α-углерод глицина связан с двумя одинаковыми атомами H, поэтому не является стереоцентром.",
+        "Две тиольные группы формально теряют два H (2H⁺ и 2e⁻) при образовании дисульфидной связи; это не означает выделение молекулярного водорода.",
+        "Гидролиз боковой амидной группы –CONH₂ аспарагина даёт карбоксильную группу аспартата и аммиак/аммоний.",
+        "При мягкой денатурации мочевина нарушает преимущественно нековалентные взаимодействия; гидролиз всех пептидных связей не следует.",
+        "Конституционный изомер может менять геометрию, полярность и упаковку остатков, даже при той же молекулярной формуле."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "carbnew03",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celdeep05",
+      "track": "cell",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "316ef24e75785918a75bf46fbbf267771c19a5630ba67a1f3ec851a657b59703",
+      "field_sha256": "55a3eeee929c440b120389ef0839ce8937411bdde8b848e428ce92138b056b96",
+      "stratum": "random",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Quantitative model and functional separation of PIP3 localization and kinase activity; graph duplicates given values, most conclusions straightforward.",
+      "independentKey": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "assertionReasoning": [
+        "PI3K добавляет фосфат в 3′-позиции PIP₂, PTEN удаляет его из PIP₃; действия противоположны.",
+        "Мембранная локализация необходима для некоторых стадий активации, но сама по себе не измеряет каталитическую активность Akt.",
+        "По данным PIP₃ при потере PTEN 90 против WT50; вырос, а не снизился.",
+        "PIP₃ — мембранный фосфоинозитид, не секретируемый растворимый белок.",
+        "У варианта Akt-PH− уровень PIP₃=50 как WT при сигнале мембранного Akt=5; слабая локализация не равна отсутствию липида."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "celdeep05",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celmore18",
+      "track": "cell",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "200f6020c18e4de179fddc315fef2c06851f04f6dd088f4bd02177c56bba9baa",
+      "field_sha256": "2efad1830e0c7357cef8e353981cf546ade8f4aa43075e0008e21c73e0c162d7",
+      "stratum": "risk",
+      "riskPriority": 12,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Two meiotic errors and fusion outcome inference; no independent specimen, valid multi-step standard chromosome counting.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "При одном нерасхождении гомологов в мейозе I после нормального II получаются два n+1 и два n−1; нормальных нет.",
+        "При одиночном нерасхождении сестринских хроматид в одной дочерней клетке мейоза II имеются два нормальных продукта и по одному n+1/n−1.",
+        "Один продукт с лишней копией данной хромосомы и одна нормальная гамета дают три копии этой хромосомы.",
+        "При n=4 две гаметы по три хромосомы дадут шесть, а не нормальный 2n=8.",
+        "По одному n+1 или n−1 без информации об аллелях/остальных продуктах нельзя всегда установить деление, где произошла ошибка."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "celmore18",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "dnadeep20",
+      "track": "dna",
+      "fieldIndex": 0,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "605c7c678e24dd846765048c0c37ada3b8fe05f8760fd252c279759735dac444",
+      "field_sha256": "a9700cd344b08c1413e4af4dc51c44988e91baa6fd3216bf3dcc097cf430a5a9",
+      "stratum": "random",
+      "riskPriority": 11,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Useful compensatory mutation counterfactual and library-selection bias; stem supplies molecular mechanism, not independent observations.",
+      "independentKey": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "SLBP связывает характерную гистоновую 3′-шпильку, а не обычный сигнал AAUAAA.",
+        "Восстановление комплементарности U7/HDE после исходной разрушающей её мутации с контролем процессинга проверяет специфическую роль спаривания.",
+        "U7/HDE участвует в позиционировании процессингового комплекса; нарушение спаривания может нарушить образование 3′-конца.",
+        "Репликационно-зависимые гистоновые мРНК нормально транслируются со специальной системой регуляции без типичного поли(A)-хвоста.",
+        "Обогащение только по поли(A) может потерять данный неполиаденилированный класс транскриптов."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "dnadeep20",
+          "index": 0,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "dnanew11",
+      "track": "dna",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "6785e391acaa5e02f5ff0599f680227b387d57803ce2549c0c4c1e340f13daf1",
+      "field_sha256": "4bb2b48e59cdf6a2dd929b1594c4eb9de930cd68e37b8b17ac13417c2ddb28d7",
+      "stratum": "risk",
+      "riskPriority": 13,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Different explanations for polysome enrichment, absolute-vs-normalized denominator and runoff time course; graph repeats numbers, no independent protein measurement.",
+      "independentKey": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "assertionReasoning": [
+        "Высокая доля занятых несколькими рибосомами мРНК может быть вызвана замедлением продвижения, а не высоким потоком готовых белков.",
+        "A: 70% свободной мРНК; это нормированные доли, не её абсолютное количество и не прямое измерение деградации.",
+        "B: 85% полисом; увеличение занятости совместимо и с замедлением элонгации.",
+        "При блоке новых инициаций рибосомы, уже начавшие трансляцию, могут закончить её и освободить мРНК.",
+        "Изменения во времени и независимое измерение образования белка дополнительно разделяют инициацию/элонгацию."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "dnanew11",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "econew01",
+      "track": "eco",
+      "fieldIndex": 2,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "1e55821d44029efb6505216baa8dae6d2a329e9b18aa3b4c55cbdece479eca94",
+      "field_sha256": "3c84a3e21eebb61dea0358d84ae047fcc9666a237ad3503975aca8230fa643fb",
+      "stratum": "random",
+      "riskPriority": 5,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Projected graph does not answer these five largely generic ecological mechanisms; weak vs strong Allee effect is useful conceptual transfer.",
+      "independentKey": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "assertionReasoning": [
+        "При самонесовместимости доставленная пыльца может оказаться генетически несовместимой; недостаток совместимых партнёров снижает размножение.",
+        "Снижение числа встреч партнёров при малой плотности может понижать эффективную плодовитость и прирост.",
+        "При ограниченной скорости поедания увеличение числа одновременно появившихся жертв может уменьшить их долю потерь.",
+        "Даже положительная зависимость компонента плодовитости от плотности не доказывает отрицательного суммарного прироста при малой плотности; возможен слабый эффект Олли.",
+        "При фиксированных ресурсах и индивидуальных потребностях уменьшение числа конкурентов обычно ослабляет конкуренцию, не усиливает."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "econew01",
+          "index": 2,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco6new05",
+      "track": "eco",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "903268de1e3077a0ca5acbb95eb257ab39e31e7255bbd165deb3cce116ab4bdb",
+      "field_sha256": "08f7b1f3da743a45bb16fad2b674b43f5585ebaa7fdb32d5f5b9a9a1b1125130",
+      "stratum": "risk",
+      "riskPriority": 12,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Independent visual network and actual connectivity reasoning, but 4/5 obvious false universal statements, simple path calculation.",
+      "independentKey": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "При удалении AB остаётся A→C→B; после двух дискретных шагов B заражён.",
+        "CD — мост к D, AB лежит в цикле; их удаление оказывает различное действие на связность.",
+        "Вероятность 1 задана только моделью; реальное соседство не доказывает надёжную передачу.",
+        "Единственное ребро D соединяет D с C; при удалении CD D изолирован.",
+        "Те же связи, что обеспечивают миграцию между участками, могут служить путями распространения инфекции."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "eco6new05",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen3new08",
+      "track": "gen",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "bcdefbb2d54581b5e68495d93def23b0fb15940f8ecd3fb28cebf95df06ba0bf",
+      "field_sha256": "d14f6277d4f9cdc5693a07970b17d8124d0aea0e7e4498884205d62e374aece4",
+      "stratum": "random",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Family and two-marker phase can classify gametes; phase given explicitly, no unknown multilocus inference required.",
+      "independentKey": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "Двойная гетерозигота на одной паре гомологов допускает AB/ab и Ab/aB.",
+        "По данным о родительских хромосомах/наследовании маркеров с информативной фазой можно определить фазу.",
+        "Первые два ребёнка от aabb-тестера содержат отцовские гаметы Ab и aB, а это родительские гаплотипы в явно установленной фазе Ab/aB; событие кроссинговера не обязательно.",
+        "Три ребёнка фиксируют наблюдаемую выборочную долю, не истинную вероятность рекомбинации.",
+        "У aabb обе хромосомы содержат a и b при заданной сцеплённой паре."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "gen3new08",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen3new01",
+      "track": "gen",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "e9de4605c1e25bc0c55f3a1551dd057558a37fc2593811a749f9431422156d93",
+      "field_sha256": "c355d2b201dcc74301f91fbf6afa0669f3be3a0cded03dea669f3344acbb5419",
+      "stratum": "risk",
+      "riskPriority": 11,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Direct model table sex-dependent expression; no hidden genotype inference beyond one crossing, fixed alternating key prepatch.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "В аутосомном Aa×Aa независимо от пола ожидается доля Aa 1/2.",
+        "У самки aa или Aa метка отсутствует по модельной таблице.",
+        "У самца метка отсутствует только при aa в заданной модели.",
+        "Сцепление с полом относится к локализации/наследованию аллелей; фенотип аутосомного генотипа может иметь пол-зависимую экспрессию.",
+        "AA×aa даёт Aa у обоих полов, метка при этом есть только у самцов согласно условию."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "gen3new01",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histb09",
+      "track": "histo",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "5f144b0e9dd7aa0faf494bae508fc22ed790ca77050a4d9e75fb040e44a3b91b",
+      "field_sha256": "67f659db1430a4302c5dd2e0cd8bcbc34e0bc72c92edbbe9ec072866447fe82a",
+      "stratum": "random",
+      "riskPriority": 7,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Authentic comparison but both tissues labelled; two direct morphological facts and broad textbook assertions with obvious false options. Source credit wording needs repair.",
+      "independentKey": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "Артерии несут кровь от сердца; лёгочные артерии взрослого человека несут кровь с меньшим содержанием O₂.",
+        "На сравнении артерия имеет относительно более развитую среднюю оболочку с гладкими мышцами/эластическими компонентами; типично для сопоставимых сосудов.",
+        "При приготовлении среза тонкая стенка вены с низким рабочим давлением легче спадается и деформируется.",
+        "Клапаны присутствуют в ряде вен, особенно конечностей, но не повсеместно во всех венах.",
+        "При одинаковых длине, вязкости и характере ламинарного течения сопротивление трубки возрастает при уменьшении радиуса как r⁻⁴."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "histb09",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histe24",
+      "track": "histo",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "75d661e4e08a67ec51c91fbd0aa365f8c899b3c0416468d759a71e925500ace4",
+      "field_sha256": "68b8959d920545b5743237d976fcf1614728863a2be7db2fd13c73a3c3760d3f",
+      "stratum": "risk",
+      "riskPriority": 16,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Authentic neuron photograph largely decorative for the five propositions; four implausible universal distractors and no spatial identification or experiment.",
+      "independentKey": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "Таламус включает многочисленные релейные и ассоциативные структуры, не только зрительный путь.",
+        "Тельца Ниссля — обычный признак сомы и проксимальных дендритов, а не равномерный компонент зрелого аксона.",
+        "По одному обычному гистологическому срезу нельзя проследить все синаптические партнёры; нужны дополнительные метки/трассировка.",
+        "В соме нейрона содержится развитая гранулярная ЭПС и полирибосомы; синтез белков не ограничен окончаниями.",
+        "Полярность микротрубочек и направление работы двигательных белков участвуют в направленном аксональном транспорте."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "histe24",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "humore26",
+      "track": "human",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "f336514fd4ad3fd198fa53f9d8d2b6e36660bc2996e6b7783f1a1d61ef51f217",
+      "field_sha256": "73d2e0333798ed641d2ff9d7f895268eabd11ff0fa5b60905912803df95d5fc5",
+      "stratum": "random",
+      "riskPriority": 1,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Polarity model and meaning of NIS supplied; direct thyroid transport recall, not independent analysis.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "Базолатеральный NIS сопрягает транспорт I⁻ с движущей силой Na⁺, поддерживаемой Na⁺/K⁺-АТФазой.",
+        "Тиреоглобулин служит белковым субстратом в коллоиде; транспорт I⁻ из крови осуществляет NIS, а не тиреоглобулин.",
+        "TPO использует перекись водорода, образуемую при участии DUOX в апикальной области.",
+        "Йодирование тирозильных остатков и их конденсация происходят на тиреоглобулине; гормоны высвобождаются после обработки белка.",
+        "Для согласованного вектора транспорта йодида и реакции на коллоидной стороне важна апикобазальная организация тиреоцитов."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "humore26",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "humore07",
+      "track": "human",
+      "fieldIndex": 0,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "2889fc10186abf7ac3d0abf0f4694e44b803da2afea115ce93167bfc163d7c4a",
+      "field_sha256": "19e2dff9da529fc09ee82449c0b8ac6ee718db848777e673b1a9fcbe8ca535bf",
+      "stratum": "risk",
+      "riskPriority": 9,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Given two thresholds, tests a genuine inverse-inference limit about receptor counts and receptive fields, but direct comparisons are obvious.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "Порог в заданном идеальном тесте 3 мм на пальце против 25 мм на предплечье.",
+        "Из отношения порогов 25/3 не выводится отношение числа рецепторов: влияют шаг между полями, геометрия, эффективность нервной обработки и сам психофизический тест.",
+        "10 мм не меньше 3, но меньше 25, поэтому в модели критерий двух точек выполняется лишь на пальце.",
+        "Латеральное торможение может повысить пространственный контраст снижая активность соседних путей.",
+        "Для прямого сопоставления периферических рецептивных полей отдельных афферентов нужна их собственная пространственная карта ответов; поведенческий тест косвенный."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "humore07",
+          "index": 0,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "invnewb20",
+      "track": "inv",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "9f880afd8ef5b579b4707df676a3546925c7f08171e3523019233f22156cdcec",
+      "field_sha256": "b532c7844f1943974645220b91a2c3f900e02546583f9d9f1dc19e889705fb79",
+      "stratum": "random",
+      "riskPriority": 8,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 0,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 3,
+      "label": "C",
+      "evidence": "Actual projected field lacks schematic; statement on abdominal apparatus given, generic silk facts and very weak distractors.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "Секреторные клетки паутинных желез выделяют белковый материал; в прядильном аппарате формируется нить.",
+        "Паутина не является внешней кутикулой ходильной ноги: секрет выходит через прядильные структуры.",
+        "Прядильные органы пауков расположены на опистосоме (брюшке).",
+        "Разные типы желез могут производить разные по белковому составу и свойствам нити, клей или иные компоненты.",
+        "Шёлк используется не только для ловчих сетей, но и для коконов, убежищ, страховочных нитей и перемещения."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "invnewb20",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "invnewb29",
+      "track": "inv",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "560f3567c0dbc38a1c4a726c22f8b6a276ac71bee37045e2e3e83103c6a66de0",
+      "field_sha256": "100a0b070ce01332f908ba3d859029cd1cd049690ae54d83e2ac1d3f38520a9a",
+      "stratum": "risk",
+      "riskPriority": 11,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 0,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 3,
+      "label": "C",
+      "evidence": "Actual projected field lacks schematic; stated pinnule function repeats first true assertion, basic taxonomic/feeding recall.",
+      "independentKey": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "Пиннулы увеличивают протяжённость поверхности с амбулакральными бороздками и пищесобирающими ножками.",
+        "Криноидеи — класс морских лилий в составе иглокожих.",
+        "Пищевые бороздки являются поверхностными желобками транспорта пищи, не внутренними кровеносными сосудами.",
+        "Амбулакральные ножки могут захватывать взвешенные частицы и направлять их к пищевым желобкам.",
+        "У бесстебельчатых взрослых коматулид прикреплённая стадия не продолжается всю взрослую жизнь; многие могут перемещаться."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "invnewb29",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic5-13",
+      "track": "micro",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "31c893c186f2b4ca21d2d2ead09d8b312d7f8522c0f761c4bd64276bf8f3f2fd",
+      "field_sha256": "9bb51f91b1b8083bc7fde61bea7f01a61483054ccd12cc23e37c1ca89243bfae",
+      "stratum": "random",
+      "riskPriority": 0,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Stem gives two carbon branches and no scrambling; main isotope inference repeats description, no numeric or independent data in actual II.",
+      "independentKey": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "Две линейно сходящиеся ветви до ацетильной группы описывают путь Вуда–Льюнгдаля, не цикл Кальвина.",
+        "Один углерод ацетильной группы поступает из метильной ветви, другой — карбонильной; в схеме нужно два независимых C.",
+        "Метка в CH₃ и в карбонильном C занимает различную позицию ацетильного фрагмента, хотя число меченых атомов одинаково.",
+        "Две ветви сходятся при формировании ацетильной группы.",
+        "При одинаковом одном меченом C в I и II он занимает разные позиции, поскольку ветви определены раздельно."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "mic5-13",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic5-19",
+      "track": "micro",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "1eff04d498ea8530659620e9034535e403ed20927f0135809e5b848671b06ca2",
+      "field_sha256": "8671b3c00e83cc57d50402ac6d37c4fa4495edcd7bd7bbea4b03f65c2ae0295a",
+      "stratum": "risk",
+      "riskPriority": 12,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 0,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 3,
+      "label": "C",
+      "evidence": "Both relevant monosaccharide and polymer names stated; most distractors universally impossible, no additional observation.",
+      "independentKey": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "N-ацетилглюкозамин входит и в хитин, и в пептидогликан.",
+        "В стенках многих дрожжей присутствуют глюканы, маннопротеины, хитин; их доли различаются.",
+        "Грибы, бактерии и растения могут иметь разные основные структурные полимеры клеточных стенок.",
+        "Состав, тип связей и сшивок определяют свойства полимерной сети; один и тот же мономер может входить в разные сети.",
+        "Общий мономер не устанавливает таксон: N-ацетилглюкозамин входит и в грибной хитин."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "mic5-19",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "ph3new08",
+      "track": "photo",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "900b7deac60072fcd85a84cd3f0a8a34b46b5e09fc41ffe22c41025971ca93ae",
+      "field_sha256": "ef2d982f2483828e4ebc71eb77d1c9342e602ffa86861eab90a9cfbe9d526bde",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Standard functional separation, unrelated answers from model premise; no measured values exposed in II projection.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "Альтернативный донор/акцептор может функционально разобщить звенья цепи и позволить изучить одну фотосистему отдельно.",
+        "Окисление воды и выделение O₂ обеспечивает ФС II, а не изолированная ФС I.",
+        "При подаче D и NADP⁺ образование NADPH ФС I возможно за счёт внешнего донора; циклический поток не следует.",
+        "В заданной системе ФС II+X единственный источник O₂ — водоокисление, что подтверждает сохранение этой функции.",
+        "ФС I и ФС II имеют разные первичные пигменты/акцепторы и донорные стороны."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "ph3new08",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "ph3new16",
+      "track": "photo",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "867e78f8f34d340ac77981f32b79157480d307409c506068f791010cd5f9e5de",
+      "field_sha256": "6b5edc4f2624c2332253c1a0481d083bacca54ddfed68ef7a85f7bfe25264653",
+      "stratum": "risk",
+      "riskPriority": 13,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Distinguishes electrical charge, individual ions and chemical component; explicit model but useful sign/counterion mechanism, numerical value not directly asked.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "Вход отрицательного заряда или уход положительного компенсирует положительный заряд в люмене.",
+        "Cl⁻ и H⁺ — разные частицы. Компенсация заряда не устанавливает одинаковый поток протонов.",
+        "При равных условиях связывание свободных H⁺ буфером уменьшает свободную активность по сравнению с отсутствием буфера.",
+        "Для ΔpH нужны свободные активности H⁺, зависящие от объёмов и буферной ёмкости, а не только суммарный разделённый заряд.",
+        "Знаковый баланс 120−80−25=15 нмоль элементарных зарядов в люмене."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "ph3new16",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnf12",
+      "track": "plant",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "23092224cbeec27cd084f7eee545815529ccbc3d501ad06c7c7aaed55dcdf2d7",
+      "field_sha256": "6b453275d734f78ae544d276c1d887175574bf5e9fc09f68556b574e464c1a4e",
+      "stratum": "random",
+      "riskPriority": 6,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "External molybdate response curve confirms rescue, but cofactor functions given and multiple distractors elementary. Valuable foundation.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "Нитратредуктаза требует Mo-содержащий кофактор, поэтому недостаточное обеспечение Mo может ограничить активность.",
+        "Нитритредуктаза использует сирогем/Fe–S, а не тот же Moco.",
+        "M при 100 нМ 25 против 5 при 10 нМ и 40 у WT при 100 нМ; частичное восстановление ответа.",
+        "Moco требуется нескольким ферментам, включая нитратредуктазу и альдегидоксидазу; общий дефицит может затронуть разные ветви.",
+        "На оси Y скорость восстановления нитрата, а не количество/скорость синтеза АБК; нужен отдельный аналитический тест."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "plnf12",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnf02",
+      "track": "plant",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": true,
+      "record_sha256": "e939b5c12a01ce8c86b438ccbf7f4eb0f5709bd383bdbe5abf6ac1189508807f",
+      "field_sha256": "38df2fb98876338f1345d5aad8d2dbd2843e4fbdf51b8f6ff5ea2c48d5c45459",
+      "stratum": "risk",
+      "riskPriority": 12,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Aux/IAA levels vs transcription meaningful; stable mutants and response premise provided, TF includes absurd RNA polymerase/all proteins distractors.",
+      "independentKey": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "assertionReasoning": [
+        "Aux/IAA репрессируют ARF; уменьшение функционального репрессора может ослабить торможение транскрипционного ответа.",
+        "Комплекс SCF с TIR1/AFB относится к убиквитинлигазам, не является РНК-полимеразой.",
+        "Если репрессор стабилизирован, его торможение ARF может сохраняться и ауксиновый ответ ослабляется.",
+        "На графике относительный уровень Aux/IAA, а не прямая регистрация транскрипции целевого гена.",
+        "Ауксин запускает регулируемую селективную деградацию определённых репрессоров, а не всех белков клетки."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "plnf02",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "vnew305",
+      "track": "zoo",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "548d38b9662b952ba9e2d405f75ac47928edefcd4990e72af0ab6aa1a74d92e9",
+      "field_sha256": "752a20cc896746a9495e65f43bc2eaae43e1e3eb2eba8534906a983804eec3d1",
+      "stratum": "random",
+      "riskPriority": 6,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Useful comparative immune evolution but stem gives analogous function versus different architecture almost verbatim; lacks independent expression evidence.",
+      "independentKey": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "assertionReasoning": [
+        "Отсутствие типичных Ig/TCR у миног не означает отсутствия адаптивного иммунитета: VLR являются альтернативной системой специфического распознавания.",
+        "VLR основаны на LRR, Ig/TCR — на иных белковых архитектурах, обе системы обеспечивают разнообразное антигенное распознавание.",
+        "VLRA/VLRC-содержащие и VLRB-содержащие классы различаются; секреция антителоподобного VLRB характерна для определённых B-подобных лимфоцитов, не всех VLR-клеток.",
+        "Функциональное сходство может быть конвергентным, оно не делает белковые семейства идентичными.",
+        "Комбинаторная соматическая сборка рецепторов увеличивает разнообразие потенциальных специфичностей."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "vnew305",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "zoo6-26",
+      "track": "zoo",
+      "fieldIndex": 1,
+      "scope": "currentPartIIProjection",
+      "visual": false,
+      "record_sha256": "d843bf6cad7b66a769888d99a81e64b1d86ec319e0c0a626ee08b23733b3aaba",
+      "field_sha256": "2b45e8b62185cb2168f26b7859bc562838ad4288c9658213b096c68fd90d9cf5",
+      "stratum": "risk",
+      "riskPriority": 12,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Three ventilatory mechanisms directly described; all false distractors simplistic universals, no data on pressure changes or comparative anatomy.",
+      "independentKey": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "assertionReasoning": [
+        "Печень в печёночном поршне механически перемещается для вентиляции лёгких; это не доказывает газообменную функцию печени.",
+        "Подъём дна ротоглоточной полости может уменьшать объём закрытой полости и создавать положительный перепад давления к лёгким.",
+        "Расширение полости понижает давление и может вызывать приток воздуха; направление зависит от перепада давления.",
+        "Амфибийная нагнетающая вентиляция, диафрагма млекопитающих и печёночный поршень крокодилов не один универсальный механизм.",
+        "Одинаковая конечная функция не доказывает общего происхождения всех участвующих мышц; для этого нужны сравнительная анатомия/развитие."
+      ],
+      "observedExamProjections": [
+        {
+          "id": "zoo6-26",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "counts": {
+      "C": 17,
+      "B": 9
+    },
+    "mean": 6.461538461538462,
+    "assertions": 130,
+    "confirmedWrongKeys": 0,
+    "visual": 11,
+    "trueCountDistribution": {
+      "2": 5,
+      "3": 19,
+      "1": 2
+    },
+    "patterns": {
+      "00011": 1,
+      "11010": 3,
+      "11100": 2,
+      "11000": 1,
+      "10101": 5,
+      "01101": 2,
+      "10011": 1,
+      "00001": 2,
+      "11001": 1,
+      "10110": 4,
+      "00110": 1,
+      "10010": 1,
+      "01011": 1,
+      "01001": 1
+    }
+  },
+  "sampling": {
+    "baseSha": "cd9f6e62e3b0fadc6071cbd2392151c80ec0c882aa16ddf89963f714d9eef6d7",
+    "totalTasks": 1723,
+    "totalPart2": 416,
+    "eligible": 284,
+    "eligibleByTrack": {
+      "botany": 83,
+      "carbon": 15,
+      "cell": 11,
+      "dna": 8,
+      "eco": 15,
+      "gen": 10,
+      "histo": 44,
+      "human": 3,
+      "inv": 44,
+      "micro": 21,
+      "photo": 4,
+      "plant": 9,
+      "zoo": 17
+    },
+    "visualCount": 11,
+    "excludedPrior": 546,
+    "sampling": "First SHA256(part2-wave28-random-20261228|id|index) per track; second highest predetermined scope/risk score, SHA256(part2-wave28-risk-20261228|id|index) tie-break, unique tasks; only current fresh Part II 5-option TF exact curated projections. No generalisation."
+  }
+}

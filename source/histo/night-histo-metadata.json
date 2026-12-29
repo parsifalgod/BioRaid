@@ -1,0 +1,552 @@
+[
+  {
+    "candidate": 1,
+    "file": "Colon, low mag.jpg",
+    "filename": "cand01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Colon,_low_mag.jpg",
+    "author": "CoRus13",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Normal histology of the colon. H&E Stain.",
+    "originalSize": [
+      4272,
+      2848
+    ],
+    "size": [
+      1400,
+      933
+    ],
+    "bytes": 534700,
+    "output": "h34.jpg",
+    "outputSize": [
+      1200,
+      800
+    ],
+    "outputBytes": 349061
+  },
+  {
+    "candidate": 2,
+    "file": "Duodenal biopsy, high mag.jpg",
+    "filename": "cand02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Duodenal_biopsy,_high_mag.jpg",
+    "author": "CoRus13",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Duodenal biopsy showing normal mucosa. H&E stain.",
+    "originalSize": [
+      4272,
+      2848
+    ],
+    "size": [
+      1400,
+      933
+    ],
+    "bytes": 498860,
+    "output": "h35.jpg",
+    "outputSize": [
+      1200,
+      800
+    ],
+    "outputBytes": 336479
+  },
+  {
+    "candidate": 3,
+    "file": "Normal gastric mucosa intermed mag.jpg",
+    "filename": "cand03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_gastric_mucosa_intermed_mag.jpg",
+    "author": "Nephron",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Intermediate magnification micrograph of normal gastric mucosa, i.e. inner most layer of the stomach. H&E stain.",
+    "originalSize": [
+      2848,
+      4272
+    ],
+    "size": [
+      933,
+      1400
+    ],
+    "bytes": 448034,
+    "output": "h36.jpg",
+    "outputSize": [
+      800,
+      1200
+    ],
+    "outputBytes": 304866
+  },
+  {
+    "candidate": 4,
+    "file": "Tinción hematoxilina-eosina.jpg",
+    "filename": "cand04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tinci%C3%B3n_hematoxilina-eosina.jpg",
+    "author": "Samir@enwiki",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "H&E stain of normal biopsy of esophagus showing stratified squamous cell epithelium.",
+    "originalSize": [
+      395,
+      462
+    ],
+    "size": [
+      395,
+      462
+    ],
+    "bytes": 56762,
+    "output": "h37.jpg",
+    "outputSize": [
+      395,
+      462
+    ],
+    "outputBytes": 54135
+  },
+  {
+    "candidate": 5,
+    "file": "Normal lung (5414785258).jpg",
+    "filename": "cand05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_lung_(5414785258).jpg",
+    "author": "Yale Rosen from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "Bronchiole with surrounding alveoli.",
+    "originalSize": [
+      2146,
+      1460
+    ],
+    "size": [
+      1400,
+      952
+    ],
+    "bytes": 388296,
+    "output": "h38.jpg",
+    "outputSize": [
+      1200,
+      816
+    ],
+    "outputBytes": 246748
+  },
+  {
+    "candidate": 7,
+    "file": "Normal bronchus (7471756698).jpg",
+    "filename": "cand07.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_bronchus_(7471756698).jpg",
+    "author": "Yale Rosen from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "Serous and mucinous bronchial glands, a glandular duct and normal surface respiratory epithelium.",
+    "originalSize": [
+      1402,
+      2062
+    ],
+    "size": [
+      952,
+      1400
+    ],
+    "bytes": 426268,
+    "output": "h39.jpg",
+    "outputSize": [
+      816,
+      1200
+    ],
+    "outputBytes": 297776
+  },
+  {
+    "candidate": 10,
+    "file": "Normal Lymph Node.jpg",
+    "filename": "cand10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_Lymph_Node.jpg",
+    "author": "Ed Uthman, MD",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "Normal Lymph Node\nFrom a colectomy specimen. The subcapsular sinus and capsule are well demonstrated in this example.",
+    "originalSize": [
+      1848,
+      1524
+    ],
+    "size": [
+      1400,
+      1155
+    ],
+    "bytes": 718987,
+    "output": "h40.jpg",
+    "outputSize": [
+      1200,
+      990
+    ],
+    "outputBytes": 481561
+  },
+  {
+    "candidate": 31,
+    "file": "Bazo Folículos PB-PR.png",
+    "filename": "cand31.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bazo_Fol%C3%ADculos_PB-PR.png",
+    "author": "Steiniger BS, Ulrich C, Berthold M, Guthe M, Lobachev O.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Fig 2. Visualización de vainas alrededor de los capilares de la Pulpa Roja, positivas para CD271+, conectadas a la red peri-folicular de tres folículos. \n(h) ROI 3: teñida para células endoteliales de los senos/sinusoides de la pulpa roja con CD34 (marrón) y para fibroblastos con CD271 (azul). \nSe muestran dos folículos en azul (f) y una parte de un vaina linfática periarterial (PALS) en marrón entre ambos folículos. Los capilares internos surgen de una arteria central en el PALS (asterisco). \nEl CD271 está más fuertemente expresado en  células estromales de la vaina capilar. \nLas células dendríticas foliculares (FDC) en los folículos, las células de retículo fibroblástico (FRC) en una vaina linfática periarterial (PALS) y los fibroblastos intersticiales ubicuos también son positivos.\nSuperposición de 24 secciones consecutivas registradas.\n\nBarra de escala = 100 μm.",
+    "originalSize": [
+      625,
+      626
+    ],
+    "size": [
+      625,
+      626
+    ],
+    "bytes": 132058,
+    "output": "h41.jpg",
+    "outputSize": [
+      625,
+      626
+    ],
+    "outputBytes": 124018
+  },
+  {
+    "candidate": 32,
+    "file": "Thymus (265 25) Mammal.jpg",
+    "filename": "cand32.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Thymus_(265_25)_Mammal.jpg",
+    "author": "Doc. RNDr. Josef Reischig, CSc.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "This image comes from the archive of Josef Reischig and is part of the 384 pictures kindly donated by the authorship heirs under CC BY SA 3.0 license as a part of Wikimedia Czech Republic's GLAM initiative.",
+    "originalSize": [
+      3750,
+      2400
+    ],
+    "size": [
+      1400,
+      896
+    ],
+    "bytes": 727839,
+    "output": "h42.jpg",
+    "outputSize": [
+      1200,
+      768
+    ],
+    "outputBytes": 487615
+  },
+  {
+    "candidate": 34,
+    "file": "Adrenal gland (cortex).JPG",
+    "filename": "cand34.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Adrenal_gland_(cortex).JPG",
+    "author": "Jpogi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Author's own picture. Digital camera shot though a microscope; human adrenal gland.",
+    "originalSize": [
+      2816,
+      2112
+    ],
+    "size": [
+      1400,
+      1050
+    ],
+    "bytes": 487769,
+    "output": "h43.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 317159
+  },
+  {
+    "candidate": 12,
+    "file": "Pituitary gland histology 2014.jpg",
+    "filename": "cand12.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pituitary_gland_histology_2014.jpg",
+    "author": "Athikhun.suw",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Histology of pituitary gland",
+    "originalSize": [
+      4912,
+      3264
+    ],
+    "size": [
+      1400,
+      930
+    ],
+    "bytes": 231202,
+    "output": "h44.jpg",
+    "outputSize": [
+      1200,
+      797
+    ],
+    "outputBytes": 154532
+  },
+  {
+    "candidate": 38,
+    "file": "Encapsulated Islet of Langerhans (47725287851).jpg",
+    "filename": "cand38.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Encapsulated_Islet_of_Langerhans_(47725287851).jpg",
+    "author": "Berkshire Community College Bioscience Image Library",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "cross section: human pancreas\nmagnification: 100x \n\nhematoxylin eosin stain",
+    "originalSize": [
+      3264,
+      1840
+    ],
+    "size": [
+      1400,
+      789
+    ],
+    "bytes": 625283,
+    "output": "h45.jpg",
+    "outputSize": [
+      1200,
+      676
+    ],
+    "outputBytes": 427219
+  },
+  {
+    "candidate": 16,
+    "file": "Pancreatic islet of normal mouse.tif",
+    "filename": "cand16.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pancreatic_islet_of_normal_mouse.tif",
+    "author": "Kuralay Atageldiyeva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Immunofluorescent staining of C57BL/6 mouse pancreatic islets for insulin and glucagon. Nuclei are stained blue with DAPI mounting medium. Islet stained for insulin (Cy-3, red) and glucagon (FIT-C, green) to distinguish between alpha and beta cells.",
+    "originalSize": [
+      2720,
+      2048
+    ],
+    "size": [
+      1400,
+      1054
+    ],
+    "bytes": 133056,
+    "output": "h46.jpg",
+    "outputSize": [
+      1200,
+      903
+    ],
+    "outputBytes": 89397
+  },
+  {
+    "candidate": 18,
+    "file": "Mixed salivary gland.jpg",
+    "filename": "cand18.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mixed_salivary_gland.jpg",
+    "author": "Sushma sri. mande",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Histology of mixed salivary gland",
+    "originalSize": [
+      1027,
+      1306
+    ],
+    "size": [
+      1027,
+      1306
+    ],
+    "bytes": 164441,
+    "output": "h47.jpg",
+    "outputSize": [
+      944,
+      1200
+    ],
+    "outputBytes": 188594
+  },
+  {
+    "candidate": 19,
+    "file": "Cardiac muscle 305.png",
+    "filename": "cand19.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_305.png",
+    "author": "University of Michigan Histology and Virtual Microscopy Learning Resources; RWhitwam (Commons)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Photomicrograph taken from Michigan Histological and Vitual Microscopy Learning Resources website, https://histology.medicine.umich.edu/full-slide-list.\nSite originally compiled by Kent Christensen, Ph.D., J. Matthew Velkey, Ph.D., Lloyd M. Stoolman, M.D., Laura Hessler, and Diedra Mosley-Brower. Currently, it is curated by Michael Hortsch, Ph.D.\nTaken from slide 305, Heart, H&E, 40X (cardiac muscle, intercalated discs). See Cardiovascular section. \n\nhttps://histologyslides.med.umich.edu/Histology/Cardiovascular%20System/305_HISTO_40X.htm",
+    "originalSize": [
+      2200,
+      656
+    ],
+    "size": [
+      1400,
+      418
+    ],
+    "bytes": 113039,
+    "output": "h48.jpg",
+    "outputSize": [
+      1200,
+      358
+    ],
+    "outputBytes": 79524
+  },
+  {
+    "candidate": 44,
+    "file": "Smooth muscle - histology.jpg",
+    "filename": "cand44.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Smooth_muscle_-_histology.jpg",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Muestra histológica de músculo liso.",
+    "originalSize": [
+      2592,
+      1944
+    ],
+    "size": [
+      1400,
+      1050
+    ],
+    "bytes": 285978,
+    "output": "h49.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 174642
+  },
+  {
+    "candidate": 48,
+    "file": "Muskel ( 1).jpg",
+    "filename": "cand48.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Muskel_(_1).jpg",
+    "author": "Rollroboter",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Light micrograph of longitudinally sectioned scelettal muscle fibers (hematoxylin-eosin staining)",
+    "originalSize": [
+      3886,
+      2578
+    ],
+    "size": [
+      1400,
+      929
+    ],
+    "bytes": 352442,
+    "output": "h50.jpg",
+    "outputSize": [
+      1200,
+      796
+    ],
+    "outputBytes": 212697
+  },
+  {
+    "candidate": 22,
+    "file": "Cartilage elastic2.jpg",
+    "filename": "cand22.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cartilage_elastic2.jpg",
+    "author": "Echinaceapallida",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Elastic cartilage with chondrocytes in lacunae and elastic fibers",
+    "originalSize": [
+      2048,
+      1536
+    ],
+    "size": [
+      1400,
+      1050
+    ],
+    "bytes": 401734,
+    "output": "h51.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 260256
+  },
+  {
+    "candidate": 39,
+    "file": "Compact bone 093B.png",
+    "filename": "cand39.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Compact_bone_093B.png",
+    "author": "University of Michigan Histology and Virtual Microscopy Learning Resources; RWhitwam (Commons)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Photomicrograph taken from Michigan Histological and Vitual Microscopy Learning Resources website, https://histology.medicine.umich.edu/full-slide-list.\nSite originally compiled by Kent Christensen, Ph.D., J. Matthew Velkey, Ph.D., Lloyd M. Stoolman, M.D., Laura Hessler, and Diedra Mosley-Brower. Currently, it is curated by Michael Hortsch, Ph.D.\nTaken from slide 093B, Ground section of compact bone, cross section, 40X (osteons = Haversian systems, lacunae for osteocytes, canaliculus, Volkmann's = nutrient canals). \n\nhttps://histologyslides.med.umich.edu/Histology/Basic%20Tissues/Cartilage%20and%20Bone/093B_HISTO_40X.htm",
+    "originalSize": [
+      2250,
+      677
+    ],
+    "size": [
+      1400,
+      421
+    ],
+    "bytes": 108933,
+    "output": "h52.jpg",
+    "outputSize": [
+      1200,
+      361
+    ],
+    "outputBytes": 75295
+  },
+  {
+    "candidate": 43,
+    "file": "Cerebellum silver stain.jpg",
+    "filename": "cand43.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cerebellum_silver_stain.jpg",
+    "author": "Lazar.zenit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Silver stain of cerebellum tissue sample. Purkinje cells clearly visible. Stain shows intermediate filaments from dendritic extensions. In lower right corner white matter is visible.\nPhotographed through eyepiece of Nikon YS100 microscope with Nikon D7100 with 18-55mm kit lens. Stack of 31 images modified with CombineZP.",
+    "originalSize": [
+      6143,
+      4095
+    ],
+    "size": [
+      1400,
+      933
+    ],
+    "bytes": 434802,
+    "output": "h53.jpg",
+    "outputSize": [
+      1200,
+      800
+    ],
+    "outputBytes": 265542
+  },
+  {
+    "candidate": 25,
+    "file": "Renal medulla.jpg",
+    "filename": "cand25.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Renal_medulla.jpg",
+    "author": "Pathologist without beard",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Renal medulla under microscope",
+    "originalSize": [
+      2464,
+      2056
+    ],
+    "size": [
+      1400,
+      1168
+    ],
+    "bytes": 522412,
+    "output": "h54.jpg",
+    "outputSize": [
+      1200,
+      1001
+    ],
+    "outputBytes": 353533
+  },
+  {
+    "candidate": 41,
+    "file": "Central vein.JPG",
+    "filename": "cand41.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Central_vein.JPG",
+    "author": "Jpogi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Author's own picture.  Digital camera shot of human central vein through a microscope.",
+    "originalSize": [
+      2816,
+      2112
+    ],
+    "size": [
+      1400,
+      1050
+    ],
+    "bytes": 336641,
+    "output": "h55.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 215339
+  }
+]

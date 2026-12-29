@@ -1,0 +1,402 @@
+[
+  {
+    "candidate": 1,
+    "file": "Spinal cord (254 21) Mammal; cross-section.jpg",
+    "filename": "cand01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spinal_cord_(254_21)_Mammal;_cross-section.jpg",
+    "author": "Doc. RNDr. Josef Reischig, CSc.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "This image comes from the archive of Josef Reischig and is part of the 384 pictures kindly donated by the authorship heirs under CC BY SA 3.0 license as a part of Wikimedia Czech Republic's GLAM initiative.",
+    "originalSize": [
+      3751,
+      2401
+    ],
+    "size": [
+      1280,
+      819
+    ],
+    "bytes": 572464,
+    "output": "h78.jpg",
+    "outputSize": [
+      1200,
+      768
+    ],
+    "outputBytes": 406541
+  },
+  {
+    "candidate": 3,
+    "file": "Dorsal Root Galglia Neurons.tif",
+    "filename": "cand03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dorsal_Root_Galglia_Neurons.tif",
+    "author": "Kseniia Bondarenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "These cosmic thingies are the spinal ganglia (bulb with ~ 10,000 neurons) with radially growing axons. They were extracted from the spinal cord of a newborn rat. They grew on a special flat scaffold (polycaprolactone), were fed for 7 days, and finally sacrificed in the name of science (by using formaldehyde solution). Eventually, they underwent immunostaining using three fluorophores (DAPI, S100, anti-beta3-tubulin), and final scanning with imaging via fluorescence Olympus microscope (scale 0.2 mm).\nThis work was performed at the Centre for Cell Engineering, University of Glasgow, Scotland, UK.",
+    "originalSize": [
+      6144,
+      1920
+    ],
+    "size": [
+      1280,
+      400
+    ],
+    "bytes": 93457,
+    "output": "h79.jpg",
+    "outputSize": [
+      1200,
+      375
+    ],
+    "outputBytes": 64257
+  },
+  {
+    "candidate": 6,
+    "file": "Retina 40x Green Fluorescence.tif",
+    "filename": "cand06.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Retina_40x_Green_Fluorescence.tif",
+    "author": "DavidChoi",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Mammalian retina, 40x objective, green fluorescence (FITC filter), Zeiss Axio Imager.A1 microscope, Zeiss AxioCam MRc CCD image, Merritt College, Oakland, CA",
+    "originalSize": [
+      1388,
+      1040
+    ],
+    "size": [
+      1280,
+      959
+    ],
+    "bytes": 199224,
+    "output": "h80.jpg",
+    "outputSize": [
+      1200,
+      899
+    ],
+    "outputBytes": 152475
+  },
+  {
+    "candidate": 9,
+    "file": "Insertion of sebaceous glands into hair shaft x10.jpg",
+    "filename": "cand09.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Insertion_of_sebaceous_glands_into_hair_shaft_x10.jpg",
+    "author": "Kilbad",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "This is a hematoxylin and eosin stained slide at 10x of the insertion of sebaceous glands into hair shaft in a full, normal pilosebaceous unit, sectioned from tissue also found to have a benign intradermal nevus.",
+    "originalSize": [
+      2048,
+      1536
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "bytes": 531279,
+    "output": "h81.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 392552
+  },
+  {
+    "candidate": 11,
+    "file": "Histology of a hair follicle at two levels.jpg",
+    "filename": "cand11.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_a_hair_follicle_at_two_levels.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of a hair follicle at two levels. The pattern in left image has similarities to basal-cell carcinoma, but section at an adjacent level reveals distinct hair follicle structures.",
+    "originalSize": [
+      2985,
+      1913
+    ],
+    "size": [
+      1280,
+      820
+    ],
+    "bytes": 618871,
+    "output": "h82.jpg",
+    "outputSize": [
+      1200,
+      769
+    ],
+    "outputBytes": 454144
+  },
+  {
+    "candidate": 52,
+    "file": "Human skeletal muscle tissue 1 - TEM.jpg",
+    "filename": "cand52.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg",
+    "author": "Louisa Howard",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Transmission electron microscope image of a thin longitudinal section cut through an area of human skeletal muscle tissue. Image shows several myofibrils, each with the distinct banding pattern of individual sarcomeres.\nImage of muscle sarcomeres shows distinct banding pattern: the darker bands are called A bands(the A band includes a lighter central zone, called the H band), and the lighter bands are called I bands. Each I band is bisected by a dark transverse line called the Z-line). Paired mitochondria are on either side of the electron opaque Z-line. The Z-Line marks the longitudinal extent of a sarcomere unit.\n\nJEOL 100CX TEM",
+    "originalSize": [
+      2200,
+      1611
+    ],
+    "size": [
+      1400,
+      1025
+    ],
+    "bytes": 413226,
+    "output": "h83.jpg",
+    "outputSize": [
+      1200,
+      879
+    ],
+    "outputBytes": 271830
+  },
+  {
+    "candidate": 28,
+    "file": "Adipose2.jpg",
+    "filename": "cand28.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Adipose2.jpg",
+    "author": "Echinaceapallida",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Adipose tissue composed of adipocytes with lipid in the center. Pink cell nuclei are pushed off to the side of each cell.",
+    "originalSize": [
+      1422,
+      1257
+    ],
+    "size": [
+      1400,
+      1238
+    ],
+    "bytes": 343070,
+    "output": "h84.jpg",
+    "outputSize": [
+      1200,
+      1061
+    ],
+    "outputBytes": 194949
+  },
+  {
+    "candidate": 15,
+    "file": "Ureter.JPG",
+    "filename": "cand15.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ureter.JPG",
+    "author": "Jpogi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Author' own picture. Human Ureter. Digital camera shot through a microscope.",
+    "originalSize": [
+      2816,
+      2112
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "bytes": 136857,
+    "output": "h85.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 92873
+  },
+  {
+    "candidate": 17,
+    "file": "2102 Comparison of Artery and Vein.jpg",
+    "filename": "cand17.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2102_Comparison_of_Artery_and_Vein.jpg",
+    "author": "OpenStax College",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Illustration from Anatomy & Physiology, Connexions Web site. http://cnx.org/content/col11496/1.6/, Jun 19, 2013.",
+    "originalSize": [
+      1567,
+      2125
+    ],
+    "size": [
+      1032,
+      1400
+    ],
+    "bytes": 500070,
+    "output": "h86.jpg",
+    "outputSize": [
+      885,
+      1200
+    ],
+    "outputBytes": 313754
+  },
+  {
+    "candidate": 22,
+    "file": "Epididymis histology.jpg",
+    "filename": "cand22.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epididymis_histology.jpg",
+    "author": "Netha Hussain",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Histology of epididymis under low power microscope",
+    "originalSize": [
+      2048,
+      1536
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "bytes": 124910,
+    "output": "h87.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 88539
+  },
+  {
+    "candidate": 27,
+    "file": "Prostate histology.jpg",
+    "filename": "cand27.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Prostate_histology.jpg",
+    "author": "Ming Yin, Rajiv Dhir and Anil V Parwani",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "Immunohistochemical expression of p501s on benign and malignant epithelium of prostate and non-prostatic tissues. A. Non-neoplastic prostatic tissue adjacent to malignant glands (NNT). B. Benign prostatic hyperplasia. C. High-grade prostatic intraepithelial neoplasia (PIN). D. Prostatic adenocarcinoma (PCA).",
+    "originalSize": [
+      1149,
+      867
+    ],
+    "size": [
+      1149,
+      867
+    ],
+    "bytes": 203518,
+    "output": "h88.jpg",
+    "outputSize": [
+      1149,
+      867
+    ],
+    "outputBytes": 189213
+  },
+  {
+    "candidate": 12,
+    "file": "Hair follicle of feline - Microscopic view 1.jpg",
+    "filename": "cand12.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hair_follicle_of_feline_-_Microscopic_view_1.jpg",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Folículo piloso de felino, aumento 40X.",
+    "originalSize": [
+      2592,
+      1944
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "bytes": 346371,
+    "output": "h89.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 259996
+  },
+  {
+    "candidate": 6,
+    "file": "Normal lung Alveoli (3678762542).jpg",
+    "filename": "cand06.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_lung_Alveoli_(3678762542).jpg",
+    "author": "Yale Rosen from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "Normal lung: Alveoli",
+    "originalSize": [
+      961,
+      694
+    ],
+    "size": [
+      961,
+      694
+    ],
+    "bytes": 94147,
+    "output": "h90.jpg",
+    "outputSize": [
+      961,
+      694
+    ],
+    "outputBytes": 85078
+  },
+  {
+    "candidate": 23,
+    "file": "Blood smear.jpg",
+    "filename": "cand23.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Blood_smear.jpg",
+    "author": "Nbnidhi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Blood",
+    "originalSize": [
+      960,
+      1280
+    ],
+    "size": [
+      960,
+      1280
+    ],
+    "bytes": 64448,
+    "output": "h91.jpg",
+    "outputSize": [
+      900,
+      1200
+    ],
+    "outputBytes": 64273
+  },
+  {
+    "candidate": 3,
+    "file": "Ovary Macaca mulatta.jpg",
+    "filename": "cand03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ovary_Macaca_mulatta.jpg",
+    "author": "Tulemo",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Micrograph of the ovarian cortex of a young adult rhesus monkey (Macaca mulatta) showing follicles at various stages of development. Hematoxylin and eosin stain; scale bar=50 microns (0.05 mm).",
+    "originalSize": [
+      1200,
+      812
+    ],
+    "size": [
+      1200,
+      812
+    ],
+    "bytes": 451056,
+    "output": "h92.jpg",
+    "outputSize": [
+      1200,
+      812
+    ],
+    "outputBytes": 374415
+  },
+  {
+    "candidate": 4,
+    "file": "Histology of normal prostate.jpg",
+    "filename": "cand04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_prostate.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of normal prostate, H&E stain, with benign features: Glands are rounded to irregularly branching, with an inner layer of epithelial cells surrounded by an outer layer of basal cells. They are surrounded by ample stroma.",
+    "originalSize": [
+      2048,
+      1532
+    ],
+    "size": [
+      1280,
+      957
+    ],
+    "bytes": 381540,
+    "output": "h93.jpg",
+    "outputSize": [
+      1200,
+      897
+    ],
+    "outputBytes": 273492
+  }
+]

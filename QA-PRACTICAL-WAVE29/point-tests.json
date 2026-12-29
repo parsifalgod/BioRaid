@@ -1,0 +1,1466 @@
+[
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      44,
+      32
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      44,
+      35
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      42.1,
+      36.4
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      45.4,
+      31
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      46,
+      32.4
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      40,
+      32
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      44,
+      28
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      46.5,
+      35
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      47.5,
+      33
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      36,
+      35
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 0,
+    "point": [
+      75,
+      38
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      69.9,
+      30
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      68.6,
+      29.5
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      70,
+      32
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      74.8,
+      38
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      74.2,
+      40
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      75.6,
+      36.4
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      73.8,
+      38
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      68.8,
+      26
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      69,
+      35
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      72.8,
+      33
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      77,
+      38
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      75,
+      41.5
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      65,
+      29
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto10",
+    "newId": "anphoto10-roi29",
+    "fieldIndex": 1,
+    "point": [
+      71.4,
+      30
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      80,
+      25
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      74,
+      25
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      84,
+      24
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      88,
+      26
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      92,
+      26
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      82,
+      28
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      96,
+      25
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      71,
+      26
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      82,
+      19.5
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      76,
+      18
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      86,
+      32
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      91,
+      31
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      96,
+      33
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto11",
+    "newId": "anphoto11-roi29",
+    "fieldIndex": 0,
+    "point": [
+      80,
+      11
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      59,
+      49
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      55,
+      52
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      54.5,
+      54
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      60.4,
+      46
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      62.1,
+      47
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      57,
+      53
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      60,
+      50.2
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      52,
+      45
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      58,
+      42
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      61,
+      54
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      63.5,
+      52
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      65,
+      55
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      51,
+      50
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 0,
+    "point": [
+      60,
+      57
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      79,
+      29
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      73,
+      27
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      85,
+      27
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      91,
+      26
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      93,
+      24
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      76,
+      29
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      95.5,
+      25
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      98,
+      26
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      80,
+      21
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      84,
+      32
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      91,
+      33
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      72,
+      33
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      89,
+      20
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto12",
+    "newId": "anphoto12-roi29",
+    "fieldIndex": 1,
+    "point": [
+      95.5,
+      32
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      23,
+      56
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      12,
+      57
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      16,
+      57
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      18,
+      60
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      24,
+      59
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      22.8,
+      54.4
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      20.6,
+      60
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      21,
+      62
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      14,
+      50
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      29,
+      60
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      16,
+      64
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 0,
+    "point": [
+      23,
+      47
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      61,
+      35
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      60.5,
+      32
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      64,
+      34
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      64,
+      38
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      61,
+      41
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      59.1,
+      37
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      60,
+      39.5
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      56,
+      34
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      58,
+      31
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      64.5,
+      41
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      62,
+      44
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      66,
+      36
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      56.5,
+      39.5
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto13",
+    "newId": "anphoto13-roi29",
+    "fieldIndex": 1,
+    "point": [
+      50,
+      41
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      55,
+      42
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      44,
+      39
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      65,
+      28
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      77,
+      35
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      79,
+      52
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      70,
+      72
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      60,
+      76
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      43,
+      63
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      76,
+      80
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      49,
+      29
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      35,
+      39
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      25,
+      45
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      53,
+      20
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      85,
+      45
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      90,
+      68
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      53,
+      80
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      70,
+      90
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 0,
+    "point": [
+      85,
+      80
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      35.8,
+      39
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      35.5,
+      36
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      36,
+      37
+    ],
+    "expectedBefore": false,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      36.4,
+      40
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      34.9,
+      38
+    ],
+    "expectedBefore": true,
+    "expectedAfter": true,
+    "kind": "accept"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      32,
+      33
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      37.9,
+      40
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      35,
+      42.7
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      39,
+      36
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      40,
+      43
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  },
+  {
+    "oldId": "anphoto16",
+    "newId": "anphoto16-roi29",
+    "fieldIndex": 1,
+    "point": [
+      33,
+      39
+    ],
+    "expectedBefore": false,
+    "expectedAfter": false,
+    "kind": "reject"
+  }
+]

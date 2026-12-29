@@ -1,0 +1,3738 @@
+[
+  {
+    "taskId": "annewb05-real159",
+    "path": "selected-assets/h350.jpg",
+    "sha256": "286a5560257838ff130604a3bcf20ad9425b9688d8e7af87337ab5e329a64568",
+    "size": 273780,
+    "photo": {
+      "id": "h350",
+      "author": "Doc. RNDr. Josef Reischig, CSc.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sporangium_(255_33)_Male_fern_(Dryopteris_filix-mas);_total_preparation.jpg",
+      "kind": "micrograph",
+      "alt": "Микрофотография без диагностической подписи.",
+      "adaptation": "Снимок пропорционально уменьшен при необходимости, перекодирован в JPEG; без кадрирования, дорисовки и изменения цвета."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "annewb08-real159",
+    "path": "selected-assets/h351.jpg",
+    "sha256": "0246104ed354c4c6839ed788971c1211b0736a8f79e5f534d60c0a1093a0fda0",
+    "size": 143095,
+    "photo": {
+      "id": "h351",
+      "author": "Jon Houseman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bryo1007.jpg",
+      "kind": "micrograph",
+      "alt": "Микрофотография без диагностической подписи.",
+      "adaptation": "Снимок пропорционально уменьшен при необходимости, перекодирован в JPEG; без кадрирования, дорисовки и изменения цвета."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "annewb09-real159",
+    "path": "selected-assets/h352.jpg",
+    "sha256": "8c68fed286f923285cddb432fa80c589c3124660559f66db92090416725fb425",
+    "size": 159514,
+    "photo": {
+      "id": "h352",
+      "author": "Jon Houseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pter1025_Fern_gametophytes.jpg",
+      "kind": "micrograph",
+      "alt": "Микрофотография без диагностической подписи.",
+      "adaptation": "Снимок пропорционально уменьшен при необходимости, перекодирован в JPEG; без кадрирования, дорисовки и изменения цвета."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "annewb10-real159",
+    "path": "source/histo/h56.jpg",
+    "sha256": "adb98f039ee3f72a2a15b30c9a2df766b985f96ecaa7bf1bb580436cf5e072d7",
+    "size": 131209,
+    "photo": {
+      "id": "h56",
+      "author": "Curtis Clark",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Selaginella_strobilus_LS.jpg",
+      "alt": "Микрофотография без диагностической подписи.",
+      "kind": "micrograph"
+    },
+    "newAsset": false
+  },
+  {
+    "taskId": "annewb18-real159",
+    "path": "selected-assets/h365.jpg",
+    "sha256": "128f94bc8152d99f134138950f5d642f1e4413b17353ddfe77c47b99b2a9b37d",
+    "size": 98286,
+    "photo": {
+      "id": "h365",
+      "author": "Автор иллюстраций не указан; Encyclopaedia Britannica, 11-е изд. (1911).",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:EB1911_Flower_-_anatropous_ovule_of_Taraxacum.jpg",
+      "kind": "scientific-illustration",
+      "alt": "Сравнительная панель A и B без диагностических подписей.",
+      "adaptation": "Две опубликованные ботанические иллюстрации помещены рядом и подписаны A и B; исходные буквенные метки сохранены. Изображения пропорционально увеличены; новые анатомические элементы не добавлялись.",
+      "composite": true,
+      "sourceImages": [
+        {
+          "id": "h357",
+          "url": "https://commons.wikimedia.org/wiki/File:EB1911_Flower_-_orthotropous_ovule_of_Polygonum.jpg",
+          "author": "Unknown authorUnknown author",
+          "license": "Public domain"
+        },
+        {
+          "id": "h356",
+          "url": "https://commons.wikimedia.org/wiki/File:EB1911_Flower_-_anatropous_ovule_of_Taraxacum.jpg",
+          "author": "Unknown authorUnknown author",
+          "license": "Public domain"
+        }
+      ]
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "annewb19-real159",
+    "path": "selected-assets/h353.jpg",
+    "sha256": "6986c4d4c9f161a94ea45a0c3957cb93294f085e8f08585dddfe680190c9dffb",
+    "size": 178916,
+    "photo": {
+      "id": "h353",
+      "author": "G Lens Microscopist, Nina Bravo-Chan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pollinated_Tomato_Pistil.jpg",
+      "kind": "micrograph",
+      "alt": "Микрофотография без диагностической подписи.",
+      "adaptation": "Снимок пропорционально уменьшен при необходимости, перекодирован в JPEG; без кадрирования, дорисовки и изменения цвета."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "annewb20-real159",
+    "path": "selected-assets/h355.jpg",
+    "sha256": "c3fa4fea901b974a90dc54f22c152f47345a641ae393095e440d32fd79e6838e",
+    "size": 254893,
+    "photo": {
+      "id": "h355",
+      "author": "Jack Dykinga, USDA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg",
+      "kind": "specimen-photo",
+      "alt": "Фотография биологического образца без диагностической подписи.",
+      "adaptation": "Снимок пропорционально уменьшен при необходимости, перекодирован в JPEG; без кадрирования, дорисовки и изменения цвета."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "annewb21-real159",
+    "path": "selected-assets/h358.jpg",
+    "sha256": "5dad75e1dc96388c3a9951427f976c11c12d9094bc87b2623d3c85c88c9c8de5",
+    "size": 72886,
+    "photo": {
+      "id": "h358",
+      "author": "RoRo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "url": "https://commons.wikimedia.org/wiki/File:Cucurbita_maxima_Zapallo_Plomo_semiller%C3%ADa_Costanzi_-_flowers_detail_(feminine)_-_female_flower_bud_and_longitudinal_section.jpg",
+      "kind": "specimen-photo",
+      "alt": "Фотография биологического образца без диагностической подписи.",
+      "adaptation": "Снимок пропорционально уменьшен при необходимости, перекодирован в JPEG; без кадрирования, дорисовки и изменения цвета."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "annewb22-real159",
+    "path": "selected-assets/h367.jpg",
+    "sha256": "5a26a9158281b95c9201a975b94ba244d816e013851ee233fa08ad60cb7dc7e7",
+    "size": 118384,
+    "photo": {
+      "id": "h367",
+      "author": "Tingting Dong, Lixuan Wang, Rui Wang, Xi Yang, Wenjie Jia, Mingfang Yi, Xiaofeng Zhou, Junna He (2023), Frontiers in Plant Science",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2023.1128911",
+      "kind": "micrograph",
+      "alt": "Сравнительная панель A и B без диагностических подписей.",
+      "adaptation": "Панели Fig.2B и Fig.2D одной первичной работы размещены рядом; добавлены только буквы A/B. Полоски масштаба сохранены, размеры панелей не сравниваются по пикселям.",
+      "composite": true,
+      "compositeSourceIds": [
+        "h294",
+        "h295"
+      ],
+      "sourceImages": [
+        {
+          "id": "h294",
+          "url": "https://doi.org/10.3389/fpls.2023.1128911",
+          "author": "Tingting Dong, Lixuan Wang, Rui Wang, Xi Yang, Wenjie Jia, Mingfang Yi, Xiaofeng Zhou, Junna He (2023), Frontiers in Plant Science",
+          "license": "CC BY 4.0"
+        },
+        {
+          "id": "h295",
+          "url": "https://doi.org/10.3389/fpls.2023.1128911",
+          "author": "Tingting Dong, Lixuan Wang, Rui Wang, Xi Yang, Wenjie Jia, Mingfang Yi, Xiaofeng Zhou, Junna He (2023), Frontiers in Plant Science",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot04-real159",
+    "path": "selected-assets/h369.jpg",
+    "sha256": "e711e3d82ace256c450e35a74f2e2885212ac74b1f09e84a1f104fcc85253062",
+    "size": 308100,
+    "photo": {
+      "id": "h369",
+      "author": "Jon Houseman; Zhang Y., Cao F. & Qiang S. (2022), Plants · Figure 4",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Lilium_8_nucleate_stage.jpg",
+      "kind": "micrograph",
+      "alt": "Сравнительная панель A и B без диагностических подписей.",
+      "adaptation": "A – полный препарат исходного h147 без кадрирования; B – исходная панель h с красными стрелками из Fig.4 h188, выделена прямоугольным кадром без изменения тканей. Сохранены исходные масштабы и буквы, добавлены A/B. Масштаб панелей не уравнивался.",
+      "composite": true,
+      "compositeSourceIds": [
+        "h147",
+        "h188"
+      ],
+      "sourceImages": [
+        {
+          "id": "h147",
+          "url": "https://commons.wikimedia.org/wiki/File:Lilium_8_nucleate_stage.jpg",
+          "author": "Jon Houseman",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "id": "h188",
+          "url": "https://doi.org/10.3390/plants11152073",
+          "author": "Zhang Y., Cao F. & Qiang S. (2022), Plants · Figure 4",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot07-real159",
+    "path": "source/histo/h321.jpg",
+    "sha256": "ed60dee3d29e697b2c3ff6d81cb476e727abcca2e1d40c8427371f945e20e303",
+    "size": 799908,
+    "photo": {
+      "id": "h321",
+      "composite": true,
+      "compositeSourceIds": [
+        "h290",
+        "h291",
+        "h292"
+      ],
+      "author": "Sofia D. Koblova, Paula J. Rudall, Dmitry D. Sokoloff, Dennis W. Stevenson, Margarita V. Remizowa (2022), Frontiers in Plant Science",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2021.813915",
+      "alt": "Микрофотография без диагностической подписи.",
+      "kind": "micrograph"
+    },
+    "newAsset": false
+  },
+  {
+    "taskId": "bot3-08-real159",
+    "path": "source/histo/h189.jpg",
+    "sha256": "2ee6ea9428ac0eab7690af54b86f3e724d9ea46f46eaaa6a444fa023850719e5",
+    "size": 894385,
+    "photo": {
+      "id": "h189",
+      "author": "Zhang Y., Cao F. & Qiang S. (2022), Plants · Figure 3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/plants11152073",
+      "alt": "Микрофотография без диагностической подписи.",
+      "kind": "micrograph"
+    },
+    "newAsset": false
+  },
+  {
+    "photo": {
+      "id": "h3201",
+      "kind": "micrograph",
+      "author": "Michael Eitel, Warren R. Francis, Frédérique Varoqueaux, Jean Daraspe, Hans-Jürgen Osigus, Stefan Krebs, Sergio Vargas, Helmut Blum, Gray A. Williams, Bernd Schierwater, Gert Wörheide",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Trichoplax_structure.jpg",
+      "alt": "Вертикальная электронная микрофотография с синим, зелёным и оранжевым цветовыми указателями зон; внутри видны окрашенные клеточные профили.",
+      "adaptation": "Панель C исходной фигуры; исходная авторская псевдоокраска сохранена, только уменьшение размера.",
+      "width": 567,
+      "height": 1300
+    },
+    "path": "images/h3201.jpg",
+    "sha256": "a8ab183f4cbfa9553571eff76fcbde7724c3b4cc3551e6a11c412d3b19474385",
+    "sourceFile": "trichoplax.jpg",
+    "sourceSha256": "6d14b91111ab0d7328ffd2b76ec57af9aed78d19ca0a4a3a4028c6c64e81674b"
+  },
+  {
+    "photo": {
+      "id": "h3202",
+      "kind": "micrograph",
+      "author": "Claudia Zenkert, Toshio Takahashi, Mark-Oliver Diesner, Suat Özbek (2011)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pone.0022725.g001",
+      "alt": "Исходная таблица световых и электронно-микроскопических изображений A–P с разными масштабными шкалами; три ряда структур.",
+      "adaptation": "Исходная таблица первичной статьи, фигура 1; шкалы, буквенные метки и изображения сохранены, только уменьшение размера.",
+      "width": 1400,
+      "height": 1257
+    },
+    "path": "images/h3202.jpg",
+    "sha256": "ef19843b5932f77abd9b4982ed059404550cc3cb6241d92475e5fd382bb6a462",
+    "sourceFile": "cnidom.png",
+    "sourceSha256": "656fe9765d378c3157d87e63ec1bf3c4c2b6ffec4e42c78a5deff35541b404d4"
+  },
+  {
+    "photo": {
+      "id": "h3203",
+      "kind": "micrograph",
+      "author": "Matan Oren, Itzchak Brikner, Lior Appelbaum, Oren Levy (2014)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0093832.g001",
+      "alt": "Верхняя пара фотографий целых объектов в двух состояниях; нижняя пара продольных гистологических срезов с фиолетовой окраской.",
+      "adaptation": "Фигура 1, исходные фотографии и подписи панелей сохранены, без изменения ткани.",
+      "width": 1400,
+      "height": 767
+    },
+    "path": "images/h3203.jpg",
+    "sha256": "9d67c89e78bd6d5c318a4287553fb9494319b1ef2afe199de8e52c253e9f65de",
+    "sourceFile": "anemone.png",
+    "sourceSha256": "29e32910cecb43add4916054e1cec9bda359fba59e85b8b0a23fad4f5c1369e6"
+  },
+  {
+    "photo": {
+      "id": "h3205",
+      "kind": "micrograph",
+      "author": "Doc. RNDr. Josef Reischig, CSc.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Giant_roundworm_(265_11)_Cross-section.jpg",
+      "alt": "Окрашенный частичный поперечный срез с пятью нейтральными метками A–E; контуры, шкала и внутренние ткани сохранены.",
+      "adaptation": "Наложены нейтральные метки A–E с указателями; ткань, контуры и исходная масштабная линейка неизменны.",
+      "width": 1400,
+      "height": 896
+    },
+    "path": "images/h3205.jpg",
+    "sha256": "f3889709c537467158f20bfe54291aee7f7a5bcbb77076f6ca38597651ec7399",
+    "sourceFile": "ascaris.jpg",
+    "sourceSha256": "1dbbcab81bb5441c40ab034eae032037b45e3723dda1f9921fb7570b80b7c38e"
+  },
+  {
+    "photo": {
+      "id": "h3208",
+      "kind": "scientific-illustration",
+      "author": "CDC",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Fasciola_LifeCycle_2013.png",
+      "alt": "Официальная схема жизненного цикла с пронумерованными стадиями и двумя группами хозяев, стрелки и оригинальные английские обозначения.",
+      "adaptation": "Оригинальная иллюстрация CDC DPDx без изменения содержимого; числовые обозначения оставлены как данные.",
+      "width": 568,
+      "height": 435
+    },
+    "path": "images/h3208.jpg",
+    "sha256": "4f0423d474f533f0d37c7a095ae91eb204842ab9d4efb2707eb4cdd908500e2d",
+    "sourceFile": "fasciolacycle.png",
+    "sourceSha256": "3d8d01ed30963849f9f2cfedbd6bafad448d035370662e8ce509a1ec07bc122e"
+  },
+  {
+    "photo": {
+      "id": "h3209",
+      "kind": "micrograph",
+      "author": "Omar M. Amin, Richard A. Heckmann, and Majid A. Bannai",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Parasite170122_Figs_8-13_Cavisoma_magnum_(Acanthocephala).png",
+      "alt": "Шесть электронно-микроскопических панелей под номерами 8–13; различаются масштабы и способы подготовки.",
+      "adaptation": "Исходная составная SEM-фигура 8–13, номера, шкалы и стрелки авторов сохранены; уменьшение размера.",
+      "width": 1004,
+      "height": 1300
+    },
+    "path": "images/h3209.jpg",
+    "sha256": "dfc65a690415df81d50039df813fa471e2135cdf4130fb3c6f7e45a812c77fec",
+    "sourceFile": "acantho.png",
+    "sourceSha256": "eb0d4ff0c6ba1a4d58629a8ae3bb5d0f10f261be5c594959d7fc9542ffc5dc4b"
+  },
+  {
+    "photo": {
+      "id": "h3210",
+      "kind": "micrograph",
+      "author": "Daniel A. Felix, A. Aziz Aboobaker (2010)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pgen.1000915.g002",
+      "alt": "Три изображения зелёной специфической флуоресцентной окраски на чёрном фоне, панели D, E, F.",
+      "adaptation": "Кадрированы панели D–F авторской фигуры 2; не изменены уровни яркости, исходные номера и масштабные линейки.",
+      "width": 1196,
+      "height": 212
+    },
+    "path": "images/h3210.jpg",
+    "sha256": "a03ed570de5a6ad1a4999c1ca284f4163ae2e5991a360a0e728cc267f97317f0",
+    "sourceFile": "planaria.png",
+    "sourceSha256": "b5912e1a0839eaf692e48247ebc9ae0689a12c647e96418cd98c87910976e50c"
+  },
+  {
+    "photo": {
+      "id": "h3211",
+      "kind": "scientific-illustration",
+      "author": "Johann Wilhelm Spengel (1893), совместно с O. Peters, E. Selenka, Merculiako, Charles S. Minot",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Enteropneusta.png",
+      "alt": "Историческая научная таблица с несколькими вытянутыми животными, исходные номера рисунков и различимая передняя область; фон чёрный.",
+      "adaptation": "Таблица из монографии 1893 года, исходные научные рисунки и номера без подмены или генерации.",
+      "width": 714,
+      "height": 893
+    },
+    "path": "images/h3211.jpg",
+    "sha256": "3b799d826589efdb9c35de06682f9928ad884da518a1f492f06017fdba5cc0be",
+    "sourceFile": "hemichord3.png",
+    "sourceSha256": "594fe2a0182f5f509fe05cc5dd773188581429917ebef0e7f4282bec9fa5d0d0"
+  },
+  {
+    "photo": {
+      "id": "h3212",
+      "kind": "specimen-photo",
+      "author": "Mamiko Suzuki, Tetsuya Kimura, Hiroto Ogawa, Kohji Hotta, Kotaro Oka (2011)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pone.0018244.g001",
+      "alt": "Четыре фотографии одного объекта с различным рисунком окраски, серия фотографий кожи во времени и график в исходной научной фигуре.",
+      "adaptation": "Панели A, B и C исходной фигуры 1; сохранены английские условные обозначения, временная ось и шкала изображения; нижние графики D исключены.",
+      "width": 1344,
+      "height": 1300
+    },
+    "path": "images/h3212.jpg",
+    "sha256": "99075056ffd7b253d0e792ddf725beb6c285a2687c8b9bf9ca7278bfee4b602c",
+    "sourceFile": "chromato.png",
+    "sourceSha256": "4ac426ac04daea9a6baa09cb09c8952dac176135b77a01b9eea076ae44ed7232"
+  },
+  {
+    "photo": {
+      "id": "h3214",
+      "kind": "micrograph",
+      "author": "Doc. RNDr. Josef Reischig, CSc.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Common_earthworm_(26_2_18)_Cross-section.jpg",
+      "alt": "Поперечный срез всего тела с центральным тканевым образованием, полостью и толстой периферической мышечной зоной; нейтральные метки A–E.",
+      "adaptation": "Добавлено пять нейтральных меток с указателями; ткани и шкала исходного светового микроснимка сохранены.",
+      "width": 1400,
+      "height": 896
+    },
+    "path": "images/h3214.jpg",
+    "sha256": "39a3f7a599182c433f5c3821cf9b8bd0e79ea0f6dbea62fc04dec443d64a280b",
+    "sourceFile": "earthworm.jpg",
+    "sourceSha256": "2ca0bd91f29abecca64009e2c89917c12e0d3bf802e95c9ecd83e81719534802"
+  },
+  {
+    "photo": {
+      "id": "h3215",
+      "kind": "specimen-photo",
+      "author": "Tulio F. Villalobos-Guerrero, Sonja Huč, Ekin Tilic, Avery S. Hiley, Greg W. Rouse (2024); фотографии A,D — Tulio F. Villalobos, B,C,E–G — Greg Rouse",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0297961.g008",
+      "alt": "Пять микроскопических изображений отдельных щетинок и опорных элементов (A–E), два ракурса бокового придатка (F, G).",
+      "adaptation": "Подлинная фигура 8 из первичного научного описания; панели и масштабные линейки сохранены, пропорции не изменены.",
+      "width": 1068,
+      "height": 1300
+    },
+    "path": "images/h3215.jpg",
+    "sha256": "1f01c97088adb408bddcd8a2ba78f1ad7251c778c8a51d821f0946f90d9a7d2d",
+    "sourceFile": "parapodia.png",
+    "sourceSha256": "38fa2bebf7b7db90333456f8acad4ab26ee3db3f5a820c307b91e9ffba9d9638"
+  },
+  {
+    "id": "h3241",
+    "author": "U. Kutschera, J. Elliott (2014), Figure 4",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hirudo_medicinalis_(10.3897-zse.90.8715)_Figure_4.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Закрыты только англоязычные подписи к указателям Pap, Eyes, As; буквы панелей, стрелки и масштаб сохранены. JPEG.",
+    "filename": "h3241.jpg",
+    "sha256": "a783f12bc37e4a03a7fdfd29c0c77b500221b04960500c5075652acafef0949b",
+    "width": 951,
+    "height": 1036,
+    "sourceTitle": "Hirudo medicinalis (10.3897-zse.90.8715) Figure 4.jpg"
+  },
+  {
+    "id": "h3243",
+    "author": "Pinetreella",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Crystatella_mucedo_colony.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3243.jpg",
+    "sha256": "2808474d5703169c9500957b8f3c6b6bb08e2fb46cad24eccbad659e40d08928",
+    "width": 1400,
+    "height": 1050,
+    "sourceTitle": "Crystatella mucedo colony.jpg"
+  },
+  {
+    "id": "h3244",
+    "author": "John Henry Comstock, The Spider Book",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Comstock-book-lungs.png",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3244.jpg",
+    "sha256": "293b26524e1fc6034aacda5422734fcf49e322a909c99a9ddf3603648d711319",
+    "width": 1400,
+    "height": 831,
+    "sourceTitle": "Comstock-book-lungs.png"
+  },
+  {
+    "id": "h3245",
+    "author": "GlenPeterson",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Spinnerets.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3245.jpg",
+    "sha256": "32a030c4f22454f441ab740c4c4f6af2b7d40ec638ac52419fcffaf5b36dacb6",
+    "width": 805,
+    "height": 732,
+    "sourceTitle": "Spinnerets.jpg"
+  },
+  {
+    "id": "h3246",
+    "author": "N. Tresnakova et al. (2022), Biology 11:927, Fig. 4",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.3390/biology11060927",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3246.jpg",
+    "sha256": "f1c86163fd0e4c898e07025c19c80d42d7efe814665f7df4f99997106c9417cd",
+    "width": 1400,
+    "height": 512,
+    "sourceTitle": "Figure 4 Gill histopathology"
+  },
+  {
+    "id": "h3247",
+    "author": "George P. Sartiano, M.D.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cyclopoid_nauplius.png",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Обрезана нижняя подпись с названием организма; часть длинных периферических щетинок за пределами кадра. Масштабировано.",
+    "filename": "h3247.jpg",
+    "sha256": "4bc29f4413474e3253d65d07c48c613ea66d48dd7723d0e7831b9ac84c3244d7",
+    "width": 1315,
+    "height": 900,
+    "sourceTitle": "Cyclopoid nauplius.png"
+  },
+  {
+    "id": "h3249",
+    "author": "Adrian J Hunter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Malphigian_tubules_of_a_dissected_cockroach.tif",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3249.jpg",
+    "sha256": "beef020658015d426a2e6cf78a26f41f087c3f46111978cbcfd6f003b136949b",
+    "width": 960,
+    "height": 720,
+    "sourceTitle": "Malphigian tubules of a dissected cockroach.tif"
+  },
+  {
+    "id": "h3251",
+    "author": "Pinzo (English Wikipedia)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Crane_fly_halteres.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Фотография уменьшена и перекодирована в JPEG.",
+    "filename": "h3251.jpg",
+    "sha256": "1ee14089332f10800bc3fa2942d2b1f56ce82d5e2e1fe4b4f66cbd56a0cf300b",
+    "width": 1024,
+    "height": 768,
+    "sourceTitle": "Crane fly halteres.jpg"
+  },
+  {
+    "id": "h3252",
+    "author": "Alessandro Allievi (illustrations); C. Ferrario, M. Sugni, I.M.L. Somorjai, L. Ballarin (2020)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.3389/fcell.2020.587320",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Четыре английские подписи в панели A заменены цифрами 1–4; анатомия, линии-указатели не изменены.",
+    "filename": "h3252.jpg",
+    "sha256": "7ca95f32be9c09610f83aebf86b2b08bf28daeaad4ebdbdacc23912297320614",
+    "width": 1400,
+    "height": 694,
+    "sourceTitle": "Frontiers in Cell and Developmental Biology, Fig. 3"
+  },
+  {
+    "id": "h3254",
+    "author": "Alessandro Allievi (illustrations); C. Ferrario, M. Sugni, I.M.L. Somorjai, L. Ballarin (2020)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.3389/fcell.2020.587320",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Четыре английские подписи A и B заменены цифрами 1–4; сохранены линии и морфологические детали.",
+    "filename": "h3254.jpg",
+    "sha256": "8ad3edfec9ec211da34b75a43714ce7a8460918eb84f6dae4d07492e03132c6f",
+    "width": 1400,
+    "height": 815,
+    "sourceTitle": "Frontiers in Cell and Developmental Biology, Fig. 2"
+  },
+  {
+    "id": "h3242",
+    "author": "The Other 95% (Wikimedia Commons)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Earthworm_cross_section.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3242.jpg",
+    "sha256": "a7f95bc7760a8861f0a13623272bf3ecb89405588624af1649a2f0c1ca78c9ca",
+    "width": 960,
+    "height": 540,
+    "sourceTitle": "Earthworm cross section.jpg"
+  },
+  {
+    "id": "h3250",
+    "author": "Emerton (рисунок), воспроизведён в Karl Escherich, Die Forstinsekten Mitteleuropas (1914), p.154",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Grasshopper_growth.png",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Удалена нижняя немецкая легенда, содержащая названия стадий; буквы A–G и рисунки сохранены.",
+    "filename": "h3250.jpg",
+    "sha256": "63117a5ac09ad030a0bb3df2dc3dbc090bb1a91f5aeed73095a644f8940abc68",
+    "width": 960,
+    "height": 496,
+    "sourceTitle": "Grasshopper growth.png"
+  },
+  {
+    "id": "h3255",
+    "author": "Bruno C. Vellutini",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Skeleton_of_a_pluteus_larva.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Микрофотография в поляризованном свете, уменьшение размера и перекодирование в JPEG.",
+    "filename": "h3255.jpg",
+    "sha256": "f3da16924bb497828c7550bc3d31585aea26156126c8ed0a930f7ae77a9e7c8a",
+    "width": 960,
+    "height": 720,
+    "sourceTitle": "Skeleton of a pluteus larva.jpg"
+  },
+  {
+    "id": "h3253",
+    "author": "Muhammad F. Muhsin et al. (2023), PeerJ 11:e16252, Figure 3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.7717/peerj.16252",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Оригинальные буквенные указатели без легенды; рисунок уменьшен и перекодирован в JPEG.",
+    "filename": "h3253.jpg",
+    "sha256": "a79bc97d3c37e0a1302570fe68a1757bda8e0280687a547b04110e328816ee49",
+    "width": 1400,
+    "height": 660,
+    "sourceTitle": "Bridging the gap between sustainability and profitability: unveiling the untapped potential of sea cucumber viscera · Figure 3"
+  },
+  {
+    "id": "h3248",
+    "author": "D. Lee, J.S. Nah, J. Yoon, W. Kim, K. Rhee (2019), PLOS ONE 14:e0224388, Figure 1",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0224388",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Оригинальные панели, временные метки, стрелки и шкала сохранены; уменьшение размера и перекодирование в JPEG.",
+    "filename": "h3248.jpg",
+    "sha256": "135db4330ae0e59e8b0c3495143a399de7f8aa0acb914ff9035287d62c8b041f",
+    "width": 1200,
+    "height": 1389,
+    "sourceTitle": "Live observation of the oviposition process in Daphnia magna, Fig. 1"
+  },
+  {
+    "id": "h3001",
+    "author": "Louisa Howard, Dartmouth Electron Microscope Facility",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Desmosome_-_epithelial_cell_from_mammalian_lung_tissue_-_TEM.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Desmosome_-_epithelial_cell_from_mammalian_lung_tissue_-_TEM.jpg",
+    "raw": "desmosome.jpg",
+    "rawSHA256": "af30211cb72ec96b0fb2d33bb96f8711207b80d0487bf6a7d909f8c1577a0270",
+    "outputSHA256": "af30211cb72ec96b0fb2d33bb96f8711207b80d0487bf6a7d909f8c1577a0270",
+    "size": [
+      640,
+      480
+    ]
+  },
+  {
+    "id": "h3002",
+    "author": "Louisa Howard, Michael Binder, Dartmouth Electron Microscope Facility",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Bronchiolar_area_cilia_cross-sections_2.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bronchiolar_area_cilia_cross-sections_2.jpg",
+    "raw": "cilia.jpg",
+    "rawSHA256": "bd3948350031a0483fd25876a2cbeb7a8d92f9847351e3af5bbf88d594569259",
+    "outputSHA256": "bd3948350031a0483fd25876a2cbeb7a8d92f9847351e3af5bbf88d594569259",
+    "size": [
+      1560,
+      1257
+    ]
+  },
+  {
+    "id": "h3003",
+    "author": "National Institutes of Health (NIH)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mitosis-fluorescent.jpg",
+    "raw": "mitosis2.jpg",
+    "rawSHA256": "37b2fa37dc60aaccae462cdcb08960413feb5a1131f684fb184c1112eba23e55",
+    "outputSHA256": "37b2fa37dc60aaccae462cdcb08960413feb5a1131f684fb184c1112eba23e55",
+    "size": [
+      300,
+      264
+    ]
+  },
+  {
+    "id": "h3004",
+    "author": "Laurent Formery, Axel Wakefield, Maeva Gesson, Ludovic Toisoul, Guy Lhomond, Laurent Gilletta, Régis Lasbleiz, Michael Schubert, Jenifer C. Croce (2022)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.3389/fcell.2022.966408",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Панели исходной последовательности переставлены; удалены только исходные обозначения стадий в углах, шкалы и морфологические особенности сохранены.",
+    "directUrl": "https://www.frontiersin.org/files/Articles/966408/fcell-10-966408-HTML/image_m/fcell-10-966408-g006.jpg",
+    "raw": "gastrula-primary.jpg",
+    "rawSHA256": "827bb96a972752bdc32749a56e80c0fcddf520713dd8b6f8f584470433089979",
+    "outputSHA256": "437e5fff5eab86cf85fe538c7c97f8f979b72dd1731177f67498072d58d81ce4",
+    "size": [
+      566,
+      590
+    ],
+    "originalPanels": {
+      "A": "G",
+      "B": "A",
+      "C": "I",
+      "D": "C"
+    }
+  },
+  {
+    "id": "h55",
+    "author": "Jpogi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Central_vein.JPG",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "reused": true,
+    "outputSHA256": "254f5626d29b47dc7ba5ea3218b184f65f85b0de460ba4fca0d7b2db1bf18b74",
+    "size": [
+      1200,
+      900
+    ]
+  },
+  {
+    "id": "h39",
+    "author": "Yale Rosen from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_bronchus_(7471756698).jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "reused": true,
+    "outputSHA256": "915dfdf1a78a22d6caa1611178aa3db47d15a55dad7cca3ba62cfbf1cac69aa8",
+    "size": [
+      816,
+      1200
+    ]
+  },
+  {
+    "id": "h3005",
+    "author": "R. R. Taylor, D. J. Jagger, A. Forge (2012)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0030577",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Фрагмент рисунка 1, панель A: обрезаны подписи и соседние панели; исходная шкала оставлена, морфология не дорисована.",
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0030577.g001",
+    "raw": "corti-primary.tif",
+    "rawSHA256": "91674db0f75547c9c689f4f6f0542cdf3a79f3194a2095acd27ec70988d82732",
+    "outputSHA256": "57db0ef7f69774ff1602ed0cd099a68acd5df3bf7872b1eb0399d87f64973d7b",
+    "size": [
+      435,
+      837
+    ]
+  },
+  {
+    "id": "h3006",
+    "author": "Ana Catarina Costa, Blanca R Murillo, Rita Bessa, Ricardo Ribeiro, Tiago Ferreira da Silva, Patrícia Porfírio-Rodrigues, Gabriel G Martins, Pedro Brites, Matthias Kneussel, Thomas Misgeld, Monika S Brill, Monica M Sousa (2025)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.7554/eLife.104069",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Рис. 1A (стадия III) и 1I; оригинальные встроенные микрофотографии без векторного текста и указателей, сопоставлены как 1 и 2. Масштабная линейка 10 мкм у 1, 5 мкм у 2.",
+    "directUrl": "https://epub.ub.uni-muenchen.de/124793/1/elife-104069-v1.pdf",
+    "raw": "drg-elife.pdf",
+    "rawSHA256": "dac8f43fd0df8d7faed1540d84dce5f4df9afe75bdca8af9335dd74e9a420df7",
+    "outputSHA256": "0677febbd2cf95fad3c703b913bc056dcc8ca8e3d6231d0bb376903edf129bd0",
+    "size": [
+      800,
+      530
+    ]
+  },
+  {
+    "id": "h3007",
+    "author": "Hilde Mangold; published by Hans Spemann and Hilde Mangold (1924)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://dl.ub.uni-freiburg.de/diglit/spemann1924",
+    "alt": "Историческая научная зарисовка гистологического среза.",
+    "kind": "scientific-illustration",
+    "adaptation": "Взята только оригинальная тушевая микроскопическая зарисовка 1924 г. (нижняя половина рис. 1 у De Robertis, Driever & Mayor 2024, опыт Um 132); современная микрофотография исключена, обозначения оригинала сохранены.",
+    "directUrl": "https://discovery.ucl.ac.uk/id/eprint/10191284/1/1-s2.0-S2667290124000226-main.pdf",
+    "raw": "organizer-ucl.pdf",
+    "rawSHA256": "433035e5b9d52ca296ac074bbc9241b36e9137662ed46bbb67408e6efb3489eb",
+    "outputSHA256": "a8674a60980e1c86353f4fa9b5d5b258ca5e00eaea4be8bfb55c527add435935",
+    "size": [
+      1428,
+      689
+    ],
+    "publicDomainEvidence": "https://dl.ub.uni-freiburg.de/diglit/spemann1924 (Public Domain Mark 1.0), авторы умерли в 1924 и 1941 гг."
+  },
+  {
+    "photo": {
+      "id": "h3207",
+      "kind": "micrograph",
+      "author": "Carolina De Marco Verissimo, Heather L. Jewhurst, József Dobó, Péter Gál, John P. Dalton, Krystyna Cwiklinski (2022)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.ppat.1010226.g002",
+      "alt": "Четыре красно-зелёные конфокальные фотографии плоского червя, две колонки и две оптические плоскости; исходные масштабные линейки.",
+      "adaptation": "Кадрированы две правые колонки нижней части оригинальной фигуры 2 (Fixed-ConA, Fixed-FhCL3); исходные сигналы, подписи колонок и шкалы сохранены.",
+      "width": 785,
+      "height": 1116
+    },
+    "path": "images/h3207.jpg",
+    "sha256": "654018d121bf03db14c3f3d307871700953bd6333297d9d12f8492e97ab896c2",
+    "sourceFile": "fasciolaNEJ.png",
+    "sourceSha256": "daae9ecab08feddcabded271944de2c3bddd2a298f83557703ed5288f01a4d58"
+  },
+  {
+    "photo": {
+      "id": "h3213",
+      "kind": "specimen-photo",
+      "author": "Marta Solé, Marc Lenoir, Mercè Durfort, Manel López-Bejar, Antoni Lombarte, Michel André (2013)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pone.0078825.g001",
+      "alt": "Корональный МР-томографический срез головы слева и три фотографии вскрытого органа и изолированной структуры справа.",
+      "adaptation": "Исходная фигура 1, панели A–D, масштабы и буквенные метки сохранены. Изображения не перерисованы.",
+      "width": 1400,
+      "height": 998
+    },
+    "path": "images/h3213.jpg",
+    "sha256": "35aa311f38f5e9102cd26f5fd7afdee76e395d3589362c1a619ad92489474566",
+    "sourceFile": "statocystreal.png",
+    "sourceSha256": "ebee59f85325e541d96d261e8e72177ed0e33f20c6c546e802379c0d4b366a80"
+  },
+  {
+    "photo": {
+      "id": "h3312",
+      "kind": "micrograph",
+      "author": "Eve Gazave, Pascal Lapébie, Emmanuelle Renard, Jean Vacelet, Caroline Rocher, Alexander V. Ereskovsky, Dennis V. Lavrov, Carole Borchiellini (2010)",
+      "license": "CC BY (PLOS)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pone.0014290.g001",
+      "alt": "Исходная таблица микрофотографий a–i с различными строениями и масштабными линейками.",
+      "adaptation": "Полностью сохранена фигура 1 первичной статьи: электронные и световые микрофотографии, буквы и шкалы; только уменьшение.",
+      "width": 1156,
+      "height": 1300
+    },
+    "path": "images/h3312.jpg",
+    "sha256": "653bc568c654ed3f5d18c8a9aa0c14cc84f1c2b1bc8437a12a9aafe22be7063a",
+    "sourceFile": "sponge.png",
+    "sourceSha256": "2e731a77bc005bf36f7e9358815ea3f7ed0b5c90ce2c9727fd9132df0eb9e1e5"
+  },
+  {
+    "photo": {
+      "id": "h3313",
+      "kind": "specimen-photo",
+      "author": "Peter J. Bryant, Timothy E. Arehart (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0218848.g012",
+      "alt": "Пять фотографий a–e прозрачных морских животных на чёрном фоне, различная геометрия форм.",
+      "adaptation": "Подлинная фигура 12 из первичной статьи; номера панелей и пропорции сохранены.",
+      "width": 904,
+      "height": 1300
+    },
+    "path": "images/h3313.jpg",
+    "sha256": "19a0573ac48547f5c0a45fb6b705a5be8609cf24ab41e7a5b08c6e7feb0e3c75",
+    "sourceFile": "obelia.png",
+    "sourceSha256": "3c6b5f3ed109e5ac3039efa3388043ab047806dfc860885885e048750efde606"
+  },
+  {
+    "photo": {
+      "id": "h3317",
+      "kind": "scientific-illustration",
+      "author": "CDC / Dr. Mae Melvin (1977), Public Health Image Library ID 30622",
+      "license": "Public domain (CDC PHIL)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=30622",
+      "alt": "Чёрно-белая подлинная иллюстрация кругового жизненного цикла с двумя половинами хозяев и несколькими морфологическими стадиями.",
+      "adaptation": "Историческая научно-образовательная иллюстрация 1977 года, линии, стрелки и оригинальные подписи без изменений.",
+      "width": 700,
+      "height": 790
+    },
+    "path": "images/h3317.jpg",
+    "sha256": "2ca8c4b77d2ec21e1a92a6c01042c524018396cfab145c04752181c1207df266",
+    "sourceFile": "taenia.jpg",
+    "sourceSha256": "0b4c8bd1aa86809c6472b21366c60ef1ecd0ff52b3dd4f532299a3575ab955a5"
+  },
+  {
+    "photo": {
+      "id": "h3318",
+      "kind": "micrograph",
+      "author": "Patrick Beckers, Rudi Loesel, Thomas Bartolomaeus (2013)",
+      "license": "CC BY (PLOS)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pone.0066137.g005",
+      "alt": "Шесть поперечных световых микрофотографий a–f с окраской разными цветами. Исходные метки и шкалы 20 мкм.",
+      "adaptation": "Полностью сохранён научный ряд поперечных срезов фигуры 5, включая обозначения и шкалы; без коррекции тканей.",
+      "width": 1075,
+      "height": 1300
+    },
+    "path": "images/h3318.jpg",
+    "sha256": "7db137385a16eb6a16785d6fda5dd574f50411fcdd0a78655fdbfbc39a83549b",
+    "sourceFile": "nemertea.png",
+    "sourceSha256": "881911ba27fddb55de04ab21c994c405f4c478048be15b25b2ec67c3e51c17c6"
+  },
+  {
+    "photo": {
+      "id": "h3320",
+      "kind": "micrograph",
+      "author": "Peng Gao, Zhi Liao, Xin-xing Wang, Lin-fei Bao, Mei-hua Fan, Xiao-min Li, Chang-wen Wu, Shu-wei Xia (2015)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0133913.g001",
+      "alt": "Две фотографии створки и четыре SEM-микрофотографии слоистой твёрдой структуры, панели A–F.",
+      "adaptation": "Подлинная фигура 1 из первичной статьи; фотографии, белые шкалы и исходные метки сохранены.",
+      "width": 1127,
+      "height": 1300
+    },
+    "path": "images/h3320.jpg",
+    "sha256": "3473c97e22264958cf222c20f4213dd144026df6065614a67dc3560e9c1cdfdc",
+    "sourceFile": "mussel.png",
+    "sourceSha256": "ee014856a681f9909761c9df7cda47f39c1a62c391482cfb69f573c48268adcc"
+  },
+  {
+    "photo": {
+      "id": "h3321",
+      "kind": "micrograph",
+      "author": "Devis Montroni, Xiaolin Zhang, Janet Leonard, Murat Kaya, Chris Amemiya, Giuseppe Falini, Marco Rolandi (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0212249.g004",
+      "alt": "Восемь панелей A–H: шесть настоящих оптических и электронно-микроскопических изображений зубчиков, справа две научные контурные схемы расположения зубчиков.",
+      "adaptation": "Полностью сохранена исходная фигура 4 (A–H): микрофото и две авторские интерпретационные схемы с подписью Membrane.",
+      "width": 1400,
+      "height": 599
+    },
+    "path": "images/h3321.jpg",
+    "sha256": "45d28f10893835a1981cd6547627c2464143901300d9b2d8d4f939b4b0ccb7bb",
+    "sourceFile": "slug.png",
+    "sourceSha256": "96db3b5b1b1e19a2033b538b0ee7cf6af4f55b4984c3955fbfbfe57678705b72"
+  },
+  {
+    "photo": {
+      "id": "h3361",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Hanh Thi-Kim Vu, Jochen C. Rink, Sean A. McKinney, Melainia McClain, Naharajan Lakshmanaperumal, Richard Alexander, Alejandro Sánchez Alvarado (2015)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.07405.027",
+      "alt": "Действительные электронные и флуоресцентные микрофотографии. Панели P, Q, R и X, Y.",
+      "adaptation": "Подлинные панели D и E Figure 4 переставлены, подписям групп присвоены нейтральные буквы P–R и X–Y; отмеченные авторами участки и исходные особенности препарата сохранены."
+    },
+    "path": "real-inv-quality/assets/h3361.jpg",
+    "sha256": "15fdcb8b96d90eec18771a21f06aeccd20a6891418a60ce77977b26115fe05c3",
+    "original": "https://cdn.elifesciences.org/articles/07405/elife-07405-fig4-v2.jpg",
+    "originalSHA256": "df74856fb17ee412e4dcb2397741c8bc20fc1c91e316a33071ac3f2d0014cff1",
+    "panels": {
+      "P": "NEPH-3",
+      "Q": "control",
+      "R": "NPHS1-6",
+      "X": "control",
+      "Y": "NPHS1-6"
+    }
+  },
+  {
+    "photo": {
+      "id": "h3325",
+      "kind": "specimen-photo",
+      "author": "Rosa Fernández, Sebastian Kvist, Jennifer Lenihan, Gonzalo Giribet, Alexander Ziegler (2014)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0096617.g002",
+      "alt": "Исходная томографическая фигура A, B: поперечные, фронтальные и сагиттальные виртуальные срезы настоящего фиксированного объекта.",
+      "adaptation": "Полностью сохранена фигура 2 исследования: виртуальные срезы реального μCT, буквенные обозначения и масштабы без изменения; не рисованная модель.",
+      "width": 1400,
+      "height": 982
+    },
+    "path": "images/h3325.jpg",
+    "sha256": "31337c990f60a1b462f605a80bb81ceaa1f3d37e8080a62fe557bc1dc5f2c8ef",
+    "sourceFile": "earthCT2.png",
+    "sourceSha256": "19fccdba56107dd2ed3d5f5760f34ed39b4c8bb7796619560f28cc1cd89ac3ef"
+  },
+  {
+    "id": "h3331",
+    "author": "Céline Meriaux et al. (2011), PLOS ONE 6:e18359, Figure 2",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "url": "https://doi.org/10.1371/journal.pone.0018359",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Изображение извлечено из открытой статьи; сохранены панели, цветовые шкалы и подписи. Без изменения данных.",
+    "filename": "h3331.jpg",
+    "sha256": "62fc56a09a8e6041da7d7bd292596a232fb88490425b999ec8c5641cffd3b291",
+    "width": 897,
+    "height": 870,
+    "sourceTitle": "Multiple Changes in Peptide and Lipid Expression Associated with Regeneration in the Nervous System of the Medicinal Leech · Figure 2"
+  },
+  {
+    "id": "h3335",
+    "author": "A — Louisa Howard (modified and uploaded by gian_d) (Public domain); B — Louisa Howard (modified and uploaded by gian_d) (Public domain); C — Louisa Howard (uploaded by gian_d) (Public domain)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Chrysomelidae_mouthparts_SEM.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Три оригинальные СЭМ-микрофотографии Dartmouth College помещены рядом и помечены A–C. Оригинальные строчные буквы и указатели сохранены.",
+    "filename": "h3335.jpg",
+    "sha256": "8419362bd6acf7d23bff158a72b082dd591a2be7b5b7f59098952e44f2f306e0",
+    "width": 1400,
+    "height": 650,
+    "sourceTitle": "Коллаж из оригинальных изображений; источники указаны по панелям",
+    "components": [
+      {
+        "panel": "A",
+        "author": "Louisa Howard (modified and uploaded by gian_d)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Chrysomelidae_mouthparts_SEM.jpg",
+        "sourceTitle": "Chrysomelidae mouthparts SEM.jpg"
+      },
+      {
+        "panel": "B",
+        "author": "Louisa Howard (modified and uploaded by gian_d)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Detail_of_Aphididae_mouthparts_SEM.jpg",
+        "sourceTitle": "Detail of Aphididae mouthparts SEM.jpg"
+      },
+      {
+        "panel": "C",
+        "author": "Louisa Howard (uploaded by gian_d)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Head_of_Pentatomidae_SEM.jpg",
+        "sourceTitle": "Head of Pentatomidae SEM.jpg"
+      }
+    ]
+  },
+  {
+    "id": "h3336",
+    "author": "Jonas G. King, Julián F. Hillyer (2012), PLOS Pathogens 8:e1003058, Figure 2",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "url": "https://doi.org/10.1371/journal.ppat.1003058",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Изображение извлечено из открытой статьи; оригинальные метки и шкалы сохранены.",
+    "filename": "h3336.jpg",
+    "sha256": "f25075dfeb106df3c03d7356b620ea128f42c4462405d3b5371f1b95c1edde0f",
+    "width": 1368,
+    "height": 974,
+    "sourceTitle": "Infection-Induced Interaction between the Mosquito Circulatory and Immune Systems · Figure 2"
+  },
+  {
+    "id": "h3338",
+    "author": "A — João P. Burini (CC BY-SA 4.0); B — Didier Descouens (CC BY-SA 4.0); C — Yash raina (CC BY-SA 4.0)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Ctenus_sp_-_PE_Chandless_-_Techuser(001).jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Три реальные фотографии помещены рядом и подписаны буквами A–C; уменьшение размера, масштабы между панелями не сопоставимы.",
+    "filename": "h3338.jpg",
+    "sha256": "1c59694a744cfbcbf88f6a66b9cac075d3a9a9aecf2df552a6f205a9a6eccebb",
+    "width": 1400,
+    "height": 650,
+    "sourceTitle": "Коллаж из оригинальных изображений; источники указаны по панелям",
+    "components": [
+      {
+        "panel": "A",
+        "author": "João P. Burini",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ctenus_sp_-_PE_Chandless_-_Techuser(001).jpg",
+        "sourceTitle": "Ctenidae, Ctenus, PE Carlos Botelho, São Paulo.jpg"
+      },
+      {
+        "panel": "B",
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rhagonycha_fulva_Mounted_Specimen_Dorsal.jpg",
+        "sourceTitle": "Rhagonycha fulva Mounted Specimen Dorsal.jpg"
+      },
+      {
+        "panel": "C",
+        "author": "Yash raina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Centipede_02.jpg",
+        "sourceTitle": "Centipede 02.jpg"
+      }
+    ]
+  },
+  {
+    "id": "h3341",
+    "author": "A1 — H. Zell (CC BY-SA 3.0); A2 — H. Zell (CC BY-SA 3.0); B — James St. John (CC BY 2.0)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Unio_pictorum_01.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Панели A1 и A2 — наружные ракурсы правой и левой створок одного коллекционного экземпляра, обрезаны из подлинных многовидовых фото; B — целая наружная поверхность другой створки. Все фотографии добавлены без изменения формы, разные масштабы.",
+    "filename": "h3341.jpg",
+    "sha256": "0d1de82e180bf190f21c4173c0b6c66d3fd8aa1a0e7013e4bac7a007b580af9f",
+    "width": 1400,
+    "height": 650,
+    "sourceTitle": "Коллаж из оригинальных изображений; источники указаны по панелям",
+    "components": [
+      {
+        "panel": "A1",
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Unio_pictorum_01.jpg",
+        "sourceTitle": "Unio pictorum 01.jpg"
+      },
+      {
+        "panel": "A2",
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Unio_pictorum_02.jpg",
+        "sourceTitle": "Unio pictorum 02.jpg"
+      },
+      {
+        "panel": "B",
+        "author": "James St. John",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Terebratalia_transversa_(brachiopod_shell)_(modern;_offshore_California,_USA)_4.jpg",
+        "sourceTitle": "Terebratalia transversa (brachiopod shell) (modern; offshore California, USA) 4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "h3343",
+    "author": "A — Bruno C. Vellutini (CC BY-SA 3.0); B — Paul VanDerWerf from Brunswick, Maine, USA (CC BY 2.0)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Comb_jelly_2.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Две подлинные фотографии помещены рядом и маркированы A–B. Изменены лишь размеры изображений, не морфология; разные масштабы.",
+    "filename": "h3343.jpg",
+    "sha256": "130e4d503fc79a850f2b68adfc2d5f64831207dba7a5b518d6de3afbda621f05",
+    "width": 1400,
+    "height": 650,
+    "sourceTitle": "Коллаж из оригинальных изображений; источники указаны по панелям",
+    "components": [
+      {
+        "panel": "A",
+        "author": "Bruno C. Vellutini",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Comb_jelly_2.jpg",
+        "sourceTitle": "Comb jelly 2.jpg"
+      },
+      {
+        "panel": "B",
+        "author": "Paul VanDerWerf from Brunswick, Maine, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Moon_Jellyfish_(14278816210).jpg",
+        "sourceTitle": "Moon Jellyfish (14278816210).jpg"
+      }
+    ]
+  },
+  {
+    "id": "h3360",
+    "author": "Wencke Krings, Taissa Faust, Alexander Kovalev, Marco Thomas Neiber, Matthias Glaubrecht, Stanislav Gorb (2019)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1098/rsos.190222",
+    "alt": "Подлинные микроскопические изображения для анализа.",
+    "kind": "micrograph",
+    "composite": true,
+    "adaptation": "Пять исходных СЭМ-кадров из рис. 1 переставлены и обозначены A–E; изображения и оригинальные масштабные полоски сохранены.",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/In_slow_motion_-_radula_motion_pattern_and_forces_exerted_to_the_substrate_in_the_land_snail_Cornu_aspersum_%28Mollusca%2C_Gastropoda%29_during_feeding.pdf",
+    "raw": "radula.pdf",
+    "rawSHA256": "d626cf1818fd90d64f8d835db668da1f81e096b7b038b9496f3439ddca009f46",
+    "outputSHA256": "5dca1fd216b2c01ac07e89b2f540ce210f3471c2f6149e8ebb52cfa7f148bb5c",
+    "size": [
+      960,
+      1007
+    ],
+    "sourcePanels": "A=h worn lateral; B=j unworn marginal; C=f unworn lateral; D=i jaw, boxed abrasion; E=d broad radula. Original embedded figure image 985×1482; cropping coordinates in make_radula_image.py."
+  },
+  {
+    "id": "h3362",
+    "author": "Xuan Tang, Jiao Zhou, Tuuli-Marjaana Koski, Shiyao Liu, Lilin Zhao, Jianghua Sun (2023)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.7554/eLife.84621",
+    "alt": "Подлинные микроскопические изображения для анализа.",
+    "kind": "micrograph",
+    "composite": true,
+    "adaptation": "Подлинные электронные микрофотографии рис. 2B/C: кадры переставлены, текстовые обозначения групп обрезаны; стрелки и оригинальные масштабные полоски сохранены.",
+    "directUrl": "https://cdn.elifesciences.org/articles/84621/elife-84621-fig2-v1.jpg",
+    "raw": "tang-fig2-v1.jpg",
+    "rawSHA256": "2750432f5471afad860af09a99e68523aa01a35f15c38ed65da1987f66e934ad",
+    "outputSHA256": "9c10cbf65742ca88da23bad8ec09e3d0d58a4ae4bd34bed27d2b4d3946cd47c0",
+    "size": [
+      1400,
+      1120
+    ],
+    "sourcePanels": "A=1%O2 6h; B=heavy PWN; C=null; D=1%O2 24h; E=1%O2 12h; P=Fig2B null, Q=Fig2B heavy PWN. Original source figure 1615×1701; exact cropping in make_tang_image.py.",
+    "dataSources": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/84621/elife-84621-fig1-data1-v1.xlsx",
+        "raw": "tang-fig1-data1-v1.xlsx",
+        "SHA256": "64915a1e0995699df3a0423794fb758475caec5a510a2af30a0c02df79e74cc4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/84621/elife-84621-fig2-data1-v1.xlsx",
+        "raw": "tang-fig2-data1-v1.xlsx",
+        "SHA256": "d51151eceb3c3fdf4c38d97ac898c302d84f808bc9d41b2570d94a6803871ec1"
+      }
+    ]
+  },
+  {
+    "photo": {
+      "id": "h3610",
+      "kind": "micrograph",
+      "author": "Kanika Khanna, Javier Lopez-Garrido, Ziyi Zhao, Reika Watanabe, Yuan Yuan, Joseph Sugie, Kit Pogliano, Elizabeth Villa (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.45257.003",
+      "alt": "Три ряда D–I подлинных криоэлектронных срезов и соответствующих цветных 3D-сегментаций клеточных мембран.",
+      "adaptation": "Кадрированы панели D–I фигуры 1; D/F/H — реальные срезы криоэлектронной томограммы, E/G/I — цветная сегментация той же структуры авторами; шкалы сохранены.",
+      "width": 723,
+      "height": 977
+    },
+    "path": "images/h3610.jpg",
+    "sha256": "f5e7ed7a977a6e6a3149b6a388c5e66c92afa0ca534b495486d04505b0bcae1a",
+    "sourceFile": "spore.jpg",
+    "sourceSha256": "ec49c1658d73d73c706d3babeda36ea8b9bff87dd1268038acb1a7a03523d951"
+  },
+  {
+    "photo": {
+      "id": "h3611",
+      "kind": "experimental-panel",
+      "author": "H. C. Lim, J. W. Sher, F. P. Rodriguez-Rivera, C. Fumeaux, C. R. Bertozzi, T. G. Bernhardt (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1008284.g007",
+      "alt": "Флуоресцентные и фазово-контрастные фотографии B–C, график D и временная серия E из опубликованной фигуры.",
+      "adaptation": "Кадрированы панели B–E фигуры 7: исходные каналы, шкалы и данные графика сохранены.",
+      "width": 1400,
+      "height": 787
+    },
+    "path": "images/h3611.jpg",
+    "sha256": "b5592c0945250a505bffd457c947fd3fb6d66fb0e3b1441e47da909db444d8d6",
+    "sourceFile": "septal.png",
+    "sourceSha256": "bb6abce8c19d8ec592261c9e598beb0d2652fe9fa9ed4e33535bddb7fee1778e"
+  },
+  {
+    "photo": {
+      "id": "h3612",
+      "kind": "experimental-panel",
+      "author": "S. S. Kalirai, D. A. Bazylinski, A. P. Hitchcock (2013)",
+      "license": "CC BY (PLOS)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pone.0053368.g002",
+      "alt": "Рентгеновская микрофотография цепочки частиц a–g, графики спектров и цифровая цветовая карта положения двух групп частиц.",
+      "adaptation": "Подлинная фигура 2 из первичной статьи, исходные номера, спектры, масштаб и карта XMCD сохранены.",
+      "width": 613,
+      "height": 1300
+    },
+    "path": "images/h3612.jpg",
+    "sha256": "8fef08cc2511792cd3aa87f515cfbdde7ad6b88b49e0a4c6c6b1ff45a12a61e2",
+    "sourceFile": "magnet.png",
+    "sourceSha256": "43f8ba2b117c193326383182f64689bde75c576d7fb724f867fca426b5e9239c"
+  },
+  {
+    "photo": {
+      "id": "h3613",
+      "kind": "micrograph",
+      "author": "C. Bird, K. F. Darling, A. D. Russell, J. S. Fehrenbacher, C. V. Davis, A. Free et al. (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0191653.g006",
+      "alt": "Две TEM-микрофотографии (a,b), различные увеличения цитоплазмы и округлой структуры с внутренними деталями, стрелки авторов и шкалы.",
+      "adaptation": "Подлинная фигура 6 целиком; исходные стрелки авторов и шкалы сохранены.",
+      "width": 1400,
+      "height": 571
+    },
+    "path": "images/h3613.jpg",
+    "sha256": "98de8b2c00e8b29a2f9644848e57ba60f40a9f67e06a8f00b98420bcf0e673e9",
+    "sourceFile": "carboxy.png",
+    "sourceSha256": "571e2fbd8ac2b9576fa87c48a971ae19ff35b4fb5954987f108f84bfd5094832"
+  },
+  {
+    "photo": {
+      "id": "h3614",
+      "kind": "micrograph",
+      "author": "Liang Ran, John Larsson, Theoden Vigil-Stenman, Johan A. A. Nylander, Karolina Ininbergs, Wei-Wen Zheng, Alla Lapidus, Stephen Lowry, Robert Haselkorn, Birgitta Bergman (2010)",
+      "license": "CC BY (PLOS)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "url": "https://doi.org/10.1371/journal.pone.0011486.g001",
+      "alt": "Световая микрофотография нити (C) и TEM трёх соседних клеточных областей (D), исходные масштабные линейки.",
+      "adaptation": "Кадрированы только C,D фигуры 1: световая микрофотография и TEM, шкалы 5 мкм и буквы сохранены.",
+      "width": 738,
+      "height": 1300
+    },
+    "path": "images/h3614.jpg",
+    "sha256": "d33c4e59d1e59dac5abb10ea6b656d55c9db9f0464a9b28cc4017a8fc86908c2",
+    "sourceFile": "heteroAz.png",
+    "sourceSha256": "4d75584e740666047116cb79b51c1904ed9153cbed0900ed026ccf809ab4b943"
+  },
+  {
+    "photo": {
+      "id": "h3615",
+      "kind": "experimental-panel",
+      "author": "Josef Loidl (2021)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1009627.g002",
+      "alt": "Научная таблица a–l, в каждой панели контурная интерпретационная схема и настоящая микрофотография окрашенных ядер.",
+      "adaptation": "Подлинная фигура 2 опубликованного обзора, микрофотографии и соответствующие научные контурные схемы сохранены.",
+      "width": 1392,
+      "height": 1300
+    },
+    "path": "images/h3615.jpg",
+    "sha256": "3ea40421852ee1fc1034afe86fbdc888bb7edb3abf373ae2cda41d22471438d0",
+    "sourceFile": "tetra.png",
+    "sourceSha256": "409d9caf2b78517968063fab5208d4d24a1aad27af571c4ba1fdc59333abdeeb"
+  },
+  {
+    "photo": {
+      "id": "h3616",
+      "kind": "scientific-illustration",
+      "author": "А. О. Ковалевский (оригинал рисунка); Encyclopædia Britannica, 9-е изд., редакторы Thomas Spencer Baynes, William Robertson Smith (1888)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:EB9_Polyzoa_Fig_16.png",
+      "alt": "Исторический научный рисунок одиночного энтопрокта: венчик ресничных щупалец, изогнутый пищеварительный тракт и основание ножки; три исходные метки m, st, shs.",
+      "adaptation": "Фигура 16 исторической энциклопедии, без перерисовки и добавления деталей; исходные буквенные метки сохранены. Изображение уменьшено для интерфейса.",
+      "width": 807,
+      "height": 1300
+    },
+    "path": "images/h3616.jpg",
+    "sha256": "cc4a0fe6facb511f5a5ff3b55f765f6cc7b154069f249930d093585429c28c28",
+    "sourceFile": "entoproct.png",
+    "sourceSha256": "b2c74c14e05878838375a1b0d773555e0dd474a694e1b4b99c5f3f94a371aec4"
+  },
+  {
+    "id": "h3622",
+    "author": "Yuen Fei Wong, Jeffrey B. Kopp, Catherine Roberts, Peter J. Scambler, Yoshifusa Abe, Alexandra C. Rankin, Neelanjana Dutt, Bruce M. Hendry, Qihe Xu (2011)",
+    "license": "Public domain (PLOS declaration)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0016770",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Два подлинных кадра иммунолокализации из рисунка 4, шкалы и исходные обозначения антител сохранены.",
+    "composite": true,
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016770.g004",
+    "raw": "duct.jpg",
+    "rawSHA256": "57911856de723ba3a736f886bf545602b920dbb2f4fa290a287b14656cdf80db",
+    "outputSHA256": "d271be78b5773f3027ab609088396243ffe228b29e548e3c4df9bccec221a3c6",
+    "size": [
+      1200,
+      520
+    ],
+    "sourcePanels": "Figure 4B left: THP green / CD28K red; 4C left: AQP2 green / CD28K red. Exact preview crop coordinates in make_pack.py. Public Domain declaration explicitly stated on article first page."
+  },
+  {
+    "id": "h3620",
+    "author": "Ed Uthman, врач-патолог (2009)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Renal_corpuscle.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Renal_corpuscle.jpg",
+    "raw": "glomerulus.jpg",
+    "rawSHA256": "f658e230325b8be2eec59d65b10c0de3aabaad4c7db63ab30b5bdb9879e55838",
+    "outputSHA256": "f658e230325b8be2eec59d65b10c0de3aabaad4c7db63ab30b5bdb9879e55838",
+    "size": [
+      1546,
+      1201
+    ],
+    "sourcePanels": null
+  },
+  {
+    "id": "h3621",
+    "author": "M-J-G (2015)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Macula_densa_im_Glomerulum_einer_Schweineniere.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Macula_densa_im_Glomerulum_einer_Schweineniere.jpg",
+    "raw": "macula.jpg",
+    "rawSHA256": "c52e0dc0ad8f75beb5917875c9222fbd3ecfe832aa017d40e1985d82625573bd",
+    "outputSHA256": "c52e0dc0ad8f75beb5917875c9222fbd3ecfe832aa017d40e1985d82625573bd",
+    "size": [
+      958,
+      554
+    ],
+    "sourcePanels": null
+  },
+  {
+    "id": "h43",
+    "author": "Jpogi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Adrenal_gland_(cortex).JPG",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "reused": true,
+    "outputSHA256": "081b39fa5fc178bc6e04ababa43f28e0debe62786d2c434c1e351133a072e7fc",
+    "size": [
+      1200,
+      900
+    ]
+  },
+  {
+    "id": "h3623",
+    "author": "Yuen Fei Wong, Jeffrey B. Kopp, Catherine Roberts, Peter J. Scambler, Yoshifusa Abe, Alexandra C. Rankin, Neelanjana Dutt, Bruce M. Hendry, Qihe Xu (2011)",
+    "license": "Public domain (PLOS declaration)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0016770",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Два кадра двойной иммунофлуоресценции из рис. 4, сохранились исходные маркеры и масштабные полоски.",
+    "composite": true,
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016770.g004",
+    "raw": "duct.jpg",
+    "rawSHA256": "57911856de723ba3a736f886bf545602b920dbb2f4fa290a287b14656cdf80db",
+    "outputSHA256": "ba77978b1daf626c2107c251ffac97281ba54b0cabb1bbfcbc62e166ebb314d3",
+    "size": [
+      1200,
+      570
+    ],
+    "sourcePanels": "Figure 4D outer (A) / inner (B) medulla; AQP2 green, V-ATPase red; exact crop coordinates in make_pack.py."
+  },
+  {
+    "id": "h35",
+    "author": "CoRus13",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Duodenal_biopsy,_high_mag.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "reused": true,
+    "outputSHA256": "6ee2327065a8ca84562756996d4d3e5d7f7cf9cccbe87b156628ecd126869dde",
+    "size": [
+      1200,
+      800
+    ]
+  },
+  {
+    "id": "h3600",
+    "author": "Berkshire Community College  Bioscience Image Library",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Lateral_Root_Origin_(36223436805).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lateral_Root_Origin_%2836223436805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "cross section: lateral root origin\nmagnification: 40x\n   <a href=\" http://blogs.berkshirecc.edu/bccoer \" rel=\"nofollow\">Berkshire Community College Bioscience Image Library</a> \n \nIn angiosperms and gymnosperms lateral roots usually form when a few mature cells of the root pericycle become meristematic.  The primordial cell mass matures into a growing tip that grows through the cortex, ultimately piercing the epidermis",
+    "originalSize": [
+      3264,
+      1840
+    ],
+    "localSize": [
+      1400,
+      789
+    ],
+    "sha256": "f2792c475f19e52620cba5a9bdd56f76e4375e9c690766112f29f579c94a0fc2",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "path": "assets/h3600.jpg",
+    "localAsset": true,
+    "task": "annew04-real161",
+    "photo": {
+      "id": "h3600",
+      "author": "Berkshire Community College  Bioscience Image Library",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "url": "https://commons.wikimedia.org/wiki/File:Lateral_Root_Origin_(36223436805).jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "id": "h3601",
+    "author": "M. R. Momayezi, A. R. Zaharah, M. M. Hanafi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Deposition-of-suberin-lamellae-in-endodermis-of-two-rice-genotypes-roots.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Deposition-of-suberin-lamellae-in-endodermis-of-two-rice-genotypes-roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "Deposition of suberin lamellae in endodermis of two rice genotypes roots. Black arrowheads show passage cells. Bar = 100  μ m.",
+    "originalSize": [
+      600,
+      252
+    ],
+    "localSize": [
+      600,
+      252
+    ],
+    "sha256": "1dd51acdc3fb7dd3bb599a9727475152ed0e48c6483bb72edc4214455b0446a3",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "path": "assets/h3601.jpg",
+    "localAsset": true,
+    "task": "annew05-real161",
+    "photo": {
+      "id": "h3601",
+      "author": "M. R. Momayezi, A. R. Zaharah, M. M. Hanafi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Deposition-of-suberin-lamellae-in-endodermis-of-two-rice-genotypes-roots.jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "id": "h3606",
+    "author": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Col%C3%A9nquima_con_c%C3%A9lulas_engrosadas_en_corte_transversal_de_peciolo_de_Begonia.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Col%C3%A9nquima_con_c%C3%A9lulas_engrosadas_en_corte_transversal_de_peciolo_de_Begonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "Collenchyma with thickened cells in a cross-section of the petiole of Begonia.",
+    "originalSize": [
+      2578,
+      2376
+    ],
+    "localSize": [
+      1400,
+      1290
+    ],
+    "sha256": "4268af3a916455bfd3985c6cf1d59503b2f575dbc90c711f8d9a8f05fb983f55",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "path": "assets/h3606.jpg",
+    "localAsset": true,
+    "task": "annew08-real161",
+    "photo": {
+      "id": "h3606",
+      "author": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Col%C3%A9nquima_con_c%C3%A9lulas_engrosadas_en_corte_transversal_de_peciolo_de_Begonia.jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "id": "h3602",
+    "author": "Berkshire Community College  Bioscience Image Library",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Mature_Lenticel_in_Sambucus_(35083077774).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Woody_Dicot_Stem_Mature_Lenticel_in_Sambucus_%2835083077774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "cross section: Sambucus stem\nmagnification: 100x\n  A one-year stem of Sambucus demonstrates the differentiation of the upper cortex in tissues of the periderm. \n  During the first year of growth the epidermis is stretched laterally by the expansion of secondary xylem, phloem and cambium. The epidermis is replaced by a protective secondary zone of cork rich periderm. Continual growth of the periderm keeps up with that of underling tissues allowing it to replace the functions of the degrading epidermis.\n \n The outermost layer of periderm consists of layers of cork cells, the phellem, which produce the waterproofing substance suberin. Cork cells are dead at maturity. Deep to the phellem is a layer of living green stained cork cambium or phellogen and just beneath that layers of cork parenchyma or phelloderm.  Many cells in the periderm contain dark staining tannins.\n \nIn certain areas the cork cambium over produces cork cells, resulting in the formation of ridges and deep cracks in the periderm. These deep fissures, or lenticels, permit gas exchange with tissues under the periderm.",
+    "originalSize": [
+      3264,
+      1840
+    ],
+    "localSize": [
+      1400,
+      789
+    ],
+    "sha256": "88c4f2bbac01fcd5ba75801a7e19ccb70c9abf64959ee20492c0f22ab71ede0e",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "path": "assets/h3602.jpg",
+    "localAsset": true,
+    "task": "annew12-real161",
+    "photo": {
+      "id": "h3602",
+      "author": "Berkshire Community College  Bioscience Image Library",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Mature_Lenticel_in_Sambucus_(35083077774).jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "id": "h3607",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "Cloroplastos en células de  Elodea canadensis .",
+    "originalSize": [
+      2592,
+      1944
+    ],
+    "localSize": [
+      1400,
+      1050
+    ],
+    "sha256": "88fc3292041045261551b643490ae4fc749309f745c39ae71e434fc8ac848f9a",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "path": "assets/h3607.jpg",
+    "localAsset": true,
+    "task": "annew14-real161",
+    "photo": {
+      "id": "h3607",
+      "author": "Juan Carlos Fonseca Mata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "id": "h3605",
+    "author": "Alain Jauneau, Aude Cerutti, Marie-Christine Auriac, Laurent D. Noël (2020)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0232566.g002",
+    "imageUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0232566.g002",
+    "description": "Figure 2 panels H/I, rice apical hydathode; transverse sections of fixed tissue at 50 μm from tip by confocal microscopy; labels white arrows water pores, xv xylem, asterisk chambers/intercellular spaces; 30 μm scale bars.",
+    "originalSize": [
+      1882,
+      1715
+    ],
+    "localSize": [
+      1180,
+      600
+    ],
+    "kind": "micrograph",
+    "adaptation": "Выделены только исходные фотопанели H/I из Fig.2; авторская разметка и масштабы сохранены, схематическая панель J исключена; перекодировано в JPEG.",
+    "sha256": "a84dbdae75dd584c75c469151c8cdba24205b621f136afef4b23c91766db8d48",
+    "path": "assets/h3605.jpg",
+    "localAsset": true,
+    "task": "annew19-real161",
+    "photo": {
+      "id": "h3605",
+      "author": "Alain Jauneau, Aude Cerutti, Marie-Christine Auriac, Laurent D. Noël (2020)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0232566.g002",
+      "kind": "micrograph",
+      "adaptation": "Выделены только исходные фотопанели H/I из Fig.2; авторская разметка и масштабы сохранены, схематическая панель J исключена; перекодировано в JPEG.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "id": "h3603",
+    "author": "Jon Houseman (source: Jon Houseman and Matthew Ford)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Salaginella_stem.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Salaginella_stem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "Photomicrograph of a  Selaginella  stem. Scale=0.2mm.",
+    "originalSize": [
+      1200,
+      886
+    ],
+    "localSize": [
+      1200,
+      886
+    ],
+    "sha256": "2b205d1a22648c29924f2069caf7af47afab26cf29a9a90dafb2ec33b59c4cf9",
+    "kind": "micrograph",
+    "adaptation": "Автор источника скорректировал баланс цвета, яркость, контраст и фон; текущая версия только перекодирована в JPEG, без дополнительного кадрирования.",
+    "path": "assets/h3603.jpg",
+    "localAsset": true,
+    "task": "annewb04-real161",
+    "photo": {
+      "id": "h3603",
+      "author": "Jon Houseman (source: Jon Houseman and Matthew Ford)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salaginella_stem.jpg",
+      "kind": "micrograph",
+      "adaptation": "Автор источника скорректировал баланс цвета, яркость, контраст и фон; текущая версия только перекодирована в JPEG, без дополнительного кадрирования.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "id": "h3604",
+    "author": "Carlos Brais Carballeira",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sphagnum_cells.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sphagnum_cells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "Sphagnum cells",
+    "originalSize": [
+      2584,
+      1936
+    ],
+    "localSize": [
+      1400,
+      1049
+    ],
+    "sha256": "c73fb4e440d53bba177b78a2546f7f3453d450709cd03795cb37ed016eb057ba",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "path": "assets/h3604.jpg",
+    "localAsset": true,
+    "task": "annewb06-real161",
+    "photo": {
+      "id": "h3604",
+      "author": "Carlos Brais Carballeira",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sphagnum_cells.jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "visualReview": true
+  },
+  {
+    "photo": {
+      "id": "h275",
+      "author": "Ulf Lagercrantz, Anna Billhardt, Sabine N. Rousku, Katarina Landberg, Mattias Thelander, D. Magnus Eklund (2022), PLOS ONE",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0269984",
+      "alt": "Частичное поле поперечного микросреза неизвестного органа растения.",
+      "kind": "micrograph"
+    },
+    "id": "h275",
+    "sourceTask": "anblind275",
+    "sourceDescription": "Marchantia polymorpha: верхняя область поперечного среза таллома гаметофита, частичное поле. Fig. 3A (частичное поле). В выбранном исходном поле и подписи масштаб не указан; абсолютные размеры не вычисляются. Верхняя поверхность образована клеточной границей с заметными местными разрывами/поровыми областями. Под ней расположены полости ассимиляционных камер и множество клеток фотосинтезирующих нитей; глубже заметна более крупноклеточная паренхима. Нижняя поверхность таллома отсутствует в данном поле. Это не целый поперечник, и нельзя дорисовывать отсутствующую нижнюю эпидерму, ризоиды, чешуйки или полную толщину таллома. По отдельному срезу поры нельзя гарантированно установить число слоёв порового аппарата. Нельзя измерять абсолютный размер, вид/генотип или содержание хлорофилла.",
+    "path": "histo/h275.jpg",
+    "localAsset": false,
+    "sha256": "41b3fb34c33ea03e8a99bcdaaad53de3b1eb169a9135a8039b09c28279015ee6",
+    "task": "annewb07-real161",
+    "visualReview": true
+  },
+  {
+    "photo": {
+      "id": "h183",
+      "author": "Bákonyi N., Kisvarga S., Barna D. et al. (2020), Agronomy · Figure 5",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/agronomy10020247",
+      "alt": "Подлинная микрофотография растительного препарата.",
+      "kind": "micrograph"
+    },
+    "id": "h183",
+    "sourceTask": "anreal823",
+    "sourceDescription": "Срезы целозии серебристой, перистой формы в исследовании Bákonyi et al. Авторы описывают последовательные камбии; по одиночной микрофотографии не выводят линию клеточного происхождения. Celosia argentea var. plumosa; стебель на 10–15 см от верхушки; поперечные анатомические срезы, шесть вариантов опыта. Figure 5. Полная панель без кадрирования. Уменьшено и перекодировано в JPEG; без изменения цвета. Несколько локальных проводящих цилиндров не тождественны нескольким годичным кольцам. Из разового среза нельзя доказать движение камбия или точное число меристематических линий.",
+    "path": "histo/h183.jpg",
+    "localAsset": false,
+    "sha256": "651e0814a4f7cc3d49a20c3f8e3ca349666333be33b25b40df3738c64b30e7a3",
+    "task": "annewb11-real161",
+    "visualReview": true
+  },
+  {
+    "photo": {
+      "id": "h184",
+      "author": "Maděra P., Forrest A., Hanáček P. et al. (2020), Forests · Figure 3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/f11020236",
+      "alt": "Подлинная микрофотография растительного препарата.",
+      "kind": "micrograph"
+    },
+    "id": "h184",
+    "sourceTask": "anreal824",
+    "sourceDescription": "Два вида драцен: D. cinnabari и D. draco. Реальная анатомия сравнивается по опубликованной фигуре без подмены типичного камбия двудольных. Dracaena draco; Dracaena cinnabari; листья и стебли; поперечные срезы, обзор и увеличения. Figure 3. Полная панель без кадрирования. Уменьшено и перекодировано в JPEG; без изменения цвета. Изолированный поперечный срез не доказывает происхождение меристемы или точную скорость роста; типы устьиц не позволяют автоматически сравнить суммарную транспирацию двух видов.",
+    "path": "histo/h184.jpg",
+    "localAsset": false,
+    "sha256": "2738f362f8f209693dcd5d36bb18148f32edb6436ede129dafdf46414fac7e74",
+    "task": "annewb12-real161",
+    "visualReview": true
+  },
+  {
+    "id": "h3609",
+    "author": "H. Marshall Ward",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Oak_(Marshall_Ward)_Fig_16.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Oak_%28Marshall_Ward%29_Fig_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "Fig. 16.— The various chief elements of the wood of the oak, isolated by maceration, and highly magnified.  f , a fiber, distinguished by its thick walls, simple slit-like pits, and no contents;  w.p , part of a row of wood-parenchyma cells, with simple pits, and containing starch in winter;  tr. , a tracheid, distinguished from the fiber especially by its bordered pits;  p.v , part of a rather large pitted vessel, made up of communicating segments, each of which corresponds to a tracheid, and has bordered pits on its walls;  sp.  part of a spiral vessel.",
+    "originalSize": [
+      1450,
+      2000
+    ],
+    "localSize": [
+      1015,
+      1400
+    ],
+    "sha256": "fbe143f70e9322b24702d7b32b6983f18a9cc9d4f395f001481e461075303b02",
+    "kind": "scientific-illustration",
+    "adaptation": "Оригинальная иллюстрация 1892 г., версия Wikimedia с улучшенным контрастом; текущая версия уменьшена и перекодирована, без нового изменения цвета.",
+    "path": "assets/h3609.jpg",
+    "localAsset": true,
+    "task": "annewb15-real161",
+    "photo": {
+      "id": "h3609",
+      "author": "H. Marshall Ward",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Oak_(Marshall_Ward)_Fig_16.jpg",
+      "kind": "scientific-illustration",
+      "adaptation": "Оригинальная иллюстрация 1892 г., версия Wikimedia с улучшенным контрастом; текущая версия уменьшена и перекодирована, без нового изменения цвета.",
+      "alt": "Подлинная научная иллюстрация"
+    },
+    "visualReview": true
+  },
+  {
+    "taskId": "molvis05-real162",
+    "path": "selected-assets/h3637.jpg",
+    "sha256": "70138d20d79dd3f6c117056733568719ebad094d7fe9685927d189ba5e4f79d5",
+    "size": 237664,
+    "photo": {
+      "id": "h3637",
+      "author": "Masayo Kagami, Maureen J. O'Sullivan, Andrew J. Green, Yoshiyuki Watabe, Osamu Arisaka, Nobuhide Masawa, Kentarou Matsuoka, Maki Fukami, Keiko Matsubara, Fumiko Kato, Anne C. Ferguson-Smith, Tsutomu Ogata (2010), PLOS Genetics",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1000992.g005",
+      "kind": "experimental-panel",
+      "alt": "Подлинные панели опубликованного эксперимента. Обозначения расшифрованы в условии.",
+      "adaptation": "Из исходной Fig. 5 взяты подлинные панели A–C; панели D–E с дальнейшим результатом исключены, пропорциональное уменьшение без изменения полос."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "molvis06-real162",
+    "path": "selected-assets/h3636.jpg",
+    "sha256": "ba42575faf531ab287e2b5ba0cdd98dbd4feab0373d4bfa916ec501509e89768",
+    "size": 425014,
+    "photo": {
+      "id": "h3636",
+      "author": "Zachary Lippman, Bruce May, Cristy Yordan, Tatjana Singer, Rob Martienssen (2003), PLOS Biology",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.0000067.g002",
+      "kind": "experimental-panel",
+      "alt": "Подлинные панели опубликованного эксперимента. Обозначения расшифрованы в условии.",
+      "adaptation": "Вся оригинальная Fig. 2 A–C уменьшена пропорционально, без изменения отдельных полос и надписей."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "dnanew07-real162",
+    "path": "selected-assets/h3630.jpg",
+    "sha256": "90f5c93c0c6232d4548125ae1cd09644ace35f9ad9dfa5954308fb11ea46f9d0",
+    "size": 310756,
+    "photo": {
+      "id": "h3630",
+      "author": "Ping An, Paula J. Grabowski (2007), PLOS Biology",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.0050036.g001",
+      "kind": "experimental-panel",
+      "alt": "Подлинные панели опубликованного эксперимента. Обозначения расшифрованы в условии.",
+      "adaptation": "Из настоящей Fig. 1 оставлены график и гель; нижняя объясняющая модель сплайсинга убрана, данные и исходные цифры сохранены."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "dnanew19-real162",
+    "path": "selected-assets/h3635.jpg",
+    "sha256": "e0408731469bbbe18ba606a65322245016c2e55f32012fed3d584a7def1b0335",
+    "size": 104358,
+    "photo": {
+      "id": "h3635",
+      "author": "Angelo A. Cardoso, Yanlin Jiang, Meihua Luo, April M. Reed, Safi Shahda, Ying He, Anirban Maitra, Mark R. Kelley, Melissa L. Fishel (2012), PLOS ONE",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0047462.g001",
+      "kind": "experimental-panel",
+      "alt": "Подлинные панели опубликованного эксперимента. Обозначения расшифрованы в условии.",
+      "adaptation": "Подлинные панели B–D Fig. 1 кадрированы единым прямоугольником. Все дорожки, исходные обозначения и интенсивности сохранены."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "dnadeep03-real162",
+    "path": "selected-assets/h3631.jpg",
+    "sha256": "379949ce7d2b06e67c9f7d20a49577d476a6ba23197328f459d04bc5a1e5f98b",
+    "size": 82408,
+    "photo": {
+      "id": "h3631",
+      "author": "Anat Gafter-Gvili, Boris Zingerman, Benaya Rozen-Zvi, Yaacov Ori, Hefziba Green, Ido Lubin, Tsipora Malachi, Uzi Gafter, Michal Herman-Edelstein (2013), PLOS ONE",
+      "license": "CC BY (версия в статье не указана)",
+      "licenseUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0068341",
+      "url": "https://doi.org/10.1371/journal.pone.0068341.g007",
+      "kind": "micrograph",
+      "alt": "Подлинные панели опубликованного эксперимента. Обозначения расшифрованы в условии.",
+      "adaptation": "Подлинные три микрофотографии из Fig. 7; нижние подписи удалены и переведены в условии. Стрелки и масштаб сохранены."
+    },
+    "newAsset": true
+  },
+  {
+    "id": "h3624",
+    "author": "Herizora (2014), immunohistochemistry according to Felizola et al.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:L-type_D-subtype_CaV1.3_calcium_channel_CACNA1D_in_human_adrenal_zona_glomerulosa.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/L-type_D-subtype_CaV1.3_calcium_channel_CACNA1D_in_human_adrenal_zona_glomerulosa.jpg",
+    "raw": "adrenal.jpg",
+    "rawSHA256": "6fe7b284ccbef621917b82b9705c6b3179ccb8585fbb32600baa579eef87b126",
+    "outputSHA256": "6fe7b284ccbef621917b82b9705c6b3179ccb8585fbb32600baa579eef87b126",
+    "size": [
+      561,
+      731
+    ]
+  },
+  {
+    "id": "h3625",
+    "author": "Nephron (2009)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Small_intestine_low_mag.jpg",
+    "alt": "Подлинная микрофотография для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Уменьшен размер файла без изменения поля зрения и окраски.",
+    "directUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Small_intestine_low_mag.jpg",
+    "raw": "intestine.jpg",
+    "rawSHA256": "5f75cbf89d70491e1a8e1a8a1641acc9d7d3ec9729326ad56214102901f238de",
+    "outputSHA256": "e57ffdf63e2d533faf66de3bfb607d56211602be6bca567fcb01d5ace8d550a5",
+    "size": [
+      1320,
+      1500
+    ]
+  },
+  {
+    "id": "h3640",
+    "author": "Marshall (рисунок), в C.W. Prentiss, A Laboratory Manual and Text-Book of Embryology (1915), Fig. 68",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Aves_Diagram_of_a_chick_embryo_of_the_fifth_day_showing_amnion,_chorion_and_allantois.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3640.jpg",
+    "sha256": "0cfe8d5a23a48b1512d42de669178deb9a8f19466cf1f8b0965a06ed727c3b56",
+    "width": 960,
+    "height": 761,
+    "sourceTitle": "Aves Diagram of a chick embryo of the fifth day showing amnion, chorion and allantois.jpg"
+  },
+  {
+    "id": "h3641",
+    "author": "Luc Pardanaud, Anne Eichmann (2011), PLOS ONE e25889, Figure 5F",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "url": "https://doi.org/10.1371/journal.pone.0025889",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Выделена панель F (поперечный гистологический срез зародыша), буквенные обозначения исходной статьи сохранены.",
+    "filename": "h3641.jpg",
+    "sha256": "4b2a5868b60b2cebeff3e8ff04496dff9118479be83d96bf24daa44ea13a0bf2",
+    "width": 528,
+    "height": 306,
+    "sourceTitle": "Extraembryonic Origin of Circulating Endothelial Cells, Figure 5F"
+  },
+  {
+    "id": "h3642",
+    "author": "A.M. Clement, J. Nysjö, R. Strand, P.E. Ahlberg (2015), PLOS ONE e0141277, Figure 4",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0141277",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Оригинальные микротомографические 3D-реконструкции и интерпретационные рисунки сохранены. Английские подписи используются как данные, а не как прямой ответ.",
+    "filename": "h3642.jpg",
+    "sha256": "731d8f2633283772d950d4af23f9eb51acb66f0f9bb1c3292119ab431048f81d",
+    "width": 936,
+    "height": 1400,
+    "sourceTitle": "Brain – Endocast Relationship in the Australian Lungfish, Neoceratodus forsteri, Elucidated from Tomographic Data, Fig. 4"
+  },
+  {
+    "id": "h3643",
+    "author": "Bjferstern",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Digestion_of_Chicken.JPG",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3643.jpg",
+    "sha256": "420e9632107e2ee594825b877485b9c569f0c6b801e85798f5721d9aa5c11db8",
+    "width": 960,
+    "height": 720,
+    "sourceTitle": "Digestion of Chicken.JPG"
+  },
+  {
+    "id": "h3644",
+    "author": "Oliver Perry Hay (1846–1930), Fig. 251 (исторический остеологический рисунок)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:P.gigas_forelimb.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3644.jpg",
+    "sha256": "f890f68e93c7f2b696f0e081abccb6548ec70678183fdfcae57980ef9961a30d",
+    "width": 804,
+    "height": 527,
+    "sourceTitle": "P.gigas forelimb.jpg"
+  },
+  {
+    "id": "h3645",
+    "author": "L. Shyamal (2012); anatomical illustration cited in Edmond Hui et al., Science in School (2017)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "url": "https://commons.wikimedia.org/wiki/File:Wing_Muscles,_color.svg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "scientific-illustration",
+    "adaptation": "Прозрачный фон заменён белым; четыре оригинальные подписи заменены цифрами 1–4, анатомическая геометрия, цвета и стрелки сохранены.",
+    "filename": "h3645.jpg",
+    "sha256": "27c2838206a83d5fcb53a013eaec94c2961d0d11f1cf41775649c9e6f3deb0db",
+    "width": 1280,
+    "height": 693,
+    "sourceTitle": "Wing Muscles, color.svg"
+  },
+  {
+    "id": "h3646",
+    "author": "UC San Diego Jacobs School of Engineering; image credits T.N. Sullivan, B. Wang, H.D. Espinosa, M.A. Meyers (2017)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Barb_and_Barbule_Images.012.jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "micrograph",
+    "adaptation": "Оригинальный набор изображений и шкал сохранён; только уменьшение размера.",
+    "filename": "h3646.jpg",
+    "sha256": "b602761538c25121463a2eb9e18bacf929a9f3379ae5f489fc89d02f50a836ab",
+    "width": 960,
+    "height": 720,
+    "sourceTitle": "Barb and Barbule Images.012.jpg"
+  },
+  {
+    "id": "h3647",
+    "author": "C.A. Sidor, N.J. Tabor, R.M.H. Smith (2021), published holotype illustration",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Isengops_luangwensis_(holotype,_NHCC_LB363).jpg",
+    "alt": "Подлинный исходный биологический материал для анализа; ответ и легенда в разборе.",
+    "kind": "specimen-photo",
+    "adaptation": "Уменьшение размера и перекодирование в JPEG, без изменения морфологии.",
+    "filename": "h3647.jpg",
+    "sha256": "c631b969ea454fdea8eb32e2c11bd5dc48fafc2e29db65cd2e356e042f76a275",
+    "width": 960,
+    "height": 1248,
+    "sourceTitle": "Isengops luangwensis (holotype, NHCC LB363).jpg"
+  },
+  {
+    "taskId": "bot3-01-real163",
+    "path": "selected-assets/h3650.jpg",
+    "sha256": "fc5eca32df9983d82c8f1b29435f365197116866b91b06fc2408626689ed3057",
+    "size": 430962,
+    "photo": {
+      "id": "h3650",
+      "author": "Aurélie C. M. Vialette-Guiraud, Aurélie Chauvet, Juliana Gutierrez-Mazariegos, Alexis Eschstruth, Pascal Ratet, Charles P. Scutt (2016), Frontiers in Plant Science",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2015.01239",
+      "kind": "micrograph",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Подлинная Fig. 2, панели микросрезов, макропрепаратов и СЭМ, пропорциональное уменьшение; все оригинальные метки и масштабы сохранены."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot3-02-real163",
+    "path": "selected-assets/h3651.jpg",
+    "sha256": "8a6358253628c9f0130b66bb74c7f6cfca47d275dbb90bcf01ed5680afa326cd",
+    "size": 802738,
+    "photo": {
+      "id": "h3651",
+      "author": "Margarita V. Remizowa, Dmitry D. Sokoloff (2023), Plants",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/plants12244138",
+      "kind": "micrograph",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Подлинная Fig. 8, все панели A–J и масштабные линейки; пропорциональное уменьшение."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot3-03-real163",
+    "path": "selected-assets/h3654.jpg",
+    "sha256": "098906731cf8d2d24085b46626f9e661358910325833da45d0dbbf2cefbd61c4",
+    "size": 242707,
+    "photo": {
+      "id": "h3654",
+      "author": "Stefan.lefnaer (A, CC BY-SA 4.0); Gaiacoyote (B,C, CC0); составной материал BioRaid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Prunus_cerasifera_(subsp._cerasifera)_sl23.jpg",
+      "kind": "specimen-photo",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Три настоящих фотографии объединены с нейтральными A–C, пропорции сохранены; A сохранила масштаб 10 мм, масштаб B/C не задан. Лицензия адаптации CC BY-SA 4.0."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot3-04-real163",
+    "path": "selected-assets/h3652.jpg",
+    "sha256": "1afda2e0b222ea59839391b9d1dc767721234463ad406688884723d052f35246",
+    "size": 634992,
+    "photo": {
+      "id": "h3652",
+      "author": "Patricia Gonçalves Sbais, Nayara Carreira Machado, Karinne Sampaio Valdemarin, Marcela Thadeo, Fiorella Fernanda Mazine, Káthia Socorro Mathias Mourão (2022), Frontiers in Plant Science",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2022.981884",
+      "kind": "micrograph",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Подлинная Fig. 1 полностью, все метки и масштабы сохранены, пропорциональное уменьшение."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot3-05-real163",
+    "path": "selected-assets/h3653.jpg",
+    "sha256": "9e73cc5bcf5786dbf0856ad4f36773305d49d9146c197d5217478b658faae1a5",
+    "size": 519740,
+    "photo": {
+      "id": "h3653",
+      "author": "Margarita V. Remizowa, Dmitry D. Sokoloff (2023), Plants",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/plants12244138",
+      "kind": "micrograph",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Подлинная Fig. 9, все панели и оригинальные метки/масштабы, пропорциональное уменьшение."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot6-07-real163",
+    "path": "selected-assets/h3656.jpg",
+    "sha256": "e1d68a42ffd58d8044f85f46a507e5d2027a4915395f288efc4c96d5b2b9650c",
+    "size": 346323,
+    "photo": {
+      "id": "h3656",
+      "author": "Mark A. Chapman, Shunxue Tang, Dörthe Draeger, Savithri Nambeesan, Hunter Shaffer, Jessica G. Barb, Steven J. Knapp, John M. Burke (2012), PLOS Genetics",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1002628.g001",
+      "kind": "specimen-photo",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Подлинные панели A–F из Fig. 1, панель G с картиной исключена; масштабные линейки сохранены."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot6-08-real163",
+    "path": "selected-assets/h3658.jpg",
+    "sha256": "be11d4c1fd68cd8dc167d723b4f1fe6e2b8ca1d6770fd2f6de9d9bc58aba271a",
+    "size": 331362,
+    "photo": {
+      "id": "h3658",
+      "author": "Valentina Lucia Astrid Laface, Carmelo Maria Musarella, Gianmarco Tavilla, Salvatore Cambria, Gina Maruca, Gianpietro Giusso del Galdo, Giovanni Spampinato (2023), Plants",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/plants12051083",
+      "kind": "specimen-photo",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Два подлинных рисунка 2 и 3 соединены вертикально, нейтральные I и II обозначают вид и срез; цвет, пропорции, оригинальные a/b сохранены."
+    },
+    "newAsset": true
+  },
+  {
+    "taskId": "bot6-10-real163",
+    "path": "selected-assets/h3657.jpg",
+    "sha256": "240c94095c03ee12e4fe5aae3f1cec6397b3114f6ddf89ce758021cffe087e33",
+    "size": 417711,
+    "photo": {
+      "id": "h3657",
+      "author": "Otto Wilhelm Thomé (табл. 472, издание 1903 г.; скан Kurt Stüber)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Illustration_Primula_veris0.jpg",
+      "kind": "scientific-illustration",
+      "alt": "Подлинный материал опубликованного биологического исследования или препарата; обозначения расшифрованы в условии.",
+      "adaptation": "Подлинная полная историческая таблица уменьшена пропорционально; нумерация рисунков и детали сохранены."
+    },
+    "newAsset": true
+  },
+  {
+    "id": "h3670",
+    "author": "Feuk et al. (2005)",
+    "license": "CC BY (PLOS declaration)",
+    "licenseUrl": "https://journals.plos.org/plosgenetics/s/licenses-and-copyright",
+    "url": "https://doi.org/10.1371/journal.pgen.0010056",
+    "alt": "Подлинные экспериментальные изображения для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Панель A рисунка 3: исходные сигналы, подписи видов сохранены.",
+    "directUrl": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.0010056.g003",
+    "raw": "inv3.img",
+    "rawSHA256": "8d1b325eb5a236cee8e88412c45d45b5d37838274abfb6f75d03b26d895687f3",
+    "outputSHA256": "b5b32dda7afee5f6bca4bd6ff67249e65c43c3530e821ea8238e554422091ffc",
+    "size": [
+      1800,
+      778
+    ],
+    "sourcePanels": "Fig 3A, 7p14 region, three-color interphase FISH. CC BY declaration on article first page."
+  },
+  {
+    "id": "h3671",
+    "author": "Qing, Xia, Zheng & Zeng (2012)",
+    "license": "CC BY (PLOS declaration)",
+    "licenseUrl": "https://journals.plos.org/plosone/s/licenses-and-copyright",
+    "url": "https://doi.org/10.1371/journal.pone.0046163",
+    "alt": "Подлинные экспериментальные изображения для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Два кадра b и d рисунка 4, надписи I/II добавлены; стрелки и шкалы сохранены.",
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0046163.g004",
+    "raw": "frog4.img",
+    "rawSHA256": "0b7427972f1483ebcfeed4f9e94bfe8eabe04e58f2ec21ea102cec02ba42b5a8",
+    "outputSHA256": "0e5e6e53cbf4224f852000fdfa11eed4b44aecb89adf3090a6d5da39b3b60a5a",
+    "size": [
+      1092,
+      575
+    ],
+    "sourcePanels": "Fig 4b (homomorphic MM No.1), Fig 4d (heteromorphic MT No.1). 5S rDNA FISH signals."
+  },
+  {
+    "id": "h3672",
+    "author": "Manterola et al. (2009)",
+    "license": "CC BY (PLOS declaration)",
+    "licenseUrl": "https://journals.plos.org/plosgenetics/s/licenses-and-copyright",
+    "url": "https://doi.org/10.1371/journal.pgen.1000625",
+    "alt": "Подлинные экспериментальные изображения для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Исходные флуоресцентные кадры C, E, F рисунка 2, без соседних авторских трассировок.",
+    "directUrl": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1000625.g002",
+    "raw": "rob2.img",
+    "rawSHA256": "dbe40e502062c5be4c58e1499c8baa58b0634b1742d882bef0820a1c60926fb8",
+    "outputSHA256": "a4a23411576f12db84d9191cede500b7d1a4ba7f6bf5f2f8e900875450bc41e2",
+    "size": [
+      1034,
+      344
+    ],
+    "sourcePanels": "Fig 2C complete synapsis; 2E proximal asynapsis/heterologous synapsis; 2F incomplete synapsis. Original panel letters retained."
+  },
+  {
+    "id": "h3673",
+    "author": "Xing-Mei Xie & Qiaoyi Liang (2014)",
+    "license": "CC BY (PLOS declaration)",
+    "licenseUrl": "https://journals.plos.org/plosone/s/licenses-and-copyright",
+    "url": "https://doi.org/10.1371/journal.pone.0106307",
+    "alt": "Подлинные экспериментальные изображения для анализа.",
+    "kind": "experimental-panel",
+    "adaptation": "Рисунок 4: диагностические подписи кариотипов справа обрезаны, названия маркеров и оси сохранены.",
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0106307.g004",
+    "raw": "qf4.img",
+    "rawSHA256": "7b0912a3f58f9df796e47334d8dfffccb66e307a14aa01765af5fd819fa91261",
+    "outputSHA256": "51448b39b0a3ebf73087141556e97d653ad51521b200aeff9462135b3526a3e8",
+    "size": [
+      1744,
+      718
+    ],
+    "sourcePanels": "Actual QF-PCR traces A/B/C; remove textual karyotypes. B caption and label disagree on sex chromosome complement; exact B sex karyotype excluded from grading."
+  },
+  {
+    "id": "h3674",
+    "author": "Chen et al. (2012)",
+    "license": "CC BY (PLOS declaration)",
+    "licenseUrl": "https://journals.plos.org/plosone/s/licenses-and-copyright",
+    "url": "https://doi.org/10.1371/journal.pone.0029735",
+    "alt": "Подлинные экспериментальные изображения для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Первые две серии покадровой микроскопии из рисунка 3; исходные отметки времени и диаметры сохранены.",
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0029735.g003",
+    "raw": "oocyte3.img",
+    "rawSHA256": "87819ed57d1c90e4a98cc81c47f0f0586970d257dbdd93288e937a63abc4cb8f",
+    "outputSHA256": "5e98b29675ef536d9656a09a27f441c4a85990b138d7eb14c0a8d69ef4432ca8",
+    "size": [
+      1800,
+      597
+    ],
+    "sourcePanels": "Fig 3A normal cytokinesis with abscission and Fig 3B symmetric cytokinesis with abscission; exact treatment group not specified in caption."
+  },
+  {
+    "id": "h3675",
+    "author": "Homem, Reichardt, Berger, Lendl & Knoblich (2013)",
+    "license": "CC BY (PLOS declaration)",
+    "licenseUrl": "https://journals.plos.org/plosone/s/licenses-and-copyright",
+    "url": "https://doi.org/10.1371/journal.pone.0079588",
+    "alt": "Подлинные экспериментальные изображения для анализа.",
+    "kind": "micrograph",
+    "adaptation": "Покадровая серия H–H′′ рисунка 1; шкала, время и цветовые метки сохранены.",
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0079588.g001",
+    "raw": "nb1.img",
+    "rawSHA256": "45e6cd3557b8b7288aa3c7d5951d59dc65422c062ae57af7227b290f2abec8e2",
+    "outputSHA256": "490ab9091324ec41e4d5f48ba848d9c34f640bfdbead8e6122bb65f5c9b1cf7a",
+    "size": [
+      1220,
+      363
+    ],
+    "sourcePanels": "Fig 1H type I neuroblast Baz/Par3 green, Pon red; time-lapse. No illustration."
+  },
+  {
+    "id": "h3690",
+    "author": "Kevin Robe, Fei Gao, Pauline Bonillo, Nicolas Tissot, Frédéric Gaymard, Pierre Fourcroy, Esther Izquierdo, Christian Dubos (2020)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0237998",
+    "alt": "Публикационные фотографии розеток арабидопсиса и экспериментальные столбчатые графики.",
+    "kind": "experimental-panel",
+    "composite": true,
+    "adaptation": "Восемь фрагментов оригинальных Fig. 1A/B/D, Fig. 6A–C (только розетки), Fig. 7A размещены в новой компоновке и обозначены P1–P8. Подлинные фотографии, оси, подписи, масштабы и статистические обозначения сохранены.",
+    "raw": "0237998-g001.png",
+    "rawSHA256": "22ab00193bca18f43bddb11f926f094e7f712ee41938bd2024c31e9259213632",
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0237998.g001",
+    "dataSources": [
+      {
+        "raw": "0237998-g001.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0237998.g001",
+        "SHA256": "22ab00193bca18f43bddb11f926f094e7f712ee41938bd2024c31e9259213632"
+      },
+      {
+        "raw": "0237998-g006.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0237998.g006",
+        "SHA256": "968e75f535f3db6f231fa9010906280c9a40e124242dde5b92589dae2b7448e2"
+      },
+      {
+        "raw": "0237998-g007.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0237998.g007",
+        "SHA256": "52d325c54faf3e613890292cbbcc27b537f98026874a19f85368041cbec15c28"
+      }
+    ],
+    "licenseEvidence": "Оригинальная публикация PLOS ONE: http://creativecommons.org/licenses/by/4.0/; подтверждено издательской HTML-страницей.",
+    "sourcePanels": [
+      {
+        "raw": "0237998-g001.png",
+        "rawSize": [
+          1538,
+          2350
+        ],
+        "crop": [
+          0,
+          0,
+          1538,
+          577
+        ],
+        "rawSHA256": "22ab00193bca18f43bddb11f926f094e7f712ee41938bd2024c31e9259213632",
+        "label": "P1 · Fig. 1A"
+      },
+      {
+        "raw": "0237998-g001.png",
+        "rawSize": [
+          1538,
+          2350
+        ],
+        "crop": [
+          0,
+          609,
+          767,
+          1025
+        ],
+        "rawSHA256": "22ab00193bca18f43bddb11f926f094e7f712ee41938bd2024c31e9259213632",
+        "label": "P2 · Fig. 1B"
+      },
+      {
+        "raw": "0237998-g001.png",
+        "rawSize": [
+          1538,
+          2350
+        ],
+        "crop": [
+          0,
+          1034,
+          767,
+          1479
+        ],
+        "rawSHA256": "22ab00193bca18f43bddb11f926f094e7f712ee41938bd2024c31e9259213632",
+        "label": "P3 · Fig. 1D (IRT1)"
+      },
+      {
+        "raw": "0237998-g006.png",
+        "rawSize": [
+          1846,
+          1630
+        ],
+        "crop": [
+          0,
+          0,
+          922,
+          548
+        ],
+        "rawSHA256": "968e75f535f3db6f231fa9010906280c9a40e124242dde5b92589dae2b7448e2",
+        "label": "P4 · Fig. 6A (Fe)"
+      },
+      {
+        "raw": "0237998-g006.png",
+        "rawSize": [
+          1846,
+          1630
+        ],
+        "crop": [
+          0,
+          564,
+          922,
+          1092
+        ],
+        "rawSHA256": "968e75f535f3db6f231fa9010906280c9a40e124242dde5b92589dae2b7448e2",
+        "label": "P5 · Fig. 6B (Zn)"
+      },
+      {
+        "raw": "0237998-g006.png",
+        "rawSize": [
+          1846,
+          1630
+        ],
+        "crop": [
+          0,
+          1110,
+          922,
+          1630
+        ],
+        "rawSHA256": "968e75f535f3db6f231fa9010906280c9a40e124242dde5b92589dae2b7448e2",
+        "label": "P6 · Fig. 6C (Mn)"
+      },
+      {
+        "raw": "0237998-g007.png",
+        "rawSize": [
+          2134,
+          2350
+        ],
+        "crop": [
+          0,
+          0,
+          2134,
+          564
+        ],
+        "rawSHA256": "52d325c54faf3e613890292cbbcc27b537f98026874a19f85368041cbec15c28",
+        "label": "P7 · Fig. 7A, часть 1"
+      },
+      {
+        "raw": "0237998-g007.png",
+        "rawSize": [
+          2134,
+          2350
+        ],
+        "crop": [
+          0,
+          591,
+          2134,
+          1128
+        ],
+        "rawSHA256": "52d325c54faf3e613890292cbbcc27b537f98026874a19f85368041cbec15c28",
+        "label": "P8 · Fig. 7A, часть 2"
+      }
+    ],
+    "outputSHA256": "f13fbfdb4466208063691cecd6d7041f5373891d8dbb62c4d87a97d66c61f840",
+    "size": [
+      2100,
+      2040
+    ]
+  },
+  {
+    "id": "h3691",
+    "author": "Hou-Sung Jung, Yuki Okegawa, Patrick M. Shih, Elizabeth Kellogg, Salah E. Abdel-Ghany, Marinus Pilon, Kimmen Sjölander, Toshiharu Shikanai, Krishna K. Niyogi (2010)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pone.0011688",
+    "alt": "Подлинные экспериментальные световые кривые PSII, QA и P700 и иммуноблот фотосинтетических белков.",
+    "kind": "experimental-panel",
+    "composite": true,
+    "adaptation": "Три графика оригинальной Fig. 3 и оригинальный иммуноблот Fig. 5 размещены в композиции P1–P4. Оригинальные кривые, легенды, подписи к осям и полосы иммуноблота не заменялись и не изменялись.",
+    "raw": "0011688-g003.png",
+    "rawSHA256": "19309bb2e82f001793a61751f97930fe27171e1ebb46d87bb8795435004599d2",
+    "directUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0011688.g003",
+    "dataSources": [
+      {
+        "raw": "0011688-g003.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0011688.g003",
+        "SHA256": "19309bb2e82f001793a61751f97930fe27171e1ebb46d87bb8795435004599d2"
+      },
+      {
+        "raw": "0011688-g005.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0011688.g005",
+        "SHA256": "24a08a5449a03cb03d7ec473d5cdbdf3f7ce2b8f7aa867286d6c3a7a4cd36add"
+      }
+    ],
+    "licenseEvidence": "PLOS ONE разрешает воспроизведение при указании авторов; издательская статья и версия репозитория UC Berkeley https://escholarship.org/uc/item/2z87211n подтверждают CC BY (репозиторий указывает 4.0).",
+    "sourcePanels": [
+      {
+        "raw": "0011688-g003.png",
+        "rawSize": [
+          916,
+          1990
+        ],
+        "crop": [
+          0,
+          0,
+          916,
+          663
+        ],
+        "rawSHA256": "19309bb2e82f001793a61751f97930fe27171e1ebb46d87bb8795435004599d2",
+        "label": "P1 · Fig. 3A"
+      },
+      {
+        "raw": "0011688-g003.png",
+        "rawSize": [
+          916,
+          1990
+        ],
+        "crop": [
+          0,
+          663,
+          916,
+          1327
+        ],
+        "rawSHA256": "19309bb2e82f001793a61751f97930fe27171e1ebb46d87bb8795435004599d2",
+        "label": "P2 · Fig. 3B"
+      },
+      {
+        "raw": "0011688-g003.png",
+        "rawSize": [
+          916,
+          1990
+        ],
+        "crop": [
+          0,
+          1327,
+          916,
+          1990
+        ],
+        "rawSHA256": "19309bb2e82f001793a61751f97930fe27171e1ebb46d87bb8795435004599d2",
+        "label": "P3 · Fig. 3C"
+      },
+      {
+        "raw": "0011688-g005.png",
+        "rawSize": [
+          996,
+          939
+        ],
+        "crop": [
+          0,
+          0,
+          996,
+          939
+        ],
+        "rawSHA256": "24a08a5449a03cb03d7ec473d5cdbdf3f7ce2b8f7aa867286d6c3a7a4cd36add",
+        "label": "P4 · Fig. 5"
+      }
+    ],
+    "outputSHA256": "9a427152317d22d5c69af51371f7322cfb9f7477011cb6239e71dd60baaf3139",
+    "size": [
+      2000,
+      1550
+    ]
+  },
+  {
+    "id": "h3700",
+    "author": "Tomohiro Hatano, Satoshi Nakaba, Yoshiki Horikawa, Ryo Funada (2022)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1038/s41598-022-13122-3",
+    "kind": "micrograph",
+    "description": "Original SEM panel groups: Figure 4 a-d Pinus densiflora, compression versus opposite wood; Figure 6 a-d Quercus phillyraeoides, tension versus opposite wood. BIB-milled samples; original scale bars 50 μm a,c and 10 μm b,d.",
+    "adaptation": "Выделены верхние четыре фотопанели a–d каждой исходной фигуры 4/6, размещены вертикально с внешними буквами I/II. Авторская разметка и масштабы сохранены; без изменения цвета.",
+    "localSize": [
+      822,
+      1307
+    ],
+    "sha256": "e6e1fc594911c1435f4d81468c09c8cbb2acb98e54afdcc2a1778b5c37240eef",
+    "imageUrls": [
+      "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a784/9160224/9253cee4559a/41598_2022_13122_Fig4_HTML.jpg",
+      "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a784/9160224/0784d679470f/41598_2022_13122_Fig6_HTML.jpg"
+    ],
+    "sourceJats": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9160224/fullTextXML",
+    "task": "annewb14-real163",
+    "photo": {
+      "id": "h3700",
+      "author": "Tomohiro Hatano, Satoshi Nakaba, Yoshiki Horikawa, Ryo Funada (2022)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1038/s41598-022-13122-3",
+      "kind": "micrograph",
+      "adaptation": "Выделены верхние четыре фотопанели a–d каждой исходной фигуры 4/6, размещены вертикально с внешними буквами I/II. Авторская разметка и масштабы сохранены; без изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "localAsset": true,
+    "path": "assets/h3700.jpg",
+    "visualReview": true
+  },
+  {
+    "id": "h3701",
+    "author": "Berkshire Community College  Bioscience Image Library",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Tangential_Section_Sieve_Tubes_in_Cucurbita_(35207524520).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Herbaceous_Dicot_Stem_Tangential_Section_Sieve_Tubes_in_Cucurbita_%2835207524520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "long section: Cucurbita stem\ncommon name: Pumpkin/Squash\nmagnification: 400x\n  The vascular bundles are bicollateral; the central xylem is bound by an inner and outer cambium, and topped by a larger outer and a smaller inner phloem. Phloem consists of large clear sieve tubes with pitted cell walls and sieve plates, phloem parenchyma and small narrow green stained companion cells. Many sieve plates have deposits of a mucoid p-protein that forms as part of the trauma response in injured phloem. Xylem is well developed with numerous protoxylem evident towards the inside, and very large metaxylem to the outside of the bundles. Xylem consist primarily of large vessels and xylem parenchyma; tracheids and fibers are rare. Walls of xylem vessels have lignin free pits and lignin thickenings that form rings, spirals, networks and solid blocks. The vascular bundles are separated by zones of internal parenchyma.  \n \n The sequence of tissues in the bicollateral vascular bundle is large outer phloem, outer cambium, xylem, inner cambium and smaller inner phloem.",
+    "originalSize": [
+      3264,
+      1840
+    ],
+    "localSize": [
+      1400,
+      789
+    ],
+    "sha256": "c7dda1f4e7c691a1888295671915eee23e3a84160c96059c021696257feef328",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "task": "annewb16-real163",
+    "photo": {
+      "id": "h3701",
+      "author": "Berkshire Community College  Bioscience Image Library",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "url": "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Tangential_Section_Sieve_Tubes_in_Cucurbita_(35207524520).jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "localAsset": true,
+    "path": "assets/h3701.jpg",
+    "visualReview": true
+  },
+  {
+    "id": "h3702",
+    "author": "A: Permaboy (CC BY-SA 4.0); B: H. Zell (CC BY-SA 3.0)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Potato_growing.jpg",
+    "kind": "specimen-photo",
+    "description": "A growing potato plant with exposed underground organs; B documented Ipomoea batatas storage roots in Botanical Garden KIT.",
+    "adaptation": "Две исходные фотографии размещены рядом с внешними буквами A/B, уменьшены; без изменения тканей или цвета. Масштаб снимков не общий. Каждая фотография имеет собственную указанную лицензию; подборка CC BY-SA 4.0.",
+    "localSize": [
+      1520,
+      1011
+    ],
+    "sha256": "41f0ab481fe01c74a9bd8b051fe4b50940c368114c3efe30d671eb87cb2d8aba",
+    "components": [
+      {
+        "id": "h3702",
+        "author": "Permaboy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Potato_growing.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Potato_growing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "description": "Potato growth underground exposed",
+        "originalSize": [
+          3000,
+          4000
+        ],
+        "localSize": [
+          1050,
+          1400
+        ],
+        "sha256": "1da80cfe11290c5d425828f23ad3438e145fb976244bdd48e4b61449f28e758b",
+        "kind": "specimen-photo",
+        "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета."
+      },
+      {
+        "id": "h3703",
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_004.JPG",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ipomoea_batatas_004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "description": "Ipomoea batatas , Convolvulaceae, Sweet Potato, storage roots; Botanical Garden KIT, Karlsruhe, Germany. The plant is used in homeopathy as remedy: Ipomoea batatas (Ipom-b.)",
+        "originalSize": [
+          1499,
+          1996
+        ],
+        "localSize": [
+          1051,
+          1400
+        ],
+        "sha256": "ae6e410fd9c4d9477dbbf388408c6dda5e0b38c484450ec8a4b6fc9441df8daa",
+        "kind": "specimen-photo",
+        "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета."
+      }
+    ],
+    "task": "annewb17-real163",
+    "photo": {
+      "id": "h3702",
+      "author": "A: Permaboy (CC BY-SA 4.0); B: H. Zell (CC BY-SA 3.0)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Potato_growing.jpg",
+      "kind": "specimen-photo",
+      "adaptation": "Две исходные фотографии размещены рядом с внешними буквами A/B, уменьшены; без изменения тканей или цвета. Масштаб снимков не общий. Каждая фотография имеет собственную указанную лицензию; подборка CC BY-SA 4.0.",
+      "alt": "Подлинные фотографии образцов"
+    },
+    "localAsset": true,
+    "path": "assets/h3702.jpg",
+    "visualReview": true
+  },
+  {
+    "id": "h3704",
+    "author": "Berkshire Community College Bioscience Image Library (both panels)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Leaves_Conjoint_Vascular_Bundles_in_Single_Needled_Pinus_(35656815884).jpg",
+    "kind": "micrograph",
+    "description": "A full-needle overview from h270, B independent high-magnification Pinus needle central bundle section BCC. Different image fields; not assumed from same individual.",
+    "adaptation": "A: обрезан только широкий внешний фон исходного кадра h270, вся хвоинка сохранена. B: отдельный целый кадр высокого увеличения. Панели размещены вертикально A/B. Никаких изменений тканей, масштабной калибровки или цвета.",
+    "localSize": [
+      1240,
+      1373
+    ],
+    "sha256": "0542771ff9cb993f9071a9c92b230ad4c7ad2b91f03606a90589896c45e37c33",
+    "components": [
+      {
+        "id": "h270",
+        "photo": {
+          "id": "h270",
+          "author": "Berkshire Community College Bioscience Image Library (Faye Reynolds)",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.flickr.com/photos/146824358@N03/36445773426/",
+          "alt": "Поперечный микросрез неизвестного органа растения."
+        },
+        "sha256": "561e90a2bb88653ff7b0aa5b48c29cd6e1b71ad0b674a962ec26616e17d3f22f",
+        "path": "histo/h270.jpg"
+      },
+      {
+        "id": "h3704",
+        "author": "Berkshire Community College  Bioscience Image Library",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Leaves_Conjoint_Vascular_Bundles_in_Single_Needled_Pinus_(35656815884).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gymnosperm_Leaves_Conjoint_Vascular_Bundles_in_Single_Needled_Pinus_%2835656815884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "description": "cross section: Pinus needle\nmagnification: 100x\n  Deep to the hypodermis lies an undifferentiated photosynthetic mesophyll. Cells are distinctively lobed with infolded cell walls. They are filled with chloroplasts and starch grains that may be difficult to see because of an accumulation of dark staining tannins and resins. A few resin canals can be seen close to the hypodermal side of the mesophyll.\n  A central vascular bundle is wrapped in a single layered endodermis with a well-defined casparian strip whose end walls may become heavily suberized with age.\n  Deep to the endodermis lies a multilayered parenchymous pericycle with two vascular bundles separated by an often indistinct band of sclerenchymal cells. The pericycle also contains transfusion tissues of protein rich albuminous cells which abut and assist the phloem in the transport nutrients and elongated tracheidal cells which abut and assists the xylem in the transport of water.\n  Most species possess two conjoint, collateral vascular bundles, surrounded and supported by the tissues of the pericycle.  Xylem tracheids lie towards the adaxial surface and phloem sieve tubes towards abaxial surface of the leaf.  Xylem vessels and fibers, and phloem companion cells are absent in Gymnosperms.\n  While vascular bundles are closed some cambium may persist near the base of the needle. \n \nVisit the BCC Bioscience Image featuring the Microscopic World of Plants. <a href=\" http://www.berkshirecc.edu/biologyimages \" rel=\"nofollow\">www.berkshirecc.edu/biologyimages</a>",
+        "originalSize": [
+          3264,
+          1840
+        ],
+        "localSize": [
+          1400,
+          789
+        ],
+        "sha256": "d0fc194c99b709d318a612bedff568048ca827cf85fc668e5e6f2f418c1c1850",
+        "kind": "micrograph",
+        "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета."
+      }
+    ],
+    "task": "anatlab07-real163",
+    "photo": {
+      "id": "h3704",
+      "author": "Berkshire Community College Bioscience Image Library (both panels)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Leaves_Conjoint_Vascular_Bundles_in_Single_Needled_Pinus_(35656815884).jpg",
+      "kind": "micrograph",
+      "adaptation": "A: обрезан только широкий внешний фон исходного кадра h270, вся хвоинка сохранена. B: отдельный целый кадр высокого увеличения. Панели размещены вертикально A/B. Никаких изменений тканей, масштабной калибровки или цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "localAsset": true,
+    "path": "assets/h3704.jpg",
+    "visualReview": true
+  },
+  {
+    "id": "h3705",
+    "author": "Jon Houseman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ranunculus_root_2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ranunculus_root_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "description": "Photomicrograph of a  Ranunculus  root. Scale=0.2mm.",
+    "originalSize": [
+      2080,
+      1536
+    ],
+    "localSize": [
+      1400,
+      1034
+    ],
+    "sha256": "b7dd5de35447324a90218092e51003e139672b0df5ee3374ad262735ed8ac046",
+    "kind": "micrograph",
+    "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+    "task": "anatlab08-real163",
+    "photo": {
+      "id": "h3705",
+      "author": "Jon Houseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ranunculus_root_2.jpg",
+      "kind": "micrograph",
+      "adaptation": "Уменьшено, JPEG; без кадрирования/изменения цвета.",
+      "alt": "Подлинный микроскопический препарат"
+    },
+    "localAsset": true,
+    "path": "assets/h3705.jpg",
+    "visualReview": true
+  },
+  {
+    "taskId": "invnew15-realv1-quality165",
+    "photo": {
+      "id": "h3730",
+      "kind": "experimental-panel",
+      "author": "Rosa Fernández, Sebastian Kvist, Jennifer Lenihan, Gonzalo Giribet, Alexander Ziegler (2014)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0096617.g002",
+      "alt": "Подлинные виртуальные срезы микро-КТ в трёх плоскостях; нейтральные метки 1–5.",
+      "adaptation": "Фрагмент B оригинальной фигуры 2, анатомические буквенные подписи в чёрных полях вне ткани закрыты, пять указателей перенумерованы; томографические срезы, стрелки, масштабы и ориентация сохранены.",
+      "width": 700,
+      "height": 972
+    },
+    "path": "source/histo/h3730.jpg",
+    "sha256": "70a1254d468ea5ec77d07603b629cd4246b21f80bf331aa91b1ebb042d936a07",
+    "sourceAsset": "h3325",
+    "sourceSHA256": "31337c990f60a1b462f605a80bb81ceaa1f3d37e8080a62fe557bc1dc5f2c8ef",
+    "sourceTitle": "Fernández et al. 2014, PLOS ONE Fig. 2B"
+  },
+  {
+    "id": "h3720",
+    "taskId": "realneuro165-gaba",
+    "photo": {
+      "id": "h3720",
+      "kind": "experimental-panel",
+      "author": "Paul F Kramer, Emily L Twedell, Jung Hoon Shin, Renshu Zhang, Zayd M Khaliq (2020)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://doi.org/10.7554/eLife.55729",
+      "alt": "Подлинные электрофизиологические записи аксонов дофаминовых нейронов, действие ГАМК и тетродотоксина.",
+      "adaptation": "Оригинальные Fig. 2 (верх) и Fig. 4 (низ), уменьшены для экрана и размещены вертикально; панели, оси, записи и обозначения сохранены.",
+      "width": 1800,
+      "height": 2871,
+      "composite": true
+    },
+    "path": "source/histo/h3720.jpg",
+    "sha256": "afab327da0ec8efee6e29d017b6bb8fcc88f14d4d185d12e51736f09679f94ad",
+    "outputSHA256": "afab327da0ec8efee6e29d017b6bb8fcc88f14d4d185d12e51736f09679f94ad",
+    "sources": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/55729/elife-55729-fig2-v1.jpg",
+        "sha256": "25acfd1fb2d290cd2f75dc0728aca978f41cdb079d05de54d0cd6b34e3fc2c5e",
+        "crop": [
+          0,
+          0,
+          1410,
+          1165
+        ],
+        "outputWidth": 1500
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/55729/elife-55729-fig4-v1.jpg",
+        "sha256": "c3de0d87a06cb3263b3ccad4afa758d1b20a3bea46a2f053632ef2297128e923",
+        "crop": [
+          0,
+          0,
+          2563,
+          2281
+        ],
+        "outputWidth": 1800
+      }
+    ]
+  },
+  {
+    "id": "h3721",
+    "taskId": "realneuro165-lti",
+    "photo": {
+      "id": "h3721",
+      "kind": "experimental-panel",
+      "author": "Marco A Navarro, Autoosa Salari, Jenna L Lin, Luke M Cowan, Nicholas J Penington, Mirela Milescu, Lorin S Milescu (2020)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.54940",
+      "alt": "Подлинные токи NaV при сериях импульсов, восстановление после инактивации, графики dynamic clamp.",
+      "adaptation": "Оригинальная Fig. 2 (верх), нижние панели B–C Fig. 5 (низ), уменьшены и размещены последовательно. Исходные кривые, точки, масштабы и легенды не менялись.",
+      "width": 1600,
+      "height": 2570,
+      "composite": true
+    },
+    "path": "source/histo/h3721.jpg",
+    "sha256": "ee4829260cbdb03c68a46dd415ce08f428595efdea45b5a4dd6bd6d65ff18532",
+    "outputSHA256": "ee4829260cbdb03c68a46dd415ce08f428595efdea45b5a4dd6bd6d65ff18532",
+    "sources": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/54940/elife-54940-fig2-v1.jpg",
+        "sha256": "7507dac70d8e3b18173a38bc5e1dba6a363c095cbbf8fe56cbc878f98a4ccb9d",
+        "crop": [
+          0,
+          0,
+          3888,
+          4134
+        ],
+        "outputWidth": 1500
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/54940/elife-54940-fig5-v1.jpg",
+        "sha256": "d4a6cbba71db95e0958c6ab33367ac40ce1c57cd47bd39fc701752faee8e34ed",
+        "crop": [
+          0,
+          3550,
+          3928,
+          5869
+        ],
+        "outputWidth": 1600
+      }
+    ]
+  },
+  {
+    "id": "h3710",
+    "author": "Johanna M. S. Lemons, Xiao-Jiang Feng, Bryson D. Bennett, Aster Legesse-Miller, Elizabeth L. Johnson, Irene Raitman, Elizabeth A. Pollina, Herschel A. Rabitz, Joshua D. Rabinowitz, Hilary A. Coller (2010)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pbio.1000514",
+    "alt": "Подлинные кривые изотопного мечения, столбцы соотношения изотопологов, иммуноблот и соотношение форм глутатиона.",
+    "kind": "experimental-panel",
+    "adaptation": "Композиция оригинальных Fig. 4A, 4C, 5A, 5C; масштабирование, кадрирование отдельных панелей; данные, обозначения и оси сохранены.",
+    "composite": true,
+    "raw": "1000514.g004.png",
+    "rawSHA256": "6ca0a0e0bdfc8b79558a0e64c24c2780c7521cc964f7fc851eb1bfa9d6abda95",
+    "directUrl": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1000514.g004",
+    "dataSources": [
+      {
+        "raw": "1000514.g004.png",
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1000514.g004",
+        "SHA256": "6ca0a0e0bdfc8b79558a0e64c24c2780c7521cc964f7fc851eb1bfa9d6abda95",
+        "rawSize": [
+          1650,
+          1984
+        ]
+      },
+      {
+        "raw": "1000514.g005.png",
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1000514.g005",
+        "SHA256": "23bd251dda4246a11d7965b4cf77a36b94e5eb29256c5ce559c90cefd8356488",
+        "rawSize": [
+          1962,
+          3960
+        ]
+      }
+    ],
+    "licenseEvidence": "Издательская статья содержит разрешение Creative Commons Attribution License на распространение и воспроизведение с указанием авторов и источника. CC BY 4.0 подтверждается метаданными издателя в Crossref.",
+    "outputSHA256": "1e8478d943f4658459d8de8afc532aa8d12c6f55523b6e14b91fc9a0b1045253",
+    "sha256": "1e8478d943f4658459d8de8afc532aa8d12c6f55523b6e14b91fc9a0b1045253",
+    "size": [
+      2000,
+      1991
+    ],
+    "path": "assets/h3710.jpg",
+    "localAsset": true,
+    "visualReview": true,
+    "task": "realcarbon165-ppp1",
+    "photo": {
+      "id": "h3710",
+      "author": "Johanna M. S. Lemons, Xiao-Jiang Feng, Bryson D. Bennett, Aster Legesse-Miller, Elizabeth L. Johnson, Irene Raitman, Elizabeth A. Pollina, Herschel A. Rabitz, Joshua D. Rabinowitz, Hilary A. Coller (2010)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.1000514",
+      "alt": "Подлинные кривые изотопного мечения, столбцы соотношения изотопологов, иммуноблот и соотношение форм глутатиона.",
+      "kind": "experimental-panel",
+      "adaptation": "Композиция оригинальных Fig. 4A, 4C, 5A, 5C; масштабирование, кадрирование отдельных панелей; данные, обозначения и оси сохранены.",
+      "composite": true
+    }
+  },
+  {
+    "id": "h3711",
+    "author": "Hiroyuki Mori, Colleen E. Dugan, Akira Nishii, Ameena Benchamana, Ziru Li, Thomas S. Cadenhead, Arun K. Das, Charles R. Evans, Katherine A. Overmyer, Steven M. Romanelli, Sydney K. Peterson, Devika P. Bagchi, Callie A. Corsa, Julie Hardij, Brian S. Learman, Mahmoud El Azzouny, Joshua J. Coon, Ken Inoki, Ormond A. MacDougald (2021)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1371/journal.pbio.3000988",
+    "alt": "Подлинные кривые кислородопотребления, схема введения метки, столбчатые диаграммы изотопологов сахарофосфатов и продуктов центрального обмена.",
+    "kind": "experimental-panel",
+    "adaptation": "Оригинальная Fig. 4 целиком, уменьшение размера и JPEG; данные, подписи и оси не менялись.",
+    "composite": false,
+    "raw": "3000988.g004.png",
+    "rawSHA256": "4969e36f05e4d2049618519a939242cf55ad822ae221597b0b3eb98f223d2315",
+    "directUrl": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000988.g004",
+    "dataSources": [
+      {
+        "raw": "3000988.g004.png",
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000988.g004",
+        "SHA256": "4969e36f05e4d2049618519a939242cf55ad822ae221597b0b3eb98f223d2315",
+        "rawSize": [
+          3704,
+          4396
+        ]
+      }
+    ],
+    "licenseEvidence": "Издательская статья содержит разрешение Creative Commons Attribution License на распространение и воспроизведение с указанием авторов и источника. CC BY 4.0 подтверждается метаданными издателя в Crossref.",
+    "outputSHA256": "d525053cb9fd16076b40e42014b0bec9be18ae4007ee5b23d1f5e24c8eaa3db7",
+    "sha256": "d525053cb9fd16076b40e42014b0bec9be18ae4007ee5b23d1f5e24c8eaa3db7",
+    "size": [
+      2300,
+      2730
+    ],
+    "path": "assets/h3711.jpg",
+    "localAsset": true,
+    "visualReview": true,
+    "task": "realcarbon165-cool1",
+    "photo": {
+      "id": "h3711",
+      "author": "Hiroyuki Mori, Colleen E. Dugan, Akira Nishii, Ameena Benchamana, Ziru Li, Thomas S. Cadenhead, Arun K. Das, Charles R. Evans, Katherine A. Overmyer, Steven M. Romanelli, Sydney K. Peterson, Devika P. Bagchi, Callie A. Corsa, Julie Hardij, Brian S. Learman, Mahmoud El Azzouny, Joshua J. Coon, Ken Inoki, Ormond A. MacDougald (2021)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.3000988",
+      "alt": "Подлинные кривые кислородопотребления, схема введения метки, столбчатые диаграммы изотопологов сахарофосфатов и продуктов центрального обмена.",
+      "kind": "experimental-panel",
+      "adaptation": "Оригинальная Fig. 4 целиком, уменьшение размера и JPEG; данные, подписи и оси не менялись.",
+      "composite": false
+    },
+    "supplementaryData": {
+      "url": "https://doi.org/10.1371/journal.pbio.3000988.s012",
+      "raw": "mori-s4.xlsx",
+      "sha256": "9cabed9a62b61d163fd23288b5906b4cf1f249ea1e82c9ee640aa3a1780873c1"
+    }
+  },
+  {
+    "taskId": "invnewb20-real158-quality166",
+    "photo": {
+      "id": "h3731",
+      "kind": "experimental-panel",
+      "author": "Moonsung Cho, Peter Neubauer, Christoph Fahrenson, Ingo Rechenberg (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.2004405",
+      "alt": "Шесть подлинных экспериментальных фотографий и СЭМ волокон и прядильных бородавок; панели 1–6.",
+      "adaptation": "Шесть исходных панелей Fig. 9B/E/F и S7A/C/D перенесены в общий коллаж, уменьшены и пронумерованы; морфология, подписи, числа и масштабные линейки сохранены.",
+      "width": 2448,
+      "height": 1732,
+      "composite": true
+    },
+    "path": "source/histo/h3731.jpg",
+    "sha256": "cdfd27b28cd29b284fe18ef264a01c2c4bc99730cda273369b237fb957e0fd77",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2004405.g009",
+        "sha256": "b87c9afdaa039e630295a490f36d611313902b4313132ba591a296e8a027307d"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2004405.s007",
+        "sha256": "df6b34f6acea8b7fd1f22a995f64dc1ac764d62afe85a74e3d6eac3f098414f1"
+      }
+    ]
+  },
+  {
+    "taskId": "qualityanat18-01-quality167",
+    "photo": {
+      "id": "h3760",
+      "kind": "experimental-panel",
+      "author": "Masato Ejiri, Yuto Sawazaki, Katsuhiro Shiono (2020)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/plants9070880",
+      "alt": "Два опубликованных графика радиального выхода кислорода и две серии подлинных срезов корней риса, панели I–III.",
+      "adaptation": "Fig. 1A/E, верхняя часть Fig. 2 и Fig. 4 объединены в коллаж с русскими заголовками, уменьшение размера; исходные данные, ткани, стрелки и масштабные линейки сохранены.",
+      "width": 2400,
+      "height": 3066,
+      "composite": true
+    },
+    "path": "source/histo/h3760.jpg",
+    "sha256": "407be8cfddff71b024279569d73616df9cfedc682ca18206d024ead3e0331e2e",
+    "originals": [
+      {
+        "url": "https://pub.mdpi-res.com/plants/plants-09-00880/article_deploy/html/images/plants-09-00880-g001.png",
+        "sha256": "2d8a7093cb4dcc1cdfb59cdd76605c045d6aa485a8aec6e1c7b814afdacac403"
+      },
+      {
+        "url": "https://pub.mdpi-res.com/plants/plants-09-00880/article_deploy/html/images/plants-09-00880-g002.png",
+        "sha256": "6914d0b365ef557e8a7407571d8d792d61446be3828f531fb914a8fcc906ade1"
+      },
+      {
+        "url": "https://pub.mdpi-res.com/plants/plants-09-00880/article_deploy/html/images/plants-09-00880-g004.png",
+        "sha256": "86fb491bb3a7fafced25f7438561e80ea915bd9d581d260ff3e171ec4ad6eaba"
+      }
+    ]
+  },
+  {
+    "id": "h3750",
+    "taskId": "realmicro167-chemo",
+    "photo": {
+      "id": "h3750",
+      "kind": "experimental-panel",
+      "author": "Manika Kargeti, Irina Kalita, Sarah Hoch, Maryia Ratnikava, Wenhao Xu, Bin Ni, Ron L. Dy, Remy Colin, Victor Sourjik (2025)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1011784",
+      "alt": "Подлинные панели I и II с распределениями длительности пробегов, хемотаксическим дрейфом, FRET и долей времени переориентации.",
+      "adaptation": "Оригинальная Fig. 5 (верх, I) и Fig. 6 (низ, II) из статьи; вторая уменьшена без изменения пропорций. Добавлены только внешние обозначения I и II. Внутренние панели, подписи, числа, оси и данные сохранены.",
+      "width": 1853,
+      "height": 3656,
+      "composite": true
+    },
+    "path": "source/histo/h3750.jpg",
+    "outputSHA256": "32701bcca4d333a4555af80b53d13ce3c0e186fdee1d0cc1051b99ecee2bae14",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1011784.g005",
+        "sha256": "717f4253d305cefd06eb07cb36a40b3cf41e5863d64a59f28981f3b909177954",
+        "dimensions": [
+          1853,
+          2400
+        ]
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1011784.g006",
+        "sha256": "6d6dc92384f7c75cf4488fa215d2331222da8184f40d3ed5fd041532cdd72345",
+        "dimensions": [
+          4052,
+          2436
+        ]
+      }
+    ],
+    "sourceXMLSHA256": "c6fef9ebd26662555cb876e84d5052d7cb5fe0020dc93e342ac3f8d7c24a8f2c",
+    "sourceTitle": "Kargeti et al. 2025, PLOS Genetics Fig. 5 and 6"
+  },
+  {
+    "taskId": "anatlab09-real167",
+    "photo": {
+      "id": "h3740",
+      "kind": "micrograph",
+      "author": "Juan Du, Eriko Miura, Marcel Robischon, Ciera Martinez, Andrew Groover (2011)",
+      "license": "Creative Commons Public Domain declaration",
+      "licenseUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0017458",
+      "url": "https://doi.org/10.1371/journal.pone.0017458.g006",
+      "alt": "Шесть подлинных поперечных микросрезов стебля, три группы и два уровня; оригинальные метки и масштабные линейки.",
+      "adaptation": "Шесть панелей b/f/j и d/h/l из Fig. 6 собраны без изменения ткани; добавлены нейтральные заголовки I–III и небольшие номера внутри двух светлых просветов j, границы просветов оставлены видимыми.",
+      "width": 1566,
+      "height": 880,
+      "composite": true
+    },
+    "path": "source/histo/h3740.jpg",
+    "sha256": "74c0f33ee82546a0c619d95b4e9e4e029705773ff7f4f82e719d3887f170b041",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0017458.g006",
+        "sha256": "6c929dca509ea80e8b306b9f5ef0b8cc277f1811ae3d8243813ba8e6f01b0a1d"
+      }
+    ],
+    "licenseEvidence": {
+      "source": "publisher JATS article permissions",
+      "text": "Creative Commons Public Domain declaration"
+    }
+  },
+  {
+    "taskId": "anlab6-01-real167",
+    "photo": {
+      "id": "h3741",
+      "kind": "micrograph",
+      "author": "Audia Brito Rodrigues de Almeida, Eric de Camargo Smidt, Erika Amano (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0212677.g003",
+      "alt": "Три подлинных микросреза листовых пластинок орхидных; панели D, E и O.",
+      "adaptation": "Панели D, E, O из Fig. 3 скомпонованы без ретуши, без перерисовки и без исходных схематических панелей A–C; обозначения и все присутствующие шкалы сохранены.",
+      "width": 1503,
+      "height": 1717,
+      "composite": true
+    },
+    "path": "source/histo/h3741.jpg",
+    "sha256": "95707dbf19197754b05145ac9cfc171824e4629bb5c9af0fc526a622572053cf",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0212677.g003",
+        "sha256": "914009f228abf4b6ea18d0843f1fd5b2149c829104439dd5c17345881260b1b2"
+      }
+    ],
+    "licenseEvidence": {
+      "source": "publisher JATS article permissions",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "h3751",
+    "taskId": "realgen167-yeast-ndj",
+    "photo": {
+      "id": "h3751",
+      "kind": "experimental-panel",
+      "author": "David W. Rogers, Ellen McConnell, Jasmine Ono, Duncan Greig (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.2005066",
+      "alt": "Подлинные флуоресцентные изображения спор в трёх каналах, частоты нерасхождения хромосом и эффект подавления Sgs1.",
+      "adaptation": "Оригинальная Fig. 1 сверху (I), Fig. 2 снизу слева (II), Fig. 4 снизу справа (III). Нижние графики пропорционально уменьшены; добавлены только внешние обозначения I, II, III. Исходные флуоресцентные изображения, каналы, оси, подписи и точки сохранены без содержательных изменений.",
+      "width": 1870,
+      "height": 1405,
+      "composite": true
+    },
+    "path": "source/histo/h3751.jpg",
+    "outputSHA256": "4e0cc175de1fc96f7c5314b5db0e9406e7df3e8d431fa781cde9ca857ee35092",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2005066.g001",
+        "sha256": "34456ae75fe2458795e8e435d665c2c18ce46c097721f3077ae75c2ac203ca11",
+        "dimensions": [
+          1555,
+          595
+        ]
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2005066.g002",
+        "sha256": "22dd11d92011f313fd7fb1b46427f2759491127415e32922db0ccff9061bb66c",
+        "dimensions": [
+          1230,
+          872
+        ]
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2005066.g004",
+        "sha256": "f88d19f077b5f81a43e2233d8e6f8a90c516df1578c83c04912cb3cc10686aa6",
+        "dimensions": [
+          1230,
+          871
+        ]
+      }
+    ],
+    "sourceXMLSHA256": "dcfca056bd9fc39cc726a52f5e1354f1b3e6d0b86d7af9a07af3e2c1e1d7b57c",
+    "sourceData": {
+      "url": "https://doi.org/10.1371/journal.pbio.2005066.s005",
+      "sha256": "c9e0f035b18d08e6d2b5800813ab6bc707538d5215a721744d279b8d6fc2f34a",
+      "sheet": "DIT1 promoter",
+      "verifiedWTrows": 16,
+      "verifiedOffRows": 4
+    },
+    "sourceTitle": "Rogers et al. 2018, PLOS Biology Fig. 1, 2, 4 and S1 Data"
+  },
+  {
+    "taskId": "anlab6-03-real169",
+    "photo": {
+      "id": "h3761",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Mingwei Du, Yi Li, Xiaoli Tian, Liusheng Duan, Mingcai Zhang, Weiming Tan, Dongyong Xu, Zhaohu Li (2014)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0097652",
+      "alt": "Подлинные СЭМ тканей отделительной зоны хлопчатника, экспериментальные кривые прочности и столбцы активности ферментов.",
+      "adaptation": "Fig. 2, Fig. 3 и верхние четыре панели Fig. 5 объединены в коллаж с русскими заголовками; исходные ткани, линии, оси, подписи и пропорции панелей сохранены.",
+      "width": 2400,
+      "height": 3522
+    },
+    "path": "source/histo/h3761.jpg",
+    "sha256": "d4d957028eb1d51502aaaf7bd5573b2717a7497101f97577dec6e697dd4fc2df",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0097652.g002",
+        "sha256": "69362cca8a6e7931ea40fab5b8afcb78d2760827d60103411bcc261b6c325dae"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0097652.g003",
+        "sha256": "e9dca7f8fcecd44284e1211a986ee90a21e884dc11dd3276100da97245b76bf6"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0097652.g005",
+        "sha256": "a6cf373bfcbcafc07ddf541f5c683c327d1d570759059e2c50b91e37a6950c4a"
+      }
+    ]
+  },
+  {
+    "taskId": "anlab6-04-real170",
+    "photo": {
+      "id": "h3790",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Jasmin Seven, Andrea Polle (2014)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0114672",
+      "alt": "Два подлинных электронных среза микоризных корней и карты Mg, P, S, K, Ca для бука и ясеня.",
+      "adaptation": "Fig. 1–3 объединены с внешними русскими заголовками, уменьшение размера; оригинальные структуры, координаты, цвета и масштабные линейки сохранены.",
+      "width": 2400,
+      "height": 3158
+    },
+    "path": "source/histo/h3790.jpg",
+    "sha256": "43d4a6f19b6cbc34cee0281137de96f06769ce3650472be94f6415563418d257",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0114672.g001",
+        "sha256": "4962b0d58a71aef013907813256ba996abc84f212a90c3756517c3d10c307a67"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0114672.g002",
+        "sha256": "72c436b7fb4ee31dbfc7b38a763b051cf53f61f0a6eeb953c484ee5261757c1c"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0114672.g003",
+        "sha256": "fefce379ce163e74014d4dc92fad87046b3196e2034f1176572584f9e30949af"
+      }
+    ]
+  },
+  {
+    "taskId": "anlab6-02-real170",
+    "photo": {
+      "id": "h3791",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Deguan Tan, Xiaowen Hu, Lili Fu, Anuwat Kumpeangkeaw, Zehong Ding, Xuepiao Sun, Jiaming Zhang (2017)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1038/s41598-017-03083-3",
+      "alt": "Опубликованные микрофотографии частично изолированных первичных и вторичных млечников гевеи, панели a–j.",
+      "adaptation": "Оригинальная многопанельная Fig. 2, перекодирование JPEG без изменения ткани, меток, размеров и расположения панелей. Исходная фигура не содержит масштабной линии.",
+      "width": 675,
+      "height": 899
+    },
+    "path": "source/histo/h3791.jpg",
+    "sha256": "1eab722906b5f4855ce16f8eee6ea873e95e9344592d8b014953c86ec69089c0",
+    "originals": [
+      {
+        "url": "https://www.nature.com/articles/s41598-017-03083-3/figures/2",
+        "sha256": "13c61474c8a04a6a7c70f8d7d3d158e81c365f89c68d1c82bbaba4c877f4afe3"
+      }
+    ]
+  },
+  {
+    "taskId": "annew21-real170",
+    "photo": {
+      "id": "h3770",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Rosana López, Ricard Brossa, Luis Gil, Pilar Pita (2015)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2015.00285",
+      "alt": "Четыре подлинные фотографии поверхности кольцованных стеблей канарской сосны, экспериментальные кривые диаметра и числа побегов и графики газообмена и фотохимии ФС II.",
+      "adaptation": "Оригинальные Fig. 2, Fig. 3 и Fig. 6 собраны в сравнительную панель с нейтральными русскими заголовками I–III. Fig. 3 и 6 пропорционально уменьшены. Исходные ткани, подписи, оси, точки, столбцы, планки и буквы статистических групп сохранены; данных и тканей не дорисовывали.",
+      "width": 2800,
+      "height": 2907
+    },
+    "path": "source/histo/h3770.jpg",
+    "sha256": "e923cef3c545bdaf3ffc8c3765b961f3770c1e470ed3ed7365b1c47f27776e2b",
+    "originals": [
+      {
+        "url": "https://www.frontiersin.org/files/Articles/139740/xml-images/fpls-06-00285-g002.webp",
+        "sha256": "f61f54ad0038902f3dc981f6e047200c86482c91792d0b4f65243b35c12611c0",
+        "size": [
+          2000,
+          1080
+        ]
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/139740/xml-images/fpls-06-00285-g003.webp",
+        "sha256": "467b64123b9df1b2ef6f7665603ae522849108dc43ee9fa46bfaa2a87fef2277",
+        "size": [
+          1761,
+          2062
+        ]
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/139740/xml-images/fpls-06-00285-g006.webp",
+        "sha256": "84f21a2f0135ca5a4c980d569717d3c31fcb1162aca1aa05352db8382739afd5",
+        "size": [
+          1750,
+          2087
+        ]
+      }
+    ],
+    "sourceXML": {
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00285/xml",
+      "sha256": "7325a4638017f3b2e284015b6d3575b42c16badac59ab9656faf84b89178b064",
+      "license": "CC BY 4.0",
+      "tables": [
+        "T1",
+        "T3"
+      ]
+    }
+  },
+  {
+    "id": "h3780",
+    "taskId": "realhisto170-eps8",
+    "photo": {
+      "id": "h3780",
+      "kind": "experimental-panel",
+      "author": "Arianna Tocchetti, Charlotte Blanche Ekalle Soppo, Fabio Zani, Fabrizio Bianchi, Maria Cristina Gagliani, Benedetta Pozzi, Jan Rozman, Ralf Elvert, Nicole Ehrhardt, Birgit Rathkolb, Corinna Moerth, Marion Horsch, Helmut Fuchs, Valérie Gailus-Durner, Johannes Beckers, Martin Klingenspor, Eckhard Wolf, Martin Hrabé de Angelis, Eugenio Scanziani, Carlo Tacchetti, Giorgio Scita, Pier Paolo Di Fiore, Nina Offenhäuser (2010)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0009468",
+      "alt": "Подлинные гистологические срезы и ТЭМ щёточной каёмки кишечника WT и Eps8 KO, опубликованные графики всасывания и потребления кислорода.",
+      "adaptation": "Оригинальные Fig. 6 и Fig. 3 целиком, из Fig. 4 выделены панели A и C без изменения содержания. Добавлены только внешние русские заголовки I–III; пиксельные пропорции, масштабные линии, оси, подписи и данные оригиналов сохранены.",
+      "width": 2110,
+      "height": 6116,
+      "composite": true
+    },
+    "path": "source/histo/h3780.jpg",
+    "outputSHA256": "ae7871961b93948aa5124815d6ddff774748e8f9c56352463b9e200d7251b6c8",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0009468.g006",
+        "sha256": "65c6f13627367460ff62b1014c1407eb1558f89db3d5e7d8202c7b70b74ab1e6",
+        "dimensions": [
+          2004,
+          2544
+        ]
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0009468.g003",
+        "sha256": "cf1595684359e5601b3a7f77531c3e690a10993d719f53041d8899cd28e7680e",
+        "dimensions": [
+          2058,
+          2660
+        ]
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0009468.g004",
+        "sha256": "637f89af720a1292ede9ce70b6624e3f72b46f0e345ae0717a97fb2cc371a533",
+        "dimensions": [
+          2027,
+          2585
+        ]
+      }
+    ],
+    "sourceXMLSHA256": "f491d01b02c744b37c9003cbb713e37a4c04bd92e3c99aec8c504281015604e2",
+    "licenseMetadataSHA256": "7b4fc8befcf2c6a929121bfffe648215d59431a5308fba78e24bafdadc4d25ad",
+    "sourceTitle": "Tocchetti et al. 2010 PLOS ONE Fig. 6, 3 and 4A,C"
+  },
+  {
+    "taskId": "invnewb01-realv1-quality171",
+    "photo": {
+      "id": "h3792",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Carolyn L. Smith, Natalia Pivovarova, Thomas S. Reese (2015)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0136098",
+      "alt": "Четыре подлинные опубликованные экспериментальные фигуры Trichoplax: живое питание, секреция гранул, гистограммы, ультраструктура.",
+      "adaptation": "Fig. 2–5 объединены в коллаж с внешними заголовками, уменьшение размера; оригинальные кадры, метки, оси, цвета и масштабные линейки сохранены.",
+      "width": 2400,
+      "height": 3694
+    },
+    "path": "source/histo/h3792.jpg",
+    "sha256": "c9d44038eb93546528a2892b7ae7473b4a3ddda7a25031ffaae74daf8e31ff78",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0136098.g002",
+        "sha256": "ca156d30b2eef024431f7dfdb0c57fb27415ca258eea5a827c4654c0cf6f38d3"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0136098.g003",
+        "sha256": "b7d7dd11aadc10d5c17a6ecff6ebc2957f986430fcf357d1110616240e5a2ae8"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0136098.g004",
+        "sha256": "803766649146b8793ee3dd855df0fd088c4b642ad6d7da8e12a12b753ab61377"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0136098.g005",
+        "sha256": "3bee4ada08aef5199f95f5dfe9a6dd522f885b5362cc92d683657e7ae5eee6cb"
+      }
+    ]
+  },
+  {
+    "taskId": "invnew10-realv1-quality172",
+    "photo": {
+      "id": "h3810",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Peng Gao, Zhi Liao, Xin-xing Wang, Lin-fei Bao, Mei-hua Fan, Xiao-min Li, Chang-wen Wu, Shu-wei Xia (2015)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0133913",
+      "alt": "Три подлинные опубликованные экспериментальные фигуры мидии: SEM раковины, хроматограммы и электрофорез, диаграмма выявленных белков.",
+      "adaptation": "Fig. 1, 2, 4 объединены на белом поле с внешними заголовками, уменьшение размера, JPEG; оригинальные метки, оси, масштабы и изображения сохранены.",
+      "width": 2400,
+      "height": 3762
+    },
+    "path": "source/histo/h3810.jpg",
+    "sha256": "46f28317b9fcf013caef4d32faa96b3b82e5545e4895374ac69d11b555f686ec",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0133913.g001",
+        "sha256": "ee014856a681f9909761c9df7cda47f39c1a62c391482cfb69f573c48268adcc"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0133913.g002",
+        "sha256": "14b9be697e8a899d2dee2aa1c3594a04edab5839a43f9cf124d184a0647cd6d7"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0133913.g004",
+        "sha256": "5b5bbe99fecc467cf44e612cfa4147f7f8b6d494ec22ce23f0a07cf1e9c0ee39"
+      }
+    ]
+  },
+  {
+    "taskId": "realeco172-seagrass",
+    "photo": {
+      "id": "h3800",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Elizabeth W. Carroll, Amy L. Freestone (2023)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0289174",
+      "alt": "Четыре подлинных опубликованных графика: видовое богатство водорослей в факторном опыте, численность травоядных, заселение субстрата беспозвоночными и их численность.",
+      "adaptation": "Оригинальные Fig. 8, 7, 6, 5 переставлены в коллаж, добавлены внешние номера, уменьшены; оси, столбцы, буквы значимости и шкалы оставлены без изменений.",
+      "width": 2200,
+      "height": 2370
+    },
+    "path": "source/histo/h3800.jpg",
+    "sha256": "5edf213aebedbb6c942c8835abf3426f663fea0e49d819810c94f154f2a9acda",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0289174.g005",
+        "sha256": "5c3bf8d16d3f9f1646548e29d9102521e70020c65477bac0b303087d2683c216"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0289174.g006",
+        "sha256": "64e1099c1fe683b18c691b0d0c1d8726306bfce5c76d79b1b49d19eaf004f85e"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0289174.g007",
+        "sha256": "1e57f5d54830de45e256e8d970ff9c16053247dade35295aa7d89559e8ad0429"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0289174.g008",
+        "sha256": "3dd92c873a57be2cfbd0cd6fac9ca45085bc3b3078cc7dc0c6104e106402ff2b"
+      }
+    ]
+  },
+  {
+    "taskId": "invnew01-real172",
+    "photo": {
+      "id": "h3811",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Jörg U. Hammel, Michael Nickel (2014)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0113153",
+      "alt": "Три подлинные опубликованные научные фигуры обычной губки: SEM поверхностных пор, камер хоаноцитов и сетчатых клеток с гистограммой размера пор.",
+      "adaptation": "Fig. 3–5 объединены на белом поле с внешними заголовками, уменьшение размера, JPEG; оригинальные метки, оси, масштабы и изображения сохранены.",
+      "width": 2400,
+      "height": 4621
+    },
+    "path": "source/histo/h3811.jpg",
+    "sha256": "9ea177ee91d36834e628675de06c3d8831912898006b6b861608375a2dd972ff",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0113153.g003",
+        "sha256": "ddd329ed435bf9e4818500dc0a48ede50fd51f640734e2bc85a953c654403f77"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0113153.g004",
+        "sha256": "b5a2b2d13af838a68b50ef96fcec5bc8a16f4fdf8e4c6d048659805f70effbfc"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0113153.g005",
+        "sha256": "7a22871c31e25770f3f55648204e1ceafb5e6a4220e95fcdbac4c1442ee0bbb9"
+      }
+    ]
+  },
+  {
+    "taskId": "realbot174-ovule-huapep",
+    "photo": {
+      "id": "h3830",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Encarnación Rodríguez-Cazorla, Samanta Ortuño-Miquel, Héctor Candela, Lindsay J. Bailey-Steinitz, Martin F. Yanofsky, Antonio Martínez-Laborda, Juan-José Ripoll, Antonio Vera (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1007182",
+      "alt": "Четыре подлинных опубликованных научных фигуры: плоды, SEM семязачатков, относительная экспрессия, профили покрытия RNA-seq и qPCR.",
+      "adaptation": "Fig. 1, 2, 5, 6 объединены на белом поле с внешними заголовками, уменьшение размера, JPEG; оригинальные метки, оси, масштабы и изображения сохранены.",
+      "width": 3160,
+      "height": 3406
+    },
+    "path": "source/histo/h3830.jpg",
+    "sha256": "6383d41f9c4685ce157a53eae88606aaf50837a7918e63417088e071f5459595",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007182.g001",
+        "sha256": "4e80a8a69d805af8846c0d2a2c01034928d7b2c372b204e0f22cf8d2a7d9772a"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007182.g002",
+        "sha256": "bec849cf273bf6c101328befe2e7c8b37619b5f0d106084f797bd062769ad1cd"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007182.g005",
+        "sha256": "6aff97bc446284e6722cb7f21062d2bd52ef33d227c147d40369155077459132"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007182.g006",
+        "sha256": "9b197afb3a372860cea380343e69be03c57e13160e291ed268a69755565683ff"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007182.s011",
+        "sha256": "c0dc3bc2e155f631ce44f1885c40709b47bdd1077c366fe1d919924e39cc1a79"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman175-hcn-coupling",
+    "photo": {
+      "id": "h3845",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Alessandro Porro, Andrea Saponaro, Federica Gasparri, Daniel Bauer, Christine Gross, Matteo Pisoni, Gerardo Abbandonato, Kay Hamacher, Bina Santoro, Gerhard Thiel, Anna Moroni (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.49672",
+      "alt": "Оригинальные структурные панели HCN и кривые токов, активации и деактивации у разных мутантов HCN2.",
+      "adaptation": "Fig. 6 целиком и Fig. 6 Supplement 1 целиком (в задании используется A) объединены на белом поле с внешними заголовками, JPEG. Оси, масштабы и кривые не изменены.",
+      "width": 2043,
+      "height": 2979
+    },
+    "path": "source/histo/h3845.jpg",
+    "sha256": "15727091888e61c0cfcd642a14235cc26dab91e92fa46e8ad1185ade93d47002",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/49672/elife-49672-fig6-v2.jpg",
+        "sha256": "a6e146e0ee28221acff9bbf74389f981ca1db07130c3f711b3d23760745752d7"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/49672/elife-49672-fig6-figsupp1-v2.jpg",
+        "sha256": "b643dbf0323aa1c8f5aa380276da8d9a7796e746027622ba7ef2679fdd859b1a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/49672/elife-49672-supp1-v2.docx",
+        "sha256": "086ddc86a8e2b9e35f92834f173e215c3dec590fc51185b9c9a54f4a236530d2"
+      }
+    ]
+  },
+  {
+    "taskId": "realphoto175-starch-cycle",
+    "photo": {
+      "id": "h3840",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Marouane Baslam, Edurne Baroja-Fernández, Adriana Ricarte-Bermejo, Ángela María Sánchez-López, Iker Aranjuelo, Abdellatif Bahaji, Francisco José Muñoz, Goizeder Almagro, Pablo Pujol, Regina Galarza, Pilar Teixidor, Javier Pozueta-Romero (2017)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0171245",
+      "alt": "Подлинные фотографии йодной пробы листьев Arabidopsis, графики изотопной метки, содержания крахмала и мальтозы.",
+      "adaptation": "Fig. 1, 4, S4, 5, 6 объединены в двумерную композицию на белом поле с внешними заголовками, уменьшение размера и JPEG; S4 растрирован из EPS, оси, подписи и точки сохранены без изменения.",
+      "width": 2923,
+      "height": 4671
+    },
+    "path": "source/histo/h3840.jpg",
+    "sha256": "8548120192cf6a5bdee10d924deebfbe0672672be53f8df09ff43c6e63219ebf",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g001",
+        "sha256": "16497b9e74336fedd56f44e7a3a13bed26047f6dc2908697ce04fe140659e0b1"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g004",
+        "sha256": "c8975b3f83d7a9e573ca1c8e16a15cab39b6e7d3b3527a519fdd5f5b52f79cc3"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.s004",
+        "sha256": "24b4396d22208e5d12426ecd5a0ac2ba64ed6b07dc525877cc7dde6742e38816"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g005",
+        "sha256": "1e9a6c2d62816606de8a55f03831ea912d9009190a8ddc93fb51bbc65f8f7ec9"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g006",
+        "sha256": "7e4665d5e2d2f63b108dd0fea0a835654ec3214b41c5ce881e77f998d779f8cc"
+      }
+    ]
+  },
+  {
+    "taskId": "anlab6-08-real176",
+    "photo": {
+      "id": "h3850",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Guan Y, Meng X, Khanna R, LaMontagne E, Liu Y, Zhang S (2014)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1004384",
+      "alt": "Подлинные SEM и TEM пыльцы арабидопсиса, окрашенные пыльцевые зёрна, прорастание на среде и в пестике; количественные данные генетического восстановления.",
+      "adaptation": "Подлинные изображения Fig. 5, 6, 7 полностью объединены с внешними заголовками, JPEG. Оси, шкалы и ткани не изменены.",
+      "width": 2007,
+      "height": 3476
+    },
+    "path": "source/histo/h3850.jpg",
+    "sha256": "32157ca77b99edf74ccb690c5ab67f8a3d070de0ea984d3bfcd9a1317bed34f5",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1004384.g005",
+        "sha256": "ab0c513655fea3ab4b4238257f61dc2a7c3b4c10b43bc5ec2f3185e04cea15c7"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1004384.g006",
+        "sha256": "f747cb1c028d777626ac54c4cd441263f46d58e78e398eef690e322a9b2df1ad"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1004384.g007",
+        "sha256": "4ec5c7ba2ad184bbc1b1da85bce401cd8be572e10b0b1d7f8f4a5e27a92ed4ce"
+      }
+    ]
+  }
+]

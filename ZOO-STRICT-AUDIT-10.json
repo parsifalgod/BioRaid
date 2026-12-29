@@ -1,0 +1,1097 @@
+{
+  "title": "Независимая видовая QA-выборка wave10 · v118",
+  "sampleSize": 25,
+  "imageCount": 29,
+  "recommendedGenusOnly": [
+    "zoo-b140"
+  ],
+  "recommendedFamilyStudyOnly": [
+    "zoo-b142"
+  ],
+  "directPreSubmitLeaks": [
+    "zoo-b21"
+  ],
+  "unobservablePhotoKeys": [
+    "zoo-b14",
+    "zoo-b121",
+    "zoo-b135",
+    "zoo-b142"
+  ],
+  "patternCounts": {
+    "traits": [
+      {
+        "nOptions": 6,
+        "nTrue": 2,
+        "stations": 1
+      },
+      {
+        "nOptions": 6,
+        "nTrue": 3,
+        "stations": 3
+      },
+      {
+        "nOptions": 6,
+        "nTrue": 4,
+        "stations": 21
+      }
+    ],
+    "features": [
+      {
+        "nOptions": 4,
+        "nTrue": 1,
+        "stations": 2
+      },
+      {
+        "nOptions": 4,
+        "nTrue": 2,
+        "stations": 2
+      },
+      {
+        "nOptions": 4,
+        "nTrue": 3,
+        "stations": 21
+      }
+    ]
+  },
+  "featurePatterns": {
+    "1010": 1,
+    "0010": 2,
+    "0111": 7,
+    "1101": 6,
+    "1100": 1,
+    "1110": 5,
+    "1011": 3
+  },
+  "versionPolicy": "Не применять proposedChanges к существующему ID. Новая ревизия с revisionOf, архив старого ID и ключа; временное studyOnly допустимо без перезаписи истории. Все предложения в этой выборке не опубликованы.",
+  "uiRecommendation": "v118 уже перемешивает только порядок отображения исходных индексов (choiceOrder118); позиционная подсказка тем самым уменьшена. Но 21/25 имеют ровно 4/6 истинных traits и 21/25 ровно 3/4 features; менять число правдивых пунктов только в новых содержательных версиях. Не предъявлять features до фиксации таксономии, или исключать прямые названия таксона из них.",
+  "taxonomyCorrectionsOutsideSample": [
+    {
+      "id": "zoo-b387",
+      "modernName": "Schoeniclus schoeniclus",
+      "alias": "Emberiza schoeniclus",
+      "source": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/"
+    },
+    {
+      "id": "zoo-b388",
+      "modernName": "Schoeniclus pusillus",
+      "alias": "Emberiza pusillus",
+      "source": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/"
+    }
+  ],
+  "rows": [
+    {
+      "id": "zoo-b01",
+      "latin": "Parus major",
+      "scope": "strict",
+      "severity": "OK",
+      "visibleEvidence": "Чёрные голова и горло, светлые щёки, жёлтый низ, оливковый верх. Два разных экземпляра.",
+      "issue": "Типичный Parus major; центральная полоса снизу видна не полностью, существующий ключ её не требует.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.60936_1_-_Parus_major_major_Linnaeus,_1758_-_Paridae_-_bird_skin_specimen.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.57689_2_-_Parus_major_major_Linnaeus,_1758_-_Paridae_-_bird_skin_specimen.jpeg"
+      ],
+      "originalPatterns": {
+        "traits": "011001",
+        "features": "1010"
+      },
+      "imageCount": 2
+    },
+    {
+      "id": "zoo-b03",
+      "latin": "Turdus merula",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Чёрные перья, оранжевый клюв у взрослого самцеподобного экземпляра.",
+      "issue": "Когти в составном ложном признаке частично скрыты. Проверять только видимый клюв.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 4,
+          "label": "Клюв короткий, толстый и конический",
+          "correct": false,
+          "explanation": "На фотографии клюв удлинённый и относительно тонкий."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.101954_-_Turdus_merula_merula_Linnaeus,_1758_-_Turdidae_-_bird_skin_specimen.jpeg"
+      ],
+      "originalPatterns": {
+        "traits": "101000",
+        "features": "0010"
+      },
+      "imageCount": 1
+    },
+    {
+      "id": "zoo-b09",
+      "latin": "Sturnus vulgaris",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Светлые кончики перьев, острый клюв и короткий хвост; два ракурса одного экземпляра.",
+      "issue": "Переливчатость зависит от света на старой тушке; пятнистый рисунок отделяет типичный наряд от S. unicolor, но не один блеск.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 5,
+          "label": "На сложенном крыле тёмные маховые с буроватыми краями",
+          "correct": true,
+          "explanation": "Окантовка видна непосредственно; металлический блеск не требуется оценивать."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.144304_1_-_Sturnus_vulgaris_subsp._-_Sturnidae_-_bird_skin_specimen.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.144304_2_-_Sturnus_vulgaris_subsp._-_Sturnidae_-_bird_skin_specimen.jpeg"
+      ],
+      "originalPatterns": {
+        "traits": "101011",
+        "features": "0111"
+      },
+      "imageCount": 2
+    },
+    {
+      "id": "zoo-b10",
+      "latin": "Motacilla alba",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Длинный хвост со светлыми наружными перьями, светлая щека, чёрные участки головы и горла.",
+      "issue": "Пункты о длине хвоста взаимоисключающие и облегчают угадывание.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 5,
+          "label": "На брюшке и боках имеется ярко-жёлтое поле",
+          "correct": false,
+          "explanation": "Низ тела на снимке светлый, без яркого жёлтого поля."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.122715_1_-_Motacilla_alba_subsp._-_Motacillidae_-_bird_skin_specimen.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.122715_2_-_Motacilla_alba_subsp._-_Motacillidae_-_bird_skin_specimen.jpeg"
+      ],
+      "originalPatterns": {
+        "traits": "011110",
+        "features": "0111"
+      },
+      "imageCount": 2
+    },
+    {
+      "id": "zoo-b11",
+      "latin": "Fringilla coelebs",
+      "scope": "strict",
+      "severity": "OK",
+      "visibleEvidence": "Серо-голубой верх головы, рыжие щеки и грудь, белые полосы крыла типичного самца.",
+      "issue": "Один музейный ракурс, сочетание признаков типично для вида. Существенной ошибки не обнаружено.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Taxidermied_Chaffinch_(utstoppet_bokfink)_at_Sagv%C3%A5g_primary_school,_Stord,_Norway_IMG_5704.jpg"
+      ],
+      "originalPatterns": {
+        "traits": "110011",
+        "features": "1101"
+      },
+      "imageCount": 1
+    },
+    {
+      "id": "zoo-b13",
+      "latin": "Garrulus glandarius",
+      "scope": "strict",
+      "severity": "OK",
+      "visibleEvidence": "Голубые кроющие с чёрными поперечными полосами, бежевое тело, гребень из перьев головы.",
+      "issue": "Белые бликовые пятна не принимать за пятна оперения; нынешний ключ не требует. Существенной ошибки нет.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius.001_-_MSNBrussel.JPG"
+      ],
+      "originalPatterns": {
+        "traits": "010110",
+        "features": "1100"
+      },
+      "imageCount": 1
+    },
+    {
+      "id": "zoo-b14",
+      "latin": "Picus viridis",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Оливковый верх, красное темя, тёмная область глаза, прямой долотообразный клюв.",
+      "issue": "Хвост и ствол есть, механическое прилегание на снимке не подтверждено; красное темя и чёрная маска лучше отделяют P. viridis от P. canus.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 3,
+          "label": "Вокруг глаза заметно тёмное поле, отличное от серой щеки",
+          "correct": true,
+          "explanation": "Тёмная маска является наблюдаемым признаком; контакт хвоста с опорой нельзя уверенно проверить."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Picus_viridis_(AM_LB7902).jpg",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130775",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130774"
+      ],
+      "originalPatterns": {
+        "traits": "101110",
+        "features": "1101"
+      },
+      "imageCount": 1
+    },
+    {
+      "id": "zoo-b15",
+      "latin": "Bombycilla garrulus",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Чёрные маска и горловое пятно, жёлтая вершина хвоста и светлые отметины крыла.",
+      "issue": "Гребень у музейной тушки лежит иначе, чем у живой птицы. Не обязателен приподнятый хохол.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 4,
+          "label": "Верх головы и спина палево-бурые",
+          "correct": true,
+          "explanation": "Основной тон оперения виден независимо от положения хохла."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.1979_1_-_Bombycilla_garrulus_garrulus_(Linnaeus,_1758)_-_Bombycillidae_-_bird_skin_specimen.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.1979_2_-_Bombycilla_garrulus_garrulus_(Linnaeus,_1758)_-_Bombycillidae_-_bird_skin_specimen.jpeg"
+      ],
+      "originalPatterns": {
+        "traits": "001011",
+        "features": "0010"
+      },
+      "imageCount": 2
+    },
+    {
+      "id": "zoo-b21",
+      "latin": "Falco tinnunculus",
+      "scope": "strict",
+      "severity": "P0",
+      "visibleEvidence": "Серо-голубая голова и хвост с тёмной полосой, каштановая спина с отдельными чёрными пятнами самца.",
+      "issue": "features[0] напрямую сообщает группу соколов до классификации. Самец отделим от F. naumanni по рисунку спины.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 0,
+          "label": "Для гнездования часто использует уже существующие ниши или чужие гнёзда",
+          "correct": true,
+          "explanation": "Может гнездиться в нишах, сооружениях и старых гнёздах других птиц; не строит типичное массивное гнездо из ветвей."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Falco_tinnunculus_-_Senckenberg_Naturhistorische_Sammlungen_Dresden_-_DSC08199.JPG",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130510",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130509"
+      ],
+      "originalPatterns": {
+        "traits": "011110",
+        "features": "1110"
+      },
+      "imageCount": 1
+    },
+    {
+      "id": "zoo-b24",
+      "latin": "Erithacus rubecula",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Оранжевая область лица и груди, буровато-оливковый верх, светлый низ, тонкий клюв.",
+      "issue": "Пятнистость относится к молодым птицам в первом оперении, а не только что вылупившимся птенцам.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 1,
+          "label": "Молодые птицы в первом оперении пёстрые и не имеют полного взрослого оранжевого поля",
+          "correct": true,
+          "explanation": "Ювенильный наряд отличается отсутствием сплошного взрослого оранжевого поля; после смены оперения молодые приобретают характерный рисунок."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_MUSE.jpg"
+      ],
+      "originalPatterns": {
+        "traits": "101110",
+        "features": "1101"
+      },
+      "imageCount": 1
+    },
+    {
+      "id": "zoo-b102",
+      "latin": "Corvus cornix",
+      "scope": "strict",
+      "severity": "OK",
+      "visibleEvidence": "Серый корпус и чёрные голова, крылья и хвост.",
+      "issue": "Типичный C. cornix; промежуточные гибриды требуют других задач. Исторический комплекс с C. corone не удваивать в охвате.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/1802526090",
+        "https://api.gbif.org/v1/occurrence/1802526090"
+      ],
+      "originalPatterns": {
+        "traits": "011101",
+        "features": "1110"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b102",
+        "key": "1802526090",
+        "scientificName": "Corvus cornix Linnaeus, 1758",
+        "country": null,
+        "sex": null,
+        "lifeStage": null,
+        "catalogNumber": "MZB 82-5943",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N907911/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b103",
+      "latin": "Corvus frugilegus",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Чёрный корпус и отчётливо светлая неоперённая область около основания вытянутого клюва.",
+      "issue": "«Заострённая форма головы» слабо воспроизводимый признак у чучела. Надёжнее оголённое основание клюва уже есть в ключе.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 2,
+          "label": "На груди и крыле имеются широкие белые участки",
+          "correct": false,
+          "explanation": "Оперение тела тёмное; светлое поле находится у основания клюва, а не на груди."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2570357665",
+        "https://api.gbif.org/v1/occurrence/2570357665"
+      ],
+      "originalPatterns": {
+        "traits": "011110",
+        "features": "0111"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b103",
+        "key": "2570357665",
+        "scientificName": "Corvus frugilegus frugilegus Linnaeus, 1758",
+        "country": "Netherlands",
+        "sex": "Female",
+        "lifeStage": "Adult",
+        "catalogNumber": "NMR998900001073",
+        "preparations": "mount no treatment",
+        "institution": "NMR",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://www.nmr-pics.nl/PICTURES/NMR998900001073A.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b108",
+      "latin": "Troglodytes troglodytes",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Миниатюрная округлая фигура, короткий хвост, бурое поперечно-полосатое оперение, тонкий клюв.",
+      "issue": "Смена принятого рода в AviList v2026, решение #93, Nannus troglodytes. Старое имя в каталоге не делает фотографию ошибочной.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858407577",
+        "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/",
+        "https://api.gbif.org/v1/occurrence/858407577"
+      ],
+      "originalPatterns": {
+        "traits": "001111",
+        "features": "1110"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b108",
+        "key": "858407577",
+        "scientificName": "Troglodytes troglodytes (Linnaeus, 1758)",
+        "country": "Spain",
+        "sex": "Indeterminate",
+        "lifeStage": null,
+        "catalogNumber": "MZB 87-0330",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N884025/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      },
+      "taxonomicRevision": {
+        "latin": "Nannus troglodytes",
+        "genus": "Крапивники — Nannus",
+        "species": "Крапивник — Nannus troglodytes",
+        "acceptAliases": [
+          "Troglodytes troglodytes",
+          "Крапивники — Troglodytes"
+        ],
+        "source": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/"
+      }
+    },
+    {
+      "id": "zoo-b119",
+      "latin": "Alcedo atthis",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Длинный прямой клюв, бирюзовый верх, рыжий низ и щёки, светлый участок шеи.",
+      "issue": "Форма расправленных крыльев по сложенному крылу не диагностируется. Оранжевые щёки и светлая боковая отметина важны для A. atthis.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "Верх головы однотонный, без светлых крапин",
+          "correct": false,
+          "explanation": "На верхней стороне головы видны отдельные светлые бирюзовые пятна."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858407522",
+        "https://api.gbif.org/v1/occurrence/858407522"
+      ],
+      "originalPatterns": {
+        "traits": "001111",
+        "features": "1110"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b119",
+        "key": "858407522",
+        "scientificName": "Alcedo atthis (Linnaeus, 1758)",
+        "country": "Spain",
+        "sex": null,
+        "lifeStage": null,
+        "catalogNumber": "MZB 87-0272",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N891779/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b121",
+      "latin": "Merops apiaster",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Жёлтое горло, чёрная глазная полоса, каштановая передняя спина, зелёно-голубой низ.",
+      "issue": "Из-под хвоста выступает бежевый музейный держатель. Удлинение центральной пары рулевых биологически возможно, но две рулевые на данном боковом кадре не проверить. Нельзя считать держатель пером.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 3,
+          "label": "На передней части спины и темени заметен каштаново-рыжий цвет, контрастный зелёным и жёлтым полям",
+          "correct": true,
+          "explanation": "Цветовые поля отчётливы на снимке; центральную пару рулевых в этом ракурсе проверять нельзя."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2570355427",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130761",
+        "https://api.gbif.org/v1/occurrence/2570355427"
+      ],
+      "originalPatterns": {
+        "traits": "001111",
+        "features": "1101"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b121",
+        "key": "2570355427",
+        "scientificName": "Merops apiaster Linnaeus, 1758",
+        "country": "Spain",
+        "sex": "Male",
+        "lifeStage": "Adult",
+        "catalogNumber": "NMR998900000306",
+        "preparations": "study skin no treatment",
+        "institution": "NMR",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://www.nmr-pics.nl/PICTURES/NMR998900000306A.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b123",
+      "latin": "Columba palumbus",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Белые шейная и крыловая отметины, серое тело с розоватой грудью.",
+      "issue": "Длину/форму расправленного крыла нельзя судить по сложенному. Лучше проверять рисунок крыла близких голубей.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 1,
+          "label": "На крыле две широкие тёмные поперечные полосы на однотонном сизом фоне",
+          "correct": false,
+          "explanation": "Характерна белая крыловая полоса, а не типичный двухполосый рисунок сизого голубя."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858407515",
+        "https://api.gbif.org/v1/occurrence/858407515"
+      ],
+      "originalPatterns": {
+        "traits": "101011",
+        "features": "1101"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b123",
+        "key": "858407515",
+        "scientificName": "Columba palumbus Linnaeus, 1758",
+        "country": "Spain",
+        "sex": "Indeterminate",
+        "lifeStage": null,
+        "catalogNumber": "MZB 87-0265",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N891754/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b125",
+      "latin": "Mareca penelope",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Каштановая округлая голова, светлый лоб, розоватая грудь, короткий клюв типичного самца.",
+      "issue": "Мелкие ламеллы закрытого клюва не оцениваются; «зубцы» может спутать с ламеллами уток. Сравнить макроформу клюва.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "Клюв длинный, узкий и с выраженно загнутым концом, как у крохалей",
+          "correct": false,
+          "explanation": "Видимый клюв сравнительно короткий; он не приспособлен к удержанию рыбы таким образом."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2460523605",
+        "https://api.gbif.org/v1/occurrence/2460523605"
+      ],
+      "originalPatterns": {
+        "traits": "011101",
+        "features": "0111"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b125",
+        "key": "2460523605",
+        "scientificName": "Mareca penelope (Linnaeus, 1758)",
+        "country": "United States of America",
+        "sex": "Male",
+        "lifeStage": "Adult",
+        "catalogNumber": "YPM ORN 152806",
+        "preparations": "skin, mounted",
+        "institution": "YPM",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://images.collections.yale.edu/iiif/2/ypm:579e0e0c-772d-4979-9fc7-681b39def649/full/!1920,1920/0/default.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b126",
+      "latin": "Aythya fuligula",
+      "scope": "strict",
+      "severity": "OK",
+      "visibleEvidence": "Чёрный верх, белые бока, удлинённые затылочные перья и уплощённый клюв.",
+      "issue": "Сочетание типично для взрослого самца. Только один ракурс; учить сравнению с другими чернетями, не требовать невидимые маховые.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858399157",
+        "https://api.gbif.org/v1/occurrence/858399157"
+      ],
+      "originalPatterns": {
+        "traits": "110110",
+        "features": "1110"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b126",
+        "key": "858399157",
+        "scientificName": "Aythya fuligula (Linnaeus, 1758)",
+        "country": "Spain",
+        "sex": "Male",
+        "lifeStage": "Adult",
+        "catalogNumber": "MZB 82-1299",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N905738/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b127",
+      "latin": "Bucephala clangula",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Белое округлое щёчное пятно, тёмная крупная голова, светлый низ.",
+      "issue": "Ширина клюва и серповидность расправленного крыла не видны. Округлое пятно у клюва отделяет самца от B. islandica с полулунной полосой.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "Клюв заметно короче головы и без вытянутой пинцетообразной формы",
+          "correct": true,
+          "explanation": "Относительная длина видна в боковом ракурсе."
+        },
+        {
+          "group": "traits",
+          "index": 3,
+          "label": "Светлая область у клюва имеет вытянутую полулунную форму и высоко заходит к глазу",
+          "correct": false,
+          "explanation": "На снимке белое пятно округлое, оно не образует полумесяца."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858407403",
+        "https://api.gbif.org/v1/occurrence/858407403"
+      ],
+      "originalPatterns": {
+        "traits": "111001",
+        "features": "0111"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b127",
+        "key": "858407403",
+        "scientificName": "Bucephala clangula (Linnaeus, 1758)",
+        "country": "Sweden",
+        "sex": "Male",
+        "lifeStage": null,
+        "catalogNumber": "MZB 87-0139",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N893986/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b128",
+      "latin": "Mergus merganser",
+      "scope": "strict",
+      "severity": "OK",
+      "visibleEvidence": "Вытянутый узкий клюв с крючком, тёмная голова без длинного хохла, светлый корпус, перепонки.",
+      "issue": "Мужской типичный наряд; зубчатые края клюва в features — биологическое знание, не доказательство на фото. Не требуется исправление.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858407424",
+        "https://api.gbif.org/v1/occurrence/858407424"
+      ],
+      "originalPatterns": {
+        "traits": "001111",
+        "features": "1101"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b128",
+        "key": "858407424",
+        "scientificName": "Mergus merganser Linnaeus, 1758",
+        "country": "Germany",
+        "sex": "Male",
+        "lifeStage": null,
+        "catalogNumber": "MZB 87-0160",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N885607/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b132",
+      "latin": "Gallinula chloropus",
+      "scope": "strict",
+      "severity": "P2",
+      "visibleEvidence": "Тёмный корпус, боковая белая полоса, длинные пальцы, лобная бляшка.",
+      "issue": "Небольшая белая бумажная полоса на подставке не читается в имеющемся файле; полностью закрыть при замене изображения. Не определять цвет глаза чучела.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2570356833",
+        "https://api.gbif.org/v1/occurrence/2570356833"
+      ],
+      "originalPatterns": {
+        "traits": "011011",
+        "features": "1011"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b132",
+        "key": "2570356833",
+        "scientificName": "Gallinula chloropus chloropus (Linnaeus, 1758)",
+        "country": "Netherlands",
+        "sex": "Female",
+        "lifeStage": "Adult",
+        "catalogNumber": "NMR998900000708",
+        "preparations": "mount no treatment",
+        "institution": "NMR",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://www.nmr-pics.nl/PICTURES/NMR998900000708A.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b135",
+      "latin": "Scolopax rusticola",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Глаза высоко и назад, длинный прямой клюв, бурый рисунок и тонкие поперечные полоски снизу.",
+      "issue": "Полный рисунок темени не показан достаточно хорошо; использовать боковые и нижние полосы, не направление скрытых перьев.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 4,
+          "label": "На нижней стороне тела и боках заметны мелкие поперечные бурые полосы",
+          "correct": true,
+          "explanation": "Полосы видимы; направление полос темени в этом ракурсе проверяется хуже."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858407488",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130617",
+        "https://api.gbif.org/v1/occurrence/858407488"
+      ],
+      "originalPatterns": {
+        "traits": "111010",
+        "features": "0111"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b135",
+        "key": "858407488",
+        "scientificName": "Scolopax rusticola Linnaeus, 1758",
+        "country": "Spain",
+        "sex": "Indeterminate",
+        "lifeStage": null,
+        "catalogNumber": "MZB 87-0238",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N891708/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b139",
+      "latin": "Athene noctua",
+      "scope": "strict",
+      "severity": "P1",
+      "visibleEvidence": "Широкая голова с низкими светлыми бровями, светлая пестрота бурого оперения, нет ушек.",
+      "issue": "Каталог NMR: молодая самка, не взрослый наряд. «Округлая» голова хуже, чем широкая сравнительно плоская; пункты про ушки дублируют друг друга.",
+      "recommendation": "Сохранить строгий вид в пределах исторической фауны; не обещать отличимость от любого мирового таксона. При замене текста выпустить revisionOf, старый ID в архив.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 4,
+          "label": "На нижней стороне преобладают мелкие поперечные штрихи без крупных продольных полей",
+          "correct": false,
+          "explanation": "На груди крупные продольные отметины; рисунок не мелкопоперечный."
+        },
+        {
+          "group": "traits",
+          "index": 5,
+          "label": "Голова широкая, вершина сравнительно уплощена",
+          "correct": true,
+          "explanation": "Это наблюдаемый профиль домового сыча; возраст экземпляра указан в каталоге."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото достаточен для типичного экземпляра в историческом региональном контексте.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2570357528",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130733",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130731",
+        "https://api.gbif.org/v1/occurrence/2570357528"
+      ],
+      "originalPatterns": {
+        "traits": "101101",
+        "features": "1011"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b139",
+        "key": "2570357528",
+        "scientificName": "Athene noctua vidalii A.E.Brehm, 1857",
+        "country": "Netherlands",
+        "sex": "Female",
+        "lifeStage": "Juvenile",
+        "catalogNumber": "NMR998900000931",
+        "preparations": "mount no treatment",
+        "institution": "NMR",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://www.nmr-pics.nl/PICTURES/NMR998900000931A.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b140",
+      "latin": "Strix aluco",
+      "scope": "genus-only",
+      "severity": "P1",
+      "visibleEvidence": "Выраженный круглый лицевой диск, бурые пестрины, нет ушек, но хвост частично скрыт.",
+      "issue": "S. aluco и S. uralensis без надёжной шкалы, сравнения хвоста и рисунка низа не разделены уверенно. Признак расправленных крыльев недоступен.",
+      "recommendation": "В будущей версии принимать род Strix; вывести видовую запись из strict, искать второй боковой вид с полной длиной хвоста и масштабом. Старый ключ не менять.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 4,
+          "label": "Лицо образует белый диск строго сердцевидной формы",
+          "correct": false,
+          "explanation": "Лицевой диск округлый, не характерная сердцевидная маска сипухи."
+        },
+        {
+          "group": "traits",
+          "index": 5,
+          "label": "На нижней стороне заметны вытянутые тёмные пестрины",
+          "correct": true,
+          "explanation": "Пестрины видны, но сами по себе не подтверждают S. aluco."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото не дотягивает до вида.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2570357603",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130735",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130736",
+        "https://api.gbif.org/v1/occurrence/2570357603"
+      ],
+      "originalPatterns": {
+        "traits": "110101",
+        "features": "0111"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b140",
+        "key": "2570357603",
+        "scientificName": "Strix aluco aluco Linnaeus, 1758",
+        "country": "Netherlands",
+        "sex": "Female",
+        "lifeStage": null,
+        "catalogNumber": "NMR998900000866",
+        "preparations": "mount no treatment",
+        "institution": "NMR",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://www.nmr-pics.nl/PICTURES/NMR998900000866A.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          },
+          {
+            "identifier": "https://www.nmr-pics.nl/PICTURES/NMR998900000866B.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo-b142",
+      "latin": "Astur gentilis",
+      "scope": "family-study-only",
+      "severity": "P1",
+      "visibleEvidence": "Крючковатый клюв, сильные ноги, длинный хвост, поперечно-полосатый низ.",
+      "issue": "Один боковой снимок без шкалы: признаки самки Astur gentilis и Accipiter nisus перекрываются; чёткость брови, полос хвоста, соотношений и размеров недостаточна. Род тоже не гарантирован по фото.",
+      "recommendation": "Временно исключить из экзамена без изменения старых ключей. Родовое определение тоже не гарантировано, поэтому не считать genus-only. Нужен учебный режим семейства или новое чучело с масштабом, видимыми стопами, хвостом и профилем.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 3,
+          "label": "Хвост заметно выступает за конец сложенного крыла",
+          "correct": true,
+          "explanation": "Длина видна; число и расположение полос не доказывают род или вид."
+        }
+      ],
+      "scopeNote": "Вид установлен из музейной документации; диагноз по фото не дотягивает до вида.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/858399166",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130487",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130488",
+        "https://api.gbif.org/v1/occurrence/858399166"
+      ],
+      "originalPatterns": {
+        "traits": "110110",
+        "features": "1011"
+      },
+      "imageCount": 1,
+      "metadata": {
+        "id": "zoo-b142",
+        "key": "858399166",
+        "scientificName": "Accipiter gentilis (Linnaeus, 1758)",
+        "country": "Spain",
+        "sex": "Female",
+        "lifeStage": null,
+        "catalogNumber": "MZB 82-1315",
+        "preparations": "pell naturalitzada (sec)",
+        "institution": "MCNB",
+        "basis": "PRESERVED_SPECIMEN",
+        "media": [
+          {
+            "identifier": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N903206/full/max/0/default.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "references": null
+          }
+        ]
+      }
+    }
+  ]
+}

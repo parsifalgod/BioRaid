@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-29",
+  "method": "Hide image: direct knowledge or single feature; all retain practice and history, downweight only future exam selection.",
+  "rows": [
+    {
+      "key": "histo01:1:0",
+      "grade": "C",
+      "image": "h01",
+      "reason": "Простое определение трахеи по хрящевым лакунам и известной архитектуре. Наличие фото полезно, но уровень одного диагностического признака, без нового анализа.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histo02:1:0",
+      "grade": "C",
+      "image": "h02",
+      "reason": "Определение переходного эпителия по описанным в условии зонтичным клеткам; изображение не требуется.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histo05:1:3",
+      "grade": "C",
+      "image": "h05",
+      "reason": "2n4c после S-фазы — самостоятельное базовое правило, снимок не требуется.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histo07:1:1",
+      "grade": "C",
+      "image": "h07",
+      "reason": "Тиреоглобулин как содержимое коллоида, из слова «фолликулов» и описания; изображение не требуется.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histo08:1:0",
+      "grade": "C",
+      "image": "h08",
+      "reason": "Простое различение паращитовидной железы и фолликулярной щитовидной; морфология из условия, один шаг.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histo03:4:2",
+      "grade": "C",
+      "image": "h03",
+      "reason": "Условие прямо сообщает, что не требуется видеть рецепторы; пары Меркель/Пачини/Мейснер/Руффини — учебное закрепление.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histo06:4:1",
+      "grade": "C",
+      "image": "h06",
+      "reason": "Соответствие четырёх известных типов аденогипофиза их гормонам без визуального анализа.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histnew01-roi30:2:3",
+      "grade": "C",
+      "image": "h34",
+      "reason": "Базовые положения про эпителий/бокаловидные/стволовые клетки; одна проверка ограничений по высоте среза, остальных данных не требует.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histnew02-roi30:2:3",
+      "grade": "C",
+      "image": "h35",
+      "reason": "Орган назван, утверждения о строении ворсинки, контактах и транспорте липидов — известные правила, снимок не нужен.",
+      "keyCheck": "reviewed concept, no correction required"
+    },
+    {
+      "key": "histnew03:2:1",
+      "grade": "C",
+      "image": "h36",
+      "reason": "Желудок назван; верные правила кислотопродукции и обратной связи гастрина, но без экспериментальных данных.",
+      "keyCheck": "reviewed concept, no correction required"
+    }
+  ]
+}

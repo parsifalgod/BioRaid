@@ -1,0 +1,130 @@
+[
+  {
+    "stationId": "zoo-b201",
+    "historicalName": "Gavia arctica",
+    "modernName": "Gavia arctica",
+    "page": 22,
+    "speciesIdentification": "verified-species",
+    "note": "Видовые признаки видимы"
+  },
+  {
+    "stationId": "zoo-b241",
+    "historicalName": "Aquila chrysaetos",
+    "modernName": "Aquila chrysaetos",
+    "page": 64,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Золотистый затылок, оперение цевки, крупный силуэт; третий препарат демонстрирует белое основание хвоста с тёмной вершиной. Совокупность признаков диагностична."
+  },
+  {
+    "stationId": "zoo-b242",
+    "historicalName": "Asio flammeus",
+    "modernName": "Asio flammeus",
+    "page": 138,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Лицевой диск с обособленными чёрными областями вокруг глаз, светлая перемычка, продольный рисунок груди на втором препарате. Перьевые пучки сами по себе не доказательство."
+  },
+  {
+    "stationId": "zoo-b262",
+    "historicalName": "Aegolius funereus",
+    "modernName": "Aegolius funereus",
+    "page": 140,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись и фотография проверены."
+  },
+  {
+    "stationId": "zoo-b263",
+    "historicalName": "Glaucidium passerinum",
+    "modernName": "Glaucidium passerinum",
+    "page": 140,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись и фотография проверены."
+  },
+  {
+    "stationId": "zoo-b288",
+    "historicalName": "Podiceps ruficollis",
+    "modernName": "Tachybaptus ruficollis",
+    "page": 20,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  },
+  {
+    "stationId": "zoo-b290",
+    "historicalName": "Limosa limosa",
+    "modernName": "Limosa limosa",
+    "page": 94,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  },
+  {
+    "stationId": "zoo-b294",
+    "historicalName": "Larus minutus",
+    "modernName": "Hydrocoloeus minutus",
+    "page": 108,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  },
+  {
+    "stationId": "zoo-b295",
+    "historicalName": "Chlidonias nigra",
+    "modernName": "Chlidonias niger",
+    "page": 111,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  },
+  {
+    "stationId": "zoo-b311",
+    "historicalName": "Parus ater",
+    "modernName": "Periparus ater",
+    "page": 185,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись и фотография проверены."
+  },
+  {
+    "stationId": "zoo-b323",
+    "historicalName": "Eremophila alpestris",
+    "modernName": "Eremophila alpestris",
+    "page": 164,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись и фотография проверены."
+  },
+  {
+    "stationId": "zoo-b413",
+    "historicalName": "Phalaropus lobatus",
+    "modernName": "Phalaropus lobatus",
+    "page": 101,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  },
+  {
+    "stationId": "zoo-b419",
+    "historicalName": "Calidris canutus",
+    "modernName": "Calidris canutus",
+    "page": 98,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  },
+  {
+    "stationId": "zoo-b387",
+    "historicalName": "Emberiza schoeniclus",
+    "modernName": "Schoeniclus schoeniclus",
+    "page": 233,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись и фотография проверены."
+  },
+  {
+    "stationId": "zoo-b388",
+    "historicalName": "Emberiza pusilla",
+    "modernName": "Schoeniclus pusillus",
+    "page": 234,
+    "speciesIdentification": "genus-only",
+    "reviewNote": "Рисунок головы старых тушек неоднозначен, крошка сходна с другими мелкими овсянками. Род Emberiza засчитывается."
+  },
+  {
+    "stationId": "zoo-b531",
+    "historicalName": "Cerchneis naumanni",
+    "modernName": "Falco naumanni",
+    "page": 59,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  }
+]

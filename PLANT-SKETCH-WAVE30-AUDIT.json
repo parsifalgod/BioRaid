@@ -1,0 +1,407 @@
+{
+  "existingCount": 49,
+  "existingFresh": 39,
+  "existingStrictTransverse": 33,
+  "rows": [
+    {
+      "id": "anatlab01",
+      "photo": "h10",
+      "photoGuard": {
+        "id": "h10",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Monocot_Stem_Zea_(35716063792).jpg",
+        "alt": "Подлинная микрофотография растения, неизменённое поле зрения. Можно отметить точку на увеличенном снимке."
+      },
+      "filename": "h10.jpg",
+      "dimensions": [
+        1280,
+        722
+      ],
+      "sha256": "89ed0dbb5f83cf189592c378ebce3964c35513ac441ab2b4b271f3812860d560",
+      "strictEligible": false,
+      "observations": "Сектор стебля: наружная дуга сверху, боковые и внутренний края обрезаны."
+    },
+    {
+      "id": "anatlab02",
+      "photo": "h11",
+      "photoGuard": {
+        "id": "h11",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundles_Young_Helianthus_(36834307513).jpg",
+        "alt": "Подлинная микрофотография растения, неизменённое поле зрения. Можно отметить точку на увеличенном снимке."
+      },
+      "filename": "h11.jpg",
+      "dimensions": [
+        1280,
+        722
+      ],
+      "sha256": "893d1535fbc668b544eb554a05dd0def1d94c100631ab0dd4f36adb62c9125a8",
+      "strictEligible": false,
+      "observations": "Сектор стебля: кольцевая организация пучков не прослеживается по всей окружности."
+    },
+    {
+      "id": "anatlab03",
+      "photo": "h12",
+      "photoGuard": {
+        "id": "h12",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Young_Herbaceous_Dicot_Root_Ranunculus_(34745654101).jpg",
+        "alt": "Подлинная микрофотография растения, неизменённое поле зрения. Можно отметить точку на увеличенном снимке."
+      },
+      "filename": "h12.jpg",
+      "dimensions": [
+        1280,
+        722
+      ],
+      "sha256": "a745d17e23a4c3ba369fece011169a2e2a8ec422535e73ccf871ac878954bbb2",
+      "strictEligible": false,
+      "observations": "Верх и низ корневого поперечника выходят за границу изображения, наружный контур неполон."
+    },
+    {
+      "id": "anatlab04-v2",
+      "photo": "h13",
+      "photoGuard": {
+        "id": "h13",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Midrib_Sclerenchyma_in_Ligustrum_(36198196584).jpg",
+        "alt": "Подлинная микрофотография растения, неизменённое поле зрения. Можно отметить точку на увеличенном снимке."
+      },
+      "filename": "h13.jpg",
+      "dimensions": [
+        1280,
+        722
+      ],
+      "sha256": "3a559e70dbff7303e4318bd692c7701e5bf76f37a4004cafd44a1d5e7e0edca0",
+      "strictEligible": false,
+      "observations": "Увеличение фрагмента области проводящей ткани; контур органа отсутствует."
+    },
+    {
+      "id": "anatlab05",
+      "photo": "h14",
+      "photoGuard": {
+        "id": "h14",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Stomata_in_lower_epidermis_of_mesophyte_leaf_(34634953011).jpg",
+        "alt": "Подлинная микрофотография растения, неизменённое поле зрения. Можно отметить точку на увеличенном снимке."
+      },
+      "filename": "h14.jpg",
+      "dimensions": [
+        1280,
+        722
+      ],
+      "sha256": "a337d9379a3b004f101197e6266cb790a0a3761f5ebf8eabdbb434cb9ce382f6",
+      "strictEligible": false,
+      "observations": "Фрагмент листовой пластинки; только нижняя поверхность и часть мезофилла."
+    },
+    {
+      "id": "anatlab06-v2",
+      "photo": "h15",
+      "photoGuard": {
+        "id": "h15",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Sclerenchymal_Ring_and_Stele_in_Cucurbita_(37292934532).jpg",
+        "alt": "Подлинная микрофотография растения, неизменённое поле зрения. Можно отметить точку на увеличенном снимке."
+      },
+      "filename": "h15.jpg",
+      "dimensions": [
+        1280,
+        722
+      ],
+      "sha256": "ade87ff9b17efbfbdc9729e034ca6d72479473b820063a2cd38e9bf1344a0641",
+      "strictEligible": false,
+      "observations": "Сектор механической и проводящей ткани; весь наружный контур отсутствует."
+    },
+    {
+      "id": "final106plant01",
+      "photo": "h16",
+      "photoGuard": {
+        "id": "h16",
+        "author": "Doc. RNDr. Josef Reischig, CSc.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pinus_nigra_needle_(255_23)_Needle_cross_section.jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      },
+      "filename": "h16.jpg",
+      "dimensions": [
+        1200,
+        768
+      ],
+      "sha256": "9f4a4c30563ec0098a9bbf349232578b5dd13ce8d042490cfb9347aa7a2b07c5",
+      "strictEligible": false,
+      "observations": "Поперечник хвоинки выходит за верхнюю, левую и нижнюю рамку; целиком только проводящая область."
+    },
+    {
+      "id": "anphoto04",
+      "photo": "h19",
+      "photoGuard": {
+        "id": "h19",
+        "author": "Doc. RNDr. Josef Reischig, CSc.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rhizome_(255_02)_Male_fern_(Dryopteris_filix-mas);_cross-section.jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      },
+      "filename": "h19.jpg",
+      "dimensions": [
+        1200,
+        768
+      ],
+      "sha256": "9942a09eab5fc2d7ed004c48594096228b390088c820ae576dc02b8f0491019e",
+      "strictEligible": false,
+      "observations": "Сектор листа/осевого препарата, наружный контур неполон; центральный пучок сам по себе не весь орган."
+    },
+    {
+      "id": "anphoto05",
+      "photo": "h20",
+      "photoGuard": {
+        "id": "h20",
+        "author": "OKJaguar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Fern_root_X40.jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      },
+      "filename": "h20.jpg",
+      "dimensions": [
+        910,
+        892
+      ],
+      "sha256": "b691f79c4b87c4c08f215064955a6586eb768004cc3946b4d9b83d5684d9bd7a",
+      "strictEligible": false,
+      "observations": "Центральная стела целиком, но окружающая кора и наружный контур органа обрезаны."
+    },
+    {
+      "id": "anphoto08",
+      "photo": "h23",
+      "photoGuard": {
+        "id": "h23",
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Two_Year_Tilia_(34997660402).jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      },
+      "filename": "h23.jpg",
+      "dimensions": [
+        1200,
+        676
+      ],
+      "sha256": "3f0d5f9c0349c7facaf3d7c408640ebb8337a8f196af2a639aa7ab4cafb3fddb",
+      "strictEligible": false,
+      "observations": "Поперечник осевого органа обрезан снизу, весь контур древесины и покрова не прослеживается."
+    },
+    {
+      "id": "final106plant03",
+      "photo": "h29",
+      "photoGuard": {
+        "id": "h29",
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Ammophila_arenaria_leaf_cross_section.jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      },
+      "filename": "h29.jpg",
+      "dimensions": [
+        1200,
+        676
+      ],
+      "sha256": "83a0f3ca082b6289fb8eecc03b109e4635bd5eb228805e5791b59e659d6ceedd",
+      "strictEligible": false,
+      "observations": "Свёрнутый лист обрезан нижней рамкой; нижняя часть пластинки и рёбер отсутствует."
+    },
+    {
+      "id": "anphoto202",
+      "photo": "h57",
+      "photoGuard": {
+        "id": "h57",
+        "author": "sgharvey@ymail.com",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lycopodium_strobilus.jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h57.jpg",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "sha256": "1872945b42698ce029d3ddc6f59f7a211f505192ae0efbee3e4a6dd90364b15f",
+      "strictEligible": false,
+      "observations": "Срез спороносного органа обрезан сверху, отдельные зоны за пределами кадра."
+    },
+    {
+      "id": "anphoto204",
+      "photo": "h59",
+      "photoGuard": {
+        "id": "h59",
+        "author": "Bwiltz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rhizobium5.jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h59.jpg",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "sha256": "6b34d35fef8957e3da68a67ed23ea49de9ff8e737f7cc4bf936e29e99c4f7d78",
+      "strictEligible": false,
+      "observations": "Центральный корнево-клубеньковый комплекс помещается в кадре, но наружный контур фрагментирован: надрывы и отслоение слева/снизу, отдельные обломки. Не строгий неповреждённый профиль."
+    },
+    {
+      "id": "anphoto213",
+      "photo": "h68",
+      "photoGuard": {
+        "id": "h68",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Perennial_Monocot_Stem_Acorus_Rhizome_(37645130706).jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h68.jpg",
+      "dimensions": [
+        1200,
+        676
+      ],
+      "sha256": "ad474648362f4782027977a1d0db9388dc940495fb771c5e17865d0460553b5f",
+      "strictEligible": false,
+      "observations": "Фрагмент подземного побега: наружная дуга слева, большая часть органа за рамкой."
+    },
+    {
+      "id": "anphoto220",
+      "photo": "h75",
+      "photoGuard": {
+        "id": "h75",
+        "author": "Norbert Nagel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Mitosis_in_a_longitudinal_section_of_an_onion_root_tip_(Allium_cepa).jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h75.jpg",
+      "dimensions": [
+        1200,
+        800
+      ],
+      "sha256": "94a1d6ca63efbb1bec86b609b13ac902579166189857dfbe8bb50ab6a864eb42",
+      "strictEligible": false,
+      "observations": "Увеличенное клеточное поле зоны деления; не полный продольный профиль корня."
+    },
+    {
+      "id": "anreal802",
+      "photo": "h145",
+      "photoGuard": {
+        "id": "h145",
+        "author": "Curtis Clark",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lilium_androecium_gynoecium_XS.jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h145.jpg",
+      "dimensions": [
+        615,
+        600
+      ],
+      "sha256": "6d795b0c784aff9e7d99a8d5d77613cb4c32dc9088a053cd45badefa87ff7236",
+      "strictEligible": false,
+      "observations": "Несколько отдельных пыльников вокруг среза столбика; не один целый орган. Не заменять групповым рисунком одиночный поперечник."
+    },
+    {
+      "id": "anreal804",
+      "photo": "h147",
+      "photoGuard": {
+        "id": "h147",
+        "author": "Jon Houseman",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lilium_8_nucleate_stage.jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h147.jpg",
+      "dimensions": [
+        1200,
+        886
+      ],
+      "sha256": "3a7f98a525e31f506405e5bc899ae8a82098d81664c06438a7e0df2b75e79d40",
+      "strictEligible": false,
+      "observations": "Профиль семязачатка очень информативен, но соединение с прилежащей тканью уходит за левую/верхнюю рамку; полная ориентация и весь контур не доказаны."
+    },
+    {
+      "id": "anreal807",
+      "photo": "h150",
+      "photoGuard": {
+        "id": "h150",
+        "author": "TCdeOLiveira",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ruscus_hypophyllum_-_stem_cross_section_-_vascular_bundle_detail.jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h150.jpg",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "sha256": "43706c3478f1d9b138db66a26c0fa0ca78e183549fd79538ecaa56d09da0c975",
+      "strictEligible": false,
+      "observations": "Изображение отдельного проводящего комплекса сквозь объектив; поле окружающих тканей неполно."
+    },
+    {
+      "id": "anreal808",
+      "photo": "h151",
+      "photoGuard": {
+        "id": "h151",
+        "author": "Doc. RNDr. Josef Reischig, CSc.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Leaf_(255_21)_Cross-section_through_a_leaf_of_Iris_plant.jpg",
+        "alt": "Подлинная микрофотография растительного препарата."
+      },
+      "filename": "h151.jpg",
+      "dimensions": [
+        1200,
+        768
+      ],
+      "sha256": "1a1b62f85f15f4eabf4fd07ae2b1b5ab433d0c37dea24d1551aeb87a561476b1",
+      "strictEligible": false,
+      "observations": "Фрагмент пластинки либо плоского органа обрезан сверху и снизу; два края в поле не означают полный поперечник."
+    },
+    {
+      "id": "anblind251",
+      "photo": "h251",
+      "photoGuard": {
+        "id": "h251",
+        "author": "Berkshire Community College Bioscience Image Library (Faye Reynolds)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.flickr.com/photos/146824358@N03/35171859074/",
+        "alt": "Цельный поперечный микросрез неизвестного органа растения."
+      },
+      "filename": "h251.jpg",
+      "dimensions": [
+        1023,
+        577
+      ],
+      "sha256": "2e250a9b74323aec80de434ec1596e27b0abd60f18eff73d21d87d9d0d4d6e52",
+      "strictEligible": true,
+      "observations": "Один связный цельный поперечник полностью окружён фоном; наружный контур, широкая основная ткань, малая центральная зона и два просвета непосредственно различимы. Источник противоречив по органу, но не по поперечной ориентации; вид/орган не оценивается."
+    }
+  ]
+}

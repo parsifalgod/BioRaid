@@ -1,0 +1,393 @@
+{
+  "sourceSnapshot": {
+    "path": "bioraid-account-site/.sites-checkout/source/kuznetsov-coverage.json",
+    "sha256": "986757abe301d9ce78285ed68fc80eec2b19b8db4acb5d67bee22e7e11220246"
+  },
+  "denominator": {
+    "bird": {
+      "priorEstimate": [
+        715,
+        717
+      ],
+      "status": "retained preliminary OCR interval; raw index unavailable; no independent recomputation",
+      "foreword": "more than 700 birds"
+    },
+    "mammal": {
+      "priorEstimate": 284,
+      "status": "retained approximate Latin index estimate, terrestrial boundary undefined; no justified statistical interval",
+      "foreword": "approximately 300 mammals excluding marine forms",
+      "illustrativeSensitivity": [
+        284,
+        300
+      ],
+      "notConfidenceInterval": true
+    }
+  },
+  "bird": {
+    "catalogue": 359,
+    "rankCounts": {
+      "verified-species": 203,
+      "genus-only": 154,
+      "head-only-review": 1,
+      "family-only": 1
+    },
+    "strictPercentEstimate": [
+      28.31,
+      28.39
+    ],
+    "cataloguePercentEstimate": [
+      50.07,
+      50.21
+    ],
+    "target90Count": [
+      644,
+      646
+    ],
+    "target90StrictGap": [
+      441,
+      443
+    ]
+  },
+  "skull": {
+    "catalogue": 130,
+    "rankCounts": {
+      "genus-only": 73,
+      "family-only": 54,
+      "verified-species": 3
+    },
+    "bonusExcluded": 8,
+    "percentAt284Illustrative": {
+      "catalogue": 45.77,
+      "strict": 1.06
+    },
+    "terrestrialSensitivity": {
+      "excludePinnipedAndSeaOtter": {
+        "excluded": [
+          "Pusa hispida",
+          "Enhydra lutris"
+        ],
+        "catalogue": 128,
+        "rankCounts": {
+          "genus-only": 73,
+          "family-only": 53,
+          "verified-species": 2
+        }
+      },
+      "alsoExcludeIceDependentPolarBear": {
+        "excluded": [
+          "Pusa hispida",
+          "Enhydra lutris",
+          "Ursus maritimus"
+        ],
+        "catalogue": 127,
+        "rankCounts": {
+          "genus-only": 72,
+          "family-only": 53,
+          "verified-species": 2
+        }
+      },
+      "percentage": "not valid until terrestrial denominator audited"
+    }
+  },
+  "checks": {
+    "normalizedHistoricalUnique": true,
+    "normalizedModernUnique": true,
+    "allLedgerStationIDsExist": true,
+    "rankFlagsAgree": true,
+    "missingRawOCR": true
+  },
+  "guardedCoverageMetadataPatches": [
+    {
+      "stationId": "skull-kuz-01",
+      "expected": {
+        "modernName": "Alces alces",
+        "status": "verified-species"
+      },
+      "mustBeAbsent": [
+        "historicalName",
+        "page"
+      ],
+      "set": {
+        "historicalName": "Alces alces",
+        "page": 173
+      },
+      "evidence": "kuz-wave2-staged/KUZNETSOV-COVERAGE.md, line 19 (pre-expansion notes)"
+    },
+    {
+      "stationId": "skull-kuz-02-v2",
+      "expected": {
+        "modernName": "Lutra lutra",
+        "status": "family-only"
+      },
+      "mustBeAbsent": [
+        "historicalName",
+        "page"
+      ],
+      "set": {
+        "historicalName": "Lutra lutra",
+        "page": 146
+      },
+      "evidence": "kuz-wave2-staged/KUZNETSOV-COVERAGE.md, line 19 (pre-expansion notes)"
+    },
+    {
+      "stationId": "skull-kuz-03",
+      "expected": {
+        "modernName": "Enhydra lutris",
+        "status": "verified-species"
+      },
+      "mustBeAbsent": [
+        "historicalName",
+        "page"
+      ],
+      "set": {
+        "historicalName": "Enhydra lutris",
+        "page": 146
+      },
+      "evidence": "kuz-wave2-staged/KUZNETSOV-COVERAGE.md, line 19 (pre-expansion notes)"
+    },
+    {
+      "stationId": "skull-kuz-04-v2",
+      "expected": {
+        "modernName": "Martes martes",
+        "status": "genus-only"
+      },
+      "mustBeAbsent": [
+        "historicalName",
+        "page"
+      ],
+      "set": {
+        "historicalName": "Martes martes",
+        "page": 149
+      },
+      "evidence": "kuz-wave2-staged/KUZNETSOV-COVERAGE.md, line 19 (pre-expansion notes)"
+    },
+    {
+      "stationId": "skull-kuz-05-v2",
+      "expected": {
+        "modernName": "Rattus norvegicus",
+        "status": "family-only"
+      },
+      "mustBeAbsent": [
+        "historicalName",
+        "page"
+      ],
+      "set": {
+        "historicalName": "Rattus norvegicus",
+        "page": 107
+      },
+      "evidence": "kuz-wave2-staged/KUZNETSOV-COVERAGE.md, line 19 (pre-expansion notes)"
+    },
+    {
+      "stationId": "skull-kuz-06",
+      "expected": {
+        "modernName": "Saiga tatarica",
+        "status": "verified-species"
+      },
+      "mustBeAbsent": [
+        "historicalName",
+        "page"
+      ],
+      "set": {
+        "historicalName": "Saiga tatarica",
+        "page": 181
+      },
+      "evidence": "kuz-wave2-staged/KUZNETSOV-COVERAGE.md, line 19 (pre-expansion notes)"
+    },
+    {
+      "stationId": "skull-kuz-07",
+      "expected": {
+        "modernName": "Equus hemionus",
+        "status": "genus-only"
+      },
+      "mustBeAbsent": [
+        "historicalName",
+        "page"
+      ],
+      "set": {
+        "historicalName": "Equus hemionus",
+        "page": 184
+      },
+      "evidence": "kuz-wave2-staged/KUZNETSOV-COVERAGE.md, line 19 (pre-expansion notes)"
+    },
+    {
+      "stationId": "skull-mouse-v2",
+      "expected": {
+        "modernName": "Mus musculus",
+        "status": "genus-only",
+        "historicalName": "Mus musculus"
+      },
+      "mustBeAbsent": [
+        "page"
+      ],
+      "set": {
+        "historicalName": "Mus musculus",
+        "page": 105
+      },
+      "evidence": "kuz-skull-legacy-audit3.md (skull-28, p105); audit3.json"
+    }
+  ],
+  "priorityBirdGaps": [
+    {
+      "historicalName": "Otus scops",
+      "modernName": "Otus scops",
+      "page": 139,
+      "localEvidence": "kuz-bird-pack7-nonpasserines/content.py",
+      "trainingRationale": "Совка, ушные пучки, размеры, отличия от Asio; прежде отвергнуты ракурсы.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Erythropus vespertinus",
+      "modernName": "Falco vespertinus",
+      "page": 59,
+      "localEvidence": "kuz-bird-pack7-nonpasserines/content.py",
+      "trainingRationale": "Самец кобчика: выразительный половой наряд; нужны зрелый самец и крыло.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Charadrius dubius",
+      "modernName": "Charadrius dubius",
+      "page": 87,
+      "localEvidence": "kuz-bird-pack8-water/content.py",
+      "trainingRationale": "Малый зуёк: глазное кольцо и контраст головы; мягкие части блекнут, нужен профиль.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Squatarola squatarola",
+      "modernName": "Pluvialis squatarola",
+      "page": 85,
+      "localEvidence": "kuz-bird-pack8-water/content.py",
+      "trainingRationale": "Тулес: чёрные подмышечные перья, задний палец, раскрытое крыло.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Phylloscopus sibilatrix",
+      "modernName": "Phylloscopus sibilatrix",
+      "page": 214,
+      "localEvidence": "kuz-bird-pack8-passerines/content.py",
+      "trainingRationale": "Пеночка-трещотка: контраст жёлтого горла и белого низа, длина первостепенных; вероятно род.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Emberiza hortulana",
+      "modernName": "Emberiza hortulana",
+      "page": 235,
+      "localEvidence": "kuz-bird-pack7-passerines/content.py",
+      "trainingRationale": "Садовая овсянка, хорошо сохранившийся взрослый самец.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Emberiza rustica",
+      "modernName": "Emberiza rustica",
+      "page": 234,
+      "localEvidence": "kuz-bird-pack8-passerines/content.py",
+      "trainingRationale": "Ремез: взрослый брачный наряд, белые полосы головы и каштановые участки.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Emberiza aureola",
+      "modernName": "Emberiza aureola",
+      "page": 236,
+      "localEvidence": "kuz-bird-pack7-passerines/content.py",
+      "trainingRationale": "Дубровник: взрослый самец; прежний источник недоступен.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Chlidonias leucoptera",
+      "modernName": "Chlidonias leucopterus",
+      "page": 111,
+      "localEvidence": "kuz-bird-pack10-nonpasserines/content.py",
+      "trainingRationale": "Белокрылая крачка: контраст крыльев и чёрного корпуса в брачном наряде.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Chlidonias hybrida",
+      "modernName": "Chlidonias hybrida",
+      "page": 111,
+      "localEvidence": "kuz-bird-pack10-nonpasserines/content.py",
+      "trainingRationale": "Белощекая крачка: белые щёки и шапочка; сравнить с болотными крачками.",
+      "notYetVerifiedPhoto": true
+    },
+    {
+      "historicalName": "Pyrrhocorax pyrrhocorax",
+      "modernName": "Pyrrhocorax pyrrhocorax",
+      "page": 177,
+      "localEvidence": "kuz-bird-pack4-forest/content.py",
+      "trainingRationale": "Клушица: длина и изгиб клюва, окраска мягких частей; прежние ракурсы недостаточны.",
+      "notYetVerifiedPhoto": true
+    }
+  ],
+  "priorityMammalCandidates": [
+    {
+      "candidate": "Desmana moschata",
+      "trainingRationale": "Выхухоль: крайне специализированный череп Talpidae, сравнить с кротом.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Clethrionomys glareolus / Myodes glareolus",
+      "trainingRationale": "Рыжая полёвка: корневые/призматические моляры; сравнить с Microtus.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Apodemus flavicollis",
+      "trainingRationale": "Желтогорлая мышь: сравнить моляры с A. sylvaticus; ранее череп повреждён.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Muscardinus avellanarius",
+      "trainingRationale": "Орешниковая соня: разнообразие моляров и формула Gliridae.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Dryomys nitedula",
+      "trainingRationale": "Лесная соня: сравнительная форма черепа и щёчных зубов.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Martes zibellina",
+      "trainingRationale": "Соболь: сравнение с двумя уже представленными куницами, вручную мерки.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Marmota bobak",
+      "trainingRationale": "Сурок-байбак: важный степной таксон; музейный 3D scan найден, не фото.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Allactaga major",
+      "trainingRationale": "Большой тушканчик: крупные слуховые буллы, сравнение родовой морфологии.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Spalax microphthalmus",
+      "trainingRationale": "Обыкновенный слепыш: специализированная зубная морфология и редукция орбит.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Ellobius talpinus",
+      "trainingRationale": "Слепушонка: сравнение подземных грызунов с Nannospalax.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Meriones meridianus",
+      "trainingRationale": "Песчанка: слуховые буллы и зубная формула, контраст с родами Muridae.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    },
+    {
+      "candidate": "Barbastella barbastellus",
+      "trainingRationale": "Широкоушка: сравнительная редукция премоляров, нужны макрофотографии.",
+      "source": "local prior search lists (kuz-skull-pack2/query*.py, pack10/query2.py, pack12/q.py, pack14/scan_gbif.py, pack16/scan.py)",
+      "historicalIndexPageNotVerifiedInAvailableNotes": true
+    }
+  ]
+}

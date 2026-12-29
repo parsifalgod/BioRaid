@@ -1,0 +1,74 @@
+{
+  "purpose": "Five novel author-model cases, no copy of official work or published numerical data. Candidate high-difficulty cases; no empirical test score claim.",
+  "source_snapshot_task_count": 1602,
+  "source_check": "Searched title/topic/stem terms in live 1602-record data22, read nearby old items individually. Near anchors are non-scoring thematic links and not duplicate tasks.",
+  "counts": {
+    "cases": 5,
+    "fields": 10,
+    "partIII": 5,
+    "partV": 5,
+    "truthClaims": 25,
+    "numericAnswers": 5,
+    "visualCases": 5,
+    "matrixSubmissionsTested": 160
+  },
+  "cases": [
+    {
+      "id": "qualityw12-01",
+      "track": "carbon",
+      "relatedOld": "carbnew14",
+      "newSkill": "Infer propionyl-CoA carboxylase, methylmalonyl epimerase and coenzyme-dependent mutase order from structure and differential bypass; calculate molecular heavy-label fraction.",
+      "sourceComparison": "carbnew14 counts NADH from odd-chain beta oxidation and already states pathway but has no enzyme-substrate bypass or methylmalonyl epimer discrimination. Search did not find other methylmalonyl/PCC rescue data in prior bank.",
+      "expectedValue": "45/8 = 5.625 μmol",
+      "evidence": "Fischer diagrams, pulse data and substrate/bypass table",
+      "keyPattern": "11000"
+    },
+    {
+      "id": "qualityw12-02",
+      "track": "human",
+      "relatedOld": "humore16",
+      "newSkill": "Distinguish two epithelial Cl-pathway lesions from identical steady flux by opposite intracellular inventory changes; combine Na/Cl signed current, convert Faraday charge and separate water direction.",
+      "sourceComparison": "humore16 treats TAL renal divalent reabsorption and lumen potential; no SGLT1/CFTR/NKCC1 intestinal flux case in bank search. Related transport analogy only, not replacement.",
+      "expectedValue": "19297/60 ≈ 321.6167 μA",
+      "evidence": "Original epithelial pathway schematic, independent early and later flux measurements",
+      "keyPattern": "11011"
+    },
+    {
+      "id": "qualityw12-03",
+      "track": "dna",
+      "relatedOld": "mol2604",
+      "newSkill": "Infer type of enzyme from linking-number parity, independent ATP condition and decatenation; lower-bound mean event number for observed topoisomer mixture.",
+      "sourceComparison": "mol2604 only computes Wr via Lk=Tw+Wr, no enzyme-specific topoisomer ladders or decatenation.",
+      "expectedValue": "11/5 = 2.2 events",
+      "evidence": "Original calibrated topoisomer ladder diagram and outcome/dose table",
+      "keyPattern": "10011"
+    },
+    {
+      "id": "qualityw12-04",
+      "track": "gen",
+      "relatedOld": "gen3new29",
+      "newSkill": "Separate maternal piRNA transmission from nuclear genotype and normalize de novo mobile element events per germline cell, compare matching and nonmatching control.",
+      "sourceComparison": "gen3new29 concerns somatic transposon excision mosaic spots in plants; no maternal piRNA/hybrid dysgenesis case found.",
+      "expectedValue": "375/4 = 93.75%",
+      "evidence": "Reciprocal crosses and control table",
+      "keyPattern": "10101"
+    },
+    {
+      "id": "qualityw12-05",
+      "track": "eco",
+      "relatedOld": "econew09",
+      "newSkill": "Quantify density- vs trait-mediated cascade using independent cue intervention, integrate population-time exposure, apply counterfactual decomposition with explicit order dependence.",
+      "sourceComparison": "econew09 provides linear trophic food-web sign reasoning without predator cue and independent density×cue or time-integral calculation.",
+      "expectedValue": "500/11 ≈ 45.4545%",
+      "evidence": "Original density-time graph and factorial outcome table",
+      "keyPattern": "10101"
+    }
+  ],
+  "verification": {
+    "numeric": "PASS, independent SVG readback and exact fractions",
+    "engine": "PASS, all 160 response combinations, partial credit, randomized keys/explanations, rounded numbers",
+    "visual": "PASS, all five Inkscape-rendered sheets inspected, conservative font width check",
+    "historical": "PASS, scoring snapshot for all five related old IDs unchanged",
+    "curation": "For each record Part III index0; Part V index1 includes referenceIndices:[0] so evidence stays visible."
+  }
+}

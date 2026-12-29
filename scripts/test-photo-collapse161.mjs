@@ -1,0 +1,8 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8'),clip=(a,b)=>h.slice(h.indexOf(a),h.indexOf(b,h.indexOf(a)+1));
+const {zoomButton31,hidePhoto160}=vm.runInNewContext(clip('function zoomButton31(','function compactPhoto73(')+'\n({zoomButton31,hidePhoto160})');
+const classes=new Set(['photo28']),b={textContent:'',attrs:{},setAttribute(k,v){this.attrs[k]=v}};const fig={classList:{contains:s=>classes.has(s),toggle:(s,v)=>v?classes.add(s):classes.delete(s)},querySelector:s=>s==='[data-photo-hide]'?b:null};
+assert.match(zoomButton31('изображение',false,true),/data-photo-hide aria-expanded="true"/);assert(!zoomButton31('схему').includes('data-photo-hide'));
+hidePhoto160(fig,true);assert(classes.has('hiddenPhoto160'));assert.equal(b.textContent,'Показать фото');assert.equal(b.attrs['aria-expanded'],'false');hidePhoto160(fig,false);assert(!classes.has('hiddenPhoto160'));assert.equal(b.textContent,'Скрыть фото');assert.equal(b.attrs['aria-expanded'],'true');classes.delete('photo28');hidePhoto160(fig,true);assert(!classes.has('hiddenPhoto160'));
+assert.match(h,/\.photo28\.hiddenPhoto160>img,[^\n]+display:none!important/);assert(h.includes('button:not([data-zoom31]):not([data-photo-compact]):not([data-photo-hide])'));assert.equal((h.match(/compactPhoto73\(fig,true\);hidePhoto160\(fig,true\)/g)||[]).length,3);assert.match(h,/hidePhoto160\(fig,!fig\.classList\.contains\('hiddenPhoto160'\)\)/);
+console.log('PASS photo collapses only ordinary image panels, accessible re-open; review and exam callbacks collapse photos, old diagram/point tools unchanged.');

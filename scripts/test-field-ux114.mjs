@@ -1,0 +1,12 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8'),clip=(a,b)=>h.slice(h.indexOf(a),h.indexOf(b,h.indexOf(a)+1));
+const work22={fields:{0:[1,0,null]}};const f={type:'tf',label:'matrix',options:['a','b','c'],answer:[1,0,1]};
+const ctx=vm.createContext({type26:f=>f.type,work22,case22:{id:'qa',fields:[f]},tfOrder94:f=>f.options.map((_,j)=>j),picture26:()=>'',safe:String,document:{addEventListener:(type,fn)=>{if(type==='change')ctx.handler=fn}},camp:{contains:()=>true},write26:(i,a)=>{work22.fields[i]=a}});
+vm.runInContext(clip('function render26(','function order26(')+clip("document.addEventListener('change',e=>{\n const el=e.target;if(!case22", "document.addEventListener('click',e=>{\n const b=e.target.closest('[data-ord]')")+'\nthis.markup=render26;',ctx);
+let html=ctx.markup(f,0);assert.match(html,/name="tf0-0"[^>]*value="1" checked/);assert.match(html,/name="tf0-1"[^>]*value="0" checked/);assert.match(html,/name="tf0-2"[^>]*value="" checked/);
+ctx.handler({target:{dataset:{tf:'0',at:'1'},value:''}});assert.equal(work22.fields[0][1],null);assert.match(ctx.markup(f,0),/name="tf0-1"[^>]*value="" checked/);
+ctx.handler({target:{dataset:{tf:'0',at:'1'},value:'0'}});assert.equal(work22.fields[0][1],0);assert.match(ctx.markup(f,0),/name="tf0-1"[^>]*value="0" checked/);
+const nav=vm.runInNewContext(clip('function partNavMarkup28(','function drawPartNav28(')+'\npartNavMarkup28',{safe:String});assert.match(nav({fields:[f,f]}),/jump-part:submit[^>]*>К проверке</);assert.match(nav({fields:[f,f]},null,false,false,true),/jump-part:submit[^>]*>К сохранению</);assert(!nav({fields:[f,f]},{parts28:[0]},true,true).includes('jump-part:submit'));
+let removed=0;const msg={textContent:'old',style:{color:'red'},parentElement:{querySelector:()=>({remove:()=>removed++})}};let ctx2=vm.createContext({$:()=>msg});vm.runInContext(clip('function clearFieldFeedback114(','function write26(')+'\nclearFieldFeedback114(0)',ctx2);assert.equal(msg.textContent,'');assert.equal(msg.style.color,'');assert.equal(removed,1);
+assert.match(h,/if\(work22\.lastSubmission\)\{\s*for\(const fig of \$\$\('\.zCase \[data-zoom-source\]'\)\)compactPhoto73\(fig,true\)/);assert.match(h,/v==='submit'\?\$\('#zSolve \.zActions button\[type=submit\]'\)/);
+console.log('PASS matrix reversibility with canonical null/0/1, exam-aware jump without submission, stale local review removal and photo compact on reopen.');

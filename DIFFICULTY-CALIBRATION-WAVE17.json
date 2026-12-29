@@ -1,0 +1,1178 @@
+{
+  "audit": "wave17",
+  "scope": "37 old cases; all 13 tracks, three except DNA one, pre-patch",
+  "rubric": [
+    "evidence_inference",
+    "novel_transfer",
+    "multi_step_reasoning",
+    "distractor_quality",
+    "partial_scoring_fit",
+    "no_answer_leak"
+  ],
+  "reference": "Same strict A rubric as waves6/7/9/11/13/14/15/16. Risk-targeted prepatch sample; not an estimate of all bank.",
+  "labels": [
+    {
+      "id": "ph3new12",
+      "track": "photo",
+      "visual": false,
+      "record_sha256": "4d5e3e3eb428823d3bdfb896adc23a462f87269b10ee8ffcd17324d739ccf003",
+      "riskPriority": 8,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Isotope separation distinguishes gross production, uptake and respiratory subtraction; given data and model, direct matching reveals intermediates.",
+      "observedExamProjections": [
+        {
+          "id": "ph3new12",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph3new12",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph3new12",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "phnew08",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "e0673233119092ef0b6426b3345f3a0e2b9243594508e08becd529c32dcc1b53",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Independent QA reoxidation kinetics but A/B assignments already stated and causal mechanism given; repair answer-order disclosure.",
+      "observedExamProjections": [
+        {
+          "id": "phnew08",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "phnew14",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "260b1b873f896f8bb8df4e826c02e92d43247b4d6ec4275fcbe832d723ab1546",
+      "riskPriority": 8,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent relaxation curves plus oxygen-evolution functional readout, distinguishes persistent regulatory NPQ from damage without overclaim.",
+      "observedExamProjections": [
+        {
+          "id": "phnew14",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gen3new22",
+      "track": "gen",
+      "visual": false,
+      "record_sha256": "29e7f0bf748705011276fa941646e00dba79f647aeef4d03dc4c9a0a7e1e070e",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Given formula and exact values, simple effective-size substitution; title confuses offspring and breeding sex ratio.",
+      "observedExamProjections": [
+        {
+          "id": "gen3new22",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen3new22",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gen3new28",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "3764d44e2400e2d2e819c92742c66d3ddb6476c4a9d8c2a3315ce045d24a99be",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Unequal clone contributions plus independent X-inactivation, four outcomes; schema repeats model; title wrong.",
+      "observedExamProjections": [
+        {
+          "id": "gen3new28",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen3new28",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "gen3new28",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gen3new23",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "19961a163d4cdcbbdae75a1730b916a33959dba264e1a4fef159478170795342",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Pedigree path contributions and transfer to cousin offspring; formula provided, simple powers.",
+      "observedExamProjections": [
+        {
+          "id": "gen3new23",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen3new23",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "gen3new23",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "celmore04",
+      "track": "cell",
+      "visual": false,
+      "record_sha256": "bb496ee913f840582ce9598921f86eb7a8b605eb599801f4ab8f111d79654044",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Two calcium peaks, perturbation and signaling; distinguish evidence for Orai vs potential pathway; no independent visual measurement.",
+      "observedExamProjections": [
+        {
+          "id": "celmore04",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "celmore04",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "celnew16",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "a035068c62d70863681abd460a5afc5fd28420f01d3a3a11e78e756f2e4a2ec9",
+      "riskPriority": 3,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Localized Notch/Delta schema and receptor/ligand perturbation; stem states all contacts and rules.",
+      "observedExamProjections": [
+        {
+          "id": "celnew16",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "celdeep22",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "7fb65678926b5dd5a4accb91df319501db26e8d927debe62d9c7d11c52bb53a3",
+      "riskPriority": 3,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Tracer-size intervention and rescue, independent inference of reversibility; exact bar data duplicated in prose.",
+      "observedExamProjections": [
+        {
+          "id": "celdeep22",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "celdeep22",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "histnew17",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "0679d733f42131d88e809beab984fb891e24316386625b593ec4babc05cfc3ad",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Real skeletal muscle striation, but labels are only direct anatomy recall and numeric contraction not measured on image.",
+      "observedExamProjections": [
+        {
+          "id": "histnew17",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histnew10",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "839ed7e38a01a0b82b64175debf099e4fc78eed88a262ef56891d3aa5b33e9c4",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Actual adrenal section, organ and morphology named; hormonal synthesis locations are recall, not inferred from stain alone.",
+      "observedExamProjections": [
+        {
+          "id": "histnew10",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histnew15",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "8551b15c8fa71611507c2035a40b95f666885befb8be0972b82fe7adca6018f8",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Actual cardiac image and annotated copy; gap junction versus desmosome functions are direct recall; no structural localization asked.",
+      "observedExamProjections": [
+        {
+          "id": "histnew15",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "micro10",
+      "track": "micro",
+      "visual": false,
+      "record_sha256": "243c9e3b70f1f0793ca47ac5208a5ecb9fd57f4c93fe6df91db79baa9291e91b",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent complementation matrix and genetic assumptions; distinguish groups, function and chemical order.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "mic3-01",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "b310039f0f52df0c6477ccf59d0d1072c35517dc9e6255f5f19bf8bd6e952a3a",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Arithmetic of aggregate counts; plot explicitly gives numerical key.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-01",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "mic3-01",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic3-25",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "9a6bd331cff88bf4aa0d6b8d928d3a7fd44bce70c6b1a30c1a3fdbc4fbdef8e5",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Stem provides complete causal mechanism and graph readout, no competing data interpretations.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-25",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "mic3-25",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco3-25",
+      "track": "eco",
+      "visual": false,
+      "record_sha256": "e793b097f197f4e250ef60891460b15c029d0e1a9eb25d2808c5cc945a580e80",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Newick paths and topology versus branch lengths, formula and direct addition; second TF overlaps first.",
+      "observedExamProjections": [
+        {
+          "id": "eco3-25",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "eco3-25",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "eco3-25",
+          "index": 3,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "econew17",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "4959f687efab3f901cee5aafb9c3d9baf0c897942613c19c632056be3bc80b39",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Graph labels effective sizes and directly displays requested numerical point, despite meaningful drift caveats.",
+      "observedExamProjections": [
+        {
+          "id": "econew17",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "econew17",
+          "index": 3,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco3-21",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "99047dc42d81b0269c9563d6abac4fc83b815a3b70cc82b5e040d137a40aae88",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Reciprocal transplant distinguishes local versus home effects and survival from entire fitness; graph duplicates prose.",
+      "observedExamProjections": [
+        {
+          "id": "eco3-21",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "eco3-21",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "eco3-21",
+          "index": 3,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "zoo6-08",
+      "track": "zoo",
+      "visual": false,
+      "record_sha256": "457ef320253915217f7f7689bf51553809365cbf0fc1a8d3a5fc6082d7fd2ded",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Difference in success across stimulus and environment, caution about statistics; explicit numbers and repetitive arithmetic.",
+      "observedExamProjections": [
+        {
+          "id": "zoo6-08",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "vnew16",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "cd2b35d36f705dbd49767495dad8eca899c3ec5c6414fa48d6f94e86d1da5020",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Independent kinematics profile and relative normalization; plot supports inference but stem gives pattern and distractors simple.",
+      "observedExamProjections": [
+        {
+          "id": "vnew16",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "vnew16",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "vnew22",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "473a8fe6bac16d85bc2604a0bd3195ce0320acc2ae69ddae2a3dd6a2473475f2",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Skin and lung flux balance, compensation partial; graph and stem duplicate numbers.",
+      "observedExamProjections": [
+        {
+          "id": "vnew22",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "vnew22",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new19",
+      "track": "inv",
+      "visual": false,
+      "record_sha256": "4c7a0d68bdcf4327f52d39e506a2a81281e95808d839628809d13e69a9598c2f",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Phylogenetic character contrast and direct body-structure recall, no independent observations.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new19",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new19",
+          "index": 2,
+          "part": 1,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new08",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "051bd2aa5fa00dc67702165cef81ea47a567d828703b003af9731c92203e037d",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Independent two-factor dose response, distinction from direct receptor proof; direct endpoint arithmetic.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new08",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new08",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new08",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new06",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "e47d07118c90b8132218d1b1c010531d99feb775c44aa7ed4c31bdb08a9f63ef",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Independent orientation-response curves and direction reversal; simple subtraction, frequency mislabeled speed.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new06",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new06",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new06",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot3-07",
+      "track": "botany",
+      "visual": false,
+      "record_sha256": "b0919ac388fe4fe8caa4f32425bb6631198baa8ba6ac48c981b3ce78883d484c",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Endosperm categories directly described and elementary synchronous powers; no independent evidence.",
+      "observedExamProjections": [
+        {
+          "id": "bot3-07",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "bot3-07",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot6-29",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "f94ae63596b75f2c36e0995763bde38fffc0afc132f50ede416a7725b25ca6eb",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Direct graph and matching reveal release quantities, numeric ratio trivial; biological caveats useful.",
+      "observedExamProjections": [
+        {
+          "id": "bot6-29",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "annew01",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "d640924c607866f6f3c9d78338304865bc8a4a340932fdb4d1b4859208494f3d",
+      "riskPriority": 9,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Independent oxygen curve and causal caveats, but two anatomy labels point to visually indistinguishable colored cells; separate visual revision needed.",
+      "observedExamProjections": [
+        {
+          "id": "annew01",
+          "index": 4,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "realm05",
+      "track": "dna",
+      "visual": false,
+      "record_sha256": "3f84f3f8bd3f5fb873e463f8061c353f39a0a3212e6b1f6e895cc588ac00f709",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Authentic primary source statistics, distinguish aggregate abundance and transcript-type means; simple steady-state equation and duplicated table.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "hunew05",
+      "track": "human",
+      "visual": false,
+      "record_sha256": "37727598034882aff3d7a3ddc254f3ffd66a660fbb0ad3b1c7bd62969109ff69",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Renal filtration/return and net acid balance, mechanistic distinction useful; all quantities explicitly given.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "hunew22",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "6e15366c2f8c755068db29e48d227df50d7bc1a9f01437a2bb94a1adc97704ce",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "RAAS chain and perturbations, order options duplicate transport/reabsorption; clarify apical entry vs net transepithelial transport.",
+      "observedExamProjections": [
+        {
+          "id": "hunew22",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "huinteg02",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "6990761d3e950b8f0ed49fa647f5f1fbd0d34d9ae0dc9e48cde869df0562d0df",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Weighted V/Q vs arithmetic average, limits of dead space; numerical graph repeats prose.",
+      "observedExamProjections": [
+        {
+          "id": "huinteg02",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "draw8new05",
+      "track": "carbon",
+      "visual": false,
+      "record_sha256": "df39bd0a044f3706084ade536bec1efcb8243923b12a23351bb2e769d92b6f8b",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Structured reaction network with independently drawable organic structures and coupled peroxide balance; preserve atom/cofactor stoichiometry.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "carbexp12",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "0d5df08c7a4ce3746b7942309d87eb167f2b09495e03a8c351c38c7ec331b605",
+      "riskPriority": 8,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Organic formulas independently visible but mechanism given, direct stoichiometric multiplier.",
+      "observedExamProjections": [
+        {
+          "id": "carbexp12",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp12",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp12",
+          "index": 3,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbnew15",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "0c0ed178a3ff79a7589da76a747628d895abae6f4383840759b5ea79ef66dad5",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Fatty acid pathway transfer, distinction FAD vs NADH and hydrolysis oxygen; formula diagram duplicates expected pathway.",
+      "observedExamProjections": [
+        {
+          "id": "carbnew15",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "carbnew15",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnew24",
+      "track": "plant",
+      "visual": false,
+      "record_sha256": "48dc88e7a707474cbf61fe773405fb584543fafa01b8ec51adb07ee9766360fd",
+      "riskPriority": 8,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Two decarboxylation pathways, energy/reductant balance per branch; stem explicitly gives all stoichiometry.",
+      "observedExamProjections": [
+        {
+          "id": "plnew24",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnf11",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "885e7b32441c0a09a3f160298677815af74ad1396e44485c59652c48ee40f1fa",
+      "riskPriority": 10,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent graph plus loss and sensor mutation distinguish activation and metal sensing, meaningful control not flux claim.",
+      "observedExamProjections": [
+        {
+          "id": "plnf11",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "plnf11",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "plnf11",
+          "index": 3,
+          "part": 1,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnew23",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "edb4dec182c03de09162f51d89cd66c0c2eec98814e7a282fbbd51855b3520d1",
+      "riskPriority": 10,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Dynamic 2-PG pool mass balance and extrapolation; rates explicit, graph truncated correctly.",
+      "observedExamProjections": [
+        {
+          "id": "plnew23",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "counts": {
+      "B": 24,
+      "A": 3,
+      "C": 10
+    },
+    "mean": 8.135135135135135,
+    "visual": 25,
+    "numeric": 37
+  }
+}

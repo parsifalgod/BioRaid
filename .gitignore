@@ -1,0 +1,6 @@
+dist/
+site.tar.gz
+
+game.html
+offline.html
+worker/index.js

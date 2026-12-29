@@ -1,0 +1,27 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8');
+const clip=(a,b)=>h.slice(h.indexOf(a),h.indexOf(b,h.indexOf(a)+1));
+const {matchMarkup79,matchOrder89,matchDisplay89}=vm.runInNewContext(clip('function matchOrder89(','function render26(')+'\n({matchMarkup79,matchOrder89,matchDisplay89})',{safe:s=>String(s).replaceAll('<','&lt;').replaceAll('"','&quot;')});
+const f={left:['a','b','c'],right:['A','B','<C>'],answer:[0,0,2]};
+const html=matchMarkup79(f,2,[0,null,0]);assert.match(html,/Заполнено 2 \/ 3/);assert.match(html,/name="pair2-0".*value="0" checked/);assert.match(html,/name="pair2-1".*value="" checked/);assert.match(html,/name="pair2-2".*value="0" checked/);assert.match(html,/&lt;C>/);assert.equal((html.match(/data-pair="2"/g)||[]).length,12);
+const large=matchMarkup79({...f,right:Array.from({length:11},(_,i)=>'Variant '+i)},0,[6]);assert.match(large,/<select/);assert.match(large,/value="6" selected/);
+const bank={left:['a','b','c','d','e','f'],right:['A','B','C','D','E','F'],answer:[2,3,4,5,0,1]};
+const order=Array.from(matchOrder89(bank,4,'anatlab01'));
+assert.deepEqual([...order].sort((a,b)=>a-b),[0,1,2,3,4,5]);
+assert.notDeepEqual(order,[0,1,2,3,4,5]);
+assert.deepEqual(Array.from(matchOrder89(bank,4,'anatlab01')),order);
+const permuted=matchMarkup79(bank,4,[2,3,null,5,0,1],'anatlab01');
+assert.match(permuted,/name="pair4-0".*value="2" checked/);
+assert.match(permuted,/name="pair4-2".*value="" checked/);
+assert.match(permuted,new RegExp('id="matchChosen794-0">'+(order.indexOf(2)+1)+'\\. C'));
+assert.equal(matchDisplay89(bank,2,order),(order.indexOf(2)+1)+'. C');
+const largeOrder=matchMarkup79({...f,right:Array.from({length:11},(_,i)=>'Variant '+i)},0,[6],'large-case');
+assert.match(largeOrder,/value="6" selected/);
+assert.match(h,/matchDisplay89\(f,a\[\+at\],matchOrder89\(f,\+pair,case22.id\)\)/);
+console.log('PASS: stable display shuffle, canonical old draft values, chosen UI labels and large select restored.');
+const grade=clip('function gradeCase28(','function paintFieldFeedback28(');
+assert(!grade.includes('f.explanation')&&!grade.includes('f.hint'),'Answer explanations must only open via explicit assist action');
+assert.match(clip('function paintFieldFeedback28(','function showFeedback28('),/dataset.assist='solution'/);
+console.log('PASS: compact matching rows, repeated indices and clearing, accessible labels, long-option fallback, answer key stays behind explicit review.');
+// The field container has an older direct-child flex rule; make new grids explicitly more specific.
+assert.match(h,/\.zField>\.matrixRow69,\.zField>\.matchRow79,\.zField>\.matchBank79\{display:grid\}/);assert.match(h,/@media\(max-width:680px\)\{\.zField>\.matrixRow69,\.zField>\.matchRow79\{grid-template-columns:minmax\(0,1fr\)\}/);assert.match(h,/\.matrixOpt69:has\(:focus-visible\),\.matchBtn79:has\(:focus-visible\)/);

@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import site from '../worker/index.js';
+import {mockDB} from './mock-db.mjs';
+import {mockZooBucket} from './mock-r2.mjs';
+const DB=mockDB(),BUCKET=mockZooBucket(),origin='https://bioraid.test';
+async function req(path,{id='user-A',body,orig=origin}={}){
+ const h=body?{'Content-Type':'application/json','Origin':orig}:{};if(id)h['oai-authenticated-user-id']=id;
+ const r=await site.fetch(new Request(origin+path,{method:body?'POST':'GET',headers:h,body:body?JSON.stringify(body):undefined}),{DB,BUCKET});
+ return {status:r.status,body:await r.json()};
+}
+const pairs=JSON.parse(readFileSync(new URL('../source/zoo-contrasts.json',import.meta.url),'utf8'));
+const zoo=JSON.parse(readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));
+assert.equal(pairs.length,48);assert.equal(pairs.reduce((n,q)=>n+q.questions.length,0),138);
+assert.equal(pairs.filter(q=>q.group==='bird').length,26);assert.equal(pairs.filter(q=>q.group==='skull').length,22);
+for(const q of pairs){
+ assert.equal(q.stationIds.length,2);assert.equal(q.photos.length,2);assert.equal(q.photoSets.length,2);
+ for(let i=0;i<2;i++){const s=zoo.find(x=>x.id===q.stationIds[i]);assert(s&&!s.retired&&s.group===q.group);assert.equal(q.photos[i],q.photoSets[i][0]);assert(q.photoSets[i].every(f=>s.images.some(x=>x.file===f)));}
+ for(const f of q.questions){assert(Number.isInteger(f.answer)&&f.answer>=0&&f.answer<f.options.length&&f.explanation);}
+}
+assert.equal((await req('/api/zoo-contrast',{id:null})).status,401);
+assert.equal((await req('/api/zoo-contrast')).status,409);
+for(const id of ['user-A','user-B'])assert.equal((await req('/api/register',{id,body:{name:id}})).status,200);
+const q=pairs[0],now=Date.now(),answers=q.questions.map(f=>f.answer);
+const event={id:'contrast-answer-0001',at:now,taskId:q.id,answers,scope:'user-A'};
+const before=(await req('/api/progress')).body;
+assert.equal(before.contrast.total,pairs.length);assert.equal(before.contrast.attempts,0);assert.equal(before.zoology.attempts,0);
+assert.equal((await req('/api/zoo-contrast',{body:event,orig:'https://evil.test'})).status,403);
+assert.equal((await req('/api/zoo-contrast',{body:{...event,scope:'user-B'}})).status,409);
+for(const bad of [{answers:[]},{answers:[null,...answers.slice(1)]},{answers:[-1,...answers.slice(1)]},{answers:['0',...answers.slice(1)]},{taskId:'unknown'}])assert.equal((await req('/api/zoo-contrast',{body:{...event,...bad}})).status,400);
+const first=await req('/api/zoo-contrast',{body:event});assert.equal(first.body.attempt.score,answers.length);assert.equal(first.body.scope,'user-A');
+assert.deepEqual((await req('/api/zoo-contrast',{body:event})).body,first.body);
+assert.equal((await req('/api/zoo-contrast',{body:{...event,answers:answers.map((a,i)=>i===0?(a+1)%q.questions[0].options.length:a)}})).status,409);
+const wrong={...event,id:'contrast-answer-0002',at:now+1,answers:answers.map((a,i)=>i===0?(a+1)%q.questions[0].options.length:a)};
+assert.equal((await req('/api/zoo-contrast',{body:wrong})).body.attempt.score,answers.length-1);
+const result=(await req('/api/progress')).body;
+assert.equal(result.contrast.total,pairs.length);assert.equal(result.contrast.mastered,0);assert.equal(result.contrast.attempts,2);assert.equal(result.zoology.attempts,0);assert.equal(result.totals.attempts,2);
+assert.equal(result.learning.latestWrong[0].mode,'contrast');assert.equal(result.metrics.practiceDone,0);
+assert.equal((await req('/api/zoo-progress')).body.history.length,0);
+const own=(await req('/api/zoo-contrast')).body;assert.equal(own.scope,'user-A');assert.equal(own.history.length,2);assert.deepEqual(own.history[0].answers,wrong.answers);
+assert.equal((await req('/api/zoo-contrast',{id:'user-B'})).body.history.length,0);
+assert.equal((await req('/api/attempts?mode=contrast')).body.total,2);
+const mcpBody={jsonrpc:'2.0',id:1,method:'tools/call',params:{name:'bioraid_attempts',arguments:{mode:'contrast'}}};
+const mcp=(await req('/mcp',{body:mcpBody})).body;assert.equal(JSON.parse(mcp.result.content[0].text).total,2);
+console.log('PASS 48 validated contrast pairs/138 questions, server grade and exact idempotency/rejection, scope/origin isolation, separate mastery/ordinary history, MCP filter.');

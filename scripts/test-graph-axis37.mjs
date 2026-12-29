@@ -1,0 +1,21 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const h=fs.readFileSync(process.argv[2]||new URL('../source/base.html',import.meta.url),'utf8'),clip=(s,a,b)=>s.slice(s.indexOf(a),s.indexOf(b,s.indexOf(a)+1)),parse=s=>JSON.parse(clip(s,'const data22=',';\n').slice('const data22='.length)),data=parse(h);
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),range=n=>Array.from({length:n},(_,i)=>i),zoomButton31=kind=>`<button data-zoom31>Увеличить ${kind}</button>`;
+const make=s=>vm.runInNewContext(clip(s,'function fmt(x,d=2){','function chart(')+clip(s,'function arTable(rows){','function arPlot(')+clip(s,'function zPlot(q){','function scoreNotice22(')+'\nzPlot',{safe,range,zoomButton31});const render=make(h),old=process.argv[3]?make(fs.readFileSync(process.argv[3],'utf8')):null;
+const plots=data.tasks.flatMap(q=>[q,...q.fields||[],...q.examVisual73||[]].filter(o=>o.plot).map(o=>[q.id,o]));assert(plots.length>=250);
+let points=0,series=0,long=0;const actual=new Map();
+for(const [id,q] of plots){const p=q.plot,out=render(q);actual.set(id,out);
+ assert(out.includes(`<span class="plotAxis37"><b>Ось X:</b> ${safe(p.x)}</span>`),id+' X label intact');assert(out.includes(`<span class="plotAxis37"><b>Ось Y:</b> ${safe(p.y)}</span>`),id+' Y label intact');
+ assert(out.indexOf('<figcaption>')<out.indexOf('<svg'),id+' full axis labels before dense graphics');
+ assert.match(out,/<svg viewBox="0 0 345 215" role="img"/);assert(out.includes(`aria-label="${safe(p.y+' в зависимости от '+p.x)}"`));assert.match(out,/<text x="12" y="19">Y<\/text>/);assert.match(out,/<text x="318" y="205" text-anchor="end">X<\/text>/);
+ const circles=[...out.matchAll(/<circle /g)].length;assert.equal(circles,p.series.flatMap(s=>s.points).length,id+' original points');points+=circles;const polys=[...out.matchAll(/<polyline /g)].length;assert.equal(polys,p.series.length,id+' original series');series+=polys;
+ for(const r of p.series)assert(out.includes(safe(r.name)));assert.match(out,/<summary>Таблица измерений<\/summary>/);if(p.x.length>40||p.y.length>40)long++;
+ if(old){const before=old(q);assert.deepEqual([...out.matchAll(/<(?:polyline|circle|path) [^>]+>/g)].map(m=>m[0]),[...before.matchAll(/<(?:polyline|circle|path) [^>]+>/g)].map(m=>m[0]),id+' chart geometry unchanged');assert.equal(out.slice(out.indexOf('<details')),before.slice(before.indexOf('<details')),id+' table unchanged')}
+}
+for(const id of ['bot6-28','gen5new19','eco3-09','zoo6-30','bot6-17','bot6-31','vnew22','bot5-27'])assert(actual.has(id),id+' previously clipped graph');
+// Actual compact/review and zoom logic: both axes are normal figcaption children and are cloned into zoom caption, never hidden with the compact SVG.
+assert.match(h,/\.arPlot\.compactPhoto73>svg\{[^}]*max-height:160px/);assert.match(h,/\.arPlot figcaption \.plotAxis37,\.zoomCaption31 \.plotAxis37\{[^}]*flex:0 0 100%;[^}]*max-width:100%;[^}]*overflow-wrap:anywhere/);
+const zoom=clip(h,'function openZoom31(btn){',"document.addEventListener('click'");const legendSnippet=clip(zoom,"const caption=d.querySelector('.zoomCaption31')","const rect=visual.getBoundingClientRect()");const cloned=[],mockChildren=[{textContent:'Ось X: длинное название'},{textContent:'Ось Y: единицы'},{textContent:'Серия 1'}].map(e=>({...e,cloneNode(){return {...e}}}));vm.runInNewContext(legendSnippet,{d:{querySelector(){return{replaceChildren(){cloned.length=0},append(e){cloned.push(e.textContent)}}}},source:{matches:()=>true,querySelector:()=>({children:mockChildren})},visual:{},safe});assert.deepEqual(cloned,mockChildren.map(e=>e.textContent));
+const feedback=clip(h,'function paintFieldFeedback28(','function showFeedback28(');assert.match(feedback,/compactPhoto73\(fig,true\)/);
+const fake={plot:{x:'A < B & единицы',y:'«Сигнал»',series:[{name:'I',points:[[0,1],[1,2]]}]}};assert(render(fake).includes('A &lt; B &amp; единицы'));assert.equal(render({table:[['A'],[1]]}),'<div class="arTable"><table><tr><th scope="col">A</th></tr><tr><th scope="row">1</th></tr></table></div>');
+console.log(`PASS ${plots.length} graphs, ${series} series, ${points} unchanged points; ${long} long labels readable before/after compact review and copied to zoom. ${old?'All old geometry and data tables byte-identical.':''}`);

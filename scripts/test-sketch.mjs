@@ -1,0 +1,12 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8');
+const clip=h.slice(h.indexOf('const sketchColors69='),h.indexOf('function sketchMarkup69('));
+const {encodeSketch69,decodeSketch69,validSketch69}=vm.runInNewContext(clip+'\n({encodeSketch69,decodeSketch69,validSketch69})',{btoa,atob});
+const data=[[0,0],[255,255],[43,127]],path=encodeSketch69(data);
+assert.equal(JSON.stringify(decodeSketch69(path)),JSON.stringify(data));
+assert.equal(decodeSketch69('%%%').length,0);
+assert.equal(decodeSketch69(btoa('x')).length,0);
+assert.equal(validSketch69([{color:'red',path}]).length,0);
+assert.equal(validSketch69([{color:'#18333c',path}]).length,1);
+assert.equal(validSketch69(Array(100).fill({color:'#18333c',path:encodeSketch69(Array(30).fill([1,1]))})).length,40);
+console.log('PASS: bounded drawing codec, invalid data rejected, stroke limits, exact normalized-point round trip.');

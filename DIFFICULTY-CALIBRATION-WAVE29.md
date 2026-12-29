@@ -1,0 +1,41 @@
+# Независимый научный аудит БиоРейда, wave29 (live v145 source)
+
+26 ранее не откалиброванных задач с qualityEvidence. Срез: 1726 задач, 197 с qualityEvidence, 78 допущенных к выборке по критериям. Включены все 16 новых ревизий пяти пакетов; затем одна ещё не проверенная запись из каждого из 9 доступных направлений по фиксированному SHA256; ещё одна визуальная посредством отдельного фиксированного SHA. Экология/беспозвоночные не имеют оставшихся подходящих записей; клеточная 1, физиология растений 2, микробиология 1 — взяты все. Не случайная репрезентативная выборка всей игры. Не меняли исходники/профиль/ключи/историю.
+
+## Результаты до предложенных уточнений
+- 19 A (по критериям сильного доказательного аналога), 7 B (практика и подкрепление, либо ограничения задания), 0 C. Не переносить на остальные задачи и не считать доказательством уровня всех заданий.
+- 89 полей: 228 позиций сопоставлений и В/Н, 38 числовых полей, 5 выборов, 1 поле указателя. Все независимые пересчёты и статические ключи совпали; 17 конституционных формул и 12 реакций редактора проверены, баланс C/N/P верен.
+- 26/26 полных записей точь-в-точь соответствуют актуальной source; 19 SVG, 3 реальные фотографии, 4 задания с таблицами без фото. Patches guarded old/new; 26 снимков заморожены. Реальный браузерный UI и маркер не выполнялись независимо в этом пакете.
+- Прямые source values: Cai et al. 2025, Protein Science, табл.2 (https://doi.org/10.1002/pro.70206), опубликованный PDF из институционального репозитория fulir.irb.hr/11603/; Wegscheid & Hartmann 2007, NAR табл.3–4 (https://doi.org/10.1093/nar/gkm005), оригинальный PDF журнальной статьи из Semantic Scholar; все приведённые значения и условия соответствуют первичным данным. Схемы отдельно маркируются как визуализация. PLOS Kradolfer fig.1D и Frontiers Zhang fig.5F/G (https://doi.org/10.3389/fpls.2017.00139) подтверждают тип среза, B/C 100/50 мкм и ранние/поздние стадии. Фото h50: вручную проверено место указателя и ≈10–12 полос. Остальные первичные ссылки каждого модельного задания не перепроверялись полностью.
+- 5 guard-уточнений без изменения правильных ключей: явный аллельный формат против среднего числа копий в matchingfix26-02; короткая подпись SVG final104mic01 (исходная обрезается); корректная степень накопления и ограничения реакции в qualityw19-02. Опционально более лёгкие Part III убрать только из будущего отбора, не трогать историю и учебные станции (отдельный JSON, можно не применять).
+
+| ID | оценка | доказательная оценка |
+|---|---|---|
+| qualityplant25-01 | A | Orthogonal donor/acceptor bypasses and non-steady redox fractions differentiate three functional blocks. Steady oxygen, NADPH and electron balances independently checked; do not treat carrier fraction as flux. |
+| qualityplant25-02 | A | Independent pH/donor bypasses, surface reductase assay and uptake rates separate solubilization, reduction and Fe(II) transport. pH activity and flux explicitly distinct. Full numerical explanation. |
+| qualityplant25-03 | A | Trace developmental origin despite geometry, read oriented bundle inversion, marker timing and rescue perturbation. Diagrams genuine schematics, not micrographs. One independent percentage-point calc. |
+| qualityhuman26-01 | A | Equal outlet osmolarities are nonidentifying; profile replacement and cAMP bypass distinguish gradient, upstream/downstream signaling. Water and solute steady-state restrictions support quantitative transfer. |
+| qualityhuman26-02 | A | Realistic waveform diagrams plus two independent rescue paths separate slow-wave propagation, spike mechanism and force. Distinguishes window frequency, within-window and overall spiking. |
+| qualityhuman26-03 | A | IV slopes, reversal and passive current balance separate depolarization, conductance and threshold; 3 numeric fields on Cl Nernst, threshold current and time constant. |
+| matchingfix26-01 | A | Invert short/long osmotic equilibrium for permeant and impermeant solute; novel F case and physical limit. Model clearly omits lysis/regulation. |
+| matchingfix26-02 | B | Correct clone-specific weighted dose and allele fraction, distinct cell vs chromosome denominators, but option B and one copy B/cell semantically overlap for the II clone unless response formats made explicit. |
+| matchingfix26-03 | B | Authentic lamellated receptor plus independent model discriminates four classes. Most statements textbook knowledge and one ratio; modality alone intentionally does not prove morphology. |
+| matchingfix26-04 | B | Useful two-factor control and repeated match correctly handled; EL50 read directly, one division, mostly direct conclusions. Stronger reinforcement, not high novelty. |
+| matchingfix26-05 | B | Formula and units correct, multiple equivalent volumes accepted; mostly arithmetic from fully given inputs, no independent mechanistic experiment. |
+| qualityreal27-01 | A | Primary table 2 independently verified from institute-hosted published PDF. Allosteric structure/kinetics dissociated with parameter/curve reasoning, optimization and model limitations. |
+| qualityreal27-02 | A | Primary tables 3 and 4 independently confirmed from journal PDF. Cross-mutant compensation, separate metal ion/enzyme amount controls, rates not fractions, three nontrivial ratios. |
+| qualitycarbon27-01 | A | Restricted three-step positional 13C and pool model, reconstruct transfer stoichiometry, distinguish two isotopomers, calculate pyro-label and ATP balance; 6 real structure references and 3 network reactions. |
+| qualitycarbon27-02 | A | Two pathways converge on same glycine but distinguish N and C provenance; pools vs cumulative flux; 6 chemical nodes and 4 reaction branches/steps checked. |
+| qualitycarbon27-03 | A | Carbon transport separated from reducing equivalents and energy, independent rescue and isotope experiment, 5 chemical nodes/5 reactions; distinct pools retained after partial rescue. |
+| ancontrast20-03 | B | Three genuine published sections, correct B/C scale and tissue identity. Strong practical framing but several distractors absurd (blue light from chromosomes), most photo comparisons or simple ratios. |
+| final103carb02 | A | Recover hidden branch fraction and nucleotide output from CO2, then independently balance net ATP, pyruvate, carbon and both NAD(P)H; compact mathematically coherent Part III. |
+| qualityw19-02 | A | Track intermediates by molecule not fragments; chemical excision vs physical release and independent ATPase profile. Clarify baseline no excessive accumulation and limitation not total arrest. |
+| qualityw12-04 | A | Reciprocal genotype controls and RNA sequence rescue; normalization distinguishes absolute insertion count, frequency and restored excess; causality separated from single-organism sterility. |
+| qualityanat18-02 | B | Real striated micrograph with correct point and approximately 10–12 repeats. Physical scale not inferred; model separately checks sliding; modest complexity, useful image practice. |
+| qualityw20-01 | A | Independent NH3 permeability, H secretion and proximal ammonium production disambiguate equal acidic urine pH; quantitative acid excretion; functional profiles not clinical diagnosis. |
+| final104mic01 | A | Infer true growth yield, maintenance intercept and crossover; transfer to counterfactual common maintenance. Table values correct; long title clipping is cosmetic and guarded. |
+| final108photo04 | A | Power≠quantum flux, PS-specific successful excitations and min-limited optimization require piecewise reasoning; optimal fraction not max absorption. Independently exact 15/22 and 486/11. |
+| final104vert05 | B | Controlled lineage table and interpretation of population vs individual fate; direct values and simple denominator, no perturbational follow-up. |
+| qualityw17-01 | A | Constitutional formulas and independent substrate rescue recover three reaction steps; mixed isotope probabilities, alternative ATP opportunity cost. Distinct from new SGAT/SHMT branch. |
+
+Артефакты: `evidence-audit-wave29.json` (оценки prepatch + SHA + exact projections), `evidence-audit-wave29-snapshot.json`, `evidence-audit-wave29-check.py`, `evidence-audit-wave29-patch.json`, `evidence-audit-wave29-curation-optional.json`, 4 contact sheets.

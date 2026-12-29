@@ -1,0 +1,589 @@
+{
+  "rubric": {
+    "dimensions": [
+      "imageDependency",
+      "novelTransfer",
+      "multiStepInference",
+      "distractors",
+      "partialCredit",
+      "noAnswerLeakage"
+    ],
+    "selection": "10 активных ещё не оценённых inv и 10 histo -real29 с подлинной фотографией/рисунком; шкала соответствует предыдущей независимой проверке. Оценка именно визуальной timed projection: высокая теоретическая ценность табличной модели отдельно отмечена, но C если фото не нужно. Для A необходимо многозвенное новое доказательство по изображению; B — изображение реально нужно хотя бы для части ответов.",
+    "counts": {
+      "C": 18,
+      "B": 2
+    }
+  },
+  "grades": {
+    "invnewb22-real158:2:1": "C",
+    "invnewb24-real158:2:1": "C",
+    "invnewb26-real158:2:1": "C",
+    "invnewb27-real158:2:1": "C",
+    "invnewb17-real158:2:1": "C",
+    "invnewb25-real158:2:1": "C",
+    "invnewb30-real158:2:1": "C",
+    "invnewb30-real158:4:2": "C",
+    "invnewb28-real158:2:1": "C",
+    "invnew24-real158:2:1": "B",
+    "qualityw14-03-real29:4:0": "C",
+    "qualityw14-03-real29:5:1": "C",
+    "qualityw15-02-real29:4:0": "C",
+    "qualityw15-02-real29:5:1": "C",
+    "qualityw20-03-real29:4:0": "C",
+    "qualityhisto21-02-real29:4:0": "B",
+    "qualityhisto21-02-real29:3:1": "C",
+    "qualityhisto21-02-real29:5:2": "C",
+    "qualityhisto21-02-real29:5:3": "C",
+    "qualityhisto21-02-real29:5:4": "C"
+  },
+  "details": [
+    {
+      "key": "invnewb22-real158:2:1",
+      "id": "invnewb22-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3247",
+      "grade": "C",
+      "score": 4,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 0,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "5/5 учебниковых утверждений; название стадии и принадлежность даны.",
+      "visualScientificCheck": "Подлинная микрофотография компактной личинки с парными щетинистыми придатками; точное распознавание трёх гомологичных пар не следует из перекрывающихся контуров. Ключ [1,0,1,1,0] согласуется с биологией.",
+      "upgrade": "Нейтрально обозначить придатки; сопоставить снимки двух стадий, добавить данные появления сегментов и независимого наблюдения науплиального глаза.",
+      "answer": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclopoid_nauplius.png"
+    },
+    {
+      "key": "invnewb24-real158:2:1",
+      "id": "invnewb24-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3249",
+      "grade": "C",
+      "score": 5,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 1,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "5/5: стрелка и цвет описаны, тип выделительного органа и последующая физиология учебниковые.",
+      "visualScientificCheck": "Жёлтая стрелка действительно на тонкие светлые трубочки около оранжевого содержимого; отдельно видны белые ветвящиеся трахейные нити. Без прослеживания соединения это источник-идентификация, не независимое доказательство. Ключ корректен при данной идентификации.",
+      "upgrade": "Убрать наводящее описание стрелки, добавить снимок соединения трубочек с кишкой и модельный параллельный опыт с красителем/ионным транспортом.",
+      "answer": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Malphigian_tubules_of_a_dissected_cockroach.tif"
+    },
+    {
+      "key": "invnewb26-real158:2:1",
+      "id": "invnewb26-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3251",
+      "grade": "C",
+      "score": 4,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 0,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "5/5: жужжальца явно описаны, все утверждения из учебника.",
+      "visualScientificCheck": "Виден длинноногий двукрылый с единственной широкой парой крыльев; у оснований есть маленькие структуры. Не измеряет подъёмную силу. Ключ [1,0,1,1,0] верен.",
+      "upgrade": "Три нейтральных увеличенных изображения грудных сегментов; сопоставление гомологий плюс раздельный эксперимент с нагрузкой/удалением жужжалец.",
+      "answer": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Crane_fly_halteres.jpg"
+    },
+    {
+      "key": "invnewb27-real158:2:1",
+      "id": "invnewb27-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3252",
+      "grade": "C",
+      "score": 5,
+      "dimensions": {
+        "imageDependency": 1,
+        "novelTransfer": 0,
+        "multiStepInference": 0,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "3–4/5 без рисунка; разрез и правильный план подсказывает ответ; остальные буквальные и общеизвестные.",
+      "visualScientificCheck": "Подлинная схема правильного морского ежа; у данного экземпляра рот и анус противоположны, не обобщать на неправильных ежей. На рисунке сохранены английские подписи intestine/tube foot/spine и др.; это подсказка к морфологии. Ключ [1,0,1,0,1].",
+      "upgrade": "Убрать все прямые диагностические подписи, сравнить плоскости рассечения правильного и неправильного ежа, связать топологию каналов с независимым экспериментом.",
+      "answer": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "imageSource": "https://doi.org/10.3389/fcell.2020.587320"
+    },
+    {
+      "key": "invnewb17-real158:2:1",
+      "id": "invnewb17-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3242",
+      "grade": "C",
+      "score": 5,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 1,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "5/5: округлый профиль над кишкой описан, остальное учебниковое.",
+      "visualScientificCheck": "В срезе виден профиль над сложным кишечным просветом, совместимый со спинным сосудом; направление нельзя доказать статическим срезом. Ключ [1,0,1,0,1] корректен.",
+      "upgrade": "Сопоставить две нейтрально размеченные области без цветовой подсказки, добавить серию кадров сокращения сосуда и трассировку крови/целомической жидкости.",
+      "answer": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Earthworm_cross_section.jpg"
+    },
+    {
+      "key": "invnewb25-real158:2:1",
+      "id": "invnewb25-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3250",
+      "grade": "C",
+      "score": 5,
+      "dimensions": {
+        "imageDependency": 1,
+        "novelTransfer": 0,
+        "multiStepInference": 0,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "4/5 с высокой уверенностью: прямо предложено сравнить зачатки по ходу развития, B–F и G выводятся из буквенной последовательности.",
+      "visualScientificCheck": "Схема действительно показывает A–G, крыловые зачатки и взрослую форму G. Не следует по рисунку утверждать рацион. Ключ [1,0,1,1,0].",
+      "upgrade": "Предъявить стадии в случайном порядке, обозначить масштаб; сравнить относительный размер и положение крыловых зачатков, учесть стадийность и диагностические признаки, добавить модельные данные экдизона.",
+      "answer": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grasshopper_growth.png"
+    },
+    {
+      "key": "invnewb30-real158:2:1",
+      "id": "invnewb30-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3255",
+      "grade": "C",
+      "score": 4,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 0,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "5/5: яркие стержни уже названы, остальные утверждения тривиальны/учебниковые.",
+      "visualScientificCheck": "В поляризованном свете видны яркие линейные структуры в отростках; само изображение не доказывает минералогию или точное число скрытых выростов. Ключ [1,0,1,0,1].",
+      "upgrade": "Сравнить тот же препарат в обычном и поляризованном свете, нейтрально обозначить стержни и добавить контролируемую декальцинацию с количественной морфометрией.",
+      "answer": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skeleton_of_a_pluteus_larva.jpg"
+    },
+    {
+      "key": "invnewb30-real158:4:2",
+      "id": "invnewb30-real158",
+      "part": 4,
+      "index": 2,
+      "photoId": "h3255",
+      "grade": "C",
+      "score": 4,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 0,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "4/4 словарное соответствие без препарата.",
+      "visualScientificCheck": "Изображение даёт реальный скелет, но четыре концепта не привязаны к наблюдаемым участкам, реснички и метаморфоз здесь не установлены. Ключ [1,2,3,0].",
+      "upgrade": "Привязать сопоставление к отмеченным на реальном снимке участкам и отдельным микрофото ресничных полос, а метаморфоз проверять серией стадий.",
+      "answer": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skeleton_of_a_pluteus_larva.jpg"
+    },
+    {
+      "key": "invnewb28-real158:2:1",
+      "id": "invnewb28-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3253",
+      "grade": "C",
+      "score": 6,
+      "dimensions": {
+        "imageDependency": 1,
+        "novelTransfer": 0,
+        "multiStepInference": 0,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "3/5 строго без иллюстрации; два оставшихся относятся к j/k и h/i, это буквальное чтение рисунка без нового анализа.",
+      "visualScientificCheck": "Рисунок голотурии показывает ветвящуюся структуру рядом с кишечником и задним отделом; текст не раскрывает j/k. Веб-открытие первоисточника PeerJ не удалось; точная легенда не была повторно подтверждена, ключ [1,0,1,1,0] согласуется с видимой топологией и имеющейся атрибуцией.",
+      "upgrade": "Увеличить буквенные указатели при зуме; сопоставить направления потока после двух независимых вмешательств в сокращение клоаки и дыхательное дерево.",
+      "answer": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "imageSource": "https://doi.org/10.7717/peerj.16252"
+    },
+    {
+      "key": "invnew24-real158:2:1",
+      "id": "invnew24-real158",
+      "part": 2,
+      "index": 1,
+      "photoId": "h3338",
+      "grade": "B",
+      "score": 7,
+      "dimensions": {
+        "imageDependency": 2,
+        "novelTransfer": 0,
+        "multiStepInference": 1,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 1
+      },
+      "withoutImage": "2–3/5 уверенно: B уже назван насекомым, неспецифический наружный скелет не доказывает класс, точный подсчёт C невозможен из подсказки. A и C всё же требуют классификации фото для пунктов 1/4.",
+      "visualScientificCheck": "A демонстрирует паука с ногами на просоме; B жук, видны усики; C согнутая сегментированная многоножка. Мандибулы/хелицеры непосредственно не показаны и требуют таксономического вывода. Ключ [1,1,0,1,0]. Низкий B, не A: простая тагматизация.",
+      "upgrade": "Убрать идентификацию B из текста; добавить хорошо разрешённый вид ротовых придатков, два похожих внешне таксона и механизм размещения сегментов.",
+      "answer": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ctenus_sp_-_PE_Chandless_-_Techuser(001).jpg"
+    },
+    {
+      "key": "qualityw14-03-real29:4:0",
+      "id": "qualityw14-03-real29",
+      "part": 4,
+      "index": 0,
+      "photoId": "h55",
+      "grade": "C",
+      "score": 9,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 2,
+        "multiStepInference": 2,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "5/5 по авторской таблице Wnt/O₂/GS/выживания, без фото. Сильная теоретическая модель, но изображение не нужно.",
+      "visualScientificCheck": "Фото h55 реальный срез печени с указателем; само не показывает экспрессию GS, Wnt или распределение O₂. Все 5 соответствий таблице правильны.",
+      "upgrade": "Добавить парные реальные иммуногистохимические изображения GS/β-катенина с нейтральными метками и количественной зональной морфометрией, а таблицу связать с их идентификацией.",
+      "answer": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Central_vein.JPG"
+    },
+    {
+      "key": "qualityw14-03-real29:5:1",
+      "id": "qualityw14-03-real29",
+      "part": 5,
+      "index": 1,
+      "photoId": "h55",
+      "grade": "C",
+      "score": 6,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 1,
+        "multiStepInference": 2,
+        "distractors": 1,
+        "partialCredit": 0,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "100% расчёт доступен без изображения: (2090−790)/2090×100=62.2009569378%.",
+      "visualScientificCheck": "Модель отделена от среза. Ключ верен, падение суммарной GS объясняется числом живых клеток.",
+      "upgrade": "Дать исходные количества клеток из парных сегментированных реальных микрографий, не выдавать число в тексте; проверить сохранение GS на живую клетку.",
+      "answer": 62.20095693779904,
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Central_vein.JPG"
+    },
+    {
+      "key": "qualityw15-02-real29:4:0",
+      "id": "qualityw15-02-real29",
+      "part": 4,
+      "index": 0,
+      "photoId": "h39",
+      "grade": "C",
+      "score": 9,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 2,
+        "multiStepInference": 2,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "5/5 по таблице жидкости/муцина/доли выхода/замены слизи, без фото. Модель хорошая (не визуальная).",
+      "visualScientificCheck": "Реальная микрофотография бронха с поверхностным эпителием и глубокими железами; не доказывает отдельно функциональные дефекты. Ключ [2,3,0,1,4] проверен.",
+      "upgrade": "Включить размеченные серийные срезы/локальные окраски серозных и слизистых отделов, сравнение с конкретными измерительными участками и нейтральными группами.",
+      "answer": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Normal_bronchus_(7471756698).jpg"
+    },
+    {
+      "key": "qualityw15-02-real29:5:1",
+      "id": "qualityw15-02-real29",
+      "part": 5,
+      "index": 1,
+      "photoId": "h39",
+      "grade": "C",
+      "score": 4,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 1,
+        "distractors": 1,
+        "partialCredit": 0,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "100%: (20×0.90)/(100×0.90)×100=20%; никакой фотографии.",
+      "visualScientificCheck": "Ключ 20% верен; фото не измеряет выход муцина.",
+      "upgrade": "Использовать реальные количественные поля окрашивания и сопоставление с продукцией и выходом; отделить количество секрета от доли выхода.",
+      "answer": 20,
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Normal_bronchus_(7471756698).jpg"
+    },
+    {
+      "key": "qualityw20-03-real29:4:0",
+      "id": "qualityw20-03-real29",
+      "part": 4,
+      "index": 0,
+      "photoId": "h3005",
+      "grade": "C",
+      "score": 9,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 2,
+        "multiStepInference": 2,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "5/5 по таблице и объяснённым пробам, без снимка. Сильный теоретический функциональный анализ.",
+      "visualScientificCheck": "Реальный SEM улитки с тремя рядами V-образных структур НВК и зоной ВВК; сам не подтверждает токи/экзоцитоз. Ключ [1,4,5,0,3] проверен по матрице WT/A–E.",
+      "upgrade": "Сделать функциональные группы зависимыми от опознавания нейтрально обозначенных рядов и сравнения реальных SEM после разных вмешательств; добавить нормальные/патологические электрофизиологические traces.",
+      "answer": [
+        1,
+        4,
+        5,
+        0,
+        3
+      ],
+      "imageSource": "https://doi.org/10.1371/journal.pone.0030577"
+    },
+    {
+      "key": "qualityhisto21-02-real29:4:0",
+      "id": "qualityhisto21-02-real29",
+      "part": 4,
+      "index": 0,
+      "photoId": "h3006",
+      "grade": "B",
+      "score": 9,
+      "dimensions": {
+        "imageDependency": 1,
+        "novelTransfer": 1,
+        "multiStepInference": 1,
+        "distractors": 2,
+        "partialCredit": 2,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "3/5 по траекториям и таблице; первые два требуют кадра 2 для определения относительной толщины левой/правой ветви.",
+      "visualScientificCheck": "Реальный кадр 2 показывает более толстую левую нижнюю и тонкую правую ветвь. Costa et al. eLife 104069, Fig.1G–I подтверждают перифериеподобное/центральноподобное обозначение по толщине 3–5 мкм от T; настоящие мишени иннервации в культуре не доказаны. Ключ [2,3,4,1,0].",
+      "upgrade": "Скрыть преждевременные A/B анатомические соответствия, дать нейтральные ориентации на нескольких кадрах и измерения EB3 с фотографически определяемой ветвью.",
+      "answer": [
+        2,
+        3,
+        4,
+        1,
+        0
+      ],
+      "imageSource": "https://doi.org/10.7554/eLife.104069"
+    },
+    {
+      "key": "qualityhisto21-02-real29:3:1",
+      "id": "qualityhisto21-02-real29",
+      "part": 3,
+      "index": 1,
+      "photoId": "h3006",
+      "grade": "C",
+      "score": 8,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 1,
+        "multiStepInference": 2,
+        "distractors": 1,
+        "partialCredit": 2,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "5/5 из таблицы, координат и анатомической информации из текста.",
+      "visualScientificCheck": "Из 5 траекторий каждой ветви действительно 4 положительные; это выборка растущих плюс-концов, не все микротрубочки. Различия X/Y проверены, обязательного синапса в соме нет. Ключ [1,0,1,0,1].",
+      "upgrade": "Дать сами реальные кинограммы и шкалы вместо готовых координат; просить определить направление и отнести к ветви на микрофотографии.",
+      "answer": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "imageSource": "https://doi.org/10.7554/eLife.104069"
+    },
+    {
+      "key": "qualityhisto21-02-real29:5:2",
+      "id": "qualityhisto21-02-real29",
+      "part": 5,
+      "index": 2,
+      "photoId": "h3006",
+      "grade": "C",
+      "score": 4,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 1,
+        "distractors": 1,
+        "partialCredit": 0,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "100% по координатам: 0.25/0.20=1.25.",
+      "visualScientificCheck": "Ключ 1.25 верен, не средняя скорость ветвей.",
+      "upgrade": "Измерять наклоны двух линий на кинограммах с осями и самостоятельной привязкой к ветвям.",
+      "answer": 1.25,
+      "imageSource": "https://doi.org/10.7554/eLife.104069"
+    },
+    {
+      "key": "qualityhisto21-02-real29:5:3",
+      "id": "qualityhisto21-02-real29",
+      "part": 5,
+      "index": 3,
+      "photoId": "h3006",
+      "grade": "C",
+      "score": 4,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 0,
+        "multiStepInference": 1,
+        "distractors": 1,
+        "partialCredit": 0,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "100% по таблице: (26−6)/26×100=76.9230769231%.",
+      "visualScientificCheck": "Ключ верен; знаменатель исходная категория, не все частицы.",
+      "upgrade": "Предложить самостоятельно подсчитать грузы на реальной последовательности кадров с направлением от T.",
+      "answer": 76.92307692307692,
+      "imageSource": "https://doi.org/10.7554/eLife.104069"
+    },
+    {
+      "key": "qualityhisto21-02-real29:5:4",
+      "id": "qualityhisto21-02-real29",
+      "part": 5,
+      "index": 4,
+      "photoId": "h3006",
+      "grade": "C",
+      "score": 6,
+      "dimensions": {
+        "imageDependency": 0,
+        "novelTransfer": 1,
+        "multiStepInference": 2,
+        "distractors": 1,
+        "partialCredit": 0,
+        "noAnswerLeakage": 2
+      },
+      "withoutImage": "100% по таблице и явно данным смещениям: (52−21)/40−(12−21)/40=1.0 мкм.",
+      "visualScientificCheck": "Ключ верен; 0.775−(−0.225)=1.0, знаковое среднее не длина пройденного пути.",
+      "upgrade": "Требовать сначала выделить направления на кадре/траекторной серии и самостоятельно получить интервалы смещения; дать контроль перекрывающихся треков.",
+      "answer": 1,
+      "imageSource": "https://doi.org/10.7554/eLife.104069"
+    }
+  ],
+  "strongest": [
+    "invnew24-real158:2:1",
+    "qualityhisto21-02-real29:4:0"
+  ],
+  "worst": [
+    "invnewb22-real158:2:1",
+    "invnewb26-real158:2:1",
+    "invnewb30-real158:4:2"
+  ],
+  "defects": [
+    "Все 6 histo расчётных/TF проекций и 3 модельных соответствия не используют подлинный снимок; не считать их визуальными доказательными ЗЭ задачами.",
+    "h3252: сохранены прямые английские подписи (intestine, spine, tube foot), частичная утечка в морфологических проекциях.",
+    "h3253: первоисточник PeerJ 16252 недоступен при повторном обращении; точная буквенная легенда не подтверждена вновь, не менять ключ без первоисточника.",
+    "Нет выявленной числовой ошибки в 5 проверенных numeric полях."
+  ],
+  "notReviewed": [],
+  "primaryChecks": [
+    "https://elifesciences.org/articles/104069"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "labels": [
+    {
+      "id": "qualitytf16-06",
+      "label": "B",
+      "score": 8,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      }
+    },
+    {
+      "id": "qualitytf16-10",
+      "label": "C",
+      "score": 6,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      }
+    },
+    {
+      "id": "qualitytf16-11",
+      "label": "C",
+      "score": 6,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      }
+    },
+    {
+      "id": "qualitytf16-12",
+      "label": "C",
+      "score": 6,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      }
+    }
+  ],
+  "note": "Independent scientific audit of four new weak-depth matrices; verified keys, but decorative images/recall are not evidence-dependent."
+}

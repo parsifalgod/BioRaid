@@ -1,0 +1,1769 @@
+[
+  {
+    "id": "zoo-b201",
+    "group": "bird",
+    "name": "Чернозобая гагара",
+    "latin": "Gavia arctica",
+    "order": "Гагарообразные — Gaviiformes",
+    "family": "Гагаровые — Gaviidae",
+    "genus": "Гагары — Gavia",
+    "species": "Чернозобая гагара — Gavia arctica",
+    "images": [
+      {
+        "file": "birds/zoo-b201-a.webp",
+        "view": "Чучело — профиль",
+        "credit": "Gunnar Creutz; этикетка закрыта; WebP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gavia_arctica_(taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_7983.jpg"
+      },
+      {
+        "file": "birds/zoo-b201-b.webp",
+        "view": "Другой музейный экземпляр",
+        "credit": "Emőke Dénes; WebP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ma_-_Gavia_arctica_-_1.jpg"
+      }
+    ],
+    "traits": [
+      {
+        "label": "Серая окраска затылка и темени, тёмное горло",
+        "correct": true,
+        "explanation": "Брачный наряд: серый верх головы контрастирует с горлом."
+      },
+      {
+        "label": "Перьевые «ушки» и объёмный рыжий воротник",
+        "correct": false,
+        "explanation": "Это характерно для чомги в брачном наряде."
+      },
+      {
+        "label": "Белое поле боковой части тела около заднего края крыла",
+        "correct": true,
+        "explanation": "Белое поле снизу на боку помогает отделить вид от тихоокеанской гагары."
+      },
+      {
+        "label": "Ряды белых прямоугольных пятен на тёмной спине",
+        "correct": true,
+        "explanation": "Характерный рисунок брачного оперения."
+      },
+      {
+        "label": "Клюв тонкий, резко загнут вверх",
+        "correct": false,
+        "explanation": "Клюв прямой, без изгиба вверх."
+      },
+      {
+        "label": "Ноги сильно смещены к заднему концу туловища",
+        "correct": true,
+        "explanation": "Хорошо видно на боковой фотографии: положение выгодно при плавании."
+      },
+      {
+        "label": "Белые линии на шее ориентированы иначе, чем крупные пятна спины",
+        "correct": true,
+        "explanation": "Мелкая полосатость шеи и крупные белые пятна спины образуют разные по масштабу рисунки."
+      }
+    ],
+    "features": [
+      {
+        "label": "Добывает рыбу, преследуя её под водой",
+        "correct": true,
+        "explanation": "Толчки ног позволяют эффективно двигаться при нырянии."
+      },
+      {
+        "label": "Между пальцами нет перепонки, вместо неё отдельные лопасти",
+        "correct": false,
+        "explanation": "Такие лопасти типичны для поганок; у гагар пальцы с перепонкой."
+      },
+      {
+        "label": "Обычно устраивает гнездо у самой воды",
+        "correct": true,
+        "explanation": "Птицы плохо продвигаются по суше из-за положения ног и чаще гнездятся близко к воде."
+      },
+      {
+        "label": "Регулярно взлетает без разбега с сухого берега",
+        "correct": false,
+        "explanation": "Тяжёлая водная птица обычно разгоняется по поверхности воды."
+      }
+    ],
+    "explanation": "На общем виде видны заднее положение ног, шахматный рисунок спины и белое боковое поле. Вместе с серой головой они позволяют отличить чернозобую гагару от других гагар.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР, ч. 2, Просвещение, 1974, с. 22",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "Cornell Lab — Arctic Loon",
+        "url": "https://www.allaboutbirds.org/guide/Arctic_Loon/id"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b241",
+    "group": "bird",
+    "name": "Беркут",
+    "latin": "Aquila chrysaetos",
+    "order": "Ястребообразные — Accipitriformes",
+    "family": "Ястребиные — Accipitridae",
+    "genus": "Орлы — Aquila",
+    "species": "Беркут — Aquila chrysaetos",
+    "images": [
+      {
+        "file": "birds/zoo-b241-a.webp",
+        "view": "Чучело — профиль",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-6373; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810018339",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b241-b.webp",
+        "view": "Другой музейный экземпляр — раскрытые крылья и хвост",
+        "credit": "Nícola Duran Gurnsey; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 2009-4177; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/858397823",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": false,
+        "label": "На расправленном хвосте нет тёмной вершины, он целиком белый",
+        "explanation": "Белое основание с широким тёмным концом видно на расправленном хвосте; сплошь белый хвост взрослого орлана иного типа."
+      },
+      {
+        "correct": false,
+        "label": "Рулевые перья образуют глубокую раздвоенную вилку",
+        "explanation": "Такая форма характерна прежде всего для коршунов."
+      },
+      {
+        "correct": true,
+        "label": "Оперение затылка отличается более светлым золотисто-бурым оттенком",
+        "explanation": "Признак орла особенно информативен на хорошо сохранившемся препарате."
+      },
+      {
+        "correct": true,
+        "label": "Туловище массивное, крупная голова с крючковатым клювом",
+        "explanation": "Это облик крупного дневного хищника, не сокола небольшого размера."
+      },
+      {
+        "correct": true,
+        "label": "Цевка оперена до основания пальцев",
+        "explanation": "Это признак группы настоящих орлов, в отличие от орланов с голой нижней цевкой."
+      },
+      {
+        "correct": true,
+        "label": "Когти крупные и изогнутые; пальцы образуют мощную хватательную лапу",
+        "explanation": "Приспособление к захвату относительно крупной наземной добычи."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "У молодых птиц характерный рисунок хвоста отличается от взрослых",
+        "explanation": "У молодого заметны обширная белая основа и тёмная вершина хвоста."
+      },
+      {
+        "correct": false,
+        "label": "Крупные особи способны только заглатывать добычу целиком",
+        "explanation": "Крупный корм разрывают клювом и лапами."
+      },
+      {
+        "correct": true,
+        "label": "Гнёзда размещаются в том числе на скальных уступах и крупных деревьях",
+        "explanation": "Места гнездования зависят от ландшафта."
+      },
+      {
+        "correct": false,
+        "label": "Вид специализирован на ловле рыбы с поверхности как скопа",
+        "explanation": "Рацион разнообразен; рыболовная специализация скопы здесь отсутствует."
+      },
+      {
+        "correct": true,
+        "label": "Часто добывает наземных млекопитающих и птиц",
+        "explanation": "Использует быстрый налёт, а не только парение в поисках падали."
+      }
+    ],
+    "explanation": "В первую очередь разделяйте орлов и орланов по оперению ног, затем оцените голову и хвост. От близких Aquila, особенно тёмных возрастных нарядов, нужны дополнительные детали; каталожный экземпляр и его признаки следует различать.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 64",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-6373 (GBIF occurrence 1810018339)",
+        "url": "https://www.gbif.org/occurrence/1810018339"
+      },
+      {
+        "title": "Музейный каталог MZB 2009-4177 (GBIF occurrence 858397823)",
+        "url": "https://www.gbif.org/occurrence/858397823"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b242",
+    "group": "bird",
+    "name": "Болотная сова",
+    "latin": "Asio flammeus",
+    "order": "Совообразные — Strigiformes",
+    "family": "Совиные — Strigidae",
+    "genus": "Ушастые совы — Asio",
+    "species": "Болотная сова — Asio flammeus",
+    "images": [
+      {
+        "file": "birds/zoo-b242-a.webp",
+        "view": "Чучело — лицевой рисунок",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-8047; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810022003",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b242-b.webp",
+        "view": "Другой музейный экземпляр — общий вид",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-9072; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810013614",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": false,
+        "label": "Вокруг обоих глаз лежит одно равномерное охристое поле без обособленных тёмных пятен",
+        "explanation": "Напротив, вокруг глаз отчётливо видно тёмное оперение."
+      },
+      {
+        "correct": false,
+        "label": "Верх головы украшен длинными высокими постоянно поднятыми перьевыми ушами",
+        "explanation": "У болотной совы пучки короткие и часто не заметны; у ушастой совы бывают длинные."
+      },
+      {
+        "correct": true,
+        "label": "На верхней стороне сложенного крыла крупные контрастные светлые отметины, не сплошной тёмный цвет",
+        "explanation": "Этот рисунок хорошо различим на боковой фотографии и дополняет лицевую диагностику."
+      },
+      {
+        "correct": false,
+        "label": "На лице выражены многочисленные мелкие концентрические кольца и тёмная «борода»",
+        "explanation": "Такое сочетание типично бородатой неясыти."
+      },
+      {
+        "correct": true,
+        "label": "На светлом лицевом диске тёмные поля вокруг глаз",
+        "explanation": "Это полезный отличительный признак болотной совы."
+      },
+      {
+        "correct": true,
+        "label": "Видны продольные пестрины на светлой груди",
+        "explanation": "Характерный рисунок передней стороны корпуса."
+      }
+    ],
+    "features": [
+      {
+        "correct": false,
+        "label": "Охотится только внутри леса, никогда над полями",
+        "explanation": "Предпочитает открытые пространства, где выслеживает грызунов."
+      },
+      {
+        "correct": false,
+        "label": "Перьевые пучки на голове служат наружными ушными раковинами",
+        "explanation": "Это перья; слуховые отверстия располагаются под оперением."
+      },
+      {
+        "correct": true,
+        "label": "Может охотиться днём или в сумерках",
+        "explanation": "Не все совы исключительно ночные; болотная часто активна в светлое время."
+      },
+      {
+        "correct": false,
+        "label": "Основной корм — крупные дневные насекомые, схваченные с присады как у сизоворонки",
+        "explanation": "Рацион болотной совы преимущественно из мелких грызунов."
+      },
+      {
+        "correct": true,
+        "label": "Гнездится на земле, часто среди открытой влажной растительности",
+        "explanation": "Это отличает её биологию от многих лесных сов."
+      }
+    ],
+    "explanation": "У Asio flammeus важнее всего тёмный рисунок вокруг глаз, светлый лицевой диск и характер пестрин. Высота перьевых пучков зависит от позы; их отсутствие само по себе не доказывает вид.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 138",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-8047 (GBIF occurrence 1810022003)",
+        "url": "https://www.gbif.org/occurrence/1810022003"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-9072 (GBIF occurrence 1810013614)",
+        "url": "https://www.gbif.org/occurrence/1810013614"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b262",
+    "group": "bird",
+    "name": "Мохноногий сыч",
+    "latin": "Aegolius funereus",
+    "order": "Совообразные — Strigiformes",
+    "family": "Совиные — Strigidaе",
+    "genus": "Мохноногие сычи — Aegolius",
+    "species": "Мохноногий сыч — Aegolius funereus",
+    "images": [
+      {
+        "file": "birds/zoo-b262-a.webp",
+        "view": "Чучело — лицо и профиль",
+        "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0320; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://digitaltmuseum.se/0210216559040/",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b262-b.webp",
+        "view": "Другой музейный экземпляр — анфас",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-8357; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810016115",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b262-c.webp",
+        "view": "Другой музейный экземпляр — спина",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-3322; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810022362",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "Выраженный округлый светлый диск лица с тёмной каймой",
+        "explanation": "Границы лицевого диска хорошо заметны."
+      },
+      {
+        "correct": false,
+        "label": "Клюв длинный и совершенно прямой",
+        "explanation": "Видимый конец клюва загнут."
+      },
+      {
+        "correct": true,
+        "label": "На буром фоне головы светлые точки",
+        "explanation": "Они контрастируют с тёмной макушкой."
+      },
+      {
+        "correct": true,
+        "label": "Глаза направлены вперёд и клюв короткий крючковатый",
+        "explanation": "Совиный облик."
+      },
+      {
+        "correct": false,
+        "label": "Лицевой диск практически не сформирован, голова плоская",
+        "explanation": "У этого вида он выражен."
+      },
+      {
+        "correct": false,
+        "label": "На голове длинные выступающие ушки из перьев",
+        "explanation": "Для этого сыча они не характерны."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Может использовать старые дупла дятлов",
+        "explanation": "В полостях гнездится."
+      },
+      {
+        "correct": true,
+        "label": "Ночная слуховая охота играет важную роль",
+        "explanation": "Лицевой диск помогает собирать звуки."
+      },
+      {
+        "correct": true,
+        "label": "В основном охотится на мелких млекопитающих",
+        "explanation": "Полевки входят в рацион."
+      },
+      {
+        "correct": false,
+        "label": "Мелкие лесные млекопитающие не входят в рацион, зато обычны плоды и семена",
+        "explanation": "Грызуны — ключевая добыча."
+      }
+    ],
+    "explanation": "От воробьиного сыча отличается крупнее и более округлой головой с отчётливым светлым лицевым диском. Мохнатая цевка характерна, но её наличие не уникально.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 140",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог SKABM0320 (GBIF occurrence 6248259314)",
+        "url": "https://www.gbif.org/occurrence/6248259314"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-8357 (GBIF occurrence 1810016115)",
+        "url": "https://www.gbif.org/occurrence/1810016115"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-3322 (GBIF occurrence 1810022362)",
+        "url": "https://www.gbif.org/occurrence/1810022362"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b263",
+    "group": "bird",
+    "name": "Воробьиный сыч",
+    "latin": "Glaucidium passerinum",
+    "order": "Совообразные — Strigiformes",
+    "family": "Совиные — Strigidaе",
+    "genus": "Воробьиные сычи — Glaucidium",
+    "species": "Воробьиный сыч — Glaucidium passerinum",
+    "images": [
+      {
+        "file": "birds/zoo-b263-a.webp",
+        "view": "Чучело — брюшная сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.257422; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434113986",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b263-b.webp",
+        "view": "То же чучело — боковая сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.257422; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434113986",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b263-c.webp",
+        "view": "Другой музейный экземпляр — рисунок спины",
+        "credit": "Natural History Museum Rotterdam; NMR998900001999; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/2570358152",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "Голова небольшая и лицевой диск слабо выражен",
+        "explanation": "Меньше контрастной лицевой каймы, чем у мохноногого сыча."
+      },
+      {
+        "correct": true,
+        "label": "Светлые крапины на буром верху",
+        "explanation": "Пятнистость типична."
+      },
+      {
+        "correct": false,
+        "label": "Огромный круглый диск лица занимает почти всю переднюю поверхность головы",
+        "explanation": "Такой вид скорее напоминает неясыть."
+      },
+      {
+        "correct": false,
+        "label": "На голове массивные перьевые уши",
+        "explanation": "Отсутствуют."
+      },
+      {
+        "correct": true,
+        "label": "Светлые крапины различимы и на спинной стороне",
+        "explanation": "Видны на экземпляре, поставленном спиной."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Может охотиться на мелких птиц и грызунов",
+        "explanation": "Небольшие размеры не исключают позвоночной добычи."
+      },
+      {
+        "correct": true,
+        "label": "Мелкие лесные птицы иногда реагируют на сыча коллективным беспокойством",
+        "explanation": "Такое поведение уменьшает опасность внезапной атаки."
+      },
+      {
+        "correct": false,
+        "label": "Гнездится только на открытом грунте",
+        "explanation": "Обычно использует дупла."
+      },
+      {
+        "correct": false,
+        "label": "Охотится лишь в полной темноте, не проявляет дневной активности",
+        "explanation": "Может быть активен на рассвете и днём."
+      },
+      {
+        "correct": true,
+        "label": "Делает запасы пищи в укрытиях",
+        "explanation": "Это особенно полезно зимой."
+      }
+    ],
+    "explanation": "Небольшой компактный сыч с относительно слабым лицевым диском и характерным рисунком хвоста; сравните с домовым и мохноногим сычами.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 140",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог RMNH.AVES.257422 (GBIF occurrence 2434113986)",
+        "url": "https://www.gbif.org/occurrence/2434113986"
+      },
+      {
+        "title": "Музейный каталог NMR998900001999 (GBIF occurrence 2570358152)",
+        "url": "https://www.gbif.org/occurrence/2570358152"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b288",
+    "group": "bird",
+    "name": "Малая поганка",
+    "latin": "Tachybaptus ruficollis",
+    "order": "Поганкообразные — Podicipediformes",
+    "family": "Поганковые — Podicipedidae",
+    "genus": "Малые поганки — Tachybaptus",
+    "species": "Малая поганка — Tachybaptus ruficollis",
+    "images": [
+      {
+        "file": "birds/zoo-b288-a.webp",
+        "view": "Чучело — профиль, видны лапы",
+        "credit": "Nícola Duran Gurnsey; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 2009-4148; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/858397815",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b288-b.webp",
+        "view": "Другой музейный экземпляр — в диораме",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-6501; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810013641",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": false,
+        "label": "Очень длинный хвост, как у шилохвости",
+        "explanation": "У малой поганки задний контур короткий."
+      },
+      {
+        "correct": true,
+        "label": "Небольшое округлое тело, очень короткий хвост",
+        "explanation": "Малая поганка гораздо компактнее большой чомги."
+      },
+      {
+        "correct": true,
+        "label": "Короткий прямой клюв",
+        "explanation": "Типичный короткий клюв малой поганки."
+      },
+      {
+        "correct": true,
+        "label": "Ноги смещены назад, пальцы имеют отдельные лопасти (если видны)",
+        "explanation": "Поганки приспособлены к плаванию и нырянию."
+      },
+      {
+        "correct": false,
+        "label": "На шее взрослых особей большой пышный рыжий воротник с чёрными краями",
+        "explanation": "Такой воротник у большой чомги."
+      },
+      {
+        "correct": true,
+        "label": "У брачной взрослой птицы рыжевато-каштановые бока шеи",
+        "explanation": "Выражено в брачном наряде, зимой оттенки бледнее."
+      }
+    ],
+    "features": [
+      {
+        "correct": false,
+        "label": "Ходит по суше так же легко, как ворона",
+        "explanation": "Сильно смещенные назад ноги затрудняют ходьбу."
+      },
+      {
+        "correct": true,
+        "label": "Гнездо часто плавающее или прикреплено к водной растительности",
+        "explanation": "Это характерно для поганок."
+      },
+      {
+        "correct": false,
+        "label": "На пальцах общая широкая перепонка, как у гагар",
+        "explanation": "У поганок отдельные пальцевые лопасти."
+      },
+      {
+        "correct": true,
+        "label": "Добывает мелких водных беспозвоночных и других мелких животных",
+        "explanation": "Ныряет на небольших водоёмах."
+      },
+      {
+        "correct": true,
+        "label": "Плавающие птенцы могут отдыхать на спине родителя",
+        "explanation": "Поведение встречается у поганок."
+      }
+    ],
+    "explanation": "Оцени небольшие пропорции тела, короткий клюв, округлую корму и рыжеватую шею. У основания клюва брачного взрослого бывает светлое поле; на старом препарате оно может выцвести.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 20",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог MZB 2009-4148 (GBIF occurrence 858397815)",
+        "url": "https://www.gbif.org/occurrence/858397815"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-6501 (GBIF occurrence 1810013641)",
+        "url": "https://www.gbif.org/occurrence/1810013641"
+      }
+    ],
+    "rankAliases": {
+      "species": [
+        "Малая поганка — Podiceps ruficollis",
+        "Podiceps ruficollis"
+      ],
+      "genus": [
+        "Podiceps"
+      ]
+    },
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b290",
+    "group": "bird",
+    "name": "Большой веретенник",
+    "latin": "Limosa limosa",
+    "order": "Ржанкообразные — Charadriiformes",
+    "family": "Бекасовые — Scolopacidae",
+    "genus": "Веретенники — Limosa",
+    "species": "Большой веретенник — Limosa limosa",
+    "images": [
+      {
+        "file": "birds/zoo-b290-a.webp",
+        "view": "Чучело — профиль",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-3834; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810013010",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b290-b.webp",
+        "view": "Другой музейный экземпляр — тушка сбоку",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.162885.a; кадрирование/маскировка этикеток, WebP",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433961516",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "Длинные ноги и вытянутый силуэт",
+        "explanation": "У большого веретенника пропорции ног и шеи особенно вытянутые."
+      },
+      {
+        "correct": false,
+        "label": "Глубоко вилочковый хвост с длинными косицами",
+        "explanation": "Характернее для крачек или ласточек."
+      },
+      {
+        "correct": false,
+        "label": "Клюв резко загнут вниз дугой",
+        "explanation": "Такая форма характерна для кроншнепов."
+      },
+      {
+        "correct": true,
+        "label": "Длинный, преимущественно прямой клюв",
+        "explanation": "У большого веретенника он прямее, чем у малого."
+      },
+      {
+        "correct": false,
+        "label": "Очень короткий крепкий клюв",
+        "explanation": "Такой клюв у камнешарки, не у веретенника."
+      },
+      {
+        "correct": true,
+        "label": "На музейной тушке заметна контрастная белая область крыла и чёрный конец хвоста",
+        "explanation": "У большого веретенника белая перевязь и чёрная вершина характерны."
+      },
+      {
+        "correct": true,
+        "label": "У брачных взрослых может быть рыжеватое оперение головы и груди",
+        "explanation": "Рисунок низа зависит от сезона и пола."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Добывает беспозвоночных длинным чувствительным клювом",
+        "explanation": "Зондирует мягкий субстрат."
+      },
+      {
+        "correct": true,
+        "label": "Совершает сезонные дальние миграции",
+        "explanation": "Часть популяций мигрирует между Евразией и Африкой или Южной Азией."
+      },
+      {
+        "correct": false,
+        "label": "Гнездится исключительно высоко в древесных кронах",
+        "explanation": "Не типично для веретенников."
+      },
+      {
+        "correct": true,
+        "label": "Типичное гнездовое место — открытые сырые луга",
+        "explanation": "Гнездо расположено на земле."
+      }
+    ],
+    "explanation": "Большой веретенник отличается от малого прежде всего рисунком хвоста и крыльев, а также пропорциями: более длинные ноги и более прямой клюв. Боковое фото не всегда показывает все признаки.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 94",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-3834 (GBIF occurrence 1810013010)",
+        "url": "https://www.gbif.org/occurrence/1810013010"
+      },
+      {
+        "title": "Музейный каталог RMNH.AVES.162885.a (GBIF occurrence 2433961516)",
+        "url": "https://www.gbif.org/occurrence/2433961516"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b294",
+    "group": "bird",
+    "name": "Малая чайка",
+    "latin": "Hydrocoloeus minutus",
+    "order": "Ржанкообразные — Charadriiformes",
+    "family": "Чайковые — Laridae",
+    "genus": "Малые чайки — Hydrocoloeus",
+    "species": "Малая чайка — Hydrocoloeus minutus",
+    "images": [
+      {
+        "file": "birds/zoo-b294-a.webp",
+        "view": "Чучело — раскрытое крыло, вид снизу",
+        "credit": "Florence S. McBride; Yale Peabody Museum; YPM ORN 152742; кадрирование/маскировка этикеток, WebP",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2460524107",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b294-b.webp",
+        "view": "Другой музейный экземпляр — светлая голова",
+        "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 2007-0529-B; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/858397393",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "Клюв сравнительно короткий и тонкий",
+        "explanation": "Пропорции помогают при сравнении с более крупными чайками."
+      },
+      {
+        "correct": true,
+        "label": "Испод поднятого крыла тёмный, хорошо заметна светлая кромка",
+        "explanation": "Это диагностическая особенность взрослой малой чайки."
+      },
+      {
+        "correct": false,
+        "label": "Хвост очень длинный с двумя нитевидными крайними рулевыми",
+        "explanation": "Это признак некоторых крачек и ласточек."
+      },
+      {
+        "correct": false,
+        "label": "Белая линия на переднем крае раскрытого крыла сочетается с широкими черными концами как у озёрной чайки",
+        "explanation": "Рисунок взрослой малой чайки иной, темный испод и светлые концы крыльев."
+      },
+      {
+        "correct": true,
+        "label": "Небольшие компактные пропорции чайки",
+        "explanation": "Меньше большинства знакомых чайковых; без масштаба размер оценивать осторожно."
+      },
+      {
+        "correct": true,
+        "label": "У показанных птиц небольшие тёмные отметины на светлой голове",
+        "explanation": "Зимой и в переходном наряде полный тёмный капюшон отсутствует."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Поедает небольших насекомых и других водных животных",
+        "explanation": "Корм часто подбирает с поверхности воды или ловит в воздухе."
+      },
+      {
+        "correct": false,
+        "label": "Наряд молодняка полностью совпадает с нарядом взрослой птицы зимой",
+        "explanation": "Молодые имеют своеобразный рисунок крыла и хвоста."
+      },
+      {
+        "correct": false,
+        "label": "Размножается исключительно в высоких древесных дуплах",
+        "explanation": "Это не характерно."
+      },
+      {
+        "correct": true,
+        "label": "Часто гнездится колониально на болотистых водоёмах",
+        "explanation": "Может использовать невысокую водную растительность для гнездования."
+      }
+    ],
+    "explanation": "Малую чайку особенно надежно определять по исподу крыла взрослой птицы — он заметно тёмнее верхней стороны. Если крыло сложено и масштаб отсутствует, видовой диагноз по одной голове не всегда возможен.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 108",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог YPM ORN 152742 (GBIF occurrence 2460524107)",
+        "url": "https://www.gbif.org/occurrence/2460524107"
+      },
+      {
+        "title": "Музейный каталог MZB 2007-0529-B (GBIF occurrence 858397393)",
+        "url": "https://www.gbif.org/occurrence/858397393"
+      }
+    ],
+    "rankAliases": {
+      "species": [
+        "Малая чайка — Larus minutus",
+        "Larus minutus"
+      ],
+      "genus": [
+        "Larus"
+      ]
+    },
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b295",
+    "group": "bird",
+    "name": "Чёрная крачка",
+    "latin": "Chlidonias niger",
+    "order": "Ржанкообразные — Charadriiformes",
+    "family": "Чайковые — Laridae",
+    "genus": "Болотные крачки — Chlidonias",
+    "species": "Чёрная крачка — Chlidonias niger",
+    "images": [
+      {
+        "file": "birds/zoo-b295-a.webp",
+        "view": "Тушка — брюшная сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.258591.a; кадрирование/маскировка этикеток, WebP",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2845754564",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b295-b.webp",
+        "view": "Отдельное крыло того же экземпляра — нижняя сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.258591.b; кадрирование/маскировка этикеток, WebP",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2845749561",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "У взрослой брачной птицы тёмная голова и нижняя часть тела",
+        "explanation": "В брачном наряде корпус спереди и снизу тёмный."
+      },
+      {
+        "correct": true,
+        "label": "Испод отдельного крыла заметно светлее тёмной груди тушки",
+        "explanation": "У белокрылой крачки в брачном наряде нижние кроющие крыла чёрные."
+      },
+      {
+        "correct": false,
+        "label": "Клюв очень крупный и жёлтый с красным пятном",
+        "explanation": "Такой клюв у некоторых крупных чаек, не у чёрной крачки."
+      },
+      {
+        "correct": false,
+        "label": "Хвост длинный с двумя нитевидными косицами",
+        "explanation": "Хвост болотных крачек без таких чрезвычайно длинных косиц."
+      },
+      {
+        "correct": false,
+        "label": "У взрослого в брачном наряде резко контрастные чисто белые крыловые кроющие на фоне чёрного тела",
+        "explanation": "Это отличительный рисунок белокрылой крачки."
+      },
+      {
+        "correct": true,
+        "label": "Небольшая крачка с короткими ногами и выемчатым хвостом",
+        "explanation": "Общая форма болотных крачек."
+      },
+      {
+        "correct": true,
+        "label": "Подхвостье светлое, контрастирует с тёмным брюхом",
+        "explanation": "Это видно на брюшной стороне тушки."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Размножается на болотистых пресных водоёмах",
+        "explanation": "Гнездится на плавучей/неглубокой растительности."
+      },
+      {
+        "correct": false,
+        "label": "Гнездится исключительно в глубоких морских пещерах",
+        "explanation": "Это не характерно."
+      },
+      {
+        "correct": true,
+        "label": "Зимний наряд светлее брачного",
+        "explanation": "Вне сезона размножения чёрное оперение головы и низа частично сменяется."
+      },
+      {
+        "correct": true,
+        "label": "Собирает корм с поверхности воды и ловит насекомых в полёте",
+        "explanation": "Не обязательно совершает глубокие броски в воду, как морские крачки."
+      }
+    ],
+    "explanation": "Брачную чёрную крачку отличает сочетание тёмного корпуса и сероватых, а не чисто белых крыльев. Молодые и зимние болотные крачки требуют анализа рисунка головы, плеча и хвоста.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 111",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог RMNH.AVES.258591.a (GBIF occurrence 2845754564)",
+        "url": "https://www.gbif.org/occurrence/2845754564"
+      },
+      {
+        "title": "Музейный каталог RMNH.AVES.258591.b (GBIF occurrence 2845749561)",
+        "url": "https://www.gbif.org/occurrence/2845749561"
+      }
+    ],
+    "rankAliases": {
+      "species": [
+        "Чёрная крачка — Chlidonias nigra",
+        "Chlidonias nigra"
+      ]
+    },
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b311",
+    "group": "bird",
+    "name": "Московка",
+    "latin": "Periparus ater",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Синицевые — Paridae",
+    "genus": "Чёрные синицы — Periparus",
+    "species": "Московка — Periparus ater",
+    "images": [
+      {
+        "file": "birds/zoo-b311-a.webp",
+        "view": "Тушка — затылок, спинная сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.257581.a; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434114034",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b311-b.webp",
+        "view": "Та же тушка — профиль",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.257581.a; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434114034",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b311-c.webp",
+        "view": "Другой музейный экземпляр — вид спереди",
+        "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0255; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://digitaltmuseum.se/0210216559070/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": false,
+        "label": "Всё брюхо ярко-жёлтое с очень широкой чёрной полосой",
+        "explanation": "Такой рисунок типичнее большой синице."
+      },
+      {
+        "correct": false,
+        "label": "Выражен широкий заострённый хохол",
+        "explanation": "Не характерен московке."
+      },
+      {
+        "correct": true,
+        "label": "Светлое пятно на задней части головы",
+        "explanation": "Отличие от многих сходных синиц без такого пятна."
+      },
+      {
+        "correct": true,
+        "label": "Чёрная шапочка и светлые щёки",
+        "explanation": "Контраст характерен для группы синиц."
+      },
+      {
+        "correct": false,
+        "label": "Общее оперение головы рыжее",
+        "explanation": "На верхней стороне виден тёмный и белый контраст."
+      },
+      {
+        "correct": true,
+        "label": "На крыле светлые отметины кроющих перьев",
+        "explanation": "Они особенно полезны вместе с белым пятном на затылке."
+      }
+    ],
+    "features": [
+      {
+        "correct": false,
+        "label": "Обычная техника добывания — зондирование дна водоёма",
+        "explanation": "Это наземно-древесная птица."
+      },
+      {
+        "correct": true,
+        "label": "Может запасать небольшие порции корма",
+        "explanation": "Запасы повышают доступность пищи в неблагоприятных условиях."
+      },
+      {
+        "correct": true,
+        "label": "Использует полости для размещения гнезда",
+        "explanation": "В том числе небольшие дупла."
+      },
+      {
+        "correct": true,
+        "label": "Часто кормится в кронах хвойных деревьев",
+        "explanation": "Использует мелкие членистоногие и семена."
+      }
+    ],
+    "explanation": "Светлый участок затылка и светлые перевязи крыла помогают отличить московку от гаичек.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 185",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог RMNH.AVES.257581.a (GBIF occurrence 2434114034)",
+        "url": "https://www.gbif.org/occurrence/2434114034"
+      },
+      {
+        "title": "Музейный каталог SKABM0255 (GBIF occurrence 6248264383)",
+        "url": "https://www.gbif.org/occurrence/6248264383"
+      }
+    ],
+    "rankAliases": {
+      "genus": [
+        "Parus"
+      ],
+      "species": [
+        "Parus ater",
+        "Московка — Parus ater"
+      ]
+    },
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b323",
+    "group": "bird",
+    "name": "Рогатый жаворонок",
+    "latin": "Eremophila alpestris",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Жаворонковые — Alaudidae",
+    "genus": "Рогатые жаворонки — Eremophila",
+    "species": "Рогатый жаворонок — Eremophila alpestris",
+    "images": [
+      {
+        "file": "birds/zoo-b323-a.webp",
+        "view": "Тушка — спинная сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.84835; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434189534",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b323-b.webp",
+        "view": "Та же тушка — брюшная сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.84835; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434189534",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": false,
+        "label": "Верх тела ярко-синий и без пятен",
+        "explanation": "Не соответствует."
+      },
+      {
+        "correct": false,
+        "label": "На корпусе широкая красная спинная полоса",
+        "explanation": "Не типична."
+      },
+      {
+        "correct": true,
+        "label": "На тёмном фоне лица различимы отдельные жёлтые области",
+        "explanation": "У рогатых жаворонков контраст лица меняется по нарядам, пучки на этом старом препарате ненадёжно видны."
+      },
+      {
+        "correct": true,
+        "label": "На груди выражена тёмная перевязь",
+        "explanation": "Второй важный контрастный признак."
+      },
+      {
+        "correct": true,
+        "label": "На голове контрастная светлая и чёрная лицевая область",
+        "explanation": "Резко заметна у ярких взрослых."
+      },
+      {
+        "correct": false,
+        "label": "Окраска хвоста рыжая, как у горихвостки",
+        "explanation": "Рисунок отличается."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Кормится семенами и членистоногими",
+        "explanation": "Сезонная изменчивость пищи типична."
+      },
+      {
+        "correct": true,
+        "label": "Гнездится на земле",
+        "explanation": "Подходят открытые тундровые, горные и степные ландшафты."
+      },
+      {
+        "correct": true,
+        "label": "Пол и возраст влияют на выраженность тёмной маски",
+        "explanation": "Тусклые молодые экземпляры труднее определять."
+      },
+      {
+        "correct": false,
+        "label": "Располагает гнездо только в древесном дупле",
+        "explanation": "Не древесная птица."
+      }
+    ],
+    "explanation": "Контрастная лицевая маска, тёмная грудная перевязь и маленькие роговидные пучки перьев отличают от типичных жаворонков.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 164",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог RMNH.AVES.84835 (GBIF occurrence 2434189534)",
+        "url": "https://www.gbif.org/occurrence/2434189534"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b413",
+    "group": "bird",
+    "name": "Круглоносый плавунчик",
+    "latin": "Phalaropus lobatus",
+    "order": "Ржанкообразные — Charadriiformes",
+    "family": "Бекасовые — Scolopacidae",
+    "genus": "Плавунчики — Phalaropus",
+    "species": "Круглоносый плавунчик — Phalaropus lobatus",
+    "images": [
+      {
+        "file": "birds/zoo-b413-a.webp",
+        "view": "Чучело — брачный наряд",
+        "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0269; кадрирование/маскировка этикеток, WebP",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://digitaltmuseum.se/0210216558550/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "Светлое горло и рыжеватые участки по бокам шеи контрастируют с тёмной головой",
+        "explanation": "Особенно полезно у брачной птицы."
+      },
+      {
+        "correct": false,
+        "label": "Взрослая птица имеет очень длинные ноги как у ходулочника",
+        "explanation": "Плавунчик значительно компактнее."
+      },
+      {
+        "correct": true,
+        "label": "Клюв очень тонкий и остроконечный",
+        "explanation": "От плосконосого плавунчика отличается формой клюва."
+      },
+      {
+        "correct": true,
+        "label": "Тёмно-буроватый верх и рыжеватая боковая область шеи",
+        "explanation": "Окраска зависит от пола, наряда и сохранности музейного экземпляра."
+      },
+      {
+        "correct": false,
+        "label": "У взрослого клюв широкий и уплощённый по всей длине",
+        "explanation": "Таков плосконосый плавунчик."
+      }
+    ],
+    "features": [
+      {
+        "correct": false,
+        "label": "В брачном наряде самец всегда ярче самки",
+        "explanation": "У плавунчиков часто ярче самка."
+      },
+      {
+        "correct": true,
+        "label": "Многие популяции проводят зиму в морских водах",
+        "explanation": "На пролёте и зимовках встречаются далеко от гнездовых водоёмов."
+      },
+      {
+        "correct": true,
+        "label": "Роли полов часто отличаются от типичных: самец насиживает и заботится о выводке",
+        "explanation": "Самки могут конкурировать за самцов."
+      },
+      {
+        "correct": true,
+        "label": "Может собирать мелкую добычу с поверхности воды, вращаясь на месте",
+        "explanation": "Вращение создаёт поток, облегчающий доступ к мелким организмам."
+      }
+    ],
+    "explanation": "Очень тонкий клюв в сочетании с рыжей боковой зоной шеи даёт диагноз брачного круглоносого плавунчика. Зимой цветовые различия ослабевают.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 101",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог SKABM0269 (GBIF occurrence 6248264343)",
+        "url": "https://www.gbif.org/occurrence/6248264343"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b419",
+    "group": "bird",
+    "name": "Исландский песочник",
+    "latin": "Calidris canutus",
+    "order": "Ржанкообразные — Charadriiformes",
+    "family": "Бекасовые — Scolopacidae",
+    "genus": "Песочники — Calidris",
+    "species": "Исландский песочник — Calidris canutus",
+    "images": [
+      {
+        "file": "birds/zoo-b419-a.webp",
+        "view": "Чучело — переход к брачному наряду",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-6204; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810019395",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b419-b.webp",
+        "view": "Другой музейный экземпляр — серый наряд",
+        "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-6234; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/1810014490",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "Клюв умеренной длины, крепкий и почти прямой",
+        "explanation": "От краснозобика отличается более коротким, не загнутым дугой клювом."
+      },
+      {
+        "correct": true,
+        "label": "Плотный корпус и относительно короткие ноги",
+        "explanation": "В отличие от более стройных длинноногих куликов."
+      },
+      {
+        "correct": true,
+        "label": "Зимой преобладают сероватые тона",
+        "explanation": "У второго экземпляра рыжий брачный рисунок не развит."
+      },
+      {
+        "correct": false,
+        "label": "Клюв длинный, сильно расширен на конце лопаткой",
+        "explanation": "Характерен кулику-лопатню."
+      },
+      {
+        "correct": true,
+        "label": "У первого экземпляра ржаво-рыжая нижняя часть корпуса",
+        "explanation": "У брачной птицы ржавые тона более выражены."
+      },
+      {
+        "correct": false,
+        "label": "В брачном наряде все взрослые имеют большое чёрное пятно на животе",
+        "explanation": "Таков характерный рисунок чернозобика."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Гнездится в арктической тундре, на земле",
+        "explanation": "Кладки маскируются окраской яиц."
+      },
+      {
+        "correct": true,
+        "label": "На побережьях употребляет мелких моллюсков и других беспозвоночных",
+        "explanation": "Кормовые объекты часто извлекаются из влажного грунта."
+      },
+      {
+        "correct": false,
+        "label": "Кладки высиживает только самец при типичной ярко выраженной полиандрии",
+        "explanation": "Такая система свойственна плавунчикам, не исландскому песочнику."
+      },
+      {
+        "correct": true,
+        "label": "Северные популяции совершают очень дальние миграции",
+        "explanation": "Гнездовья и зимовки разделены тысячами километров."
+      },
+      {
+        "correct": false,
+        "label": "В брачном и небрачном наряде окраска не меняется",
+        "explanation": "Окраска и характер рисунка значительно меняются."
+      }
+    ],
+    "explanation": "Сочетание ржаво-рыжего корпуса брачной птицы, крепкого почти прямого клюва и массивных пропорций отличает исландского песочника от краснозобика и мелких песочников.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 98",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-6204 (GBIF occurrence 1810019395)",
+        "url": "https://www.gbif.org/occurrence/1810019395"
+      },
+      {
+        "title": "Музейный каталог BIRD-DRY-6234 (GBIF occurrence 1810014490)",
+        "url": "https://www.gbif.org/occurrence/1810014490"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b387",
+    "group": "bird",
+    "name": "Камышовая овсянка",
+    "latin": "Schoeniclus schoeniclus",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Овсянковые — Emberizidae",
+    "genus": "Овсянки — Schoeniclus",
+    "species": "Камышовая овсянка — Schoeniclus schoeniclus",
+    "images": [
+      {
+        "file": "birds/zoo-b387-a.webp",
+        "view": "Тушка — яркий самец",
+        "credit": "Natural History Museum Rotterdam; NMR998900001851; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/2570356806",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b387-b.webp",
+        "view": "Другая тушка — тусклый наряд",
+        "credit": "Natural History Museum Rotterdam; NMR998900001855; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/2570357119",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": false,
+        "label": "Хвост глубоко вилочковый",
+        "explanation": "Не характерно."
+      },
+      {
+        "correct": true,
+        "label": "Клюв короткий, конический",
+        "explanation": "Приспособлен для семян."
+      },
+      {
+        "correct": true,
+        "label": "У яркого самца тёмная голова с белыми участками шеи и усами",
+        "explanation": "Контрастный рисунок отличает от других овсянок."
+      },
+      {
+        "correct": true,
+        "label": "Бурая спина с пестринностью",
+        "explanation": "Типична группе."
+      },
+      {
+        "correct": false,
+        "label": "На голове яркая жёлтая маска без тёмных полей",
+        "explanation": "Не типичный яркий самец."
+      }
+    ],
+    "features": [
+      {
+        "correct": false,
+        "label": "Охотится только на рыбу в прыжке",
+        "explanation": "Не водный хищник."
+      },
+      {
+        "correct": true,
+        "label": "Гнездится низко или на земле",
+        "explanation": "Гнездо скрыто растительностью."
+      },
+      {
+        "correct": true,
+        "label": "Самки и молодые значительно менее контрастны",
+        "explanation": "Диагноз требует нескольких признаков."
+      },
+      {
+        "correct": true,
+        "label": "Связана с прибрежной травой и кустарниками",
+        "explanation": "Использует влажные открытые сообщества."
+      },
+      {
+        "correct": false,
+        "label": "Гнездится исключительно высоко в кронах хвойных деревьев",
+        "explanation": "Камышовая овсянка связана с низкой растительностью."
+      }
+    ],
+    "explanation": "У яркого самца контраст тёмной головы, светлых усов и воротника; самка сходна с другими овсянками. В AviList v2026 принят род Schoeniclus; историческое Emberiza schoeniclus остаётся допустимым.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 233",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог NMR998900001851 (GBIF occurrence 2570356806)",
+        "url": "https://www.gbif.org/occurrence/2570356806"
+      },
+      {
+        "title": "Музейный каталог NMR998900001855 (GBIF occurrence 2570357119)",
+        "url": "https://www.gbif.org/occurrence/2570357119"
+      },
+      {
+        "title": "Cornell/Clements: решение AviList TaxCom 2026",
+        "url": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/"
+      }
+    ],
+    "rankAliases": {
+      "genus": [
+        "Schoeniclus",
+        "Овсянки — Emberiza",
+        "Emberiza"
+      ],
+      "species": [
+        "Schoeniclus schoeniclus",
+        "Камышовая овсянка — Emberiza schoeniclus",
+        "Emberiza schoeniclus"
+      ]
+    },
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b388",
+    "group": "bird",
+    "name": "Овсянка-крошка",
+    "latin": "Schoeniclus pusillus",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Овсянковые — Emberizidae",
+    "genus": "Овсянки — Schoeniclus",
+    "species": "Овсянка-крошка — Schoeniclus pusillus",
+    "images": [
+      {
+        "file": "birds/zoo-b388-a.webp",
+        "view": "Тушка — спинная сторона",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.33294; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434123942",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b388-b.webp",
+        "view": "Та же тушка — брюхо",
+        "credit": "Naturalis Biodiversity Center; RMNH.AVES.33294; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434123942",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "На голове тушки буро-рыжеватые и тёмные участки",
+        "explanation": "Полосы плохо выражены у старой кожи."
+      },
+      {
+        "correct": true,
+        "label": "Небольшая овсянка с контрастным рисунком головы",
+        "explanation": "Размер важен при наличии шкалы."
+      },
+      {
+        "correct": false,
+        "label": "Сплошная ярко-жёлтая грудь",
+        "explanation": "Не характерный рисунок."
+      },
+      {
+        "correct": false,
+        "label": "Загнутый длинный клюв, как у пищухи",
+        "explanation": "Клюв конический."
+      },
+      {
+        "correct": false,
+        "label": "На голове длинный хохол, как у хохлатого жаворонка",
+        "explanation": "Не наблюдается."
+      },
+      {
+        "correct": true,
+        "label": "Светлый низ с тёмными продольными штрихами",
+        "explanation": "Типичен группе."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Питается семенами и членистоногими",
+        "explanation": "Сезонность выражена."
+      },
+      {
+        "correct": true,
+        "label": "Населяет северные кустарниковые и лесные местообитания",
+        "explanation": "Гнездование связано с низкой растительностью."
+      },
+      {
+        "correct": true,
+        "label": "Ширина полос головы и размеры помогают отличить от других мелких овсянок",
+        "explanation": "Комплекс признаков надёжнее одного пятна."
+      },
+      {
+        "correct": false,
+        "label": "Выдалбливает полости в древесине",
+        "explanation": "Не дятел."
+      }
+    ],
+    "explanation": "Мелкий размер и рыжеватая лицевая область с тёмным обрамлением информативны; тусклые формы сравнивают по промерам. В AviList v2026 принят род Schoeniclus; историческое Emberiza pusilla остаётся допустимым.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 234",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог RMNH.AVES.33294 (GBIF occurrence 2434123942)",
+        "url": "https://www.gbif.org/occurrence/2434123942"
+      },
+      {
+        "title": "Cornell/Clements: решение AviList TaxCom 2026",
+        "url": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/"
+      }
+    ],
+    "speciesUncertain": true,
+    "speciesUncertaintyNote": "Рисунок головы старых тушек неоднозначен, крошка сходна с другими мелкими овсянками. Род Emberiza засчитывается.",
+    "rankAliases": {
+      "genus": [
+        "Schoeniclus",
+        "Овсянки — Emberiza",
+        "Emberiza"
+      ],
+      "species": [
+        "Schoeniclus pusillus",
+        "Овсянка-крошка — Emberiza pusilla",
+        "Emberiza pusilla",
+        "Emberiza pusillus"
+      ]
+    },
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b531",
+    "group": "bird",
+    "name": "Степная пустельга",
+    "latin": "Falco naumanni",
+    "order": "Соколообразные — Falconiformes",
+    "family": "Соколиные — Falconidae",
+    "genus": "Соколы — Falco",
+    "species": "Степная пустельга — Falco naumanni",
+    "images": [
+      {
+        "file": "birds/zoo-b531-a.webp",
+        "view": "Тушка — профиль самца",
+        "credit": "Naturalis Biodiversity Center; ZMA.AVES.17445; кадрирование/маскировка этикеток, WebP",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434214894",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b531-b.webp",
+        "view": "Другой музейный экземпляр — профиль",
+        "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0172; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/858407427",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": true,
+        "label": "Крылья длинные и заострённые, хвост относительно длинный",
+        "explanation": "Облик пустельги."
+      },
+      {
+        "correct": false,
+        "label": "У самца спина покрыта многочисленными тёмными пятнами, как у обыкновенной пустельги",
+        "explanation": "На фото преобладает равномерная рыжая спина."
+      },
+      {
+        "correct": true,
+        "label": "Крючковидный клюв, острые когти",
+        "explanation": "Признаки соколов."
+      },
+      {
+        "correct": false,
+        "label": "Цевки полностью покрыты длинными перьями",
+        "explanation": "У пустельг цевки обычно голые."
+      },
+      {
+        "correct": true,
+        "label": "У взрослого самца сероватые голова и хвост контрастируют с рыжей спиной",
+        "explanation": "Поддерживает диагноз степной пустельги."
+      }
+    ],
+    "features": [
+      {
+        "correct": true,
+        "label": "Может гнездиться группами в подходящих укрытиях",
+        "explanation": "Использует ниши строений и скал."
+      },
+      {
+        "correct": true,
+        "label": "Для отличия от обыкновенной пустельги полезны окраска когтей и рисунок спины взрослого самца",
+        "explanation": "Одной формы силуэта недостаточно."
+      },
+      {
+        "correct": true,
+        "label": "Часто кормится крупными насекомыми и другими мелкими животными",
+        "explanation": "Существенная часть рациона степной пустельги."
+      },
+      {
+        "correct": false,
+        "label": "Питается только падалью",
+        "explanation": "Активно охотится."
+      }
+    ],
+    "explanation": "У степной пустельги самец имеет обычно непятнистую рыжую спину и светлые когти; сходные самки требуют дополнительных признаков и мерок.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 59",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог ZMA.AVES.17445 (GBIF occurrence 2434214894)",
+        "url": "https://www.gbif.org/occurrence/2434214894"
+      },
+      {
+        "title": "Музейный каталог MZB 87-0172 (GBIF occurrence 858407427)",
+        "url": "https://www.gbif.org/occurrence/858407427"
+      }
+    ],
+    "rankAliases": {
+      "species": [
+        "Степная пустельга — Cerchneis naumanni",
+        "Cerchneis naumanni",
+        "Falco naumanni"
+      ],
+      "genus": [
+        "Cerchneis"
+      ]
+    },
+    "kuznetsovPack": true
+  }
+]

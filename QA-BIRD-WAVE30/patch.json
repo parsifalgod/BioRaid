@@ -1,0 +1,350 @@
+[
+  {
+    "id": "zoo-b201",
+    "decision": "strict-retain",
+    "reviewNote": "Первое чучело: белое боковое поле у заднего края крыла ясно видно, белые строки шеи и серый затылок. От G. pacifica отличается именно белым полем, не только «шахматной» спиной. Кузнецов 1974 мог включать тихоокеанскую форму в широкий вид; современная G. arctica по фото обоснована.",
+    "source": "https://www.allaboutbirds.org/guide/Arctic_Loon/id",
+    "expectedLatin": "Gavia arctica",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b201-a.webp",
+      "birds/zoo-b201-b.webp"
+    ],
+    "explanation": {
+      "old": "На общем виде видны заднее положение ног, шахматный рисунок спины и белое боковое поле. Вместе с серой головой они позволяют отличить чернозобую гагару от других гагар.",
+      "new": "На первом фото белое боковое поле у заднего края крыла различимо особенно хорошо; серое темя, тёмное горло, белые полосы шеи и пятна спины поддерживают диагноз. Именно белое боковое поле помогает отличить чернозобую гагару от сходной тихоокеанской, а не один «шахматный» рисунок."
+    },
+    "canonicalOldSha256": "f1befa4e51de2664eba3965d3b99cc4959c9c6f21f7e7d45809c8dd98065493f"
+  },
+  {
+    "id": "zoo-b241",
+    "decision": "strict-retain",
+    "reviewNote": "Два разных предмета взаимодополняют: золотисто-бурое перо на затылке видно у первого, у второго белое основание рулевых и широкая чёрная вершина; цевки оперены. Не пытаться определять точный возраст по повернутой позе и разной сохранности пера.",
+    "source": "https://www.allaboutbirds.org/guide/Golden_Eagle/id",
+    "expectedLatin": "Aquila chrysaetos",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b241-a.webp",
+      "birds/zoo-b241-b.webp"
+    ],
+    "canonicalOldSha256": "dae637712c73534ac6d29f14972b80b662e130e8a55334c5207fe98c7c318efc"
+  },
+  {
+    "id": "zoo-b242",
+    "decision": "strict-retain-mask",
+    "reviewNote": "В обоих экземплярах тёмные поля вокруг глаз на светлом лице, крупные светлые отметины крыла, продольные пестрины груди и более чистые бока; это сочетание отделяет болотную от ушастой совы. Пучки не используют как единственный критерий. На b242-b табличка, маска обязательна.",
+    "source": "https://www.allaboutbirds.org/guide/Short-eared_Owl/overview",
+    "expectedLatin": "Asio flammeus",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b242-a.webp",
+      "birds/zoo-b242-b.webp"
+    ],
+    "masksBeforeAnswer": [
+      {
+        "file": "birds/zoo-b242-b.webp",
+        "old": null,
+        "new": [
+          [
+            11.0,
+            59.9,
+            18.3,
+            10.5
+          ]
+        ],
+        "reason": "P0: рукописная коллекционная этикетка"
+      }
+    ],
+    "canonicalOldSha256": "dc5bb119ad600df5666756198e7205145629450327cfb947bdbd740838a86020"
+  },
+  {
+    "id": "zoo-b262",
+    "decision": "strict-retain-mask",
+    "reviewNote": "На втором чучеле чёткий светло-серый лицевой диск с тёмной каймой и светлые точки темени; третье показывает пятнистую спину. Первое сильно побледнело, поэтому не определять вид только по нему. Этикетка b262-b маскируется.",
+    "source": "https://www.allaboutbirds.org/guide/Boreal_Owl/id",
+    "expectedLatin": "Aegolius funereus",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b262-a.webp",
+      "birds/zoo-b262-b.webp",
+      "birds/zoo-b262-c.webp"
+    ],
+    "explanation": {
+      "old": "От воробьиного сыча отличается крупнее и более округлой головой с отчётливым светлым лицевым диском. Мохнатая цевка характерна, но её наличие не уникально.",
+      "new": "Второе чучело показывает серовато-белый лицевой диск с резкой тёмной каймой, светлые крапины темени и пестрины груди; третье — светлые пятна спины. Первое чучело выцвело и не является достаточным само по себе. Мохнатая цевка характерна, но не уникальна."
+    },
+    "masksBeforeAnswer": [
+      {
+        "file": "birds/zoo-b262-b.webp",
+        "old": null,
+        "new": [
+          [
+            30.0,
+            47.5,
+            16.3,
+            12.5
+          ]
+        ],
+        "reason": "P0: коллекционная этикетка на древесине"
+      }
+    ],
+    "canonicalOldSha256": "4487b42a5e40b783b8a3f70f84248c8cc9f2def56a6bfd3c09004b6caa4f016f"
+  },
+  {
+    "id": "zoo-b263",
+    "decision": "strict-retain-version-mask",
+    "reviewNote": "Первое/второе показывают малый диск, продольные пестрины низа и небольшую голову; третье показывает поперечные полосы хвоста и мелкие светлые пятна верха. Род/типичный российский вид по совокупности обоснован. На третьем фото непосредственно читаются Strigidae и Glaucidium; P0. Два старых true фактически повторяют крапины; новый v2 использует независимый рисунок хвоста.",
+    "source": "https://djvu.online/file/Rpusx662FHi9B",
+    "expectedLatin": "Glaucidium passerinum",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b263-a.webp",
+      "birds/zoo-b263-b.webp",
+      "birds/zoo-b263-c.webp"
+    ],
+    "masksBeforeAnswer": [
+      {
+        "file": "birds/zoo-b263-c.webp",
+        "old": null,
+        "new": [
+          [
+            0,
+            90,
+            54,
+            10
+          ]
+        ],
+        "reason": "P0: непосредственно читаются семейство и род"
+      }
+    ],
+    "canonicalOldSha256": "bafc76a6fb0b7da9d92cb8a5572fc14f6c541735c2af6b1d2850987a2640d4cd"
+  },
+  {
+    "id": "zoo-b288",
+    "decision": "strict-retain",
+    "reviewNote": "Первое чучело имеет каштановый бок шеи, небольшую светлую отметину у основания короткого клюва и округлую корму. Лопастные пальцы видны. Второй более тусклый; форма и контраст, а не стеклянный глаз, дают видовой комплекс.",
+    "source": "https://www.bto.org/sites/default/files/birdtrends_report_2003.pdf#page=32",
+    "expectedLatin": "Tachybaptus ruficollis",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b288-a.webp",
+      "birds/zoo-b288-b.webp"
+    ],
+    "masksBeforeAnswer": [
+      {
+        "file": "birds/zoo-b288-a.webp",
+        "old": null,
+        "new": [
+          [
+            65,
+            74.5,
+            12,
+            16
+          ]
+        ],
+        "reason": "P2: только инвентарный код; скрыть без потери пальцев"
+      }
+    ],
+    "canonicalOldSha256": "f253607c2bb17d162313679a3eb6365a5f9dfd63f2cd23784c210b0df7034dde"
+  },
+  {
+    "id": "zoo-b290",
+    "decision": "strict-retain",
+    "reviewNote": "На первом длинные ноги и вытянутый корпус; на втором длинный прямой клюв, явная белая перемежка крыла и чёрная вершина рулевых, поперечные полосы по бокам груди. Хвост лишь частично виден, но совокупность надёжнее отдельно взятой позы. Белый глаз тушки — материал препаровки, не видовой признак.",
+    "source": "https://www.bto.org/learn/skills/bird-identification/videos/black-tailed-and-bar-tailed-godwit",
+    "expectedLatin": "Limosa limosa",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b290-a.webp",
+      "birds/zoo-b290-b.webp"
+    ],
+    "canonicalOldSha256": "613947a0932e2bb740bed841f82693c237dc4f1d3ce0b1b0ade5182fde401b9d"
+  },
+  {
+    "id": "zoo-b294",
+    "decision": "strict-retain",
+    "reviewNote": "Первое раскрытое взрослое крыло с цельным темно-серым исподом и белой кромкой обладает сильным видовым диагнозом. Второе чучело со светлой головой отдельно менее информативно. Не переносить тёмный испод на молодые птицы.",
+    "source": "https://www.allaboutbirds.org/guide/Little_Gull/id",
+    "expectedLatin": "Hydrocoloeus minutus",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b294-a.webp",
+      "birds/zoo-b294-b.webp"
+    ],
+    "canonicalOldSha256": "0a6f2c357081b2dc6fdade6a56739fbdf568c8ab5db71861235ded9119a10d30"
+  },
+  {
+    "id": "zoo-b295",
+    "decision": "strict-retain",
+    "reviewNote": "Темный корпус и голова, светлое подхвостье на тушке и светлый сероватый испод отдельного крыла одного экземпляра отличают её от белокрылой болотной крачки с чёрными нижними кроющими крыла. Первый вид сбоку не показывает всю формулу крыла; здесь отдельный препарат закрывает пробел.",
+    "source": "https://www.allaboutbirds.org/guide/Black_Tern/id",
+    "expectedLatin": "Chlidonias niger",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b295-a.webp",
+      "birds/zoo-b295-b.webp"
+    ],
+    "canonicalOldSha256": "497540f439f06538c3c4d5c903680ada1147b97ff60e6cec3dcff7f4488cadaf"
+  },
+  {
+    "id": "zoo-b311",
+    "decision": "strict-retain",
+    "reviewNote": "Белая затылочная область хорошо видна сверху; боковой ракурс показывает контраст белой щеки, чёрной головы, светлые отметины кроющих. Это не просто признак семейства, отличает от гаичек. Не использовать белый материал глазницы как диагностическую окраску.",
+    "source": "https://djvu.online/file/Rpusx662FHi9B",
+    "expectedLatin": "Periparus ater",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b311-a.webp",
+      "birds/zoo-b311-b.webp",
+      "birds/zoo-b311-c.webp"
+    ],
+    "masksBeforeAnswer": [
+      {
+        "file": "birds/zoo-b311-c.webp",
+        "old": null,
+        "new": [
+          [
+            30.0,
+            76.6,
+            31.0,
+            21.0
+          ]
+        ],
+        "reason": "P2: только инвентарный код"
+      }
+    ],
+    "canonicalOldSha256": "b8ec11139d0f178b6649c82aac36410df849ad924266fae42ab758e72b505327"
+  },
+  {
+    "id": "zoo-b323",
+    "decision": "strict-retain-caveat",
+    "reviewNote": "Брачный рисунок на фото не полностью сформирован/сохранился, но видны жёлтая лицевая область с тёмной маской и широкая тёмная грудная перевязь; типичный старый рогатый жаворонок в фауне России. Перьевые рога НЕ читаются уверенно, прежнее объяснение ошибочно подразумевает их видимость; корректировать объяснение, не ключ. Не назначать подвид или новую видовую форму по цвету горла.",
+    "source": "https://datazone.birdlife.org/species/factsheet/horned-lark-eremophila-alpestris",
+    "expectedLatin": "Eremophila alpestris",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b323-a.webp",
+      "birds/zoo-b323-b.webp"
+    ],
+    "explanation": {
+      "old": "Контрастная лицевая маска, тёмная грудная перевязь и маленькие роговидные пучки перьев отличают от типичных жаворонков.",
+      "new": "Жёлтая лицевая область на фоне тёмной маски и чёрная грудная перевязь заметны на двух ракурсах. Перьевые «рога» на этом старом препарате ненадёжно различимы; они полезны при осмотре хорошо сохранившейся птицы, но не являются наблюдаемым обязательным признаком этой станции. По цвету горла не определяем подвид."
+    },
+    "canonicalOldSha256": "eba33a884a9c18693a9f18e1cdbb32d445875fa0c621fa6fd8262505053a3f11"
+  },
+  {
+    "id": "zoo-b413",
+    "decision": "strict-retain-version-mask",
+    "reviewNote": "Один музейный экземпляр; пол не определяем по фотографии: игольчатый клюв, белое горло, рыжий бок шеи видны. Дополнительно крупная светлая зона низа и белая полоса сложенного крыла. Две старые true почти дублируют рыжий участок шеи; v2 меняет один пункт на независимый признак. Цифровую этикетку лучше скрыть.",
+    "source": "https://www.allaboutbirds.org/guide/Red-necked_Phalarope/id",
+    "expectedLatin": "Phalaropus lobatus",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b413-a.webp"
+    ],
+    "masksBeforeAnswer": [
+      {
+        "file": "birds/zoo-b413-a.webp",
+        "old": null,
+        "new": [
+          [
+            37,
+            80,
+            26,
+            17
+          ]
+        ],
+        "reason": "P2: только инвентарный код"
+      }
+    ],
+    "canonicalOldSha256": "d81528ee83bb1438089de343390ff09ce2755b71bd0d2aa760047f1e63838aa3"
+  },
+  {
+    "id": "zoo-b419",
+    "decision": "strict-retain-caveat",
+    "reviewNote": "У первого экземпляра рыжая нижняя часть, крепкий почти прямой клюв, тёмная пестрота верха и плотное туловище; второй тусклый имеет серовато-чешуйчатый верх. Точный сезон/возраст второго без записи не устанавливаем, ключ о сером зимнем цвете остаётся биологическим фактом. От краснозобика отличает более короткий прямой клюв, не одна окраска. Каталожные цифры частично видны на первом.",
+    "source": "https://www.allaboutbirds.org/guide/Red_Knot/id",
+    "expectedLatin": "Calidris canutus",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b419-a.webp",
+      "birds/zoo-b419-b.webp"
+    ],
+    "explanation": {
+      "old": "Сочетание ржаво-рыжего корпуса брачной птицы, крепкого почти прямого клюва и массивных пропорций отличает исландского песочника от краснозобика и мелких песочников.",
+      "new": "У первого чучела рыжая нижняя часть, плотный корпус, умеренно длинный почти прямой клюв и тёмные отметины верха. Это отличает от более длинноклювого краснозобика. Второе имеет тусклый сероватый наряд, но календарный сезон и точный возраст по одному фото не устанавливаются."
+    },
+    "traitExplanations": [
+      {
+        "index": 2,
+        "expectedLabel": "Зимой преобладают сероватые тона",
+        "expectedCorrect": true,
+        "old": "У второго экземпляра рыжий брачный рисунок не развит.",
+        "new": "У второго экземпляра рыжий брачный рисунок не развит. Это не доказывает конкретный сезон или календарный возраст."
+      }
+    ],
+    "masksBeforeAnswer": [
+      {
+        "file": "birds/zoo-b419-a.webp",
+        "old": null,
+        "new": [
+          [
+            47.4,
+            94.9,
+            13.8,
+            5.1
+          ]
+        ],
+        "reason": "P2: нижний частичный инвентарный код; сохранить остальные деления линейки"
+      }
+    ],
+    "canonicalOldSha256": "bf7827137913066c0cb160d75f19671d4b438ff4d5dcc9a16ce9b60a43a7d4dc"
+  },
+  {
+    "id": "zoo-b387",
+    "decision": "strict-retain-new-photos",
+    "reviewNote": "Старые самец/тусклая птица дают рисунок головы и рыжевато-бурое крыло, но нижняя часть заслонена масками. Два NMR чучела b760 дают значительно более удобный боковой рисунок обоих нарядов, лицо, плечи, клюв, хвост и ноги. Тёплая пестрота верха и плечевой цвет поддерживают диагноз камышовой овсянки относительно более холодной овсянки Палласа. Не заявлять, что все формы отличаются только по чёрной голове. v2 фото, strict сохранить как региональный типичный самец; не считать новой единицей покрытия.",
+    "source": "https://www.bto.org/learn/about-birds/birdfacts/reed-bunting",
+    "expectedLatin": "Schoeniclus schoeniclus",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b387-a.webp",
+      "birds/zoo-b387-b.webp"
+    ],
+    "canonicalOldSha256": "3814867a32bdef4534938cf95444320c4a1b051edc7704e80e642e5646e8b45f"
+  },
+  {
+    "id": "zoo-b388",
+    "decision": "genus-retain-new-photos",
+    "reviewNote": "Старая Naturalis тушка по диагонали, рисунок головы невелик, вид не штрафуется. Новые два ракурса одного NMNHS самца b761 заметно крупнее, различимы каштановая щека с тёмным обрамлением, тёмные штрихи корпуса, конусовидный клюв, спина. Белая глазница — материал тушки. Сходство с другими мелкими Schoeniclus и отсутствие шкалы оставляют родовой уровень; новый v2 не повышает strict, сохраняет старые оценки.",
+    "source": "https://www.bto.org/learn/skills/bird-identification/videos/winter-buntings",
+    "expectedLatin": "Schoeniclus pusillus",
+    "expectedCoverage": "genus-only",
+    "expectedImages": [
+      "birds/zoo-b388-a.webp",
+      "birds/zoo-b388-b.webp"
+    ],
+    "speciesUncertaintyNote": {
+      "old": "Рисунок головы старых тушек неоднозначен, крошка сходна с другими мелкими овсянками. Род Emberiza засчитывается.",
+      "new": "Рисунок головы старой тушки неоднозначен, крошка сходна с другими мелкими овсянками. Современный род Schoeniclus и исторический Emberiza засчитываются; вид не штрафуется."
+    },
+    "canonicalOldSha256": "138cb3f1ae9f2211c5cbdee453834e40429f0c20ea8832f4d12bc5b66fcec1f4"
+  },
+  {
+    "id": "zoo-b531",
+    "decision": "strict-retain",
+    "reviewNote": "Оба самца имеют характерные серые голову/хвост, почти непятнистую рыжую спину; на первом видно серое плечевое поле. Видовые отличия от обыкновенной пустельги здесь поддерживает именно рисунок пера. Цвет когтей в чучеле ненадежен и не требовать с этих фотографий; видовой ключ не зависит от него.",
+    "source": "https://djvu.online/file/Rpusx662FHi9B",
+    "expectedLatin": "Falco naumanni",
+    "expectedCoverage": "verified-species",
+    "expectedImages": [
+      "birds/zoo-b531-a.webp",
+      "birds/zoo-b531-b.webp"
+    ],
+    "explanation": {
+      "old": "У степной пустельги самец имеет обычно непятнистую рыжую спину и светлые когти; сходные самки требуют дополнительных признаков и мерок.",
+      "new": "Сероватая голова и хвост обоих самцов, рыжая преимущественно непятнистая спина и серовато-синее плечевое поле первого поддерживают определение степной пустельги. У самок сходство сильнее. Окраска когтей полезна на сохранном материале, но в этих ракурсах не является необходимым или надёжным критерием."
+    },
+    "canonicalOldSha256": "b5d5b308e3819139a91579c0e889cdfc744b7c1aef0aaa926f17ea318861782b"
+  }
+]

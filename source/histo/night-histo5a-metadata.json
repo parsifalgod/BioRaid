@@ -1,0 +1,377 @@
+[
+  {
+    "candidate": 1,
+    "file": "Histology of apocrine cells.png",
+    "filename": "cand01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_apocrine_cells.png",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of apocrine cells, H&E stain. From a case of apocrine metaplasia of breast glands.",
+    "originalSize": [
+      1189,
+      1401
+    ],
+    "size": [
+      1018,
+      1200
+    ],
+    "bytes": 146189,
+    "output": "h114.jpg",
+    "outputSize": [
+      1018,
+      1200
+    ],
+    "outputBytes": 146189
+  },
+  {
+    "candidate": 2,
+    "file": "Histology of articular cartilage zones.jpg",
+    "filename": "cand02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_articular_cartilage_zones.jpg",
+    "author": "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of articular cartilage zones: The articular cartilage extracellular matrix (ECM) has a highly specialized architecture that is zonally organized: the superficial zone consists mostly of collagen II fibers aligned parallel to the articular surface to resist shear forces, whereas the deep zone consists of the same fibers aligned perpendicularly to the bone interface to absorb compressive loads.",
+    "originalSize": [
+      800,
+      1707
+    ],
+    "size": [
+      562,
+      1200
+    ],
+    "bytes": 135480,
+    "output": "h115.jpg",
+    "outputSize": [
+      562,
+      1200
+    ],
+    "outputBytes": 135480
+  },
+  {
+    "candidate": 3,
+    "file": "Histology of chorionic villus at term.jpg",
+    "filename": "cand03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_chorionic_villus_at_term.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "High-magnification H&E micrograph of a chorionic villus at term. The villus is covered by a continuous multinucleated syncytiotrophoblast, including a focal aggregation of syncytial nuclei termed a syncytial knot. The villous core contains connective tissue with fibroblasts and fetal capillaries lined by endothelium. Fetal erythrocytes are contained within the capillaries, whereas maternal erythrocytes lie outside the villi in the intervillous space. A rounded cell immediately beneath the syncytiotrophoblast is labeled as a possible cytotrophoblast; cytotrophoblasts are sparse and discontinuous at term and may be difficult to identify confidently on routine H&E sections.",
+    "originalSize": [
+      4469,
+      2498
+    ],
+    "size": [
+      1200,
+      670
+    ],
+    "bytes": 117876,
+    "output": "h116.jpg",
+    "outputSize": [
+      1200,
+      670
+    ],
+    "outputBytes": 117876
+  },
+  {
+    "candidate": 4,
+    "file": "Histology of ciliated columnar epithelium of the fallopian tube.jpg",
+    "filename": "cand04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_ciliated_columnar_epithelium_of_the_fallopian_tube.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of ciliated columnar epithelium of the fallopian tube",
+    "originalSize": [
+      1219,
+      783
+    ],
+    "size": [
+      1200,
+      771
+    ],
+    "bytes": 99097,
+    "output": "h117.jpg",
+    "outputSize": [
+      1200,
+      771
+    ],
+    "outputBytes": 99097
+  },
+  {
+    "candidate": 5,
+    "file": "Histology of collagen of skin on polarized light microscopy.jpg",
+    "filename": "cand05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_collagen_of_skin_on_polarized_light_microscopy.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of dermis of skin on polarized light microscopy, revealing birefringent collagen",
+    "originalSize": [
+      3024,
+      4032
+    ],
+    "size": [
+      900,
+      1200
+    ],
+    "bytes": 395009,
+    "output": "h118.jpg",
+    "outputSize": [
+      900,
+      1200
+    ],
+    "outputBytes": 395009
+  },
+  {
+    "candidate": 6,
+    "file": "Histology of decidua.jpg",
+    "filename": "cand06.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_decidua.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of decidua, from products of a miscarriage. HE stain, 400X.",
+    "originalSize": [
+      2080,
+      1536
+    ],
+    "size": [
+      1200,
+      886
+    ],
+    "bytes": 160155,
+    "output": "h119.jpg",
+    "outputSize": [
+      1200,
+      886
+    ],
+    "outputBytes": 160155
+  },
+  {
+    "candidate": 8,
+    "file": "Histology of endocervix.jpg",
+    "filename": "cand08.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_endocervix.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of endocervix, with mucinous columnar epithelium and mucinous glands. H&E stain",
+    "originalSize": [
+      1313,
+      2020
+    ],
+    "size": [
+      780,
+      1200
+    ],
+    "bytes": 225189,
+    "output": "h120.jpg",
+    "outputSize": [
+      780,
+      1200
+    ],
+    "outputBytes": 225189
+  },
+  {
+    "candidate": 9,
+    "file": "Histology of endochondral ossification, HE stain.jpg",
+    "filename": "cand09.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_endochondral_ossification,_HE_stain.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of endochondral ossification at 11 weeks of gestational age, H&E stain, undecalcified. The left side contains hyaline cartilage containing numerous chondrocytes within lacunae, with the extracellular matrix becoming calcified towards the center, with bone having formed at right. The case is from a fetal demise.",
+    "originalSize": [
+      3616,
+      1732
+    ],
+    "size": [
+      1200,
+      575
+    ],
+    "bytes": 225131,
+    "output": "h121.jpg",
+    "outputSize": [
+      1200,
+      575
+    ],
+    "outputBytes": 225131
+  },
+  {
+    "candidate": 11,
+    "file": "Histology of human appendix.jpg",
+    "filename": "cand11.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_human_appendix.jpg",
+    "author": "Jatheesh mohan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Histology of human appendix",
+    "originalSize": [
+      4000,
+      2248
+    ],
+    "size": [
+      1200,
+      674
+    ],
+    "bytes": 126745,
+    "output": "h122.jpg",
+    "outputSize": [
+      1200,
+      674
+    ],
+    "outputBytes": 126745
+  },
+  {
+    "candidate": 12,
+    "file": "Histology of implantation site intermediate trophoblasts.jpg",
+    "filename": "cand12.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_implantation_site_intermediate_trophoblasts.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of implantation site intermediate trophoblasts, from products of a miscarriage. HE stain, 400X.",
+    "originalSize": [
+      2080,
+      1536
+    ],
+    "size": [
+      1200,
+      886
+    ],
+    "bytes": 164831,
+    "output": "h123.jpg",
+    "outputSize": [
+      1200,
+      886
+    ],
+    "outputBytes": 164831
+  },
+  {
+    "candidate": 15,
+    "file": "Histology of lactating breast.jpg",
+    "filename": "cand15.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_lactating_breast.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Histology of lactating breast, H&E stain",
+    "originalSize": [
+      1227,
+      837
+    ],
+    "size": [
+      1200,
+      819
+    ],
+    "bytes": 265337,
+    "output": "h124.jpg",
+    "outputSize": [
+      1200,
+      819
+    ],
+    "outputBytes": 265337
+  },
+  {
+    "candidate": 16,
+    "file": "Histology of myotubes.jpg",
+    "filename": "cand16.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_myotubes.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of myotubes of skeletal muscle at 11 weeks of gestational age, H&E stain, from a case of fetal demise. Myotubes are elongated, multinucleated precursor cells that form during myogenesis.",
+    "originalSize": [
+      1474,
+      2748
+    ],
+    "size": [
+      644,
+      1200
+    ],
+    "bytes": 196168,
+    "output": "h125.jpg",
+    "outputSize": [
+      644,
+      1200
+    ],
+    "outputBytes": 196168
+  },
+  {
+    "candidate": 17,
+    "file": "Histology of neutrophil margination.jpg",
+    "filename": "cand17.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_neutrophil_margination.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of neutrophil margination towards the edges of a capillary, by adhering to the endothelium. No true invasion into the capillary wall is visible. H&E stain.",
+    "originalSize": [
+      1891,
+      1329
+    ],
+    "size": [
+      1200,
+      844
+    ],
+    "bytes": 193066,
+    "output": "h126.jpg",
+    "outputSize": [
+      1200,
+      844
+    ],
+    "outputBytes": 193066
+  },
+  {
+    "candidate": 18,
+    "file": "Histology of normal and defective intrahepatic bile ducts..jpg",
+    "filename": "cand18.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_and_defective_intrahepatic_bile_ducts..jpg",
+    "author": "Zorn, A.M., Liver development (October 31, 2008), StemBook, ed. The Stem Cell Research Community, StemBook, doi/10.3824/stembook.1.25.1, http://www.stembook.org.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Histological staining of human liver sections at: (A) 16 weeks of development showing focal dilations (arrows) in the bi-layer of the biliary epithelial cell precursors surrounding the portal vein (pv). (B) A mature liver showing the bile ducts (bd) and hepatic artery (ha) embedded in the periportal mesenchyme in a characteristic arrangement known as the “portal triad”. Hepatocytes are arranged in chords surround the portal triad. (C) The portal triad region from an Alagille syndrome patient showing ductal cysts rather than normal bile ducts as a result of defects in ductal plate remodeling. Images courtesy of Gail Deutsch.",
+    "originalSize": [
+      600,
+      245
+    ],
+    "size": [
+      600,
+      245
+    ],
+    "bytes": 57864,
+    "output": "h127.jpg",
+    "outputSize": [
+      600,
+      245
+    ],
+    "outputBytes": 57864
+  },
+  {
+    "candidate": 19,
+    "file": "Histology of normal antral mucosa.png",
+    "filename": "cand19.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_antral_mucosa.png",
+    "author": "Carrasco G, Corvalan AH",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Histology of normal antral mucosa. H&E 10x; square 40x. Fundic glands are simple, branched tubular glands that extend from the bottom of the gastric pits to the muscularis mucosae; the more distinctive cells are parietal cells.",
+    "originalSize": [
+      708,
+      524
+    ],
+    "size": [
+      708,
+      524
+    ],
+    "bytes": 107018,
+    "output": "h128.jpg",
+    "outputSize": [
+      708,
+      524
+    ],
+    "outputBytes": 107018
+  }
+]

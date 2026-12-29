@@ -1,0 +1,1256 @@
+{
+  "audit": "wave15",
+  "scope": "42 old cases; six tracks, seven each, pre-patch",
+  "rubric": [
+    "evidence_inference",
+    "novel_transfer",
+    "multi_step_reasoning",
+    "distractor_quality",
+    "partial_scoring_fit",
+    "no_answer_leak"
+  ],
+  "reference": "Same strict A rubric as waves6/7/9/11/13. Risk-targeted prepatch sample; not an estimate of all bank.",
+  "labels": [
+    {
+      "id": "realp03",
+      "track": "photo",
+      "visual": false,
+      "record_sha256": "591e51dcb50a2b2c80424567d31d740249e5f7e9db42be168b519847e1c94f54",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Primary Fiore data, explicit time points, numerical contrasts; interventions require interpretation beyond direct calculation.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "curve02",
+      "track": "photo",
+      "visual": false,
+      "record_sha256": "5b639d82381e329ee5bb28884638664caff685d883072c22ec2dda45b4a62f93",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "A",
+      "evidence": "Construct NPQ curve and infer relaxation from independent values instead of reading the answer.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "ph3new17",
+      "track": "photo",
+      "visual": false,
+      "record_sha256": "12d74551e658b3d68625f201cba7c2b5c8797deaf95b68fc311c4944472e8cdc",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Proton budget plus ATP stoichiometry, model equations given; unit in numeric field omitted.",
+      "observedExamProjections": [
+        {
+          "id": "ph3new17",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph3new17",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph3new17",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "ph3new07",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "0fb4137bd15a90ddc1913c5a27d9696e2dbe220b00c10e7a000b80a13ec2cc07",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Independent isotope exchange probabilities, product and mixed isotopomers; graph partly repeats model.",
+      "observedExamProjections": [
+        {
+          "id": "ph3new07",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph3new07",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph3new07",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "ph3new25",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "1c6eac332c19c5c0da225920c409859e52dda6eee61b6413ec9938ae469c1e45",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Saturation compared to low-fluence extrapolation, mechanism provided in stem; no independent causal proof.",
+      "observedExamProjections": [
+        {
+          "id": "ph3new25",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "ph4new01",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "2fe7472d1a7b0e9df5d152f550f8390e5c2b915995966900588d2d1d88adb80e",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Infer three latent carrier signals by solving linear mixing model and check total P700 fraction.",
+      "observedExamProjections": [
+        {
+          "id": "ph4new01",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph4new01",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "ph4new01",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ph3new24",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "7476a35a489f3693d072066d4f73609bf2d32732a92ec7e3d78ac81c3e87828a",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Compare fluorescence pulse plateaus and calculate relative error; table and mechanism are explicit.",
+      "observedExamProjections": [
+        {
+          "id": "ph3new24",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "ph3new24",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnew15",
+      "track": "plant",
+      "visual": false,
+      "record_sha256": "b88a000deabf0d2562b915c5311c2e57acb95dc925ffadb0c78c798d405b2637",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Electrochemical free-energy signs and transport coupling; direct energetic sum.",
+      "observedExamProjections": [
+        {
+          "id": "plnew15",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnew02",
+      "track": "plant",
+      "visual": false,
+      "record_sha256": "27d21c1d54c3a717792187c5e229cebe43ca168c911a0f305ed43117976fcb53",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Four functional transporter-expression combinations; uptake versus efflux and vectorial transport inference.",
+      "observedExamProjections": [
+        {
+          "id": "plnew02",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnew16",
+      "track": "plant",
+      "visual": false,
+      "record_sha256": "42ae880e561cd9689306c062b6cb5bee24d754f7cb4b01862cd5cb2e38fdad8c",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Quantities and mechanism directly disclosed; units confused between molecule count and amount.",
+      "observedExamProjections": [
+        {
+          "id": "plnew16",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnew11",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "23893632db46025e27898f917567e1aab0c922c3e1350828665c85b6b0be5334",
+      "riskPriority": 8,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Independent graph contrasts double mutant and bypass activator but group order disclosed; guarded repair.",
+      "observedExamProjections": [
+        {
+          "id": "plnew11",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnf14",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "612da7b406ba0d19da17f033d9dfbdb803b369021aea7edda0bf2572ea6b5146",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Isotope recovery and competing pools; independent time series distinguish redistribution from synthesis.",
+      "observedExamProjections": [
+        {
+          "id": "plnf14",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "plnf14",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnf03",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "fbf661d5f678b1c2d6b817e23a2a5865cb388c582a55fc71b4dfdbc5ffb96c47",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Independent model graph but phosphorelay sequence explicitly stated; numerical inference straightforward.",
+      "observedExamProjections": [
+        {
+          "id": "plnf03",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "plnf03",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "plnf03",
+          "index": 3,
+          "part": 1,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "plnew19",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "b6b90949c8ad9c1d698fc3d674e79c84590fb6de58c74feddcec96de37cc87af",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Regulated versus fixed slope, starvation duration; direct model and values given.",
+      "observedExamProjections": [
+        {
+          "id": "plnew19",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot09",
+      "track": "botany",
+      "visual": false,
+      "record_sha256": "7e266ed6403eaca1b750e429e5c7906790173001ddb7a4d9e331c4c39028fe0c",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent trait matrix and competing phylogenies; count Fitch changes and distinguish homology from convergence.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "bot3-20",
+      "track": "botany",
+      "visual": false,
+      "record_sha256": "2701db84a42eb99fdb70abd3d21c71a25a867dc87b39a91f6179f67a9d35815f",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "ABCE combination rules are provided; classification repeats the stated mechanism.",
+      "observedExamProjections": [
+        {
+          "id": "bot3-20",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "bot3-20",
+          "index": 1,
+          "part": 1,
+          "referenceIndices": []
+        },
+        {
+          "id": "bot3-20",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot6-16",
+      "track": "botany",
+      "visual": false,
+      "record_sha256": "e0d6d5fb341df452f032037e3ee6d1a217fd9d8e71d69a527deebed832f2719d",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Sex-chromosome segregation rule explicit; simple multiplication.",
+      "observedExamProjections": [
+        {
+          "id": "bot6-16",
+          "index": 2,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot5-20",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "f6e34dde5ae961fb28bae6061edad0de91daf809195653db0909cc392fda0507",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Development rescue and control contrasts; chart duplicates values.",
+      "observedExamProjections": [
+        {
+          "id": "bot5-20",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot6-04",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "4c1ce734113e8240df8a42e5232ce0822c2960ba4ce6b6aa7e15c3335682fee2",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Conditional transfer probabilities and pollen yield; distinguish expected and observed proportions.",
+      "observedExamProjections": [
+        {
+          "id": "bot6-04",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot5-14",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "7348b314021efee265069e6b1a20749427b5ad2c34a9881295a5f598051957eb",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Polarity perturbation and outcome; graph and prose duplicate values.",
+      "observedExamProjections": [
+        {
+          "id": "bot5-14",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "bot6-11",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "684bc2261ad8b601377bf1d1d06b5e29639a1889863f756f55a9078bf488c733",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Longitudinal cohort supports changing sexual expression but not causal mass threshold; simple difference.",
+      "observedExamProjections": [
+        {
+          "id": "bot6-11",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "hunew15",
+      "track": "human",
+      "visual": false,
+      "record_sha256": "e51299663368155e32b8787bdb719591491ed9da6033de4afab0bd3749a9564c",
+      "riskPriority": 3,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Fick balance, altered flow, extreme extraction; distinguish fixed own oxygen consumption from equal organs.",
+      "observedExamProjections": [
+        {
+          "id": "hunew15",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "renal01",
+      "track": "human",
+      "visual": false,
+      "record_sha256": "a4d0d44e214bcd914fbb1058363b064ff99462f96f11cf4e6f209aa6ffe6ef1d",
+      "riskPriority": 3,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Two different signs of free-water clearance; formulas and model given.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "endo01",
+      "track": "human",
+      "visual": false,
+      "record_sha256": "911db2881558a64b44eedfa6e88b2125678ebac4c45f0169643da8543e3a8f5a",
+      "riskPriority": 3,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Primary GnRH interventions, frequency versus dose; exact source and toy model distinguished.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "hunew19",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "0215a911e0073f9fbbed971ae6e0b081bedc6b4f24eb6be66be3f72d83d9c8be",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Exponential diffusion curves and transit time; A/B time constants already named.",
+      "observedExamProjections": [
+        {
+          "id": "hunew19",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu6new11",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "0d5ecd8f3528f9499c5aa2b88df87494630e04fd9f141b716931844787999df7",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent signed kinematics and learned gain; target geometry requires explicit clarification.",
+      "observedExamProjections": [
+        {
+          "id": "hu6new11",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "hunew17",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "7d1f74652e242217bc74010c5e4b86d282918956d1327b6c667af3deb975dd37",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent spirometry curve and multi-step interpretation of restrictive vs obstructive profiles.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "hunew03",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "34f821cd48b1163663caf2f2960e921bb25bed033f36c64fddc7e5c031d53ad6",
+      "riskPriority": 3,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Clearance unit conversion and fractional excretion; bar data repeated.",
+      "observedExamProjections": [
+        {
+          "id": "hunew03",
+          "index": 2,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbexp22",
+      "track": "carbon",
+      "visual": false,
+      "record_sha256": "51a1822f475a2dc844b8a60a5b98772862e5b9fb467d9388c592ac611f0bfc94",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Compartment roles and simple costs explicitly given; chemistry precision repair.",
+      "observedExamProjections": [
+        {
+          "id": "carbexp22",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp22",
+          "index": 3,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbexp23",
+      "track": "carbon",
+      "visual": false,
+      "record_sha256": "b3d678e540fd65b0e3ee39d008de773413d2cdaf6c2d8b5fdc617af5016314d7",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Purine salvage directly named; simple stoichiometry with PPi assumption.",
+      "observedExamProjections": [
+        {
+          "id": "carbexp23",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp23",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp23",
+          "index": 3,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "curve05",
+      "track": "carbon",
+      "visual": false,
+      "record_sha256": "df6c9470d1a8fd91e9817810e6be98264f47e5bdd5a0e5587a490a7e6bce929a",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Infer inhibitor binding pattern from model curve and recompute apparent kinetic parameters.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "carbnew24",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "03a4b4298aef84785e3d99444903ceccc0bf47fcbb863ca84bb7630db4865710",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Mixed inhibition curve and direct application of formula.",
+      "observedExamProjections": [
+        {
+          "id": "carbnew24",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbexp27",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "ff915308a1a458cb32aa3127c346c1f37eee31864c482dbbe8150e4ab7a585da",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Net charge curve and approximate pI from given pKa values; distinguish exact from approximate.",
+      "observedExamProjections": [
+        {
+          "id": "carbexp27",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp27",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "carbexp27",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp27",
+          "index": 3,
+          "part": 1,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbexp03",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "41ef2b7e93a37f8a195032588231e5c3efb876e4b94719bea3fd8ee3b6313cbd",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Cori stoichiometry supplied; arithmetic repeats same given ratios.",
+      "observedExamProjections": [
+        {
+          "id": "carbexp03",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp03",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp03",
+          "index": 3,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "carbexp15",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "0829b692a988479f7ab581ea854e9d83e26990e89e2893d1c88c2afe77be4f68",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Given decarboxylation and stoichiometry; repeated identical numerical key.",
+      "observedExamProjections": [
+        {
+          "id": "carbexp15",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp15",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        },
+        {
+          "id": "carbexp15",
+          "index": 3,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histe26",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "31c8c444d312508a9f5d33b6597d6e9dcba38a4f4a221ca9975f3215aa73d6e6",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Rare anatomical structure and informative serial-section reasoning; image not required for key.",
+      "observedExamProjections": [
+        {
+          "id": "histe26",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histnew16",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "2247f917094fa16732bc04af9102adc566e25e78780bc580f828003fd95586e6",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Spindle shape and absence of striation directly named before identification; photograph useful as teaching.",
+      "observedExamProjections": [
+        {
+          "id": "histnew16",
+          "index": 2,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histe15",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "0dd553c5a6acc178667cb75a65ca7a4abcf05947a10354fd94bf45fb93b5f9ba",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Organ named, direct cellular recall; image insufficient for independent hormonal identification.",
+      "observedExamProjections": [
+        {
+          "id": "histe15",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histe27",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "57f40b9971dd5d23dc1b2017a27ede3c4245dbe14d9f07b53b91584adafa5897",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Organ named and epithelial morphology provided; original Portuguese labels require translation.",
+      "observedExamProjections": [
+        {
+          "id": "histe27",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histb16",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "d45953f8983898fdd8a9f42049064a39b925438e6b740746a861a5e123dad94e",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Organ morphology named, no independent localization key; photo useful as reinforcement.",
+      "observedExamProjections": [
+        {
+          "id": "histb16",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "histb16",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histe28",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "6ca510245353d1eb02a2daabac8da5bf3619d894c325a566faa9afa864a5dc5a",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Organ named, recall of peristaltic function; source label translation and layer uncertainty needed.",
+      "observedExamProjections": [
+        {
+          "id": "histe28",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "histe18",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "65b567e008e1b7620c0765b36769b4d6afb42f5e04903a2d39700f672e4d5099",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Stain profiles do not establish endocrine identity independently; organ already named.",
+      "observedExamProjections": [
+        {
+          "id": "histe18",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "counts": {
+      "A": 10,
+      "B": 19,
+      "C": 13
+    },
+    "mean": 8.047619047619047,
+    "visual": 27,
+    "numeric": 53
+  }
+}

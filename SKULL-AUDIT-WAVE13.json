@@ -1,0 +1,4763 @@
+{
+  "title": "Skull wave13: independent quality audit of 20 previously unaudited stations",
+  "scope": 20,
+  "imageCount": 42,
+  "strictSpeciesAdded": 0,
+  "actualLabelLeaks": 0,
+  "confirmedWrongDiet": [],
+  "answerOptionLeak": [
+    "skull-66",
+    "skull-69"
+  ],
+  "versionCount": 17,
+  "rows": [
+    {
+      "id": "skull-04",
+      "latin": "Felis catus",
+      "views": 1,
+      "actualPhotoReview": "Actual lateral cat skull, mounted both jaws; short brachycephalic profile, scale. Species/breed not proven; no label.",
+      "formulaCount": 30,
+      "dietVerified": "Хищное",
+      "strictSpecies": false,
+      "historicalScope": "domestic bonus",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "MSD veterinary table: domestic cat, 30; occasional tooth absence",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "кошка",
+          "кот",
+          "домашний кот",
+          "кошачьи",
+          "Felis catus",
+          "Felidae",
+          "Felis"
+        ],
+        "explanation": "30 зубов. Укороченная лицевая часть, крупные глазницы и клыки. Щёчный ряд сокращён, дробящие моляры значительно редуцированы: верхний M1 невелик. Верхний P4 и нижний M1 образуют хищническую пару. Это приспособление к преимущественно животной пище. До семейства кошачьих достаточно: домашнюю кошку нельзя строго определить из одного бокового ракурса; норма 30, отдельные зубы иногда отсутствуют.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-19",
+      "latin": "Bos taurus",
+      "views": 2,
+      "actualPhotoReview": "Two real scaled lateral views; lower anterior teeth missing from specimen (alveolar region retained). Do not grade observed count as 32.",
+      "formulaCount": 32,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "domestic bonus",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "MSD veterinary table: ruminants I0/3 C0/1 and functional I0/4 C0/0",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "корова",
+          "бык",
+          "крупный рогатый скот",
+          "домашний бык",
+          "крупный скот",
+          "полорогие",
+          "Bos taurus",
+          "Bovidae",
+          "Bos"
+        ],
+        "explanation": "32 зуба. Верхних резцов и клыков нет, вместо передних верхних зубов — зубная подушка. Между передними нижними и щёчными зубами длинная диастема. Нижний клык по форме сходен с резцами, поэтому принимается запись I4 C0 на нижней челюсти. Складчатые эмалевые гребни щёчных зубов обеспечивают перетирание растительных тканей. На нижней половине видно отсутствие части передних зубов препарата; отвечайте о нормальной постоянной формуле взрослого каталожного животного, не считайте только сохранённые зубы.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-25",
+      "latin": "Ovis aries",
+      "views": 1,
+      "actualPhotoReview": "Only skull lateral; lower jaw/horns absent, not a domestic Ovis diagnosis. 32 and herbivory reference only.",
+      "formulaCount": 32,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "domestic bonus",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "MSD veterinary table: ruminants I0/3 C0/1 and functional I0/4 C0/0",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "овца",
+          "баран",
+          "домашняя овца",
+          "муфлон",
+          "полорогие",
+          "Ovis aries",
+          "Bovidae",
+          "Ovis"
+        ],
+        "explanation": "32 зуба. Передний отдел верхней челюсти лишён зубов, длинная диастема, приспособленные к перетиранию растений щёчные зубы со складками эмали. Как у других полорогих, нижний клык похож на четвёртый резец, поэтому запись I4 C0 снизу также допустима. От коровы обычно отличается меньшими размерами и пропорциями; точный вид по одному ракурсу без сравнения не гарантирован. Нижняя челюсть не показана; после фиксации определения нужно дать нормативную формулу эталонного животного, а не наблюдательный подсчёт.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-34",
+      "latin": "Marmota marmota",
+      "views": 1,
+      "actualPhotoReview": "Real MWNH 243 scaled lateral view, tooth rows partially hidden; no dorsal/ventral comparative measurements. Alpine marmot not a historical Soviet species.",
+      "formulaCount": 22,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "outside-book alpine marmot",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Kryštufek revision, 22 teeth",
+          "url": "https://publikace.nm.cz/file/bb26e0998f8ef8a5c3859f63833b27c8/18271/027-138_Krystufek.pdf#page=23"
+        },
+        {
+          "title": "Spanish national inventory: formula 1.0.2.3/1.0.1.3",
+          "url": "https://pro.iepnb.gob.es/en/areas-tematicas/especies-silvestres/eidos/11678/marmota-marmota-linnaeus-1758"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "сурок",
+          "marmota",
+          "альпийский сурок",
+          "Marmota marmota",
+          "Sciuridae",
+          "беличьи"
+        ],
+        "explanation": "22 постоянных зубов. Крупный наземный беличий с широковатым черепом, развитыми скуловыми дугами, диастемой и пятью верхними щёчными зубами на сторону. Сурки питаются главным образом травянистыми растениями. Вид по одному фото без сравнения не гарантирован, засчитывается род. На одном боковом фото оценка до беличьих; Marmota — музейный эталон, не строгий вид. Для нормальной формулы и питания используйте открываемый эталон.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Marmota_marmota/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://publikace.nm.cz/file/bb26e0998f8ef8a5c3859f63833b27c8/18271/027-138_Krystufek.pdf#page=23"
+          },
+          {
+            "title": "Источник фотографии: Сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Marmota_marmota_02_MWNH_243.jpg"
+          },
+          {
+            "title": "Spanish national inventory: formula 1.0.2.3/1.0.1.3",
+            "url": "https://pro.iepnb.gob.es/en/areas-tematicas/especies-silvestres/eidos/11678/marmota-marmota-linnaeus-1758"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-45",
+      "latin": "Equus caballus",
+      "views": 1,
+      "actualPhotoReview": "Cranium only, lower jaw absent, no scale; Equus diagnosis strong but horse versus donkey/hemionus not proven. Formula range sex and P1 variable, no evidence to restrict old complete alternatives.",
+      "formulaCount": 40,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "domestic bonus",
+      "recommendedRank": "genus",
+      "sources": [
+        {
+          "title": "MSD veterinary table: ruminants I0/3 C0/1 and functional I0/4 C0/0",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "лошадь",
+          "конь",
+          "домашняя лошадь",
+          "equus",
+          "Equus caballus",
+          "Equidae",
+          "лошадиные",
+          "Equus"
+        ],
+        "explanation": "40 постоянных зубов. 36–44 постоянных зуба: три основных премоляра и три моляра на половину каждой челюсти, у самцов обычно развиты клыки, у самок чаще отсутствуют. Малый первый премоляр («волчий зуб») изменчив; принимаются полные сочетания с 3–4 премолярами и 0–1 клыками в каждом симметричном ряду. Крупные резцы сохраняются сверху и снизу; высококоронковые щёчные зубы перетирают траву. Нижняя челюсть не представлена; здесь не наблюдательный подсчёт, а взрослый норматив с оговорёнными вариациями пола и волчьего зуба.",
+        "identificationRank": "genus",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-53",
+      "latin": "Capra hircus",
+      "views": 2,
+      "actualPhotoReview": "Two lateral skull and hemi-mandible, no horn sheath, potential ambiguity domestic vs wild Capra. Upper teeth correct, lower I4/C0 variant documented.",
+      "formulaCount": 32,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "domestic bonus",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "MSD veterinary table: ruminants I0/3 C0/1 and functional I0/4 C0/0",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "коза",
+          "козел",
+          "козёл",
+          "capra",
+          "Capra hircus",
+          "Bovidae",
+          "полорогие"
+        ],
+        "explanation": "32 постоянных зубов. Зубной ряд типичен для полорогих: верхняя зубная подушка, нижний клык похож на резец, щёчные зубы складчатые. Коза употребляет траву, древесные листья и побеги. На одном боковом ракурсе без роговых чехлов и внешних признаков надёжнее семейство, не домашний вид.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-66",
+      "latin": "Diphylla ecaudata",
+      "views": 2,
+      "actualPhotoReview": "True ADW scale ventral cranium and single hemi-mandible lateral, accession only. 26 confirmed by TTU and Mammalian Species; diet unique extra option leads answer. No historic Soviet listing.",
+      "formulaCount": 26,
+      "dietVerified": "Питание кровью позвоночных",
+      "strictSpecies": false,
+      "historicalScope": "outside-book American bat",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Texas Tech museum: I2/2 C1/1 P1/2 M2/2=26",
+          "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Diphylla_ecaudata.php"
+        },
+        {
+          "title": "Mammalian Species species account; 26 and avian blood diet",
+          "url": "https://oup.silverchair-cdn.com/article-minimal/7205928"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "вампир",
+          "мохноногий вампир",
+          "dипhylla",
+          "diphylla",
+          "Diphylla ecaudata",
+          "Phyllostomidae",
+          "листоносовые",
+          "вампировые",
+          "Desmodontinae"
+        ],
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "explanation": "26 постоянных зубов. Передние резцы специализированы к надрезанию кожи, щёчный ряд значительно сокращён сравнительно с насекомоядными рукокрылыми. Эта американская летучая мышь кормится преимущественно кровью птиц. У близких вампиров иное количество зубов. Без нижней окклюзионной фотографии и сравнения Desmodus/Diaemus точный вид не оценивается; нормативное питание и зубы проверяются после фиксации определения.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Diphylla_ecaudata/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://animaldiversity.org/accounts/Diphylla_ecaudata/"
+          },
+          {
+            "title": "Источник фотографии: Снизу (верхний зубной ряд)",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/ventral0288/"
+          },
+          {
+            "title": "Источник фотографии: Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/lower_lateral0290/"
+          },
+          {
+            "title": "Texas Tech museum: I2/2 C1/1 P1/2 M2/2=26",
+            "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Diphylla_ecaudata.php"
+          },
+          {
+            "title": "Mammalian Species species account; 26 and avian blood diet",
+            "url": "https://oup.silverchair-cdn.com/article-minimal/7205928"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-69",
+      "latin": "Choeronycteris mexicana",
+      "views": 1,
+      "actualPhotoReview": "True ADW lateral cranium only; absence of lower incisors cannot be seen in image at all. Elongated face consistent with nectar specialist, cannot infer precisely absent lower incisors. Diet option leak. No historic Soviet listing.",
+      "formulaCount": 30,
+      "dietVerified": "Нектар и пыльца",
+      "strictSpecies": false,
+      "historicalScope": "outside-book American bat",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Texas Tech museum 30: I2/0 C1/1 P2/3 M3/3",
+          "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Choeronycteris_mexicana.php"
+        },
+        {
+          "title": "ASM Mammalian Species 291, dental formula and rostrum",
+          "url": "https://www.science.smith.edu/departments/Biology/VHAYSSEN/msi/pdf/i0076-3519-291-01-0001.pdf#page=1"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "длинноязыкий листонос",
+          "мексиканский длинноязыкий листонос",
+          "choeronycteris",
+          "Choeronycteris mexicana",
+          "Phyllostomidae",
+          "листоносовые",
+          "длинноязыкие листоносы"
+        ],
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "traits": [
+          {
+            "label": "Удлинение рострума хорошо заметно в боковом виде",
+            "correct": true,
+            "explanation": "Удлинённая лицевая часть сочетается с длинным языком."
+          },
+          {
+            "label": "На фотографии можно непосредственно пересчитать нижние резцы",
+            "correct": false,
+            "explanation": "Нижняя челюсть не представлена; их отсутствие — литературный норматив."
+          },
+          {
+            "label": "Щёчные зубы столь же массивны, как у крупных плотоядных",
+            "correct": false,
+            "explanation": "Щёчные зубы сравнительно мелкие."
+          }
+        ],
+        "explanation": "30 постоянных зубов. Лицевая часть черепа необычно удлинена, нижние резцы отсутствуют, между небольшими щёчными зубами имеются промежутки. Специализация на нектаре и пыльце обеспечивает опыление растений; это не насекомоядная летучая мышь. Нижняя челюсть отсутствует на фото; отсутствие нижних резцов известно из описания вида, не наблюдается на данном изображении. Не считать строгой станцией.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Choeronycteris_mexicana/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Choeronycteris_mexicana.php"
+          },
+          {
+            "title": "Источник фотографии: Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Choeronycteris_mexicana/lateral0341/"
+          },
+          {
+            "title": "ASM Mammalian Species 291, dental formula and rostrum",
+            "url": "https://www.science.smith.edu/departments/Biology/VHAYSSEN/msi/pdf/i0076-3519-291-01-0001.pdf#page=1"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-02",
+      "latin": "Lutra lutra",
+      "views": 2,
+      "actualPhotoReview": "Actual RMNH 44302 same specimen, lateral and ventral, mandible detached. 36, fish diet. Lutra versus other otters requires comparative characters; allow subfamily/ family.",
+      "formulaCount": 36,
+      "dietVerified": "Хищное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Handbook of Mammals of the World: Lutra, 36 and seasonal fish diet",
+          "url": "https://tb.plazi.org/GgServer/html/038F87D4CA49FFA5CFA73028F5B9FE00"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "выдра",
+          "речная выдра",
+          "обыкновенная выдра",
+          "Lutra lutra",
+          "Lutra",
+          "выдровые",
+          "Lutrinae",
+          "куньи",
+          "Mustelidae"
+        ],
+        "explanation": "Музейный образец RMNH.MAM.44302. У речной выдры сравнительно низкий вытянутый череп, короткий лицевой отдел, хорошо развитые клыки и режущие щёчные зубы. В отличие от калана, нижних резцов по три на половину челюсти и верхних премоляров четыре. Постоянная формула даёт 36 зубов. Обычно питается рыбой и иной животной пищей. По отдельным ракурсам близкие выдровые не всегда разделимы; в рамках определителя засчитываем речную выдру до рода, точный вид указан по музейной документации. По одному препарату надёжно определяется группа выдровых. Формула и рацион — для открываемого эталона Lutra.",
+        "sources": [
+          {
+            "title": "Muséum national d’Histoire naturelle: Lutra lutra, зубная формула",
+            "url": "https://inpn.mnhn.fr/docs/cahab/fiches/1355.pdf#page=1"
+          },
+          {
+            "title": "Naturalis/GBIF: музейная запись",
+            "url": "https://www.gbif.org/occurrence/2432517159"
+          },
+          {
+            "title": "Источник фотографии: Сбоку; нижняя челюсть разъята",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_lat/format/large"
+          },
+          {
+            "title": "Источник фотографии: Нёбно; нижняя челюсть отдельно",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_pal/format/large"
+          },
+          {
+            "title": "Handbook of Mammals of the World: Lutra, 36 and seasonal fish diet",
+            "url": "https://tb.plazi.org/GgServer/html/038F87D4CA49FFA5CFA73028F5B9FE00"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-05",
+      "latin": "Rattus norvegicus",
+      "views": 2,
+      "actualPhotoReview": "Both skulls genuine: MWNH 325 and US display Southeast Alaska Discovery Center, not two vouchers with same individual. Second photo self-published display with institution confirmed.",
+      "formulaCount": 16,
+      "dietVerified": "Всеядное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Veterinary rodent anatomy table: rat 16",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7110795/"
+        },
+        {
+          "title": "British Columbia small mammal key: Rattus morphology",
+          "url": "https://a100.gov.bc.ca/pub/eirs/finishDownloadDocument.do?subdocumentId=581#page=147"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "крыса",
+          "серая крыса",
+          "пасюк",
+          "Rattus norvegicus",
+          "Rattus",
+          "Muridae",
+          "мышиные"
+        ],
+        "explanation": "На снимках два подлинных музейных экземпляра серой крысы. Один резец на сторону, диастема и три моляра на половину челюсти дают 16 постоянных зубов. Увеличенные грызущие резцы и жевательные поверхности моляров соответствуют всеядности. Точная дифференциация близких видов Rattus требует сравнительных размеров и морфологических признаков моляров; здесь идентификация до рода достаточна, вид известен из паспорта. Фото разных экземпляров: один музейный, второй — выставочный экземпляр, музейного номера у второго нет. Раттус не единственный род с такой формулой; семейство мышиных достаточно.",
+        "sources": [
+          {
+            "title": "Animal Diversity Web: Rattus norvegicus",
+            "url": "https://animaldiversity.org/accounts/Rattus_norvegicus/"
+          },
+          {
+            "title": "Veterinární univerzita Brno: сравнительная одонтология",
+            "url": "https://www.vfu.cz/files/upload/904/1110_01_vystup_Anatomicky%20atlas%20veterinarni%20odontologie.pdf#page=54"
+          },
+          {
+            "title": "Источник фотографии: Сбоку и снизу",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_01_MWNH_325.jpg"
+          },
+          {
+            "title": "Источник фотографии: Сверху (другой музейный экземпляр)",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_skull.jpg"
+          },
+          {
+            "title": "Veterinary rodent anatomy table: rat 16",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7110795/"
+          },
+          {
+            "title": "British Columbia small mammal key: Rattus morphology",
+            "url": "https://a100.gov.bc.ca/pub/eirs/finishDownloadDocument.do?subdocumentId=581#page=147"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-14",
+      "latin": "Eptesicus serotinus",
+      "views": 2,
+      "actualPhotoReview": "Naturalis 28960 genuine scaled lateral+ventral, no species label, mandibles present. 32 same as Vespertilio; genus not proven without differential incisor characters.",
+      "formulaCount": 32,
+      "dietVerified": "Преимущественно беспозвоночные",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Naturalis Eptesicus teeth",
+          "url": "https://bats-india.linnaeus.naturalis.nl/linnaeus_ng/app/views/highertaxa/taxon.php?cat=TAB_DESCRIPTION&id=112909"
+        },
+        {
+          "title": "Bat Conservation Trust: beetle/insect diet",
+          "url": "https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/serotine"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "кожан",
+          "поздний кожан",
+          "Eptesicus",
+          "Eptesicus serotinus",
+          "Vespertilio serotinus",
+          "Vespertilionidae",
+          "гладконосые",
+          "гладконосые летучие мыши"
+        ],
+        "explanation": "Экземпляр RMNH.MAM.28960 (Нидерланды). Хорошо видны крепкий лицевой отдел, острые клыки и молярные коронки с режущими гребнями. По сравнению с родом Myotis у кожана редуцирован верхний ряд предкоренных. Взрослая формула — 32 зуба, такая же встречается у некоторых других гладконосых, поэтому одной формулы недостаточно для различения родов. Поздний кожан питается преимущественно насекомыми. В учебной станции принимается род Eptesicus; видовой диагноз нуждается в измерениях черепа. Одинаковая формула не отделяет кожана от Vespertilio; для рода нужны дополнительные диагностические признаки, семейство достаточно.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 60 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "Naturalis: определитель рукокрылых Индийского субконтинента, Eptesicus и формула",
+            "url": "https://bats-india.linnaeus.naturalis.nl/linnaeus_ng/app/views/highertaxa/taxon.php?cat=TAB_DESCRIPTION&id=112909"
+          },
+          {
+            "title": "Ключ по черепам рукокрылых Европы, Koordinationsstelle für Fledermausschutz in Nordbayern",
+            "url": "https://www.fledermaus-bayern.de/downloads?_hash=q0PJ8PgBujGHI3w8-qXKCuTtJOUutjfCM6360MrN4kM&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A186%3B%7D&d=attachment&f=bestimmung_von_sch_deln.pdf&file=files%2Fupload%2FDownloads%2Fschutz_und_pflege_von_fledermaeusen%2Fleitfaden_zur_sanierung_von_fledermausquartieren.pdf&p=upload%2FDownloads%2Fbestimmungshilfen%2Fbestimmung_von_sch_deln.pdf"
+          },
+          {
+            "title": "Источник фотографии: Череп с нижней челюстью, сбоку, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона и нижняя зубная дуга, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834"
+          },
+          {
+            "title": "Bat Conservation Trust: beetle/insect diet",
+            "url": "https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/serotine"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-18",
+      "latin": "Vespertilio murinus",
+      "views": 4,
+      "actualPhotoReview": "UMMZ 123229 actual four detailed views. 32 confirmed ASM, but genus Vespertilio and Eptesicus tooth count identical, comparative incisor cusp can help but may wear.",
+      "formulaCount": 32,
+      "dietVerified": "Преимущественно беспозвоночные",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "ASM Mammalian Species 467: V. murinus 32",
+          "url": "https://www.science.smith.edu/departments/Biology/VHAYSSEN/msi/pdf/i0076-3519-467-01-0001.pdf#page=1"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "двухцветный кожан",
+          "двухцветные кожаны",
+          "двухцветная летучая мышь",
+          "Vespertilio",
+          "Vespertilio murinus",
+          "Vespertilionidae",
+          "гладконосые",
+          "гладконосые летучие мыши"
+        ],
+        "explanation": "Экземпляр UMMZ 123229 из СССР. У двухцветного кожана короткий широкий череп, верхние внутренние резцы многовершинные (вариантность и износ следует учитывать), один верхний премоляр на сторону и 32 постоянных зуба. Эти признаки рассматривают вместе с морфометрией и строением резцов: формула совпадает с Eptesicus. Рацион преимущественно насекомоядный. Засчитывается род Vespertilio, поскольку видовые диагнозы без дополнительных измерений ненадёжны. Родовой диагноз по одиночному препарату не гарантирован, несмотря на хорошие ракурсы; семейство достаточно.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-28",
+      "latin": "Mustela nivalis",
+      "views": 2,
+      "actualPhotoReview": "Naturalis ZMA 23330 same voucher, both lateral and ventral; both tooth arcs complete on ventral. Scale visible, mustelid small elongated skull plus 34 formula robust for Mustela.",
+      "formulaCount": 34,
+      "dietVerified": "Хищное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "genus",
+      "sources": [
+        {
+          "title": "ASM Mammalian Species 454: Mustela nivalis 34, carnivorous",
+          "url": "https://academic.oup.com/mspecies/article-pdf/doi/10.2307/3504183/8071293/454-1.pdf#page=3"
+        },
+        {
+          "title": "HMW least weasel diet",
+          "url": "https://treatment.plazi.org/GgServer/html/038F87D4CA72FF9DCAE83A7CF967F701"
+        }
+      ],
+      "proposedChanges": {}
+    },
+    {
+      "id": "skull-kuz-30",
+      "latin": "Arvicola amphibius",
+      "views": 3,
+      "actualPhotoReview": "Authentic MWNH 885 three views: lateral, palate and mandibular rows, anterior. Visible accession prefix only. Arvicoline morphology reliable but genera vary; allow Arvicolinae.",
+      "formulaCount": 16,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "University of Michigan: Arvicola, ever-growing dentition and mostly plants",
+          "url": "https://animaldiversity.org/accounts/Arvicola_amphibius/"
+        },
+        {
+          "title": "Teeth of Mammalian Vertebrates: Arvicolinae alternation triangles",
+          "url": "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/cricetomys"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "водяная полёвка",
+          "водяная полевка",
+          "водяная крыса",
+          "Arvicola",
+          "Arvicola amphibius",
+          "Arvicola terrestris",
+          "Arvicolinae",
+          "полёвковые",
+          "полевковые",
+          "Cricetidae",
+          "хомяковые"
+        ],
+        "explanation": "MWNH 885, Museum Wiesbaden; архивная подпись Arvicola terrestris (исторически широкое название водяных полёвок). Препарат особенно удобен для сравнения с ондатрой и мышами: крупные оранжевые резцы, прижизненно растущие щёчные зубы с чередующимися треугольными призмами, три моляра на стороне; всего 16 зубов. Рацион преимущественно растительный, иногда мелкие водные беспозвоночные. Современная систематика разделяет некоторые исторические формы Arvicola; определить род можно, точный вид без географии и морфометрии не следует. По рисунку моляров уверенно определяется Arvicolinae, род Arvicola по одной серии не обязателен.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 124 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "Naturalis/учебная морфология: призмы моляров Arvicola",
+            "url": "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/arvicola"
+          },
+          {
+            "title": "Animal Diversity Web: Arvicola amphibius, питание и рост щёчных зубов",
+            "url": "https://animaldiversity.org/accounts/Arvicola_amphibius/"
+          },
+          {
+            "title": "Музейный атлас Германии: таксономический контекст Arvicola",
+            "url": "https://www.saeugeratlas-nrw.lwl.org/art/Arvicola_%28amphibius%29_amphibius/en"
+          },
+          {
+            "title": "Источник фотографии: Череп и челюсть сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_02_MWNH_885.jpg"
+          },
+          {
+            "title": "Источник фотографии: Верхняя и нижняя зубные дуги, шкала",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_03_MWNH_885.jpg"
+          },
+          {
+            "title": "Источник фотографии: Косой фронтальный ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_04_MWNH_885.jpg"
+          },
+          {
+            "title": "Teeth of Mammalian Vertebrates: Arvicolinae alternation triangles",
+            "url": "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/cricetomys"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-31",
+      "latin": "Micromys minutus",
+      "views": 2,
+      "actualPhotoReview": "NHM 1972.2455 two images, no lower jaw. Tiny scale and murid molars; family already valid. Actual diet source primary, no key changes.",
+      "formulaCount": 16,
+      "dietVerified": "Всеядное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Seasonal diet study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27927098/"
+        }
+      ],
+      "proposedChanges": {
+        "explanation": "NHMUK ZD 1972.2455, Великобритания. Миллиметровая шкала на крупном нёбном изображении показывает, насколько мал череп: длина ряда моляров обычно меньше 3 мм, что помогает отличать мышь-малютку от более крупных мышиных. Формула взрослого Micromys 16 зубов. Нижняя челюсть отсутствует, поэтому укажите нормальную видовую формулу. Мышь-малютка всеядна — семена и плоды, летом существенная доля беспозвоночных. По верхнему виду надёжнее семейство Muridae, род Micromys — эталон; строго отличить близких мелких мышей требует измерения и сравнительного ключа. Нижняя челюсть не показана, формулу и питание следует дать по открываемому после фиксации каталожному эталону.",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-32",
+      "latin": "Sorex minutus",
+      "views": 2,
+      "actualPhotoReview": "NHM 1977.187 only upper jaw ventral/dorsal, clear orange tooth pigment and five unicuspids. Lower jaw absent. Sorex genus robust; two homology conventions for lower.",
+      "formulaCount": 32,
+      "dietVerified": "Преимущественно беспозвоночные",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "genus",
+      "sources": [
+        {
+          "title": "HMW: Sorex I3/2 C1/0 P3/1 M3/3=32",
+          "url": "https://treatment.plazi.org/id/3D474A54A02A8746FF0FA9121499FE19"
+        },
+        {
+          "title": "Jeong 2013: Sorex I3/1 C1/1 P3/1 M3/3",
+          "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001780639"
+        }
+      ],
+      "proposedChanges": {
+        "explanation": "NHMUK ZD 1977.187, Великобритания. Хорошо видны красно окрашенные края зубов и пять мелких одновершинных зубов после первого верхнего резца. Гомологически в этом ряду после I1 находятся ещё два резца, клык и два премоляра; затем крупный премоляр и три моляра. Нормальная формула 32. Нижняя челюсть отсутствует, поэтому это знание типичного строения, не подсчёт каждого сохранившегося зуба. Малая бурозубка ловит мелких беспозвоночных. Для близких Sorex используют размеры и соотношение одновершинных зубов, поэтому в этой станции родовая идентификация. Принимается и запись нижнего ряда I2 C0 P1 M3 вместо I1 C1 P1 M3: это альтернативная гомология промежуточного зуба, а не изменение числа зубов. Нижняя челюсть не представлена.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 33 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "University of Texas at El Paso: Sorex, пять верхних одновершинных, 32 зуба",
+            "url": "https://www.utep.edu/leb/keys/shrewkey.htm"
+          },
+          {
+            "title": "Mammal Society: зубы Sorex minutus и отличия от Crocidura",
+            "url": "https://nbn.org.uk/wp-content/uploads/2023/11/Matt-Larsen-Daw-Mammal-Society-presentation.pdf#page=10"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона, увеличение, масштаб 1 мм",
+            "url": "https://www.gbif.org/occurrence/1919759284"
+          },
+          {
+            "title": "Источник фотографии: Череп сверху, размерная шкала",
+            "url": "https://www.gbif.org/occurrence/1919759284"
+          },
+          {
+            "title": "HMW: Sorex I3/2 C1/0 P3/1 M3/3=32",
+            "url": "https://treatment.plazi.org/id/3D474A54A02A8746FF0FA9121499FE19"
+          },
+          {
+            "title": "Jeong 2013: Sorex I3/1 C1/1 P3/1 M3/3",
+            "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001780639"
+          }
+        ],
+        "formulaAlternatives": [
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              2,
+              0,
+              1,
+              3
+            ]
+          }
+        ],
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-33",
+      "latin": "Rhinolophus hipposideros",
+      "views": 2,
+      "actualPhotoReview": "Naturalis RMNH.MAM.12152.a, lateral and ventral two hemi-jaws; scale, no label. Typical 32 and insect diet correct, genus robust due distinctive inflated nasal structures. No new strict species.",
+      "formulaCount": 32,
+      "dietVerified": "Преимущественно беспозвоночные",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "genus",
+      "sources": [
+        {
+          "title": "USNM monograph: four lower incisors in Rhinolophus",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_Families_and_Genera_of_Bats_-_United_States_National_Museum_Bulletin_%28no._57%29_%28US_GPO%2C_1907%29_%28Hathi_uc1.31822008805095%29.pdf#page=134"
+        },
+        {
+          "title": "DeBlase Fieldiana bats of Iran: I1/2 C1/1 P2/3 M3/3",
+          "url": "https://beta.biodiversitylibrary.org/partpdf/92551#page=102"
+        }
+      ],
+      "proposedChanges": {}
+    },
+    {
+      "id": "skull-kuz-40",
+      "latin": "Moschus moschiferus",
+      "views": 2,
+      "actualPhotoReview": "Toulouse six-view true montage, big saber-like upper canines, no antlers, herbivore; Moschus genus plausible within historical list, outside comparison Hydropotes also sabre-like and no antlers. No scale, no strict species.",
+      "formulaCount": 34,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "genus",
+      "sources": [
+        {
+          "title": "Moschus dentition, 34 and ruminant anatomy",
+          "url": "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/moschus"
+        },
+        {
+          "title": "UMMZ account: Moschus diet",
+          "url": "https://animaldiversity.org/accounts/Moschus_moschiferus/"
+        }
+      ],
+      "proposedChanges": {}
+    },
+    {
+      "id": "skull-kuz-41",
+      "latin": "Panthera uncia",
+      "views": 4,
+      "actualPhotoReview": "MWNH 355 4 actual views including mandible; tooth rows fairly visible, no scale. Panthera vs other felids not proven by tooth count 30; family-first fair.",
+      "formulaCount": 30,
+      "dietVerified": "Хищное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "UMMZ: Snow leopard biology",
+          "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+        },
+        {
+          "title": "Veterinary feline dentition",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152389/"
+        }
+      ],
+      "proposedChanges": {
+        "acceptedNames": [
+          "ирбис",
+          "снежный барс",
+          "барс",
+          "Panthera",
+          "Panthera uncia",
+          "Uncia",
+          "Uncia uncia",
+          "Felidae",
+          "кошачьи"
+        ],
+        "explanation": "Museum Wiesbaden MWNH 355: четыре ракурса одного черепа. На нёбном виде короткий кошачий зубной ряд, 30 постоянных зубов. В старом определителе барс входит в род Panthera, иногда выделялся отдельно как Uncia. Низкий короткий рострум и широкая область носовых костей характерны, однако без измерительного масштаба строгий вид не требуем. Охотится на горных копытных и меньших позвоночных. Сочетание зубов доказывает кошачьих, не род Panthera и не ирбиса без краниометрии.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 165",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "University of Michigan: snow leopard, dental formula and diet",
+            "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+          },
+          {
+            "title": "Современная номенклатура кошачьих",
+            "url": "https://www.mammaldiversity.org/"
+          },
+          {
+            "title": "Источник фотографии: Череп сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_02_MWNH_355.jpg"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона под углом",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_03_MWNH_355.jpg"
+          },
+          {
+            "title": "Источник фотографии: Нижняя челюсть",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_04_MWNH_355.jpg"
+          },
+          {
+            "title": "Источник фотографии: Переднебоковой ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_05_MWNH_355.jpg"
+          },
+          {
+            "title": "Veterinary feline dentition",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152389/"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    },
+    {
+      "id": "skull-kuz-42",
+      "latin": "Rupicapra rupicapra",
+      "views": 4,
+      "actualPhotoReview": "MWNH 501 four genuine views, two mandible halves and palate. Horn sheath absent; family already correct, 32 and herbivore. Set learning reveal to prevent exact taxon-specific formula ambiguity.",
+      "formulaCount": 32,
+      "dietVerified": "Растительноядное",
+      "strictSpecies": false,
+      "historicalScope": "historical",
+      "recommendedRank": "family",
+      "sources": [
+        {
+          "title": "Fowler zoo/wildlife medicine, Rupicapra",
+          "url": "https://www.sciencedirect.com/topics/pharmacology-toxicology-and-pharmaceutical-science/rupicapra"
+        }
+      ],
+      "proposedChanges": {
+        "explanation": "Museum Wiesbaden MWNH 501. Отличайте роговые чехлы от костных стержней: характерный крюк рога живой серны на данном препарате не сохранился. Хорошо видны диастема, замкнутая орбита и жевательные зубы жвачного. 32 постоянных зуба; нижний клык анатомически C, функционально четвёртый резец. Растительный корм — горные травы, побеги и лишайники. Без характерного чехла надёжнее определить до Bovidae. Каталожный вид открывается только после фиксации определения семейства.",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true
+      }
+    }
+  ],
+  "versionedPatches": [
+    {
+      "id": "skull-04",
+      "newId": "skull-04-v2",
+      "guard": {
+        "latin": "Felis catus",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            1
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Хищное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "acceptedNames": [
+          "кошка",
+          "кот",
+          "домашний кот",
+          "кошачьи",
+          "Felis catus"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Короткая морда и большие глазницы",
+            "correct": true,
+            "explanation": "Сочетание типично для кошачьих."
+          },
+          {
+            "label": "Режущие хищнические зубы",
+            "correct": true,
+            "explanation": "Выражены P4/M1."
+          },
+          {
+            "label": "Шесть жевательных зубов с каждой стороны каждой челюсти",
+            "correct": false,
+            "explanation": "У кошки их 4 сверху и 3 снизу."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/s04b.webp",
+            "view": "Сбоку, обе челюсти",
+            "url": "https://commons.wikimedia.org/wiki/File:Cat_skull._Felis_catus_01.jpg",
+            "credit": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva; перекодировано в WebP для тренажёра",
+            "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "explanation": "30 зубов. Укороченная лицевая часть, крупные глазницы и клыки. Щёчный ряд сокращён, дробящие моляры значительно редуцированы: верхний M1 невелик. Верхний P4 и нижний M1 образуют хищническую пару. Это приспособление к преимущественно животной пище.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "390c70cccaa42c3740be8646c6d521cd8b73243740d6a1155c5b0c7d83ab0c23",
+      "replacement": {
+        "id": "skull-04-v2",
+        "group": "skull",
+        "name": "Домашняя кошка",
+        "latin": "Felis catus",
+        "acceptedNames": [
+          "кошка",
+          "кот",
+          "домашний кот",
+          "кошачьи",
+          "Felis catus",
+          "Felidae",
+          "Felis"
+        ],
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            1
+          ]
+        },
+        "diet": "Хищное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "images": [
+          {
+            "file": "skulls/s04b.webp",
+            "view": "Сбоку, обе челюсти",
+            "url": "https://commons.wikimedia.org/wiki/File:Cat_skull._Felis_catus_01.jpg",
+            "credit": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva; перекодировано в WebP для тренажёра",
+            "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Короткая морда и большие глазницы",
+            "correct": true,
+            "explanation": "Сочетание типично для кошачьих."
+          },
+          {
+            "label": "Режущие хищнические зубы",
+            "correct": true,
+            "explanation": "Выражены P4/M1."
+          },
+          {
+            "label": "Шесть жевательных зубов с каждой стороны каждой челюсти",
+            "correct": false,
+            "explanation": "У кошки их 4 сверху и 3 снизу."
+          }
+        ],
+        "features": [],
+        "explanation": "30 зубов. Укороченная лицевая часть, крупные глазницы и клыки. Щёчный ряд сокращён, дробящие моляры значительно редуцированы: верхний M1 невелик. Верхний P4 и нижний M1 образуют хищническую пару. Это приспособление к преимущественно животной пище. До семейства кошачьих достаточно: домашнюю кошку нельзя строго определить из одного бокового ракурса; норма 30, отдельные зубы иногда отсутствуют.",
+        "sources": [
+          {
+            "title": "MSD Veterinary Manual: формулы зубов домашних животных",
+            "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+          },
+          {
+            "title": "Animal Diversity Web: описание вида",
+            "url": "https://animaldiversity.org/accounts/Felis_catus/"
+          },
+          {
+            "title": "Источник фотографий: Сбоку, обе челюсти",
+            "url": "https://commons.wikimedia.org/wiki/File:Cat_skull._Felis_catus_01.jpg"
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-04"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-04-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-19",
+      "newId": "skull-19-v2",
+      "guard": {
+        "latin": "Bos taurus",
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "acceptedNames": [
+          "корова",
+          "бык",
+          "крупный рогатый скот",
+          "домашний бык",
+          "крупный скот",
+          "полорогие",
+          "Bos taurus"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Нет верхних резцов и клыков",
+            "correct": true,
+            "explanation": "Растение прикусывается нижними зубами к верхней зубной подушке."
+          },
+          {
+            "label": "Диастема",
+            "correct": true,
+            "explanation": "Разделяет передний и жевательный отделы."
+          },
+          {
+            "label": "Хищнические ножницы P4/M1",
+            "correct": false,
+            "explanation": "Щёчные зубы специализированы к перетиранию."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/s19a.avif",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Bos_taurus2/lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в AVIF для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/s19b.webp",
+            "view": "Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Bos_taurus2/lower_lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "explanation": "32 зуба. Верхних резцов и клыков нет, вместо передних верхних зубов — зубная подушка. Между передними нижними и щёчными зубами длинная диастема. Нижний клык по форме сходен с резцами, поэтому принимается запись I4 C0 на нижней челюсти. Складчатые эмалевые гребни щёчных зубов обеспечивают перетирание растительных тканей.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "8cd47a03807e1ab4c7cfa830ae552cffbb88736e804135f2126bf419c333e955",
+      "replacement": {
+        "id": "skull-19-v2",
+        "group": "skull",
+        "name": "Домашняя корова (крупный рогатый скот)",
+        "latin": "Bos taurus",
+        "acceptedNames": [
+          "корова",
+          "бык",
+          "крупный рогатый скот",
+          "домашний бык",
+          "крупный скот",
+          "полорогие",
+          "Bos taurus",
+          "Bovidae",
+          "Bos"
+        ],
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "images": [
+          {
+            "file": "skulls/s19a.avif",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Bos_taurus2/lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в AVIF для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/s19b.webp",
+            "view": "Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Bos_taurus2/lower_lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Нет верхних резцов и клыков",
+            "correct": true,
+            "explanation": "Растение прикусывается нижними зубами к верхней зубной подушке."
+          },
+          {
+            "label": "Диастема",
+            "correct": true,
+            "explanation": "Разделяет передний и жевательный отделы."
+          },
+          {
+            "label": "Хищнические ножницы P4/M1",
+            "correct": false,
+            "explanation": "Щёчные зубы специализированы к перетиранию."
+          }
+        ],
+        "features": [],
+        "explanation": "32 зуба. Верхних резцов и клыков нет, вместо передних верхних зубов — зубная подушка. Между передними нижними и щёчными зубами длинная диастема. Нижний клык по форме сходен с резцами, поэтому принимается запись I4 C0 на нижней челюсти. Складчатые эмалевые гребни щёчных зубов обеспечивают перетирание растительных тканей. На нижней половине видно отсутствие части передних зубов препарата; отвечайте о нормальной постоянной формуле взрослого каталожного животного, не считайте только сохранённые зубы.",
+        "sources": [
+          {
+            "title": "MSD Veterinary Manual: формулы зубов",
+            "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+          },
+          {
+            "title": "Animal Diversity Web: описание вида",
+            "url": "https://animaldiversity.org/accounts/Bos_taurus/"
+          },
+          {
+            "title": "Источник фотографий: Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Bos_taurus2/lateral/"
+          },
+          {
+            "title": "Источник фотографий: Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Bos_taurus2/lower_lateral/"
+          }
+        ],
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-19"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-19-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-25",
+      "newId": "skull-25-v2",
+      "guard": {
+        "latin": "Ovis aries",
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "acceptedNames": [
+          "овца",
+          "баран",
+          "домашняя овца",
+          "муфлон",
+          "полорогие",
+          "Ovis aries"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Отсутствуют верхние резцы",
+            "correct": true,
+            "explanation": "Они заменены зубной подушкой."
+          },
+          {
+            "label": "Выраженная диастема",
+            "correct": true,
+            "explanation": "Признак разделения функций передних и задних зубов."
+          },
+          {
+            "label": "Пара хищнических зубов",
+            "correct": false,
+            "explanation": "Щёчные зубы перетирают растительную пищу."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/s25a.webp",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Ovis_aries/lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "explanation": "32 зуба. Передний отдел верхней челюсти лишён зубов, длинная диастема, приспособленные к перетиранию растений щёчные зубы со складками эмали. Как у других полорогих, нижний клык похож на четвёртый резец, поэтому запись I4 C0 снизу также допустима. От коровы обычно отличается меньшими размерами и пропорциями; точный вид по одному ракурсу без сравнения не гарантирован.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "1e97cd1d8e39a065954ea9bcc23b3ec4e4975e275dea8ec5f32682c5fbdbc2f1",
+      "replacement": {
+        "id": "skull-25-v2",
+        "group": "skull",
+        "name": "Овца (род Ovis)",
+        "latin": "Ovis aries",
+        "acceptedNames": [
+          "овца",
+          "баран",
+          "домашняя овца",
+          "муфлон",
+          "полорогие",
+          "Ovis aries",
+          "Bovidae",
+          "Ovis"
+        ],
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "images": [
+          {
+            "file": "skulls/s25a.webp",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Ovis_aries/lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Отсутствуют верхние резцы",
+            "correct": true,
+            "explanation": "Они заменены зубной подушкой."
+          },
+          {
+            "label": "Выраженная диастема",
+            "correct": true,
+            "explanation": "Признак разделения функций передних и задних зубов."
+          },
+          {
+            "label": "Пара хищнических зубов",
+            "correct": false,
+            "explanation": "Щёчные зубы перетирают растительную пищу."
+          }
+        ],
+        "features": [],
+        "explanation": "32 зуба. Передний отдел верхней челюсти лишён зубов, длинная диастема, приспособленные к перетиранию растений щёчные зубы со складками эмали. Как у других полорогих, нижний клык похож на четвёртый резец, поэтому запись I4 C0 снизу также допустима. От коровы обычно отличается меньшими размерами и пропорциями; точный вид по одному ракурсу без сравнения не гарантирован. Нижняя челюсть не показана; после фиксации определения нужно дать нормативную формулу эталонного животного, а не наблюдательный подсчёт.",
+        "sources": [
+          {
+            "title": "MSD Veterinary Manual: формулы зубов жвачных",
+            "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+          },
+          {
+            "title": "Animal Diversity Web: описание вида",
+            "url": "https://animaldiversity.org/accounts/Ovis_aries/"
+          },
+          {
+            "title": "Источник фотографий: Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Ovis_aries/lateral/"
+          }
+        ],
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-25"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-25-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-34",
+      "newId": "skull-34-v2",
+      "guard": {
+        "latin": "Marmota marmota",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "acceptedNames": [
+          "сурок",
+          "marmota",
+          "альпийский сурок",
+          "Marmota marmota"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Резцы постоянно растут",
+            "correct": true,
+            "explanation": "Они стачиваются при грызении и непрерывно растут."
+          },
+          {
+            "label": "Длинная диастема, клыков нет",
+            "correct": true,
+            "explanation": "Грызущий и жевательный отделы разделены."
+          },
+          {
+            "label": "Верхние клыки крупные",
+            "correct": false,
+            "explanation": "Клыки у грызунов отсутствуют."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/x34a-v66.webp",
+            "view": "Сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Marmota_marmota_02_MWNH_243.jpg",
+            "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+            "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "explanation": "22 постоянных зубов. Крупный наземный беличий с широковатым черепом, развитыми скуловыми дугами, диастемой и пятью верхними щёчными зубами на сторону. Сурки питаются главным образом травянистыми растениями. Вид по одному фото без сравнения не гарантирован, засчитывается род.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "cc1c771980ab65ae05b4a0892a0e633fefa3873277419aa479cf95ec9a901fa5",
+      "replacement": {
+        "id": "skull-34-v2",
+        "group": "skull",
+        "name": "Альпийский сурок",
+        "latin": "Marmota marmota",
+        "acceptedNames": [
+          "сурок",
+          "marmota",
+          "альпийский сурок",
+          "Marmota marmota",
+          "Sciuridae",
+          "беличьи"
+        ],
+        "formula": {
+          "upper": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "images": [
+          {
+            "file": "skulls/x34a-v66.webp",
+            "view": "Сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Marmota_marmota_02_MWNH_243.jpg",
+            "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+            "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Резцы постоянно растут",
+            "correct": true,
+            "explanation": "Они стачиваются при грызении и непрерывно растут."
+          },
+          {
+            "label": "Длинная диастема, клыков нет",
+            "correct": true,
+            "explanation": "Грызущий и жевательный отделы разделены."
+          },
+          {
+            "label": "Верхние клыки крупные",
+            "correct": false,
+            "explanation": "Клыки у грызунов отсутствуют."
+          }
+        ],
+        "features": [],
+        "explanation": "22 постоянных зубов. Крупный наземный беличий с широковатым черепом, развитыми скуловыми дугами, диастемой и пятью верхними щёчными зубами на сторону. Сурки питаются главным образом травянистыми растениями. Вид по одному фото без сравнения не гарантирован, засчитывается род. На одном боковом фото оценка до беличьих; Marmota — музейный эталон, не строгий вид. Для нормальной формулы и питания используйте открываемый эталон.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Marmota_marmota/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://publikace.nm.cz/file/bb26e0998f8ef8a5c3859f63833b27c8/18271/027-138_Krystufek.pdf#page=23"
+          },
+          {
+            "title": "Источник фотографии: Сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Marmota_marmota_02_MWNH_243.jpg"
+          },
+          {
+            "title": "Spanish national inventory: formula 1.0.2.3/1.0.1.3",
+            "url": "https://pro.iepnb.gob.es/en/areas-tematicas/especies-silvestres/eidos/11678/marmota-marmota-linnaeus-1758"
+          }
+        ],
+        "dietExplanation": "Крупный наземный беличий с широковатым черепом, развитыми скуловыми дугами, диастемой и пятью верхними щёчными зубами на сторону. Сурки питаются главным образом травянистыми растениями. Вид по одному фото без сравнения не гарантирован, засчитывается род.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-34"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-34-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-45",
+      "newId": "skull-45-v2",
+      "guard": {
+        "latin": "Equus caballus",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "formulaAlternatives": [
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          }
+        ],
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "acceptedNames": [
+          "лошадь",
+          "конь",
+          "домашняя лошадь",
+          "equus",
+          "Equus caballus"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Верхние резцы сохранены",
+            "correct": true,
+            "explanation": "Лошади — непарнокопытные, а не жвачные."
+          },
+          {
+            "label": "Высококоронковые жевательные зубы",
+            "correct": true,
+            "explanation": "Компенсируют абразивное действие травы."
+          },
+          {
+            "label": "Клыки всегда отсутствуют у обоих полов",
+            "correct": false,
+            "explanation": "У жеребцов обычно имеются."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/x45a-v66.webp",
+            "view": "Сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Equus_caballus_-_cranium.jpg",
+            "credit": "MAKY.OREL / Карлов университет; перекодировано в WebP для тренажёра",
+            "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); уменьшен размер, возможна обрезка фона",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ],
+        "explanation": "40 постоянных зубов. 36–44 постоянных зуба: три основных премоляра и три моляра на половину каждой челюсти, у самцов обычно развиты клыки, у самок чаще отсутствуют. Малый первый премоляр («волчий зуб») изменчив; принимаются полные сочетания с 3–4 премолярами и 0–1 клыками в каждом симметричном ряду. Крупные резцы сохраняются сверху и снизу; высококоронковые щёчные зубы перетирают траву.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "0ef53d529c6394ae77f31c32393542699d0ae6677b44fb244cb2d4c8cd277d9d",
+      "replacement": {
+        "id": "skull-45-v2",
+        "group": "skull",
+        "name": "Лошадь",
+        "latin": "Equus caballus",
+        "acceptedNames": [
+          "лошадь",
+          "конь",
+          "домашняя лошадь",
+          "equus",
+          "Equus caballus",
+          "Equidae",
+          "лошадиные",
+          "Equus"
+        ],
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "images": [
+          {
+            "file": "skulls/x45a-v66.webp",
+            "view": "Сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Equus_caballus_-_cranium.jpg",
+            "credit": "MAKY.OREL / Карлов университет; перекодировано в WebP для тренажёра",
+            "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); уменьшен размер, возможна обрезка фона",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Верхние резцы сохранены",
+            "correct": true,
+            "explanation": "Лошади — непарнокопытные, а не жвачные."
+          },
+          {
+            "label": "Высококоронковые жевательные зубы",
+            "correct": true,
+            "explanation": "Компенсируют абразивное действие травы."
+          },
+          {
+            "label": "Клыки всегда отсутствуют у обоих полов",
+            "correct": false,
+            "explanation": "У жеребцов обычно имеются."
+          }
+        ],
+        "features": [],
+        "explanation": "40 постоянных зубов. 36–44 постоянных зуба: три основных премоляра и три моляра на половину каждой челюсти, у самцов обычно развиты клыки, у самок чаще отсутствуют. Малый первый премоляр («волчий зуб») изменчив; принимаются полные сочетания с 3–4 премолярами и 0–1 клыками в каждом симметричном ряду. Крупные резцы сохраняются сверху и снизу; высококоронковые щёчные зубы перетирают траву. Нижняя челюсть не представлена; здесь не наблюдательный подсчёт, а взрослый норматив с оговорёнными вариациями пола и волчьего зуба.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Equus_caballus/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+          },
+          {
+            "title": "Источник фотографии: Сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Equus_caballus_-_cranium.jpg"
+          }
+        ],
+        "formulaAlternatives": [
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              0,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              0,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              3,
+              3
+            ]
+          },
+          {
+            "upper": [
+              3,
+              1,
+              4,
+              3
+            ],
+            "lower": [
+              3,
+              1,
+              4,
+              3
+            ]
+          }
+        ],
+        "dietExplanation": "36–44 постоянных зуба: три основных премоляра и три моляра на половину каждой челюсти, у самцов обычно развиты клыки, у самок чаще отсутствуют. Малый первый премоляр («волчий зуб») изменчив; принимаются полные сочетания с 3–4 премолярами и 0–1 клыками в каждом симметричном ряду. Крупные резцы сохраняются сверху и снизу; высококоронковые щёчные зубы перетирают траву.",
+        "identificationRank": "genus",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-45"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-45-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-53",
+      "newId": "skull-53-v2",
+      "guard": {
+        "latin": "Capra hircus",
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "acceptedNames": [
+          "коза",
+          "козел",
+          "козёл",
+          "capra",
+          "Capra hircus"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Верхние резцы отсутствуют",
+            "correct": true,
+            "explanation": "Растение прикусывается нижними зубами к зубной подушке."
+          },
+          {
+            "label": "Щёчные зубы с эмалевыми гребнями",
+            "correct": true,
+            "explanation": "Гребни перетирают растительные ткани."
+          },
+          {
+            "label": "Хищническая пара P4/M1",
+            "correct": false,
+            "explanation": "Жевательная поверхность предназначена для измельчения растительных кормов."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/x53b-v66.webp",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Capra_hircus1/lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/x53c-v66.webp",
+            "view": "Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Capra_hircus1/lower_lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "explanation": "32 постоянных зубов. Зубной ряд типичен для полорогих: верхняя зубная подушка, нижний клык похож на резец, щёчные зубы складчатые. Коза употребляет траву, древесные листья и побеги.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "728b1f9ed4c1d394c0504a06933a889004bdedb25d1a54724ecc3364cf8f5c68",
+      "replacement": {
+        "id": "skull-53-v2",
+        "group": "skull",
+        "name": "Домашняя коза",
+        "latin": "Capra hircus",
+        "acceptedNames": [
+          "коза",
+          "козел",
+          "козёл",
+          "capra",
+          "Capra hircus",
+          "Bovidae",
+          "полорогие"
+        ],
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные"
+        ],
+        "images": [
+          {
+            "file": "skulls/x53b-v66.webp",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Capra_hircus1/lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/x53c-v66.webp",
+            "view": "Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Capra_hircus1/lower_lateral/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Верхние резцы отсутствуют",
+            "correct": true,
+            "explanation": "Растение прикусывается нижними зубами к зубной подушке."
+          },
+          {
+            "label": "Щёчные зубы с эмалевыми гребнями",
+            "correct": true,
+            "explanation": "Гребни перетирают растительные ткани."
+          },
+          {
+            "label": "Хищническая пара P4/M1",
+            "correct": false,
+            "explanation": "Жевательная поверхность предназначена для измельчения растительных кормов."
+          }
+        ],
+        "features": [],
+        "explanation": "32 постоянных зубов. Зубной ряд типичен для полорогих: верхняя зубная подушка, нижний клык похож на резец, щёчные зубы складчатые. Коза употребляет траву, древесные листья и побеги. На одном боковом ракурсе без роговых чехлов и внешних признаков надёжнее семейство, не домашний вид.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Capra_hircus/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+          },
+          {
+            "title": "Источник фотографии: Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Capra_hircus1/lateral/"
+          },
+          {
+            "title": "Источник фотографии: Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Artiodactyla/Bovidae/Capra_hircus1/lower_lateral/"
+          }
+        ],
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "dietExplanation": "Зубной ряд типичен для полорогих: верхняя зубная подушка, нижний клык похож на резец, щёчные зубы складчатые. Коза употребляет траву, древесные листья и побеги.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-53"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-53-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-66",
+      "newId": "skull-66-v2",
+      "guard": {
+        "latin": "Diphylla ecaudata",
+        "formula": {
+          "upper": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Питание кровью позвоночных",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "вампир",
+          "мохноногий вампир",
+          "dипhylla",
+          "diphylla",
+          "Diphylla ecaudata"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Режущие передние резцы",
+            "correct": true,
+            "explanation": "Нужны для надреза кожи."
+          },
+          {
+            "label": "Редукция щёчных зубов",
+            "correct": true,
+            "explanation": "Жидкая пища не требует длительного пережёвывания."
+          },
+          {
+            "label": "Три моляра сверху и снизу",
+            "correct": false,
+            "explanation": "У мохноногого вампира по два."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/x66b-v66.webp",
+            "view": "Снизу (верхний зубной ряд)",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/ventral0288/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/x66c-v66.webp",
+            "view": "Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/lower_lateral0290/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "explanation": "26 постоянных зубов. Передние резцы специализированы к надрезанию кожи, щёчный ряд значительно сокращён сравнительно с насекомоядными рукокрылыми. Эта американская летучая мышь кормится преимущественно кровью птиц. У близких вампиров иное количество зубов.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "dca99f6bbda730920bd1adf36b4326e1c859ccd2a791354e560bbf438f9f1432",
+      "replacement": {
+        "id": "skull-66-v2",
+        "group": "skull",
+        "name": "Мохноногий вампир",
+        "latin": "Diphylla ecaudata",
+        "acceptedNames": [
+          "вампир",
+          "мохноногий вампир",
+          "dипhylla",
+          "diphylla",
+          "Diphylla ecaudata",
+          "Phyllostomidae",
+          "листоносовые",
+          "вампировые",
+          "Desmodontinae"
+        ],
+        "formula": {
+          "upper": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "diet": "Питание кровью позвоночных",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/x66b-v66.webp",
+            "view": "Снизу (верхний зубной ряд)",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/ventral0288/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/x66c-v66.webp",
+            "view": "Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/lower_lateral0290/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Режущие передние резцы",
+            "correct": true,
+            "explanation": "Нужны для надреза кожи."
+          },
+          {
+            "label": "Редукция щёчных зубов",
+            "correct": true,
+            "explanation": "Жидкая пища не требует длительного пережёвывания."
+          },
+          {
+            "label": "Три моляра сверху и снизу",
+            "correct": false,
+            "explanation": "У мохноногого вампира по два."
+          }
+        ],
+        "features": [],
+        "explanation": "26 постоянных зубов. Передние резцы специализированы к надрезанию кожи, щёчный ряд значительно сокращён сравнительно с насекомоядными рукокрылыми. Эта американская летучая мышь кормится преимущественно кровью птиц. У близких вампиров иное количество зубов. Без нижней окклюзионной фотографии и сравнения Desmodus/Diaemus точный вид не оценивается; нормативное питание и зубы проверяются после фиксации определения.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Diphylla_ecaudata/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://animaldiversity.org/accounts/Diphylla_ecaudata/"
+          },
+          {
+            "title": "Источник фотографии: Снизу (верхний зубной ряд)",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/ventral0288/"
+          },
+          {
+            "title": "Источник фотографии: Нижняя челюсть сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Diphylla_ecaudata/lower_lateral0290/"
+          },
+          {
+            "title": "Texas Tech museum: I2/2 C1/1 P1/2 M2/2=26",
+            "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Diphylla_ecaudata.php"
+          },
+          {
+            "title": "Mammalian Species species account; 26 and avian blood diet",
+            "url": "https://oup.silverchair-cdn.com/article-minimal/7205928"
+          }
+        ],
+        "dietExplanation": "Передние резцы специализированы к надрезанию кожи, щёчный ряд значительно сокращён сравнительно с насекомоядными рукокрылыми. Эта американская летучая мышь кормится преимущественно кровью птиц. У близких вампиров иное количество зубов.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-66"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-66-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-69",
+      "newId": "skull-69-v2",
+      "guard": {
+        "latin": "Choeronycteris mexicana",
+        "formula": {
+          "upper": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "lower": [
+            0,
+            1,
+            3,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Нектар и пыльца",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца"
+        ],
+        "acceptedNames": [
+          "длинноязыкий листонос",
+          "мексиканский длинноязыкий листонос",
+          "choeronycteris",
+          "Choeronycteris mexicana"
+        ],
+        "identificationRank": null,
+        "traits": [
+          {
+            "label": "Нижние резцы отсутствуют",
+            "correct": true,
+            "explanation": "Свойственно данному роду."
+          },
+          {
+            "label": "Длинный рострум",
+            "correct": true,
+            "explanation": "Связан с нектароядностью и длинным языком."
+          },
+          {
+            "label": "Щёчные зубы сильно развиты как у типичных хищников",
+            "correct": false,
+            "explanation": "Для жидкого корма они заметно менее массивны."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/x69b-v66.webp",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Choeronycteris_mexicana/lateral0341/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "explanation": "30 постоянных зубов. Лицевая часть черепа необычно удлинена, нижние резцы отсутствуют, между небольшими щёчными зубами имеются промежутки. Специализация на нектаре и пыльце обеспечивает опыление растений; это не насекомоядная летучая мышь.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "31284ed3bb887d607249cc3ee4cc0e3aed21d4dcf2700bd739b648347aff3cc5",
+      "replacement": {
+        "id": "skull-69-v2",
+        "group": "skull",
+        "name": "Мексиканский длинноязыкий листонос",
+        "latin": "Choeronycteris mexicana",
+        "acceptedNames": [
+          "длинноязыкий листонос",
+          "мексиканский длинноязыкий листонос",
+          "choeronycteris",
+          "Choeronycteris mexicana",
+          "Phyllostomidae",
+          "листоносовые",
+          "длинноязыкие листоносы"
+        ],
+        "formula": {
+          "upper": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "lower": [
+            0,
+            1,
+            3,
+            3
+          ]
+        },
+        "diet": "Нектар и пыльца",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/x69b-v66.webp",
+            "view": "Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Choeronycteris_mexicana/lateral0341/",
+            "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+            "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Удлинение рострума хорошо заметно в боковом виде",
+            "correct": true,
+            "explanation": "Удлинённая лицевая часть сочетается с длинным языком."
+          },
+          {
+            "label": "На фотографии можно непосредственно пересчитать нижние резцы",
+            "correct": false,
+            "explanation": "Нижняя челюсть не представлена; их отсутствие — литературный норматив."
+          },
+          {
+            "label": "Щёчные зубы столь же массивны, как у крупных плотоядных",
+            "correct": false,
+            "explanation": "Щёчные зубы сравнительно мелкие."
+          }
+        ],
+        "features": [],
+        "explanation": "30 постоянных зубов. Лицевая часть черепа необычно удлинена, нижние резцы отсутствуют, между небольшими щёчными зубами имеются промежутки. Специализация на нектаре и пыльце обеспечивает опыление растений; это не насекомоядная летучая мышь. Нижняя челюсть отсутствует на фото; отсутствие нижних резцов известно из описания вида, не наблюдается на данном изображении. Не считать строгой станцией.",
+        "sources": [
+          {
+            "title": "Описание вида: Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Choeronycteris_mexicana/"
+          },
+          {
+            "title": "Справка по зубной формуле и морфологии",
+            "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Choeronycteris_mexicana.php"
+          },
+          {
+            "title": "Источник фотографии: Сбоку",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Phyllostomidae/Choeronycteris_mexicana/lateral0341/"
+          },
+          {
+            "title": "ASM Mammalian Species 291, dental formula and rostrum",
+            "url": "https://www.science.smith.edu/departments/Biology/VHAYSSEN/msi/pdf/i0076-3519-291-01-0001.pdf#page=1"
+          }
+        ],
+        "dietExplanation": "Лицевая часть черепа необычно удлинена, нижние резцы отсутствуют, между небольшими щёчными зубами имеются промежутки. Специализация на нектаре и пыльце обеспечивает опыление растений; это не насекомоядная летучая мышь.",
+        "identificationRank": "family",
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-69"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-69-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-02",
+      "newId": "skull-kuz-02-v2",
+      "guard": {
+        "latin": "Lutra lutra",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            2
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Хищное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "выдра",
+          "речная выдра",
+          "обыкновенная выдра",
+          "Lutra lutra",
+          "Lutra"
+        ],
+        "identificationRank": "genus",
+        "traits": [
+          {
+            "label": "Верхний хищнический зуб — P4, нижний — M1",
+            "correct": true,
+            "explanation": "Ножницеобразная пара характерна для хищных."
+          },
+          {
+            "label": "Два нижних резца на сторону",
+            "correct": false,
+            "explanation": "У речной выдры их три; два — характерный признак калана."
+          },
+          {
+            "label": "Резцы и клыки присутствуют в обеих челюстях",
+            "correct": true,
+            "explanation": "Захват и удержание скользкой добычи."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-02a.webp",
+            "view": "Сбоку; нижняя челюсть разъята",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_lat/format/large",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.44302 / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "file": "skulls/kuz-02b.webp",
+            "view": "Нёбно; нижняя челюсть отдельно",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_pal/format/large",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.44302 / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ],
+        "explanation": "Музейный образец RMNH.MAM.44302. У речной выдры сравнительно низкий вытянутый череп, короткий лицевой отдел, хорошо развитые клыки и режущие щёчные зубы. В отличие от калана, нижних резцов по три на половину челюсти и верхних премоляров четыре. Постоянная формула даёт 36 зубов. Обычно питается рыбой и иной животной пищей. По отдельным ракурсам близкие выдровые не всегда разделимы; в рамках определителя засчитываем речную выдру до рода, точный вид указан по музейной документации.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "3f0a9839d12b2158a6347f7690e200f731f7b6766b5e0cf8cfed76dcdfb141e8",
+      "replacement": {
+        "id": "skull-kuz-02-v2",
+        "group": "skull",
+        "name": "Выдра (эталон: обыкновенная)",
+        "latin": "Lutra lutra",
+        "acceptedNames": [
+          "выдра",
+          "речная выдра",
+          "обыкновенная выдра",
+          "Lutra lutra",
+          "Lutra",
+          "выдровые",
+          "Lutrinae",
+          "куньи",
+          "Mustelidae"
+        ],
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            2
+          ]
+        },
+        "diet": "Хищное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-02a.webp",
+            "view": "Сбоку; нижняя челюсть разъята",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_lat/format/large",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.44302 / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "file": "skulls/kuz-02b.webp",
+            "view": "Нёбно; нижняя челюсть отдельно",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_pal/format/large",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.44302 / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Верхний хищнический зуб — P4, нижний — M1",
+            "correct": true,
+            "explanation": "Ножницеобразная пара характерна для хищных."
+          },
+          {
+            "label": "Два нижних резца на сторону",
+            "correct": false,
+            "explanation": "У речной выдры их три; два — характерный признак калана."
+          },
+          {
+            "label": "Резцы и клыки присутствуют в обеих челюстях",
+            "correct": true,
+            "explanation": "Захват и удержание скользкой добычи."
+          }
+        ],
+        "features": [],
+        "explanation": "Музейный образец RMNH.MAM.44302. У речной выдры сравнительно низкий вытянутый череп, короткий лицевой отдел, хорошо развитые клыки и режущие щёчные зубы. В отличие от калана, нижних резцов по три на половину челюсти и верхних премоляров четыре. Постоянная формула даёт 36 зубов. Обычно питается рыбой и иной животной пищей. По отдельным ракурсам близкие выдровые не всегда разделимы; в рамках определителя засчитываем речную выдру до рода, точный вид указан по музейной документации. По одному препарату надёжно определяется группа выдровых. Формула и рацион — для открываемого эталона Lutra.",
+        "sources": [
+          {
+            "title": "Muséum national d’Histoire naturelle: Lutra lutra, зубная формула",
+            "url": "https://inpn.mnhn.fr/docs/cahab/fiches/1355.pdf#page=1"
+          },
+          {
+            "title": "Naturalis/GBIF: музейная запись",
+            "url": "https://www.gbif.org/occurrence/2432517159"
+          },
+          {
+            "title": "Источник фотографии: Сбоку; нижняя челюсть разъята",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_lat/format/large"
+          },
+          {
+            "title": "Источник фотографии: Нёбно; нижняя челюсть отдельно",
+            "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_pal/format/large"
+          },
+          {
+            "title": "Handbook of Mammals of the World: Lutra, 36 and seasonal fish diet",
+            "url": "https://tb.plazi.org/GgServer/html/038F87D4CA49FFA5CFA73028F5B9FE00"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Lutra lutra",
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-02"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-02-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-05",
+      "newId": "skull-kuz-05-v2",
+      "guard": {
+        "latin": "Rattus norvegicus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Всеядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "крыса",
+          "серая крыса",
+          "пасюк",
+          "Rattus norvegicus",
+          "Rattus"
+        ],
+        "identificationRank": "genus",
+        "traits": [
+          {
+            "label": "Одна пара непрерывно растущих резцов в каждой челюсти",
+            "correct": true,
+            "explanation": "Характерно для грызунов."
+          },
+          {
+            "label": "Длинная диастема, отсутствуют клыки и премоляры",
+            "correct": true,
+            "explanation": "У крысиных после резцов нет клыков и премоляров."
+          },
+          {
+            "label": "В верхней челюсти имеется дополнительная маленькая пара резцов",
+            "correct": false,
+            "explanation": "Это признак зайцеобразных, а не крысы."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-05a.webp",
+            "view": "Сбоку и снизу",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_01_MWNH_325.jpg",
+            "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; уменьшено и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-05b.webp",
+            "view": "Сверху (другой музейный экземпляр)",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_skull.jpg",
+            "credit": "Eric Polk / Southeast Alaska Discovery Center; уменьшено и перекодировано в WebP",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "explanation": "На снимках два подлинных музейных экземпляра серой крысы. Один резец на сторону, диастема и три моляра на половину челюсти дают 16 постоянных зубов. Увеличенные грызущие резцы и жевательные поверхности моляров соответствуют всеядности. Точная дифференциация близких видов Rattus требует сравнительных размеров и морфологических признаков моляров; здесь идентификация до рода достаточна, вид известен из паспорта.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "ef7efc77244cb0f60b478768f4760f833b66d1731cf6b0b69dde7edd910616c1",
+      "replacement": {
+        "id": "skull-kuz-05-v2",
+        "group": "skull",
+        "name": "Крыса (эталон: серая крыса)",
+        "latin": "Rattus norvegicus",
+        "acceptedNames": [
+          "крыса",
+          "серая крыса",
+          "пасюк",
+          "Rattus norvegicus",
+          "Rattus",
+          "Muridae",
+          "мышиные"
+        ],
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        },
+        "diet": "Всеядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-05a.webp",
+            "view": "Сбоку и снизу",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_01_MWNH_325.jpg",
+            "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; уменьшено и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-05b.webp",
+            "view": "Сверху (другой музейный экземпляр)",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_skull.jpg",
+            "credit": "Eric Polk / Southeast Alaska Discovery Center; уменьшено и перекодировано в WebP",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Одна пара непрерывно растущих резцов в каждой челюсти",
+            "correct": true,
+            "explanation": "Характерно для грызунов."
+          },
+          {
+            "label": "Длинная диастема, отсутствуют клыки и премоляры",
+            "correct": true,
+            "explanation": "У крысиных после резцов нет клыков и премоляров."
+          },
+          {
+            "label": "В верхней челюсти имеется дополнительная маленькая пара резцов",
+            "correct": false,
+            "explanation": "Это признак зайцеобразных, а не крысы."
+          }
+        ],
+        "features": [],
+        "explanation": "На снимках два подлинных музейных экземпляра серой крысы. Один резец на сторону, диастема и три моляра на половину челюсти дают 16 постоянных зубов. Увеличенные грызущие резцы и жевательные поверхности моляров соответствуют всеядности. Точная дифференциация близких видов Rattus требует сравнительных размеров и морфологических признаков моляров; здесь идентификация до рода достаточна, вид известен из паспорта. Фото разных экземпляров: один музейный, второй — выставочный экземпляр, музейного номера у второго нет. Раттус не единственный род с такой формулой; семейство мышиных достаточно.",
+        "sources": [
+          {
+            "title": "Animal Diversity Web: Rattus norvegicus",
+            "url": "https://animaldiversity.org/accounts/Rattus_norvegicus/"
+          },
+          {
+            "title": "Veterinární univerzita Brno: сравнительная одонтология",
+            "url": "https://www.vfu.cz/files/upload/904/1110_01_vystup_Anatomicky%20atlas%20veterinarni%20odontologie.pdf#page=54"
+          },
+          {
+            "title": "Источник фотографии: Сбоку и снизу",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_01_MWNH_325.jpg"
+          },
+          {
+            "title": "Источник фотографии: Сверху (другой музейный экземпляр)",
+            "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_skull.jpg"
+          },
+          {
+            "title": "Veterinary rodent anatomy table: rat 16",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7110795/"
+          },
+          {
+            "title": "British Columbia small mammal key: Rattus morphology",
+            "url": "https://a100.gov.bc.ca/pub/eirs/finishDownloadDocument.do?subdocumentId=581#page=147"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Rattus norvegicus",
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-05"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-05-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-14",
+      "newId": "skull-kuz-14-v2",
+      "guard": {
+        "latin": "Eptesicus serotinus",
+        "formula": {
+          "upper": [
+            2,
+            1,
+            1,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Преимущественно беспозвоночные",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "кожан",
+          "поздний кожан",
+          "Eptesicus",
+          "Eptesicus serotinus",
+          "Vespertilio serotinus"
+        ],
+        "identificationRank": "genus",
+        "traits": [
+          {
+            "label": "Верхний ряд содержит один премоляр на сторону",
+            "correct": true,
+            "explanation": "Это типично для кожанов, в отличие от ночниц с тремя премолярами сверху."
+          },
+          {
+            "label": "Крупные клыки отсутствуют",
+            "correct": false,
+            "explanation": "Клыки выступают перед рядом щёчных зубов."
+          },
+          {
+            "label": "Три нижних резца на каждой стороне",
+            "correct": true,
+            "explanation": "Резцы заметно мельче клыков."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-14a.webp",
+            "view": "Череп с нижней челюстью, сбоку, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.28960 / GBIF; кадрировано (этикетка вне кадра), перекодировано в WebP",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "file": "skulls/kuz-14b.webp",
+            "view": "Нёбная сторона и нижняя зубная дуга, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.28960 / GBIF; кадрировано (этикетка вне кадра), перекодировано в WebP",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ],
+        "explanation": "Экземпляр RMNH.MAM.28960 (Нидерланды). Хорошо видны крепкий лицевой отдел, острые клыки и молярные коронки с режущими гребнями. По сравнению с родом Myotis у кожана редуцирован верхний ряд предкоренных. Взрослая формула — 32 зуба, такая же встречается у некоторых других гладконосых, поэтому одной формулы недостаточно для различения родов. Поздний кожан питается преимущественно насекомыми. В учебной станции принимается род Eptesicus; видовой диагноз нуждается в измерениях черепа.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "4b5d65fea5444af58f8dd92d359516d581d819e0e614a3bae3d7431d9cdbb8b3",
+      "replacement": {
+        "id": "skull-kuz-14-v2",
+        "group": "skull",
+        "name": "Кожан (эталон: поздний кожан)",
+        "latin": "Eptesicus serotinus",
+        "acceptedNames": [
+          "кожан",
+          "поздний кожан",
+          "Eptesicus",
+          "Eptesicus serotinus",
+          "Vespertilio serotinus",
+          "Vespertilionidae",
+          "гладконосые",
+          "гладконосые летучие мыши"
+        ],
+        "formula": {
+          "upper": [
+            2,
+            1,
+            1,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        "diet": "Преимущественно беспозвоночные",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-14a.webp",
+            "view": "Череп с нижней челюстью, сбоку, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.28960 / GBIF; кадрировано (этикетка вне кадра), перекодировано в WebP",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "file": "skulls/kuz-14b.webp",
+            "view": "Нёбная сторона и нижняя зубная дуга, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834",
+            "credit": "Naturalis Biodiversity Center, RMNH.MAM.28960 / GBIF; кадрировано (этикетка вне кадра), перекодировано в WebP",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Верхний ряд содержит один премоляр на сторону",
+            "correct": true,
+            "explanation": "Это типично для кожанов, в отличие от ночниц с тремя премолярами сверху."
+          },
+          {
+            "label": "Крупные клыки отсутствуют",
+            "correct": false,
+            "explanation": "Клыки выступают перед рядом щёчных зубов."
+          },
+          {
+            "label": "Три нижних резца на каждой стороне",
+            "correct": true,
+            "explanation": "Резцы заметно мельче клыков."
+          }
+        ],
+        "features": [],
+        "explanation": "Экземпляр RMNH.MAM.28960 (Нидерланды). Хорошо видны крепкий лицевой отдел, острые клыки и молярные коронки с режущими гребнями. По сравнению с родом Myotis у кожана редуцирован верхний ряд предкоренных. Взрослая формула — 32 зуба, такая же встречается у некоторых других гладконосых, поэтому одной формулы недостаточно для различения родов. Поздний кожан питается преимущественно насекомыми. В учебной станции принимается род Eptesicus; видовой диагноз нуждается в измерениях черепа. Одинаковая формула не отделяет кожана от Vespertilio; для рода нужны дополнительные диагностические признаки, семейство достаточно.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 60 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "Naturalis: определитель рукокрылых Индийского субконтинента, Eptesicus и формула",
+            "url": "https://bats-india.linnaeus.naturalis.nl/linnaeus_ng/app/views/highertaxa/taxon.php?cat=TAB_DESCRIPTION&id=112909"
+          },
+          {
+            "title": "Ключ по черепам рукокрылых Европы, Koordinationsstelle für Fledermausschutz in Nordbayern",
+            "url": "https://www.fledermaus-bayern.de/downloads?_hash=q0PJ8PgBujGHI3w8-qXKCuTtJOUutjfCM6360MrN4kM&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A186%3B%7D&d=attachment&f=bestimmung_von_sch_deln.pdf&file=files%2Fupload%2FDownloads%2Fschutz_und_pflege_von_fledermaeusen%2Fleitfaden_zur_sanierung_von_fledermausquartieren.pdf&p=upload%2FDownloads%2Fbestimmungshilfen%2Fbestimmung_von_sch_deln.pdf"
+          },
+          {
+            "title": "Источник фотографии: Череп с нижней челюстью, сбоку, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона и нижняя зубная дуга, шкала",
+            "url": "https://www.gbif.org/occurrence/2432518834"
+          },
+          {
+            "title": "Bat Conservation Trust: beetle/insect diet",
+            "url": "https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/serotine"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Eptesicus serotinus",
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-14"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-14-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-18",
+      "newId": "skull-kuz-18-v2",
+      "guard": {
+        "latin": "Vespertilio murinus",
+        "formula": {
+          "upper": [
+            2,
+            1,
+            1,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Преимущественно беспозвоночные",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "двухцветный кожан",
+          "двухцветные кожаны",
+          "двухцветная летучая мышь",
+          "Vespertilio",
+          "Vespertilio murinus"
+        ],
+        "identificationRank": "genus",
+        "traits": [
+          {
+            "label": "Короткий широкий череп, относительно низкий лицевой отдел",
+            "correct": true,
+            "explanation": "Относительные пропорции помогают при определении гладконосых."
+          },
+          {
+            "label": "Один верхний предкоренной зуб на стороне",
+            "correct": true,
+            "explanation": "Часть предкоренных по сравнению с другими родами утрачена."
+          },
+          {
+            "label": "Щёчные зубы приспособлены к пережёвыванию листьев",
+            "correct": false,
+            "explanation": "Острые вершины и гребни служат для дробления и рассечения хитинового покрова добычи."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-18a.webp",
+            "view": "Череп сбоку, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/lateral5999/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-18b.webp",
+            "view": "Нёбная сторона, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/ventral6000/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-18c.webp",
+            "view": "Увеличение верхнего зубного ряда",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/utr6002/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-18d.webp",
+            "view": "Нижняя зубная дуга, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/lower_dorsal6006/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "explanation": "Экземпляр UMMZ 123229 из СССР. У двухцветного кожана короткий широкий череп, верхние внутренние резцы многовершинные (вариантность и износ следует учитывать), один верхний премоляр на сторону и 32 постоянных зуба. Эти признаки рассматривают вместе с морфометрией и строением резцов: формула совпадает с Eptesicus. Рацион преимущественно насекомоядный. Засчитывается род Vespertilio, поскольку видовые диагнозы без дополнительных измерений ненадёжны.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "28441eb4e26eb53cd8a61cae335cf96cefdd45702c15f7622c2535472447fce5",
+      "replacement": {
+        "id": "skull-kuz-18-v2",
+        "group": "skull",
+        "name": "Двухцветные кожаны (эталон: двухцветный кожан)",
+        "latin": "Vespertilio murinus",
+        "acceptedNames": [
+          "двухцветный кожан",
+          "двухцветные кожаны",
+          "двухцветная летучая мышь",
+          "Vespertilio",
+          "Vespertilio murinus",
+          "Vespertilionidae",
+          "гладконосые",
+          "гладконосые летучие мыши"
+        ],
+        "formula": {
+          "upper": [
+            2,
+            1,
+            1,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        "diet": "Преимущественно беспозвоночные",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-18a.webp",
+            "view": "Череп сбоку, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/lateral5999/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-18b.webp",
+            "view": "Нёбная сторона, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/ventral6000/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-18c.webp",
+            "view": "Увеличение верхнего зубного ряда",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/utr6002/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-18d.webp",
+            "view": "Нижняя зубная дуга, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/lower_dorsal6006/",
+            "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 123229 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+            "license": "CC BY-NC-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Короткий широкий череп, относительно низкий лицевой отдел",
+            "correct": true,
+            "explanation": "Относительные пропорции помогают при определении гладконосых."
+          },
+          {
+            "label": "Один верхний предкоренной зуб на стороне",
+            "correct": true,
+            "explanation": "Часть предкоренных по сравнению с другими родами утрачена."
+          },
+          {
+            "label": "Щёчные зубы приспособлены к пережёвыванию листьев",
+            "correct": false,
+            "explanation": "Острые вершины и гребни служат для дробления и рассечения хитинового покрова добычи."
+          }
+        ],
+        "features": [],
+        "explanation": "Экземпляр UMMZ 123229 из СССР. У двухцветного кожана короткий широкий череп, верхние внутренние резцы многовершинные (вариантность и износ следует учитывать), один верхний премоляр на сторону и 32 постоянных зуба. Эти признаки рассматривают вместе с морфометрией и строением резцов: формула совпадает с Eptesicus. Рацион преимущественно насекомоядный. Засчитывается род Vespertilio, поскольку видовые диагнозы без дополнительных измерений ненадёжны. Родовой диагноз по одиночному препарату не гарантирован, несмотря на хорошие ракурсы; семейство достаточно.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 59 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "Mammalian Species №467, Vespertilio murinus, описание черепа и зубная формула",
+            "url": "https://www.science.smith.edu/departments/Biology/VHAYSSEN/msi/pdf/i0076-3519-467-01-0001.pdf#page=1"
+          },
+          {
+            "title": "Источник фотографии: Череп сбоку, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/lateral5999/"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/ventral6000/"
+          },
+          {
+            "title": "Источник фотографии: Увеличение верхнего зубного ряда",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/utr6002/"
+          },
+          {
+            "title": "Источник фотографии: Нижняя зубная дуга, масштаб",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae2/Vespertilio_murinus/lower_dorsal6006/"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Vespertilio murinus",
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-18"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-18-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-30",
+      "newId": "skull-kuz-30-v2",
+      "guard": {
+        "latin": "Arvicola amphibius",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "водяная полёвка",
+          "водяная полевка",
+          "водяная крыса",
+          "Arvicola",
+          "Arvicola amphibius",
+          "Arvicola terrestris"
+        ],
+        "identificationRank": "genus",
+        "traits": [
+          {
+            "label": "Моляры имеют сложный змееобразный рисунок складок эмали",
+            "correct": true,
+            "explanation": "Такие постоянно растущие моляры типичны для многих полёвок."
+          },
+          {
+            "label": "Между резцами и молярами находится развитый клык",
+            "correct": false,
+            "explanation": "На месте клыков и премоляров диастема."
+          },
+          {
+            "label": "Резцы образуют пару на каждой челюсти, в отличие от дополнительных верхних резцов зайцеобразных",
+            "correct": true,
+            "explanation": "У грызунов нет второй малой верхней пары."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-30a.webp",
+            "view": "Череп и челюсть сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_02_MWNH_885.jpg",
+            "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-30b.webp",
+            "view": "Верхняя и нижняя зубные дуги, шкала",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_03_MWNH_885.jpg",
+            "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-30c.webp",
+            "view": "Косой фронтальный ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_04_MWNH_885.jpg",
+            "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "explanation": "MWNH 885, Museum Wiesbaden; архивная подпись Arvicola terrestris (исторически широкое название водяных полёвок). Препарат особенно удобен для сравнения с ондатрой и мышами: крупные оранжевые резцы, прижизненно растущие щёчные зубы с чередующимися треугольными призмами, три моляра на стороне; всего 16 зубов. Рацион преимущественно растительный, иногда мелкие водные беспозвоночные. Современная систематика разделяет некоторые исторические формы Arvicola; определить род можно, точный вид без географии и морфометрии не следует.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "53fe5bd0a2932937e1ad5051d9dd5ee851d61c5bf302bc17d5217ca67ed62b2a",
+      "replacement": {
+        "id": "skull-kuz-30-v2",
+        "group": "skull",
+        "name": "Водяная полёвка",
+        "latin": "Arvicola amphibius",
+        "acceptedNames": [
+          "водяная полёвка",
+          "водяная полевка",
+          "водяная крыса",
+          "Arvicola",
+          "Arvicola amphibius",
+          "Arvicola terrestris",
+          "Arvicolinae",
+          "полёвковые",
+          "полевковые",
+          "Cricetidae",
+          "хомяковые"
+        ],
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        },
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-30a.webp",
+            "view": "Череп и челюсть сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_02_MWNH_885.jpg",
+            "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-30b.webp",
+            "view": "Верхняя и нижняя зубные дуги, шкала",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_03_MWNH_885.jpg",
+            "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-30c.webp",
+            "view": "Косой фронтальный ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_04_MWNH_885.jpg",
+            "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Моляры имеют сложный змееобразный рисунок складок эмали",
+            "correct": true,
+            "explanation": "Такие постоянно растущие моляры типичны для многих полёвок."
+          },
+          {
+            "label": "Между резцами и молярами находится развитый клык",
+            "correct": false,
+            "explanation": "На месте клыков и премоляров диастема."
+          },
+          {
+            "label": "Резцы образуют пару на каждой челюсти, в отличие от дополнительных верхних резцов зайцеобразных",
+            "correct": true,
+            "explanation": "У грызунов нет второй малой верхней пары."
+          }
+        ],
+        "features": [],
+        "explanation": "MWNH 885, Museum Wiesbaden; архивная подпись Arvicola terrestris (исторически широкое название водяных полёвок). Препарат особенно удобен для сравнения с ондатрой и мышами: крупные оранжевые резцы, прижизненно растущие щёчные зубы с чередующимися треугольными призмами, три моляра на стороне; всего 16 зубов. Рацион преимущественно растительный, иногда мелкие водные беспозвоночные. Современная систематика разделяет некоторые исторические формы Arvicola; определить род можно, точный вид без географии и морфометрии не следует. По рисунку моляров уверенно определяется Arvicolinae, род Arvicola по одной серии не обязателен.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 124 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "Naturalis/учебная морфология: призмы моляров Arvicola",
+            "url": "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/arvicola"
+          },
+          {
+            "title": "Animal Diversity Web: Arvicola amphibius, питание и рост щёчных зубов",
+            "url": "https://animaldiversity.org/accounts/Arvicola_amphibius/"
+          },
+          {
+            "title": "Музейный атлас Германии: таксономический контекст Arvicola",
+            "url": "https://www.saeugeratlas-nrw.lwl.org/art/Arvicola_%28amphibius%29_amphibius/en"
+          },
+          {
+            "title": "Источник фотографии: Череп и челюсть сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_02_MWNH_885.jpg"
+          },
+          {
+            "title": "Источник фотографии: Верхняя и нижняя зубные дуги, шкала",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_03_MWNH_885.jpg"
+          },
+          {
+            "title": "Источник фотографии: Косой фронтальный ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_04_MWNH_885.jpg"
+          },
+          {
+            "title": "Teeth of Mammalian Vertebrates: Arvicolinae alternation triangles",
+            "url": "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/cricetomys"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Arvicola amphibius",
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-30"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-30-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-31",
+      "newId": "skull-kuz-31-v2",
+      "guard": {
+        "latin": "Micromys minutus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Всеядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "мышь-малютка",
+          "мышь малютка",
+          "малютка",
+          "Micromys",
+          "Micromys minutus",
+          "мышиные",
+          "Muridae"
+        ],
+        "identificationRank": "family",
+        "traits": [
+          {
+            "label": "Очень малый череп с коротким лицевым отделом",
+            "correct": true,
+            "explanation": "Сопоставьте масштаб и длину верхнего зубного ряда."
+          },
+          {
+            "label": "Жевательные зубы имеют призмы без типичных округлых бугорков мышиных",
+            "correct": false,
+            "explanation": "Видны коронки мышиного, а не типичного полёвкового морфотипа."
+          },
+          {
+            "label": "Имеются большие хищнические клыки",
+            "correct": false,
+            "explanation": "Клыков у грызунов нет."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-31a.webp",
+            "view": "Верхняя зубная дуга, увеличение, масштаб 1 мм",
+            "url": "https://www.gbif.org/occurrence/1919685789",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; ZD 1972.2455; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "file": "skulls/kuz-31b.webp",
+            "view": "Череп сверху, размерная шкала",
+            "url": "https://www.gbif.org/occurrence/1919685789",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; ZD 1972.2455; кадрированы этикетки, сохранена шкала, перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "explanation": "NHMUK ZD 1972.2455, Великобритания. Миллиметровая шкала на крупном нёбном изображении показывает, насколько мал череп: длина ряда моляров обычно меньше 3 мм, что помогает отличать мышь-малютку от более крупных мышиных. Формула взрослого Micromys 16 зубов. Нижняя челюсть отсутствует, поэтому укажите нормальную видовую формулу. Мышь-малютка всеядна — семена и плоды, летом существенная доля беспозвоночных. По верхнему виду надёжнее семейство Muridae, род Micromys — эталон; строго отличить близких мелких мышей требует измерения и сравнительного ключа.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "059f399365a25ac1dda423c5709224f53f80a760ab4cb89e4732286c787c5857",
+      "replacement": {
+        "id": "skull-kuz-31-v2",
+        "group": "skull",
+        "name": "Мышь-малютка",
+        "latin": "Micromys minutus",
+        "acceptedNames": [
+          "мышь-малютка",
+          "мышь малютка",
+          "малютка",
+          "Micromys",
+          "Micromys minutus",
+          "мышиные",
+          "Muridae"
+        ],
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        },
+        "diet": "Всеядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-31a.webp",
+            "view": "Верхняя зубная дуга, увеличение, масштаб 1 мм",
+            "url": "https://www.gbif.org/occurrence/1919685789",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; ZD 1972.2455; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "file": "skulls/kuz-31b.webp",
+            "view": "Череп сверху, размерная шкала",
+            "url": "https://www.gbif.org/occurrence/1919685789",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; ZD 1972.2455; кадрированы этикетки, сохранена шкала, перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Очень малый череп с коротким лицевым отделом",
+            "correct": true,
+            "explanation": "Сопоставьте масштаб и длину верхнего зубного ряда."
+          },
+          {
+            "label": "Жевательные зубы имеют призмы без типичных округлых бугорков мышиных",
+            "correct": false,
+            "explanation": "Видны коронки мышиного, а не типичного полёвкового морфотипа."
+          },
+          {
+            "label": "Имеются большие хищнические клыки",
+            "correct": false,
+            "explanation": "Клыков у грызунов нет."
+          }
+        ],
+        "features": [],
+        "explanation": "NHMUK ZD 1972.2455, Великобритания. Миллиметровая шкала на крупном нёбном изображении показывает, насколько мал череп: длина ряда моляров обычно меньше 3 мм, что помогает отличать мышь-малютку от более крупных мышиных. Формула взрослого Micromys 16 зубов. Нижняя челюсть отсутствует, поэтому укажите нормальную видовую формулу. Мышь-малютка всеядна — семена и плоды, летом существенная доля беспозвоночных. По верхнему виду надёжнее семейство Muridae, род Micromys — эталон; строго отличить близких мелких мышей требует измерения и сравнительного ключа. Нижняя челюсть не показана, формулу и питание следует дать по открываемому после фиксации каталожному эталону.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 105 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "Испанский атлас млекопитающих: череп, длина ряда и формула 16",
+            "url": "https://secem.es/sites/default/files/2023-05/102.%20Micromys%20minutus.pdf#page=1"
+          },
+          {
+            "title": "Исследование сезонного рациона мыши-малютки",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27927098/"
+          },
+          {
+            "title": "Источник фотографии: Верхняя зубная дуга, увеличение, масштаб 1 мм",
+            "url": "https://www.gbif.org/occurrence/1919685789"
+          },
+          {
+            "title": "Источник фотографии: Череп сверху, размерная шкала",
+            "url": "https://www.gbif.org/occurrence/1919685789"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Micromys minutus",
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-31"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-31-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-32",
+      "newId": "skull-kuz-32-v2",
+      "guard": {
+        "latin": "Sorex minutus",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "lower": [
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Преимущественно беспозвоночные",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "бурозубка",
+          "малая бурозубка",
+          "бурозубки",
+          "Sorex",
+          "Sorex minutus",
+          "землеройка"
+        ],
+        "identificationRank": "genus",
+        "traits": [
+          {
+            "label": "На вершинах зубов видна красноватая железосодержащая пигментация",
+            "correct": true,
+            "explanation": "Это характерно для многих представителей Soricinae."
+          },
+          {
+            "label": "Между верхним резцом и крупным премоляром лежат пять мелких одновершинных зубов",
+            "correct": true,
+            "explanation": "Такая структура помогает узнать Sorex, в отличие от белозубок."
+          },
+          {
+            "label": "Крупные непрерывно растущие долотовидные резцы отделены от моляров диастемой",
+            "correct": false,
+            "explanation": "На снимке непрерывная зубная дуга с одновершинными зубами."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-32a.webp",
+            "view": "Нёбная сторона, увеличение, масштаб 1 мм",
+            "url": "https://www.gbif.org/occurrence/1919759284",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; NHMUK ZD 1977.187; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "file": "skulls/kuz-32b.webp",
+            "view": "Череп сверху, размерная шкала",
+            "url": "https://www.gbif.org/occurrence/1919759284",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; NHMUK ZD 1977.187; кадрированы этикетки, сохранена шкала, перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "explanation": "NHMUK ZD 1977.187, Великобритания. Хорошо видны красно окрашенные края зубов и пять мелких одновершинных зубов после первого верхнего резца. Гомологически в этом ряду после I1 находятся ещё два резца, клык и два премоляра; затем крупный премоляр и три моляра. Нормальная формула 32. Нижняя челюсть отсутствует, поэтому это знание типичного строения, не подсчёт каждого сохранившегося зуба. Малая бурозубка ловит мелких беспозвоночных. Для близких Sorex используют размеры и соотношение одновершинных зубов, поэтому в этой станции родовая идентификация.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "61a9c8d77604bc14f576eb2243309d1bc33835bbc7afeaf22d6122200853e59d",
+      "replacement": {
+        "id": "skull-kuz-32-v2",
+        "group": "skull",
+        "name": "Бурозубка (эталон: малая)",
+        "latin": "Sorex minutus",
+        "acceptedNames": [
+          "бурозубка",
+          "малая бурозубка",
+          "бурозубки",
+          "Sorex",
+          "Sorex minutus",
+          "землеройка"
+        ],
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "lower": [
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        "diet": "Преимущественно беспозвоночные",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-32a.webp",
+            "view": "Нёбная сторона, увеличение, масштаб 1 мм",
+            "url": "https://www.gbif.org/occurrence/1919759284",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; NHMUK ZD 1977.187; уменьшен размер и перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "file": "skulls/kuz-32b.webp",
+            "view": "Череп сверху, размерная шкала",
+            "url": "https://www.gbif.org/occurrence/1919759284",
+            "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; NHMUK ZD 1977.187; кадрированы этикетки, сохранена шкала, перекодировано в WebP",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "На вершинах зубов видна красноватая железосодержащая пигментация",
+            "correct": true,
+            "explanation": "Это характерно для многих представителей Soricinae."
+          },
+          {
+            "label": "Между верхним резцом и крупным премоляром лежат пять мелких одновершинных зубов",
+            "correct": true,
+            "explanation": "Такая структура помогает узнать Sorex, в отличие от белозубок."
+          },
+          {
+            "label": "Крупные непрерывно растущие долотовидные резцы отделены от моляров диастемой",
+            "correct": false,
+            "explanation": "На снимке непрерывная зубная дуга с одновершинными зубами."
+          }
+        ],
+        "features": [],
+        "explanation": "NHMUK ZD 1977.187, Великобритания. Хорошо видны красно окрашенные края зубов и пять мелких одновершинных зубов после первого верхнего резца. Гомологически в этом ряду после I1 находятся ещё два резца, клык и два премоляра; затем крупный премоляр и три моляра. Нормальная формула 32. Нижняя челюсть отсутствует, поэтому это знание типичного строения, не подсчёт каждого сохранившегося зуба. Малая бурозубка ловит мелких беспозвоночных. Для близких Sorex используют размеры и соотношение одновершинных зубов, поэтому в этой станции родовая идентификация. Принимается и запись нижнего ряда I2 C0 P1 M3 вместо I1 C1 P1 M3: это альтернативная гомология промежуточного зуба, а не изменение числа зубов. Нижняя челюсть не представлена.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 33 (исторический таксон)",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "University of Texas at El Paso: Sorex, пять верхних одновершинных, 32 зуба",
+            "url": "https://www.utep.edu/leb/keys/shrewkey.htm"
+          },
+          {
+            "title": "Mammal Society: зубы Sorex minutus и отличия от Crocidura",
+            "url": "https://nbn.org.uk/wp-content/uploads/2023/11/Matt-Larsen-Daw-Mammal-Society-presentation.pdf#page=10"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона, увеличение, масштаб 1 мм",
+            "url": "https://www.gbif.org/occurrence/1919759284"
+          },
+          {
+            "title": "Источник фотографии: Череп сверху, размерная шкала",
+            "url": "https://www.gbif.org/occurrence/1919759284"
+          },
+          {
+            "title": "HMW: Sorex I3/2 C1/0 P3/1 M3/3=32",
+            "url": "https://treatment.plazi.org/id/3D474A54A02A8746FF0FA9121499FE19"
+          },
+          {
+            "title": "Jeong 2013: Sorex I3/1 C1/1 P3/1 M3/3",
+            "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001780639"
+          }
+        ],
+        "identificationRank": "genus",
+        "referenceSpecies": "Sorex minutus",
+        "kuznetsovPack": true,
+        "formulaAlternatives": [
+          {
+            "upper": [
+              3,
+              1,
+              3,
+              3
+            ],
+            "lower": [
+              2,
+              0,
+              1,
+              3
+            ]
+          }
+        ],
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-32"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-32-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-41",
+      "newId": "skull-kuz-41-v2",
+      "guard": {
+        "latin": "Panthera uncia",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            1
+          ]
+        },
+        "formulaAlternatives": null,
+        "diet": "Хищное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "ирбис",
+          "снежный барс",
+          "барс",
+          "Panthera",
+          "Panthera uncia",
+          "Uncia",
+          "Uncia uncia"
+        ],
+        "identificationRank": "genus",
+        "traits": [
+          {
+            "label": "Морда короткая, клыки крупные, щёчный ряд сокращён",
+            "correct": true,
+            "explanation": "Кошачьи специализируются на схватывании и разрезании мясной пищи."
+          },
+          {
+            "label": "У верхнего последнего премоляра есть противолежащий нижний хищнический моляр",
+            "correct": true,
+            "explanation": "Карнассиальная пара P4/m1 сохраняется."
+          },
+          {
+            "label": "Длина и форма этих зубов однозначно отличают ирбиса от любого леопарда",
+            "correct": false,
+            "explanation": "Пантерам свойственна сходная формула; требуется сравнение пропорций и морфометрия."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-41a.webp",
+            "view": "Череп сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_02_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Panthera_uncia_02_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-41b.webp",
+            "view": "Нёбная сторона под углом",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_03_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Panthera_uncia_03_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-41c.webp",
+            "view": "Нижняя челюсть",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_04_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Panthera_uncia_04_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-41d.webp",
+            "view": "Переднебоковой ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_05_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Panthera_uncia_05_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "explanation": "Museum Wiesbaden MWNH 355: четыре ракурса одного черепа. На нёбном виде короткий кошачий зубной ряд, 30 постоянных зубов. В старом определителе барс входит в род Panthera, иногда выделялся отдельно как Uncia. Низкий короткий рострум и широкая область носовых костей характерны, однако без измерительного масштаба строгий вид не требуем. Охотится на горных копытных и меньших позвоночных.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "7e0c90560e08d5d2f137846c8c26142695bb6df27cb012deb94c6e0dace4e8cc",
+      "replacement": {
+        "id": "skull-kuz-41-v2",
+        "group": "skull",
+        "name": "Ирбис (эталон: снежный барс)",
+        "latin": "Panthera uncia",
+        "acceptedNames": [
+          "ирбис",
+          "снежный барс",
+          "барс",
+          "Panthera",
+          "Panthera uncia",
+          "Uncia",
+          "Uncia uncia",
+          "Felidae",
+          "кошачьи"
+        ],
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            1
+          ]
+        },
+        "diet": "Хищное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-41a.webp",
+            "view": "Череп сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_02_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Panthera_uncia_02_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-41b.webp",
+            "view": "Нёбная сторона под углом",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_03_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Panthera_uncia_03_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-41c.webp",
+            "view": "Нижняя челюсть",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_04_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Panthera_uncia_04_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-41d.webp",
+            "view": "Переднебоковой ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_05_MWNH_355.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Panthera_uncia_05_MWNH_355.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 355; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Морда короткая, клыки крупные, щёчный ряд сокращён",
+            "correct": true,
+            "explanation": "Кошачьи специализируются на схватывании и разрезании мясной пищи."
+          },
+          {
+            "label": "У верхнего последнего премоляра есть противолежащий нижний хищнический моляр",
+            "correct": true,
+            "explanation": "Карнассиальная пара P4/m1 сохраняется."
+          },
+          {
+            "label": "Длина и форма этих зубов однозначно отличают ирбиса от любого леопарда",
+            "correct": false,
+            "explanation": "Пантерам свойственна сходная формула; требуется сравнение пропорций и морфометрия."
+          }
+        ],
+        "features": [],
+        "explanation": "Museum Wiesbaden MWNH 355: четыре ракурса одного черепа. На нёбном виде короткий кошачий зубной ряд, 30 постоянных зубов. В старом определителе барс входит в род Panthera, иногда выделялся отдельно как Uncia. Низкий короткий рострум и широкая область носовых костей характерны, однако без измерительного масштаба строгий вид не требуем. Охотится на горных копытных и меньших позвоночных. Сочетание зубов доказывает кошачьих, не род Panthera и не ирбиса без краниометрии.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 165",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "University of Michigan: snow leopard, dental formula and diet",
+            "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+          },
+          {
+            "title": "Современная номенклатура кошачьих",
+            "url": "https://www.mammaldiversity.org/"
+          },
+          {
+            "title": "Источник фотографии: Череп сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_02_MWNH_355.jpg"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона под углом",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_03_MWNH_355.jpg"
+          },
+          {
+            "title": "Источник фотографии: Нижняя челюсть",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_04_MWNH_355.jpg"
+          },
+          {
+            "title": "Источник фотографии: Переднебоковой ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Panthera_uncia_05_MWNH_355.jpg"
+          },
+          {
+            "title": "Veterinary feline dentition",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152389/"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Panthera uncia",
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-41"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-41-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    },
+    {
+      "id": "skull-kuz-42",
+      "newId": "skull-kuz-42-v2",
+      "guard": {
+        "latin": "Rupicapra rupicapra",
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "acceptedNames": [
+          "серна",
+          "обыкновенная серна",
+          "Rupicapra",
+          "Rupicapra rupicapra",
+          "полорогие",
+          "Bovidae"
+        ],
+        "identificationRank": "family",
+        "traits": [
+          {
+            "label": "Верхние резцы отсутствуют",
+            "correct": true,
+            "explanation": "Перед нижними резцами у живого животного находится зубная пластинка."
+          },
+          {
+            "label": "Задние зубы приспособлены к перетиранию растительности",
+            "correct": true,
+            "explanation": "На щёчных зубах лунчатые гребни."
+          },
+          {
+            "label": "По этому образцу видны крючковидные концы роговых чехлов, доказывающие род",
+            "correct": false,
+            "explanation": "Видны костные стержни, но роговые чехлы отсутствуют."
+          }
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-42a.webp",
+            "view": "Череп сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_02_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rupicapra_rupicapra_02_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-42b.webp",
+            "view": "Нёбная сторона",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_03_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Rupicapra_rupicapra_03_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-42c.webp",
+            "view": "Нижняя челюсть",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_04_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rupicapra_rupicapra_04_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-42d.webp",
+            "view": "Переднебоковой ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_05_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Rupicapra_rupicapra_05_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "explanation": "Museum Wiesbaden MWNH 501. Отличайте роговые чехлы от костных стержней: характерный крюк рога живой серны на данном препарате не сохранился. Хорошо видны диастема, замкнутая орбита и жевательные зубы жвачного. 32 постоянных зуба; нижний клык анатомически C, функционально четвёртый резец. Растительный корм — горные травы, побеги и лишайники. Без характерного чехла надёжнее определить до Bovidae.",
+        "studyOnly": null,
+        "referenceAfterIdentity": null
+      },
+      "oldRecordSha256": "caccb80d51eefc71e665351e6888ea5794bc7f8c1d94e12d360e680f5a43b7b9",
+      "replacement": {
+        "id": "skull-kuz-42-v2",
+        "group": "skull",
+        "name": "Серна (эталон: обыкновенная)",
+        "latin": "Rupicapra rupicapra",
+        "acceptedNames": [
+          "серна",
+          "обыкновенная серна",
+          "Rupicapra",
+          "Rupicapra rupicapra",
+          "полорогие",
+          "Bovidae"
+        ],
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        "diet": "Растительноядное",
+        "dietOptions": [
+          "Растительноядное",
+          "Хищное",
+          "Всеядное",
+          "Преимущественно беспозвоночные",
+          "Нектар и пыльца",
+          "Питание кровью позвоночных"
+        ],
+        "images": [
+          {
+            "file": "skulls/kuz-42a.webp",
+            "view": "Череп сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_02_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rupicapra_rupicapra_02_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-42b.webp",
+            "view": "Нёбная сторона",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_03_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Rupicapra_rupicapra_03_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-42c.webp",
+            "view": "Нижняя челюсть",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_04_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rupicapra_rupicapra_04_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "file": "skulls/kuz-42d.webp",
+            "view": "Переднебоковой ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_05_MWNH_501.jpg",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Rupicapra_rupicapra_05_MWNH_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "credit": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden; 501; изменён размер, WebP",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "traits": [
+          {
+            "label": "Верхние резцы отсутствуют",
+            "correct": true,
+            "explanation": "Перед нижними резцами у живого животного находится зубная пластинка."
+          },
+          {
+            "label": "Задние зубы приспособлены к перетиранию растительности",
+            "correct": true,
+            "explanation": "На щёчных зубах лунчатые гребни."
+          },
+          {
+            "label": "По этому образцу видны крючковидные концы роговых чехлов, доказывающие род",
+            "correct": false,
+            "explanation": "Видны костные стержни, но роговые чехлы отсутствуют."
+          }
+        ],
+        "features": [],
+        "explanation": "Museum Wiesbaden MWNH 501. Отличайте роговые чехлы от костных стержней: характерный крюк рога живой серны на данном препарате не сохранился. Хорошо видны диастема, замкнутая орбита и жевательные зубы жвачного. 32 постоянных зуба; нижний клык анатомически C, функционально четвёртый резец. Растительный корм — горные травы, побеги и лишайники. Без характерного чехла надёжнее определить до Bovidae. Каталожный вид открывается только после фиксации определения семейства.",
+        "sources": [
+          {
+            "title": "Кузнецов Б.А., 1975, ч. 3, с. 182",
+            "url": "https://djvu.online/file/aZdkwwToJekqf"
+          },
+          {
+            "title": "Fowler’s Zoo and Wild Animal Medicine: 32 постоянных зуба серн",
+            "url": "https://www.sciencedirect.com/topics/pharmacology-toxicology-and-pharmaceutical-science/rupicapra"
+          },
+          {
+            "title": "University of Michigan: питание и морфология",
+            "url": "https://www.animaldiversity.org/accounts/Rupicapra_rupicapra/"
+          },
+          {
+            "title": "Источник фотографии: Череп сбоку",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_02_MWNH_501.jpg"
+          },
+          {
+            "title": "Источник фотографии: Нёбная сторона",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_03_MWNH_501.jpg"
+          },
+          {
+            "title": "Источник фотографии: Нижняя челюсть",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_04_MWNH_501.jpg"
+          },
+          {
+            "title": "Источник фотографии: Переднебоковой ракурс",
+            "url": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_05_MWNH_501.jpg"
+          }
+        ],
+        "identificationRank": "family",
+        "referenceSpecies": "Rupicapra rupicapra",
+        "formulaAlternatives": [
+          {
+            "upper": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "lower": [
+              4,
+              0,
+              3,
+              3
+            ]
+          }
+        ],
+        "kuznetsovPack": true,
+        "studyOnly": true,
+        "referenceAfterIdentity": true,
+        "showPhotoContext": true,
+        "revisionOf": "skull-kuz-42"
+      },
+      "oldRecordUpdate": {
+        "retired": true,
+        "supersededBy": "skull-kuz-42-v2",
+        "legacyRoundSafe": false,
+        "retireReason": "Научная и визуальная проверка wave13; текущая версия вынесена отдельно, старые ключи/попытки не изменены."
+      }
+    }
+  ],
+  "extraFindings": [
+    {
+      "id": "skull-52",
+      "warning": "Previously audited, outside sample. Rhinolophus ferrumequinum lower middle PM3 usually absent; actual adult standard often 30, 32 can be complete variant. Recommend separate version only after photo-specific check, accept full upper [1,1,2,3], lower [2,1,2,3] as alternate, not changing the current original.",
+      "source": "https://bats-india.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=112834"
+    },
+    {
+      "id": "skull-58",
+      "warning": "Prior Crocidura leucodon accepted alternative lower I1 C0 P2 M3 is one literature homology; also accept I1 C1 P1 M3 and I2 C0 P1 M3 documented. Version not part of current 20.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.11680"
+    }
+  ]
+}

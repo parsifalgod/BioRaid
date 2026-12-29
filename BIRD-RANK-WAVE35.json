@@ -1,0 +1,486 @@
+[
+  {
+    "oldId": "zoo-b351",
+    "newId": "zoo-b351-v2",
+    "historicalName": "Dendrocopos medius",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b351",
+      "group": "bird",
+      "name": "Средний пёстрый дятел",
+      "latin": "Dendrocoptes medius",
+      "order": "Дятлообразные — Piciformes",
+      "family": "Дятловые — Picidae",
+      "genus": "Средние дятлы — Dendrocoptes",
+      "species": "Средний пёстрый дятел — Dendrocoptes medius",
+      "images": [
+        {
+          "file": "birds/zoo-b351-a.webp",
+          "view": "Чучело — профиль, поза лазания",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0283; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/858407534",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "У взрослой птицы красное темя без широкой чёрной шапочки",
+          "explanation": "У большого пёстрого дятла красный участок взрослого самца ограничен затылком."
+        },
+        {
+          "correct": false,
+          "label": "Голова вся чёрная с красными перьями только на макушке, корпус чёрный",
+          "explanation": "Характернее желне."
+        },
+        {
+          "correct": true,
+          "label": "Белая щека с относительно малым количеством чёрного вокруг основания клюва",
+          "explanation": "Характерна для среднего дятла."
+        },
+        {
+          "correct": true,
+          "label": "Бледные розоватые участки подхвостья и пестрины боков",
+          "explanation": "От ярко-красного подхвостья ряда близких дятлов отличается рисунком."
+        },
+        {
+          "correct": false,
+          "label": "На голове зелёная макушка, верх оливковый",
+          "explanation": "Такой рисунок у зелёных дятлов."
+        }
+      ],
+      "features": [
+        {
+          "correct": false,
+          "label": "У взрослых только самец имеет красное темя",
+          "explanation": "Красное темя присутствует у обоих полов."
+        },
+        {
+          "correct": true,
+          "label": "Питается членистоногими, которых извлекает из щелей коры",
+          "explanation": "Часто собирает добычу на старых деревьях."
+        },
+        {
+          "correct": true,
+          "label": "Часто связан со зрелыми лиственными лесами",
+          "explanation": "Структура коры крупных деревьев важна для кормодобывания."
+        },
+        {
+          "correct": false,
+          "label": "Гнездится исключительно в открытых чашах на земле",
+          "explanation": "Выдалбливает дупла."
+        }
+      ],
+      "explanation": "Среднего дятла лучше определять по сочетанию красной шапочки, светлой щеки, пестрин боков и розоватого подхвостья; молодые большие пёстрые дятлы тоже имеют красную шапочку.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 145",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог MZB 87-0283 (GBIF occurrence 858407534)",
+          "url": "https://www.gbif.org/occurrence/858407534"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Сочетание шапочки, светлой щеки, клюва и рисунка подходит среднему пёстрому дятлу, но нет качественного брюшного ракурса; точный вид указан по каталогу.",
+      "rankAliases": {
+        "species": [
+          "Средний пёстрый дятел — Dendrocopos medius",
+          "Dendrocopos medius",
+          "Leiopicus medius"
+        ],
+        "genus": [
+          "Dendrocopos",
+          "Leiopicus"
+        ]
+      },
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b351",
+      "historicalName": "Dendrocopos medius",
+      "modernName": "Dendrocoptes medius",
+      "page": 145,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Сочетание шапочки, светлой щеки, клюва и рисунка подходит среднему пёстрому дятлу, но нет качественного брюшного ракурса; точный вид указан по каталогу."
+    },
+    "canonicalOldSha256": "bae088618309966251562c305da3e6346f2dda90b6074343a412fb1dbffa6353",
+    "reason": "Вид диагностируется комплексом на одном профиле: красное темя, светлая лицевая зона с отсутствием выраженного чёрного уса до клюва, отдельное тёмное пятно позади щеки, сравнительно тонкий клюв, большое белое лопаточное поле, продольные пестрины боков и розоватое подхвостье. Молодой D. major тоже имеет красное темя, но обычно выраженные усы, другой рисунок головы и низа; D. syriacus также имеет более массивный клюв и тёмную полосу у клюва. D. leucotos и Dryobates minor лишены больших белых лопаточных полей; у малого нет розового подхвостья. Пол и точный возраст по старому чучелу не утверждаем; красное темя у обоих полов среднего."
+  },
+  {
+    "oldId": "zoo-b251",
+    "newId": "zoo-b251-v2",
+    "historicalName": "Turdus viscivorus",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b251",
+      "group": "bird",
+      "name": "Деряба",
+      "latin": "Turdus viscivorus",
+      "order": "Воробьинообразные — Passeriformes",
+      "family": "Дроздовые — Turdidae",
+      "genus": "Дрозды — Turdus",
+      "species": "Деряба — Turdus viscivorus",
+      "images": [
+        {
+          "file": "birds/zoo-b251-a.webp",
+          "view": "Тушка — профиль",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.259426.a; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/3386827303",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b251-b.webp",
+          "view": "Та же тушка — брюшная сторона",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.259426.a; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/3386827303",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b251-c.webp",
+          "view": "Другой музейный экземпляр — профиль",
+          "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0066; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://digitaltmuseum.se/0210216559402/",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": false,
+          "label": "Голова резко серая и контрастирует с каштановой спиной",
+          "explanation": "Характернее рябинник."
+        },
+        {
+          "correct": true,
+          "label": "Облик крупного дрозда с относительно длинным хвостом",
+          "explanation": "Без масштаба размер оценить трудно, поэтому используют в сочетании с рисунком."
+        },
+        {
+          "correct": true,
+          "label": "На светлой нижней стороне тела крупные, сравнительно округлые пятна",
+          "explanation": "У певчего дрозда пестрины чаще выглядят более угловатыми, сходство сохраняется."
+        },
+        {
+          "correct": true,
+          "label": "Верхняя сторона буровато-сероватая, без сплошного чёрного наряда взрослого самца",
+          "explanation": "Позволяет отделить от яркого взрослого самца чёрного дрозда."
+        },
+        {
+          "correct": true,
+          "label": "Светлое брюхо несёт пятна значительно ниже груди",
+          "explanation": "Брюшной ракурс позволяет увидеть распределение пестрин."
+        },
+        {
+          "correct": false,
+          "label": "Над глазом резко белая бровь, бока ярко рыжие",
+          "explanation": "Это сочетание белобровика."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Общая пища включает беспозвоночных и растительные компоненты",
+          "explanation": "Рацион сезонно меняется."
+        },
+        {
+          "correct": true,
+          "label": "Может поедать и распространять семена омелы",
+          "explanation": "Ягоды и другие плоды важны, особенно вне сезона размножения."
+        },
+        {
+          "correct": false,
+          "label": "Часто использует норы в крутых берегах как зимородки",
+          "explanation": "Обычно гнездится на деревьях."
+        },
+        {
+          "correct": false,
+          "label": "Зимой избегает любых ягод и питается только животной добычей",
+          "explanation": "Плоды, включая омелу, имеют значительную роль вне сезона размножения."
+        }
+      ],
+      "explanation": "В плане практически сложной диагностики сравните с певчим дроздом форму и густоту пятен, окраску подкрылий, размер и пропорции хвоста. Если масштаб или подкрыла не видны, допустимо только определение рода.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 206",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог RMNH.AVES.259426.a (GBIF occurrence 3386827303)",
+          "url": "https://www.gbif.org/occurrence/3386827303"
+        },
+        {
+          "title": "Музейный каталог SKABM0066 (GBIF occurrence 6248263324)",
+          "url": "https://www.gbif.org/occurrence/6248263324"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Пятна видны резко и размер можно приблизительно оценить по линейке, но ювенильный наряд и непоказанное подкрылье не позволяют исключить все близкие дрозды; род Turdus также зачтётся.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b251",
+      "historicalName": "Turdus viscivorus",
+      "modernName": "Turdus viscivorus",
+      "page": 206,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Пятна видны резко и размер можно приблизительно оценить по линейке, но ювенильный наряд и непоказанное подкрылье не позволяют исключить все близкие дрозды; род Turdus также зачтётся."
+    },
+    "canonicalOldSha256": "ab04c5f93f36569ae086a31f4c5096147ba4f5fb1d9c4d2b2bcd42a390857212",
+    "reason": "Решающий комплекс на двух ракурсах одной тушки Naturalis: крупные относительно округлые пестрины продолжаются далеко на светлое брюхо; нижний ракурс показывает контрастно белёсые концы крайних рулевых на сером хвосте; масштаб 10-см линейки позволяет ориентировочно оценить длину профиля порядка 26–27 см (не точный промер расправленной живой птицы). Это согласуется с дерябой, у T. philomelos пятна обычно угловатее, крайние рулевые без белых концов и птица меньше; у T. pilaris хвост тёмный и есть контрастная окраска головы/поясницы, у T. iliacus белая бровь и рыжие бока. Третий препарат отдельно показывает округлые пятна; он не доказывает признаки той же тушки. Первый экземпляр выглядит молодым по пёстрому верху, но точный возраст и пол не установлены; не проверено подкрылье. Диагноз опирается на видимый суммарный комплекс, а не на каталожное имя или один размер."
+  },
+  {
+    "oldId": "zoo-b203",
+    "newId": "zoo-b203-v2",
+    "historicalName": "Pelecanus onocrotalus",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b203",
+      "group": "bird",
+      "name": "Розовый пеликан",
+      "latin": "Pelecanus onocrotalus",
+      "order": "Пеликанообразные — Pelecaniformes",
+      "family": "Пеликановые — Pelecanidae",
+      "genus": "Пеликаны — Pelecanus",
+      "species": "Розовый пеликан — Pelecanus onocrotalus",
+      "images": [
+        {
+          "file": "birds/zoo-b203-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Gunnar Creutz; кадрирование; WebP",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelecanus_onocrotalus_(taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_2679.jpg"
+        }
+      ],
+      "traits": [
+        {
+          "label": "Большой клюв с растяжимой нижней частью",
+          "correct": true,
+          "explanation": "На профиле ясно видно горловой мешок."
+        },
+        {
+          "label": "Серповидный клюв, загнутый вверх",
+          "correct": false,
+          "explanation": "Это иной тип клюва; здесь верхняя половина длинная и почти прямая."
+        },
+        {
+          "label": "Преимущественно светлое оперение с массивным туловищем",
+          "correct": true,
+          "explanation": "Птица очень светлая, в сравнении с темнокрылыми бакланами."
+        },
+        {
+          "label": "Развитые длинные щетинистые перья на затылке, как у кудрявого пеликана",
+          "correct": false,
+          "explanation": "На данном препарате голова округлая, без выраженного кудрявого хохла."
+        },
+        {
+          "label": "Ноги с перепонками, видимыми с боковой стороны",
+          "correct": true,
+          "explanation": "Это плавательные ноги, однако количество соединённых пальцев с этого ракурса не проверяется."
+        },
+        {
+          "label": "Шея в покое дугообразно согнута под большим клювом",
+          "correct": true,
+          "explanation": "Этот изгиб виден сбоку; он помогает отличить силуэт пеликана от птиц с короткой шеей."
+        },
+        {
+          "label": "Ноги высокие, тонкие, с вытянутой цевкой, как у цапли",
+          "correct": false,
+          "explanation": "Ноги выраженно короткие по отношению к массивному телу."
+        }
+      ],
+      "features": [
+        {
+          "label": "Рыба захватывается клювом вместе с водой, которую затем выпускают",
+          "correct": true,
+          "explanation": "Мешок помогает ловить добычу, а не постоянно её хранить."
+        },
+        {
+          "label": "Горловой мешок является запасным желудком, пища в нём переваривается",
+          "correct": false,
+          "explanation": "Пища после освобождения от воды проглатывается в пищеварительный тракт."
+        },
+        {
+          "label": "Согласованное групповое движение способно загонять рыбу к мелководью",
+          "correct": true,
+          "explanation": "Групповая охота — распространённая стратегия розовых пеликанов."
+        },
+        {
+          "label": "Размножается только в дуплах старых деревьев",
+          "correct": false,
+          "explanation": "Обычно гнездится колониями на земле или невысокой растительности в заболоченных районах."
+        }
+      ],
+      "explanation": "Фотография показывает характерный облик пеликана. Для отделения близких видов желательно исследовать состояние оперения, голую кожу вокруг глаза и детали головы, а не цвет музейного препарата.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР, ч. 2, Просвещение, 1974, с. 27",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "Animal Diversity Web — Pelecanus onocrotalus",
+          "url": "https://animaldiversity.org/accounts/Pelecanus_onocrotalus/"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Пеликан надёжно определяется до рода; вид указан музейным каталогом. Отсутствие хохла на одном старом препарате само по себе не исключает других пеликанов.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b203",
+      "historicalName": "Pelecanus onocrotalus",
+      "modernName": "Pelecanus onocrotalus",
+      "page": 27,
+      "speciesIdentification": "genus-only",
+      "note": "Пеликан надёжно определяется до рода; вид указан музейным каталогом. Отсутствие хохла на одном старом препарате само по себе не исключает других пеликанов."
+    },
+    "canonicalOldSha256": "aaa4efdf7d335d34d2ffddd329ad356a7e1e5a19d7f9f9bbfb466ed6b605db37",
+    "reason": "У этого чучела диагностична не окраска мягких тканей, а сохранившаяся форма границы оперения на голове: широкая угловатая голая область окружает глаз и продолжается к основанию клюва, с отчётливой границей белых перьев позади глаза. Это соответствует рисунку A (P. onocrotalus) в полевом руководстве Society for Protection of Prespa (2020), с.4, в отличие от более узкой околоорбитальной голой области P. crispus. Перья головы и задней части шеи относительно гладкие, крыло светлое с чёрными концами; последний признак сам по себе не уникален. Нельзя использовать восстановленный цвет кожи/глаз, точный сезон или пол; нижняя видовая этикетка обязательно скрыта до ответа."
+  },
+  {
+    "oldId": "zoo-b229",
+    "newId": "zoo-b229-v2",
+    "historicalName": "Pluvialis apricaria",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b229",
+      "group": "bird",
+      "name": "Золотистая ржанка",
+      "latin": "Pluvialis apricaria",
+      "order": "Ржанкообразные — Charadriiformes",
+      "family": "Ржанковые — Charadriidae",
+      "genus": "Ржанки — Pluvialis",
+      "species": "Золотистая ржанка — Pluvialis apricaria",
+      "images": [
+        {
+          "file": "birds/zoo-b229-a.webp",
+          "view": "Чучело — раскрытое крыло",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-6862; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/1810024121",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b229-b.webp",
+          "view": "Другой музейный экземпляр — профиль",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0214; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/858407462",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "Короткий прямой клюв",
+          "explanation": "Типичный рисунок пропорций ржанок, а не длинноклювых бекасов."
+        },
+        {
+          "correct": false,
+          "label": "На исподе крыла крупные контрастные чёрные подмышечные поля",
+          "explanation": "Это признак тульса, не золотистых ржанок."
+        },
+        {
+          "correct": true,
+          "label": "Подкрылье без чёрной подмышечной области",
+          "explanation": "У тульса заметные чёрные подмышечные поля; на раскрытом крыле полезно сравнить."
+        },
+        {
+          "correct": false,
+          "label": "В оперении головы постоянно присутствует длинный хохол",
+          "explanation": "Хохол — характерная особенность чибиса."
+        },
+        {
+          "correct": true,
+          "label": "Тёмные перья спины с золотистыми крапинами",
+          "explanation": "Золотистый оттенок особенно характерен для этого рода ржанок."
+        },
+        {
+          "correct": true,
+          "label": "Корпус компактный, ноги средней длины",
+          "explanation": "Не такой длинноногий силуэт, как у шилоклювки."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Питается беспозвоночными на открытом грунте",
+          "explanation": "Использует зрение и короткий клюв при сборе корма."
+        },
+        {
+          "correct": false,
+          "label": "Гнездо подвешено к концам веток дерева",
+          "explanation": "Обычно устраивает наземную ямку."
+        },
+        {
+          "correct": true,
+          "label": "Брачный наряд отличается от осеннего и зимнего",
+          "explanation": "У взрослых весной снизу появляется чёрное поле."
+        },
+        {
+          "correct": false,
+          "label": "Вид относится к семейству бекасовых",
+          "explanation": "Ржанка — Charadriidae."
+        }
+      ],
+      "explanation": "Золотистая крапчатость и светлое подкрылье помогают отличать от тульса. От сходных азиатских/американских золотистых ржанок полезны также пропорции маховых и происхождение музейного экземпляра; они не всегда различимы по боковой фотографии.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 86",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог BIRD-DRY-6862 (GBIF occurrence 1810024121)",
+          "url": "https://www.gbif.org/occurrence/1810024121"
+        },
+        {
+          "title": "Музейный каталог MZB 87-0214 (GBIF occurrence 858407462)",
+          "url": "https://www.gbif.org/occurrence/858407462"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Окраска и подкрылье характерны для золотистых ржанок, но от азиатской/американской золотистых ржанок по этим фото без измерений и происхождения не всегда можно отличить. Вид указан по каталогу.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b229",
+      "historicalName": "Pluvialis apricaria",
+      "modernName": "Pluvialis apricaria",
+      "page": 86,
+      "speciesIdentification": "genus-only"
+    },
+    "canonicalOldSha256": "b77aa446fcdb4279770ef6a476ba6bf25738d65c6588ec901c8f7873b83f36f9",
+    "reason": "Первый экспонат (NTNU) показывает раскрытое подкрылье: светло-белые кроющие и белёсые подмышечные перья, без тёмного/серого поля; золотистая крапчатость верха и тёмное поле нижней стороны. Это диагностический комплекс P. apricaria: у P. fulva и P. dominica подкрылье/подмышечные серее, у P. squatarola подмышечные чёрные. Второй, другой экземпляр с неполным небрачным рисунком даёт контекст, но не является отдельным строгим распознаванием. Не устанавливать пол/дату по линяющему наряду."
+  }
+]

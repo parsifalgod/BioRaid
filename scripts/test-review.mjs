@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const html=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8');
+const code=html.slice(html.indexOf('const intervals31='),html.indexOf('function recallRows31('));
+const next=vm.runInNewContext(code+'\nnextReview31');
+const day=86400000,t=1700000000000;
+let r=next(null,true,false,t);
+assert.equal(r.due,t+day);assert.equal(r.step,1);
+r=next(r,true,false,t+1000);assert.equal(r.due,t+day);assert.equal(r.step,1);
+r=next(r,true,false,t+day);assert.equal(r.due,t+4*day);assert.equal(r.step,2);
+r=next(r,true,false,t+4*day);assert.equal(r.due,t+11*day);assert.equal(r.step,3);
+r=next(r,false,false,t+4*day+1);assert.equal(r.due,t+4*day+1);assert.equal(r.step,0);
+r=next(r,true,true,t+4*day+2);assert.equal(r.due,t+4*day+2+day/4);assert.equal(r.step,0);
+r=next(r,true,false,r.due);assert.equal(r.step,1);
+console.log('PASS: independent/assisted/corrected/early/late review scheduling.');
