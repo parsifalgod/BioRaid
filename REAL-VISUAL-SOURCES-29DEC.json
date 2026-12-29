@@ -6436,5 +6436,208 @@
         "sha256": "6dbbaf49328b6d12afae618fd8d6a7fab4d82106366cfe538aa15b20b85de0d5"
       }
     ]
+  },
+  {
+    "taskId": "invnewb24-real158-quality195",
+    "photo": {
+      "id": "h4070",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.1002013",
+      "author": "Aditya Saxena, Barry Denholm, Stephanie Bunt, Marcus Bischoff, Krishnaswamy VijayRaghavan, Helen Skaer (2014)",
+      "alt": "Подлинные временные ряды конфокальной микроскопии и срезы мальпигиевых сосудов дрозофилы, генетическое вмешательство в активность рецептора EGF, динамика миозина и перемещений клеток, эксперименты с секрецией и масса живых насекомых и после высушивания.",
+      "adaptation": "Fig. 1: ряды C–H, кадрирование (0,375,2049,1955), исключены схемы A/B/I, небольшая оставшаяся подпись B закрыта на белом поле вне панелей C–H. Fig. 3, 5, 6 целиком. Сборка JPEG, внешние русские переводы, масштабирование; без дорисовки изображённых клеток и данных. Цветные сферические модели в оригиналах — опубликованные реконструкции положений реальных клеточных ядер, а не микрофотографии.",
+      "width": 2460,
+      "height": 3520
+    },
+    "path": "source/histo/h4070.jpg",
+    "sha256": "8f3d71d2e53127239876372242c28c48f071025d4f6502c56de66b0927e83279",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.1002013.g001",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1002013.g001",
+        "sha256": "5eadeeeadddb90d6c2e1c0337e6f3deb537820cc0257a5bd457fb6f52c088b14"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.1002013.g003",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1002013.g003",
+        "sha256": "8b3594b6b2a41270b39d3911ddbbbf6bae26b31dcaf68451e734ca05ab5bc697"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.1002013.g005",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1002013.g005",
+        "sha256": "b029078ce946caf626b11617b7916f2c9eec35c21ddbe628702702a9bc852c81"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.1002013.g006",
+        "download": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1002013.g006",
+        "sha256": "4b75125ff30181339e5d269fcb82e5d9165c415f41010a422ba54f593b26726d"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.1002013",
+        "download": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.1002013&type=manuscript",
+        "sha256": "86656cde55f8cfbc4ab3133530bb76b0ce5ce773b1046769d7b2951807af10ee"
+      }
+    ],
+    "previousTaskId": "invnewb24-real158",
+    "previousTaskSHA256": "b814a2acc7e5848032ea7f2b562eb2316f780a5fc0ff5d16da31fe814aa98777"
+  },
+  {
+    "taskId": "realplant195-hkt1-salt",
+    "photo": {
+      "id": "h4071",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "An D, Chen J-G, Gao Y-Q, Li X, Chao Z-F, Chen Z-R, Li Q-Q, Han M-L, Wang Y-L, Wang Y-F, Chao D-Y (2017)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1007086",
+      "alt": "Подлинные фотографии арабидопсиса, реципрокных прививок, GUS-окрашивания проростков и ручных поперечных срезов стебля, графики токов в ооцитах и содержания натрия в органах.",
+      "adaptation": "Опубликованные Fig. 1, 3, 4, 5, 6 скомпонованы целиком с внешними русскими заголовками, пересчитаны масштаб и формат; изображения, шкалы, графики, подписи и статистические обозначения не перерисованы.",
+      "width": 2584,
+      "height": 3501
+    },
+    "path": "source/histo/h4071.jpg",
+    "sha256": "c99cc89ab2de24fdaa8050be93fc8e4f1f49a3269acea831d0ab9ad1138f48af",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007086.g001",
+        "sha256": "fcca8660c96f9698a6a30c070adc3106de8531681d1d26bbcc9663392eb0f01d"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007086.g003",
+        "sha256": "6bb9a2aaf679c44c4f9f971fc25fbc80b8b192b62c5b8ea4d53c404a3ffa45bb"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007086.g004",
+        "sha256": "d93203f7e55b0eb3477d994de54bde8940cde43b396c0e3a3ccdbdd4607e1b18"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007086.g005",
+        "sha256": "9d20ba121765cb4b4573f30d77069cd7a5b51e236cdcc041e58b70045fef9f8c"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007086.g006",
+        "sha256": "791560bba96237e0985bd3af2c9109c3ee9dcc5f87e60e77df0c5d257ae43e20"
+      }
+    ]
+  },
+  {
+    "taskId": "realcell195-kfiber-dynamics",
+    "photo": {
+      "id": "h4072",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Manuela Richter, Lila Neahring, Jinghui Tao, Renaldo Sutanto, Nathan H Cho, Sophie Dumont (2023), eLife",
+      "url": "https://doi.org/10.7554/eLife.85208",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 2000,
+      "height": 3520,
+      "alt": "Подлинные конфокальные временные ряды PtK2 митотических веретён, лазерной абляции и фотовыцвеченной метки, кимограммы, экспериментальные диаграммы и схемы альтернативных моделей, микрофотографии клеток при ингибировании контрольной точки.",
+      "adaptation": "Fig.1, Fig.2, Fig.3, Fig.4, Fig.5 и Fig.4—supplement 1 полностью, равномерное масштабирование, нейтральные внешние подписи; реальные микрофотографии, кимограммы и графики не изменены. 1C/2A/3B/4A и небольшие схемы в панелях — опубликованные концептуальные модели авторов."
+    },
+    "path": "source/histo/h4072.jpg",
+    "sha256": "45d8671a13dd57826095c4782f53e2d7af0fa807864690705a56d8f7ae2be423",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax:85208%2Felife-85208-fig1-v3.tif/full/full/0/default.jpg",
+        "sha256": "d9ec7246c97713e3090288920e19019b913cb688fc2d808e2a1eaf6dd244f47c"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:85208%2Felife-85208-fig2-v3.tif/full/full/0/default.jpg",
+        "sha256": "8f5d28d579145f2406b7983c8f42ea1a27f40ac6fa820015a68e1b1b720de5c2"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:85208%2Felife-85208-fig3-v3.tif/full/full/0/default.jpg",
+        "sha256": "314a1fe8dbc98969327c36d3261fb94006b4c2e8b9d2aeb0d24c135d2cfec6d7"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:85208%2Felife-85208-fig4-v3.tif/full/full/0/default.jpg",
+        "sha256": "817049f87ec543f16dd4d663f3311c61a229e922a12912f269d0ffdd6b845865"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:85208%2Felife-85208-fig4-figsupp1-v3.tif/full/full/0/default.jpg",
+        "sha256": "957df3fe0bbc66c2db173caf6d93a1e0b9b5840230a1af599c1c55094362cd83"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:85208%2Felife-85208-fig5-v3.tif/full/full/0/default.jpg",
+        "sha256": "3b4b8c08386e1e410e74e312fe060f7976d687d77b12648a5ca0f21fdd1a3fbc"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman195-polyamine-rectification",
+    "photo": {
+      "id": "h4073",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Ian Coombs, Cécile Bats, Craig A Sexton, Dorota Studniarczyk, Stuart G Cull-Candy, Mark Farrant (2023), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.66765",
+      "width": 3152,
+      "height": 5124,
+      "alt": "I: химические структуры блокаторов и исходные I–V; II: экспериментальные G–V и IC50; III: реальные токи, кинетика спада и восстановления; IV: влияние субъединиц; V: запись mEPSC звёздчатых клеток; VI: вызванные постсинаптические токи клеток мозжечка WT и KO.",
+      "adaptation": "Fig.1/2/3/4/6/7 полностью, исходные изображения электрофизиологических записей, графики, авторские химические структуры и схемы препаратов/мозга. Равномерное масштабирование и внешние русские заголовки; без компьютерной генерации биологических данных."
+    },
+    "path": "source/histo/h4073.jpg",
+    "sha256": "e93349ae79d3659c1a6b63f67e768e9ca8fa0ca7b138b56b2d83a405bf080319",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig1-v2.jpg",
+        "sha256": "e1641d64939f928f94dd06d53a44f6a1df6ff58315a5fb109c3ce40f68a287e3"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig2-v2.jpg",
+        "sha256": "03ea61eefa5edeae1ba0db44679509bc319baf721bdea24921b7f5bcf41ddc92"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig3-v2.jpg",
+        "sha256": "dde4c0345f90316895d35a7504d9dc15b65023ed780f1cfe21c939bd69ac2bb0"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig4-v2.jpg",
+        "sha256": "2a9c3ae8af18998f2c5c65702220aa026dc8a3df593f5fb10331c76090877c83"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig6-v2.jpg",
+        "sha256": "eeea9b30abe324ed690d1fe85a585a61baf1ef936d8c68720ca8f05436c5be4a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig7-v2.jpg",
+        "sha256": "45f46434dc373ff5444ed3373248d4294f657290f5e57cf40bbd8744af3285e2"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig2-data2-v2.zip",
+        "sha256": "c8e2d483c8cd6f9f4607215c7e9790f7d0ee2e09859e825e45d5805388bbb4d4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig3-data2-v2.zip",
+        "sha256": "731ef64e12305f34334c77f8016545177d5d3c3716481c221c0160f17babfaaf"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig3-data3-v2.zip",
+        "sha256": "88e1ce27fe96daf2e0a2715a2521cc94d1bccc9d4d921940b7e9ba296ffb6f34"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig4-data2-v2.zip",
+        "sha256": "c0eca622e3f10274bf9083bf7ed4ec2cc1bea4c3f4196c683cd022cb18b50a45"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig6-data1-v2.zip",
+        "sha256": "fccfc2c126d0e8a2840ae63e6179bd2dfbc5d0c4a9fd70b310fa550481f67862"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/66765/elife-66765-fig7-data3-v2.zip",
+        "sha256": "0bd86e63dff823d4a3da298c86c4c124cb7cca266739d7346a1a02cb37867f92"
+      }
+    ]
   }
 ]

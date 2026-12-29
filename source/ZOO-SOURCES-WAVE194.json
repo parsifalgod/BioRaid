@@ -1,0 +1,372 @@
+{
+  "amphRefs": [
+    {
+      "stationId": "amph-098",
+      "historicalName": "Hyla japonica",
+      "note": "Новая настоящая спиртовая музейная серия Naturalis RMNH.RENA.1701 (17 экз.), 3 кадра CC0; упомянута в Dufresnes et al. 2016, не объявлена типовой. Семейство, без strict."
+    },
+    {
+      "stationId": "amph-099",
+      "historicalName": "Bufo calamita",
+      "note": "Два новых подлинных взрослых спиртовых экземпляра — RMNH.RENA.48228 CC0 и MZB86-1758 CC BY4, разные особи. Родовой учебный референс."
+    },
+    {
+      "stationId": "amph-100",
+      "historicalName": "Bufo bufo",
+      "note": "Три настоящих MCNB эталона широкого исторического Bufo bufo: 2 натурализованные сухие кожи, 1 влажная испанская тушка; возможное B. spinosus требует ревизии, родовой референс."
+    },
+    {
+      "stationId": "amph-101",
+      "historicalName": "Salamandra salamandra",
+      "note": "Два независимо обозначенных MCNB препарата CC BY4, сухая кожа и влажный целый организм, честный учебный контраст окраски/морфологии."
+    },
+    {
+      "stationId": "amph-102",
+      "historicalName": "Rana terrestris",
+      "note": "Настоящая музейная сухая кожа MZB82-5296 Rana arvalis CC BY4 и независимые сравнительные R. temporaria сухая/влажная, учебно до рода; не увеличивает охват R. temporaria."
+    }
+  ],
+  "assets": [
+    {
+      "file": "amphibians/kuz-098a.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_10/format/large",
+      "rawSHA256": "68c5620b37e4218df116fe2d263390f754cbcc90d602ff1a416865d575df1737",
+      "rawSize": [
+        1282,
+        1920
+      ],
+      "crop": [
+        360,
+        120,
+        990,
+        1510
+      ],
+      "outputSize": [
+        630,
+        1390
+      ],
+      "sha256": "147cb9ac3c32b39566d3d5d3d8bf073800cdc8afbb8cff68a54d8a263fc4157b",
+      "bytes": 79230,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "occurrence": 2434417388,
+      "catalogNumber": "RMNH.RENA.1701",
+      "preparations": "WholeOrganism (alcohol)"
+    },
+    {
+      "file": "amphibians/kuz-098b.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_13_BEWERKT/format/large",
+      "rawSHA256": "3a626a41506268316d27125706a4357dfd78a377629de99dc9f6c70330aeb14a",
+      "rawSize": [
+        1125,
+        1920
+      ],
+      "crop": [
+        290,
+        120,
+        870,
+        1220
+      ],
+      "outputSize": [
+        580,
+        1100
+      ],
+      "sha256": "e39a7f5d0f78c08b52ee504bc43b167c7ff8ca30e975b3e65429be23119a5d86",
+      "bytes": 94070,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "occurrence": 2434417388,
+      "catalogNumber": "RMNH.RENA.1701",
+      "preparations": "WholeOrganism (alcohol)"
+    },
+    {
+      "file": "amphibians/kuz-098c.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_15_BEWERKT/format/large",
+      "rawSHA256": "a7a7f763034850a26d030c5670e0bfc8328e3208bf64eba58e314c7df64b9494",
+      "rawSize": [
+        1920,
+        1327
+      ],
+      "crop": [
+        390,
+        90,
+        1450,
+        1327
+      ],
+      "outputSize": [
+        1060,
+        1237
+      ],
+      "sha256": "b805f367baace1ddc2d9635045c42528089d7bbbd774390b1739ff5f383984cc",
+      "bytes": 129554,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "occurrence": 2434417388,
+      "catalogNumber": "RMNH.RENA.1701",
+      "preparations": "WholeOrganism (alcohol)"
+    },
+    {
+      "file": "amphibians/kuz-099a.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.RENA.48228/format/large",
+      "rawSHA256": "1e3b697035ff4117b6de457afb5621c4bcbab1abe955377f71a75eeb67e58a0c",
+      "rawSize": [
+        1920,
+        1275
+      ],
+      "crop": [
+        490,
+        80,
+        1880,
+        1190
+      ],
+      "outputSize": [
+        1390,
+        1110
+      ],
+      "sha256": "d780947345b9e7e16483a1a38fb059d1e6b3db24eb2800ec65f22c00a7a980ef",
+      "bytes": 253166,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "occurrence": 4508896353,
+      "catalogNumber": "RMNH.RENA.48228",
+      "preparations": "WholeOrganism (alcohol 70%)"
+    },
+    {
+      "file": "amphibians/kuz-099b.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878881/full/max/0/default.jpg",
+      "rawSHA256": "b37ac4390eb5f8aa86de816f5f288e5baaaeaa875fa4817db360380b6b45d0bd",
+      "rawSize": [
+        945,
+        1417
+      ],
+      "crop": [
+        90,
+        425,
+        945,
+        1125
+      ],
+      "outputSize": [
+        855,
+        700
+      ],
+      "sha256": "1c6fa9e41b1b578cc0400d9d609c2a7c5fc1dc93c44a3913a21d63397d35f21d",
+      "bytes": 59248,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 858407165,
+      "catalogNumber": "MZB 86-1758",
+      "preparations": "animal sencer (etílic 70 amb glicerina)"
+    },
+    {
+      "file": "amphibians/kuz-100a.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897237/full/max/0/default.jpg",
+      "rawSHA256": "12b5759669e532cb9e26caa7eabd44b4c503d06984ea369d64e32eaca6c97d3e",
+      "rawSize": [
+        1417,
+        945
+      ],
+      "crop": [
+        5,
+        70,
+        1260,
+        640
+      ],
+      "outputSize": [
+        1255,
+        570
+      ],
+      "sha256": "e1746042a4c6321a7166ff353e996054900573cba1b8828dc90f8b918e289310",
+      "bytes": 89846,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 1802525814,
+      "catalogNumber": "MZB 82-5303",
+      "preparations": "pell naturalitzada (sec)"
+    },
+    {
+      "file": "amphibians/kuz-100b.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897238/full/max/0/default.jpg",
+      "rawSHA256": "7d1ca5a424a8e0740feb6d3fd8367b5ba7e68c41a5565120a84eda76b6c90490",
+      "rawSize": [
+        1417,
+        945
+      ],
+      "crop": [
+        180,
+        80,
+        1350,
+        690
+      ],
+      "outputSize": [
+        1170,
+        610
+      ],
+      "sha256": "53c6e9d9daa898091553107ab7fdc82379ddff985dc2dc2a4b05438cb26bcc5a",
+      "bytes": 165448,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 1802525744,
+      "catalogNumber": "MZB 82-5304",
+      "preparations": "pell naturalitzada (sec)"
+    },
+    {
+      "file": "amphibians/kuz-100c.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878352/full/max/0/default.jpg",
+      "rawSHA256": "01b636124b37c0ebf026217c1472263a1c09b0a08933384403d6134a4e3f4de6",
+      "rawSize": [
+        945,
+        1417
+      ],
+      "crop": [
+        70,
+        450,
+        945,
+        1130
+      ],
+      "outputSize": [
+        875,
+        680
+      ],
+      "sha256": "1eed9422f86b2a19db3bf1320772419528651c2f11f52676d762f35211d2933e",
+      "bytes": 65172,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 858402459,
+      "catalogNumber": "MZB 82-8373",
+      "preparations": "animal sencer (etílic 70 amb glicerina)"
+    },
+    {
+      "file": "amphibians/kuz-101a.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N884450/full/max/0/default.jpg",
+      "rawSHA256": "2a1ab04bf23f5e138a587a7fd037355320113d433a0e6c460ce13dbcc5b1c639",
+      "rawSize": [
+        640,
+        480
+      ],
+      "crop": null,
+      "outputSize": [
+        640,
+        480
+      ],
+      "sha256": "349d69c636c4cc6fbf98b5f20b9ad77617a694835b3e6744c08cfcd0e2c5238f",
+      "bytes": 33570,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 1802522637,
+      "catalogNumber": "MZB 2001-0696",
+      "preparations": "pell naturalitzada (sec)"
+    },
+    {
+      "file": "amphibians/kuz-101b.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N894866/full/max/0/default.jpg",
+      "rawSHA256": "8070cd25029356e176ce8d1433ec9bebacd5fd23327523d93537d4a184e29328",
+      "rawSize": [
+        945,
+        1417
+      ],
+      "crop": [
+        80,
+        425,
+        945,
+        1150
+      ],
+      "outputSize": [
+        865,
+        725
+      ],
+      "sha256": "36efb7801b06678d0a61bae6ee33d85d69fbea4df5234d1392632961ff2f3344",
+      "bytes": 60102,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 858404081,
+      "catalogNumber": "MZB 83-0341",
+      "preparations": "animal sencer (etílic 70 amb glicerina)"
+    },
+    {
+      "file": "amphibians/kuz-102a.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897344/full/max/0/default.jpg",
+      "rawSHA256": "26583cba95101fed19936900e47dae82e700de60570c1362d234bffad0fa0de1",
+      "rawSize": [
+        1417,
+        945
+      ],
+      "crop": [
+        0,
+        30,
+        1417,
+        655
+      ],
+      "outputSize": [
+        1400,
+        618
+      ],
+      "sha256": "81aa59ee7c48091a5c589fa523d943dff5c78330365444a65becc79e9ae937ea",
+      "bytes": 77964,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 1802525805,
+      "catalogNumber": "MZB 82-5296",
+      "preparations": "pell naturalitzada (sec)"
+    },
+    {
+      "file": "amphibians/kuz-102b.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897345/full/max/0/default.jpg",
+      "rawSHA256": "e47d466624d2b393d8da8f48b9e3d245b88bab1ceb1d7279dc79cb13cc657724",
+      "rawSize": [
+        1417,
+        945
+      ],
+      "crop": [
+        180,
+        0,
+        1417,
+        790
+      ],
+      "outputSize": [
+        1237,
+        790
+      ],
+      "sha256": "eaa4dbc99f363e230e1a1de8a5776616c2cebc0d2810c16550c6e38f76ac3bfd",
+      "bytes": 160998,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 1802525707,
+      "catalogNumber": "MZB 82-5295",
+      "preparations": "pell naturalitzada (sec)"
+    },
+    {
+      "file": "amphibians/kuz-102c.webp",
+      "rawSource": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N876152/full/max/0/default.jpg",
+      "rawSHA256": "eca9783675b37626155ba08cece7acc3dc766981d43c85d58a066fee370eb6fc",
+      "rawSize": [
+        945,
+        1417
+      ],
+      "crop": [
+        60,
+        460,
+        945,
+        1100
+      ],
+      "outputSize": [
+        885,
+        640
+      ],
+      "sha256": "adb1ac77ed0115d87522354444210438f4dcf12209a2a3ccf40d258d542d7bf4",
+      "bytes": 52754,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "occurrence": 858404108,
+      "catalogNumber": "MZB 83-0368",
+      "preparations": "animal sencer (etílic 70 amb glicerina)"
+    }
+  ],
+  "strictCoverageIncrement": 0,
+  "stations": [
+    "amph-098",
+    "amph-099",
+    "amph-100",
+    "amph-101",
+    "amph-102"
+  ]
+}

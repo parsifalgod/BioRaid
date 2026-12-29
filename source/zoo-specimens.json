@@ -92890,5 +92890,623 @@
     "museumReferenceOnly": true,
     "wetSpecimenOnly": true,
     "studyOnly": true
+  },
+  {
+    "id": "amph-098",
+    "group": "amphibian",
+    "name": "Квакши (семейство Hylidae)",
+    "latin": "Hylidae",
+    "order": "Бесхвостые (Anura)",
+    "family": "Квакши (Hylidae)",
+    "genus": "Dryophytes",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Квакши",
+      "Квакша",
+      "Hylidae",
+      "Семейство Hylidae",
+      "Dryophytes",
+      "Японская квакша",
+      "Дальневосточная квакша",
+      "Dryophytes japonicus",
+      "Hyla japonica"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-098a.webp",
+        "view": "Спиртовая музейная серия: одна сторона банки, несколько особей",
+        "url": "https://www.gbif.org/occurrence/2434417388",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_10/format/large",
+        "credit": "Naturalis Biodiversity Center · RMNH.RENA.1701; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-098b.webp",
+        "view": "Та же музейная серия: другая сторона, перекрывающиеся особи",
+        "url": "https://www.gbif.org/occurrence/2434417388",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_13_BEWERKT/format/large",
+        "credit": "Naturalis Biodiversity Center · RMNH.RENA.1701; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-098c.webp",
+        "view": "Приближённая область верхней части банки: лапы и концы пальцев",
+        "url": "https://www.gbif.org/occurrence/2434417388",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_15_BEWERKT/format/large",
+        "credit": "Naturalis Biodiversity Center · RMNH.RENA.1701; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Многие особи имеют расширения на концах пальцев",
+        "correct": true,
+        "explanation": "В увеличенном ракурсе видны дисковидные концы пальцев некоторых лап: полезный признак древесных квакш, но не уникальный видовой."
+      },
+      {
+        "label": "Длинные задние конечности и бесхвостая форма взрослых",
+        "correct": true,
+        "explanation": "В банке особи частично перекрываются, но конечности и тело различимы."
+      },
+      {
+        "label": "Бледная окраска доказывает, что в природе все эти квакши были белыми",
+        "correct": false,
+        "explanation": "Спиртовые препараты старой серии сильно выцвели; окраска не является точной копией живой."
+      },
+      {
+        "label": "Каждый из трёх кадров нужно трактовать как разные проекции одной лягушки",
+        "correct": false,
+        "explanation": "Коллекция состоит из множества экземпляров в одной банке. Три фотографии — общий материал, нельзя проследить одну особь с каждой стороны."
+      }
+    ],
+    "features": [
+      {
+        "label": "Широкие клейкие концы пальцев помогают квакшам удерживаться на растительности",
+        "correct": true,
+        "explanation": "Рабочие подушечки образованы специализированным покровным эпителием; функция не измерялась на этих фиксированных экземплярах."
+      },
+      {
+        "label": "Современное имя Hyla japonica в старом определителе соотносится с Dryophytes japonicus",
+        "correct": true,
+        "explanation": "AMNH относит японский таксон к Dryophytes; более тонкая популяционная систематика комплекса требует дополнительных данных."
+      }
+    ],
+    "explanation": "Подлинная спиртовая коллекция Naturalis RMNH.RENA.1701: 17 экземпляров из Японии, собранных von Siebold и Bürger, первоначально подписанных Hyla arborea, современный оцифрованный каталог — Hyla japonica, ныне Dryophytes japonicus. Это именно тот музейный лот, который упомянут в генетико-таксономической работе Dufresnes et al. (2016): авторы обсуждали происхождение ранних японских сборов и вероятное происхождение другого типового материала. Не называем эти 17 экземпляров типовой серией без отдельной подтверждающей записи: в статье настоящие синтипы указаны у BMNH. На фото видны множество небольших лягушек, длинные ноги и расширенные концы пальцев. Стекло, перекрытия и сильное выцветание не позволяют уверенно разделить близких азиатских квакш. Достаточно семейства Hylidae; вид известен по музейным данным. Кузнецов (с. 112) использовал имя Hyla japonica. В современной системе географические и генетические линии комплекса следует учитывать отдельно. Это одна музейная серия с несколькими ракурсами, не 17 независимо определимых фотографий.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 112 — Hyla japonica",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — современное имя и таксономия",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Hylidae/Dryophytes/Dryophytes-japonicus"
+      },
+      {
+        "title": "Dufresnes et al. (2016), первичная филогеография, обсуждение именно музейной серии RMNH.RENA.1701",
+        "url": "https://doi.org/10.1186/s12862-016-0814-x"
+      },
+      {
+        "title": "Каталожная запись — Спиртовая музейная серия: одна сторона банки, несколько особей",
+        "url": "https://www.gbif.org/occurrence/2434417388"
+      },
+      {
+        "title": "Каталожная запись — Та же музейная серия: другая сторона, перекрывающиеся особи",
+        "url": "https://www.gbif.org/occurrence/2434417388"
+      },
+      {
+        "title": "Каталожная запись — Приближённая область верхней части банки: лапы и концы пальцев",
+        "url": "https://www.gbif.org/occurrence/2434417388"
+      },
+      {
+        "title": "Исходное изображение — Спиртовая музейная серия: одна сторона банки, несколько особей",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_10/format/large"
+      },
+      {
+        "title": "Исходное изображение — Та же музейная серия: другая сторона, перекрывающиеся особи",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_13_BEWERKT/format/large"
+      },
+      {
+        "title": "Исходное изображение — Приближённая область верхней части банки: лапы и концы пальцев",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.RENA.1701_15_BEWERKT/format/large"
+      }
+    ],
+    "identificationRank": "family",
+    "referenceSpecies": "Dryophytes japonicus",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": true,
+    "studyOnly": true
+  },
+  {
+    "id": "amph-099",
+    "group": "amphibian",
+    "name": "Камышовые жабы (род Epidalea)",
+    "latin": "Epidalea sp.",
+    "order": "Бесхвостые (Anura)",
+    "family": "Настоящие жабы (Bufonidae)",
+    "genus": "Камышовые жабы (Epidalea)",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Камышовые жабы",
+      "Камышовая жаба",
+      "Epidalea",
+      "Род Epidalea",
+      "Epidalea calamita",
+      "Bufo calamita"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-099a.webp",
+        "view": "Экземпляр A: фиксированная целая жаба, спинная поверхность, линейка",
+        "url": "https://www.gbif.org/occurrence/4508896353",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.RENA.48228/format/large",
+        "credit": "Naturalis Biodiversity Center · RMNH.RENA.48228; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-099b.webp",
+        "view": "Другой экземпляр B: спиртовой препарат в банке, спинная поверхность, линейка",
+        "url": "https://www.gbif.org/occurrence/858407165",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878881/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 86-1758; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Бугристая кожа и короткие задние конечности видны у обеих жаб",
+        "correct": true,
+        "explanation": "Сравни размеры тела и сложенных задних конечностей; полноценное отношение длин требует стандартной укладки."
+      },
+      {
+        "label": "У A видна узкая светлая линия вдоль спины, у B она неразличима",
+        "correct": true,
+        "explanation": "Разная выраженность окраски на двух музейных препаратах показывает, почему эту линию надо использовать вместе с другими признаками."
+      },
+      {
+        "label": "Это две фотографии одного экземпляра до и после спиртовой обработки",
+        "correct": false,
+        "explanation": "Два независимых ваучера из разных музеев и разных лет; это сравнение, не контролируемый эксперимент."
+      },
+      {
+        "label": "По отсутствию заметной полосы на B можно исключить Epidalea calamita",
+        "correct": false,
+        "explanation": "Пигмент и контраст теряются в жидкости/при хранении; в живом состоянии полоска также варьирует."
+      }
+    ],
+    "features": [
+      {
+        "label": "Короткие задние конечности связаны с характерным бегом, а не только прыжками",
+        "correct": true,
+        "explanation": "Биология вида описана по наблюдениям живых животных; фиксированное тело не демонстрирует движение."
+      },
+      {
+        "label": "Для размножения вид часто использует небольшие неглубокие временные воды",
+        "correct": true,
+        "explanation": "Это биологическая характеристика вида, не вывод из музейной фотографии."
+      }
+    ],
+    "explanation": "Экземпляр A — Naturalis RMNH.RENA.48228, Zevenaar, Нидерланды, 18.05.2013, целый организм в 70% спирте; обычно хорошо заметна светлая спинная полоска и пятнистая бородавчатая кожа. Экземпляр B — музей Барселоны MZB 86-1758, Испания, 28.08.1977, целый организм в 70% этиловом спирте с глицерином; он гораздо бледнее, окраска не даёт столь уверенной подсказки. Оба каталога используют историческое имя Bufo calamita; ныне Epidalea calamita. Это разные особи, поэтому по ним нельзя измерить влияние ни конкретного раствора, ни срока хранения на пигментацию. Используй сочетание телосложения, рельефа кожи, относительной краткости задних ног и сохранённой у A линии. Родовой режим, не строгий экзаменационный диагноз. Ровно этих признаков недостаточно, чтобы исключить все близкие виды, если препарат сильно выцвел. Смотри учебную морфологию, не пытайся выводить размер пяточного бугорка и перепонок из неудобной позы.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 111 — Bufo calamita",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — Epidalea calamita",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Epidalea/Epidalea-calamita"
+      },
+      {
+        "title": "Naturalis: морфология, окраска и экология Epidalea calamita",
+        "url": "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=98977"
+      },
+      {
+        "title": "Каталожная запись — Экземпляр A: фиксированная целая жаба, спинная поверхность, линейка",
+        "url": "https://www.gbif.org/occurrence/4508896353"
+      },
+      {
+        "title": "Каталожная запись — Другой экземпляр B: спиртовой препарат в банке, спинная поверхность, линейка",
+        "url": "https://www.gbif.org/occurrence/858407165"
+      },
+      {
+        "title": "Исходное изображение — Экземпляр A: фиксированная целая жаба, спинная поверхность, линейка",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.RENA.48228/format/large"
+      },
+      {
+        "title": "Исходное изображение — Другой экземпляр B: спиртовой препарат в банке, спинная поверхность, линейка",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878881/full/max/0/default.jpg"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Epidalea calamita",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": true,
+    "studyOnly": true
+  },
+  {
+    "id": "amph-100",
+    "group": "amphibian",
+    "name": "Серые жабы (род Bufo)",
+    "latin": "Bufo sp.",
+    "order": "Бесхвостые (Anura)",
+    "family": "Настоящие жабы (Bufonidae)",
+    "genus": "Серые жабы (Bufo)",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Серые жабы",
+      "Серая жаба",
+      "Настоящие жабы",
+      "Bufo",
+      "Род Bufo",
+      "Bufo bufo",
+      "Bufo bufo sensu lato",
+      "Обыкновенная жаба"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-100a.webp",
+        "view": "Экземпляр A: натурализованная сухая кожа, боковой и дорсальный облик",
+        "url": "https://www.gbif.org/occurrence/1802525814",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897237/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 82-5303; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-100b.webp",
+        "view": "Другой экземпляр B: натурализованная сухая кожа на экспозиционной подставке",
+        "url": "https://www.gbif.org/occurrence/1802525744",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897238/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 82-5304; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-100c.webp",
+        "view": "Другой экземпляр C: целый спиртовой препарат, брюшная поверхность",
+        "url": "https://www.gbif.org/occurrence/858402459",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878352/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 82-8373; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "У сухих кож A и B заметны крупные туловище и паротидные области позади глаз",
+        "correct": true,
+        "explanation": "На боковых ракурсах можно сравнить выступающие железистые зоны и широкую голову, хотя поза натурализованной кожи изменена."
+      },
+      {
+        "label": "На влажном экземпляре C хорошо видна брюшная поверхность и мощные передние конечности",
+        "correct": true,
+        "explanation": "Цвет потерян, а вентральный ракурс не показывает паротиды; для определения его дополняют независимые боковые эталоны."
+      },
+      {
+        "label": "Три фото представляют одну особь и доказывают, что спирт разом изменил окраску именно этой жабы",
+        "correct": false,
+        "explanation": "Это разные каталожные номера; сравнение объясняет возможные эффекты консервации, не является экспериментом."
+      },
+      {
+        "label": "Из старой каталожной этикетки Bufo bufo и страны Испания прямо следует B. bufo sensu stricto",
+        "correct": false,
+        "explanation": "Иберийские популяции прежнего комплекса в современных системах выделяют в B. spinosus. Необходима ревизия конкретного музейного экземпляра."
+      }
+    ],
+    "features": [
+      {
+        "label": "Паротиды — крупные кожные железы у настоящих жаб",
+        "correct": true,
+        "explanation": "Защитная секреция является биологическим признаком; состав секрета на фото не видно."
+      },
+      {
+        "label": "Сухая натурализация сохраняет оригинальную позу и все размеры без искажений",
+        "correct": false,
+        "explanation": "Шкуру устанавливают на каркас/подставку, пропорции могут искажаться; это не достаточный материал для строгой морфометрии."
+      }
+    ],
+    "explanation": "Три настоящих препарата музея естественных наук Барселоны. A (MZB 82-5303) и B (MZB 82-5304) — записи pell naturalitzada (sec), то есть натурализованные сухие кожи; не муляжи. C (MZB 82-8373), Испания, 27.12.1978 — целый организм в 70% этиловом спирте с глицерином. Это независимые образцы: сравни рельеф кожи, широкую голову и паротиды на A/B с обесцвеченной брюшной поверхностью C. Точное видовое определение по фото и исторической музейной этикетке невозможно, особенно потому, что старое имя Bufo bufo могло охватывать и ныне выделенную иберийскую Bufo spinosus. Место сбора A/B не указано, C из Испании; не переписываем современное видовое имя по стране без ревизии ваучеров. Родовой учебный эталон исторического широкого комплекса Bufo bufo sensu Kuznetsov, без строгого счёта. Это смешанные музейные формы, не все влажные препараты. На влажном снимке нижний край стоп частично кадрирован вместе с коллекционной этикеткой; для пальцев используй сухой боковой экземпляр.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 110 — Bufo bufo",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — Bufo, современные границы рода",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Bufo"
+      },
+      {
+        "title": "AMNH — отдельный таксон Bufo spinosus и распределение",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Bufo/Bufo-spinosus"
+      },
+      {
+        "title": "Каталожная запись — Экземпляр A: натурализованная сухая кожа, боковой и дорсальный облик",
+        "url": "https://www.gbif.org/occurrence/1802525814"
+      },
+      {
+        "title": "Каталожная запись — Другой экземпляр B: натурализованная сухая кожа на экспозиционной подставке",
+        "url": "https://www.gbif.org/occurrence/1802525744"
+      },
+      {
+        "title": "Каталожная запись — Другой экземпляр C: целый спиртовой препарат, брюшная поверхность",
+        "url": "https://www.gbif.org/occurrence/858402459"
+      },
+      {
+        "title": "Исходное изображение — Экземпляр A: натурализованная сухая кожа, боковой и дорсальный облик",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897237/full/max/0/default.jpg"
+      },
+      {
+        "title": "Исходное изображение — Другой экземпляр B: натурализованная сухая кожа на экспозиционной подставке",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897238/full/max/0/default.jpg"
+      },
+      {
+        "title": "Исходное изображение — Другой экземпляр C: целый спиртовой препарат, брюшная поверхность",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878352/full/max/0/default.jpg"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Bufo bufo sensu lato",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": false,
+    "studyOnly": true
+  },
+  {
+    "id": "amph-101",
+    "group": "amphibian",
+    "name": "Настоящие саламандры (род Salamandra)",
+    "latin": "Salamandra sp.",
+    "order": "Хвостатые (Caudata)",
+    "family": "Настоящие саламандры (Salamandridae)",
+    "genus": "Настоящие саламандры (Salamandra)",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Саламандра",
+      "Саламандры",
+      "Настоящие саламандры",
+      "Salamandra",
+      "Род Salamandra",
+      "Огненная саламандра",
+      "Пятнистая саламандра",
+      "Salamandra salamandra"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-101a.webp",
+        "view": "Экземпляр A: сухая натурализованная кожа на экспозиционной подставке",
+        "url": "https://www.gbif.org/occurrence/1802522637",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N884450/full/max/0/default.jpg",
+        "credit": "Museu de Ciències Naturals de Barcelona · Museu de Ciències Naturals de Barcelona · MZB 2001-0696; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-101b.webp",
+        "view": "Другой экземпляр B: целый спиртовой препарат, брюшная и боковая поверхности",
+        "url": "https://www.gbif.org/occurrence/858404081",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N894866/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 83-0341; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "У A заметны тёмная спина и крупные светлые жёлтые пятна",
+        "correct": true,
+        "explanation": "На сухой выставочной коже сохраняется контрастный цветовой рисунок."
+      },
+      {
+        "label": "У B сохраняются длинное туловище, хвост и конечности, но материал очень бледен",
+        "correct": true,
+        "explanation": "Светлая брюшная/боковая поверхность и длинный хвост хорошо видны в банке."
+      },
+      {
+        "label": "B — личинка бесхвостого земноводного, поскольку у неё есть хвост",
+        "correct": false,
+        "explanation": "Отличие формы хвостатого взрослого от головастика нужно оценивать по целому телу; здесь четыре развитых конечности, вытянутое туловище и хвост."
+      },
+      {
+        "label": "По двум разным препаратам можно строго измерить, насколько 70%-ный спирт осветлил кожу одной особи",
+        "correct": false,
+        "explanation": "Эти особи не одна и та же; положение и поверхность тела также различны. Причинный количественный вывод невозможен."
+      }
+    ],
+    "features": [
+      {
+        "label": "Кожные железы саламандр имеют защитную функцию",
+        "correct": true,
+        "explanation": "Известное свойство биологии рода, не химический анализ фотографии."
+      },
+      {
+        "label": "Цветовой рисунок сам по себе гарантирует различение всех видов Salamandra",
+        "correct": false,
+        "explanation": "Существуют вариабельные окраски и близкие виды; нужны происхождение и дополнительные признаки."
+      }
+    ],
+    "explanation": "Два подлинных музейных препарата Барселоны: A — MZB 2001-0696, натурализованная сухая кожа (pell naturalitzada sec), B — MZB 83-0341, Испания, 21.08.1983, целый организм в 70% этиловом спирте с глицерином. Каталог обоих — Salamandra salamandra. На сухой коже A читается чёрно-жёлтая пятнистая окраска, на влажном B хорошо видно строение длинного туловища с хвостом и ногами, а поверхность сильно побледнела. Цвет на разных поверхностях и у разных особей различается, поэтому это не эксперимент по выцветанию одной кожи. Такая пара полезна для перехода от знакомого внешнего вида к непривычной коллекционной тушке. Не требуем современный вид вслепую: окраска у разных Salamandra перекрывается, а пропорции у натурализованной кожи могут быть изменены. Родовой эталон, не новая строгая единица Кузнецова. Точный музейный номер и происхождение открываются в разборе.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 106 — Salamandra salamandra",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — Salamandra salamandra",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Salamandrinae/Salamandra/Salamandra-salamandra"
+      },
+      {
+        "title": "Каталожная запись — Экземпляр A: сухая натурализованная кожа на экспозиционной подставке",
+        "url": "https://www.gbif.org/occurrence/1802522637"
+      },
+      {
+        "title": "Каталожная запись — Другой экземпляр B: целый спиртовой препарат, брюшная и боковая поверхности",
+        "url": "https://www.gbif.org/occurrence/858404081"
+      },
+      {
+        "title": "Исходное изображение — Экземпляр A: сухая натурализованная кожа на экспозиционной подставке",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N884450/full/max/0/default.jpg"
+      },
+      {
+        "title": "Исходное изображение — Другой экземпляр B: целый спиртовой препарат, брюшная и боковая поверхности",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N894866/full/max/0/default.jpg"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Salamandra salamandra",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": false,
+    "studyOnly": true
+  },
+  {
+    "id": "amph-102",
+    "group": "amphibian",
+    "name": "Бурые лягушки (род Rana)",
+    "latin": "Rana sp.",
+    "order": "Бесхвостые (Anura)",
+    "family": "Настоящие лягушки (Ranidae)",
+    "genus": "Бурые лягушки (Rana)",
+    "species": "Вид не определяется однозначно",
+    "acceptedNames": [
+      "Бурые лягушки",
+      "Бурая лягушка",
+      "Rana",
+      "Род Rana",
+      "Остромордая лягушка",
+      "Rana arvalis",
+      "Rana terrestris"
+    ],
+    "images": [
+      {
+        "file": "amphibians/kuz-102a.webp",
+        "view": "Экземпляр A: сухая натурализованная кожа, ноги разогнуты",
+        "url": "https://www.gbif.org/occurrence/1802525805",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897344/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 82-5296; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-102b.webp",
+        "view": "Сравнительный экземпляр B: другая сухая музейная кожа, ноги согнуты",
+        "url": "https://www.gbif.org/occurrence/1802525707",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897345/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 82-5295; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "amphibians/kuz-102c.webp",
+        "view": "Сравнительный экземпляр C: целая спиртовая тушка, брюшная поверхность",
+        "url": "https://www.gbif.org/occurrence/858404108",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N876152/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 83-0368; кадрирование/уменьшение, WebP, без дорисовки",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "У сухого экземпляра A видна тёмная височная область и длинные задние конечности",
+        "correct": true,
+        "explanation": "Рисунок головы и строение конечностей помогают распознать бурых лягушек; в натурализованной позе длины нельзя напрямую сравнивать с B."
+      },
+      {
+        "label": "Влажная сравнительная тушка C показана со стороны брюха, а не спины",
+        "correct": true,
+        "explanation": "По этому ракурсу оценивают форму тела и конечностей, но нельзя независимо проверить височный рисунок и дорсолатеральные складки."
+      },
+      {
+        "label": "Поскольку ноги A разогнуты сильнее, оно обязательно имеет более длинную голень в миллиметрах, чем B",
+        "correct": false,
+        "explanation": "Отличаются натурализованные позы, масштаб и ориентация. Для морфометрии нужны измерения одинаковыми методами."
+      },
+      {
+        "label": "По снимку A можно надёжно измерить высоту внутреннего пяточного бугорка",
+        "correct": false,
+        "explanation": "Форма/расположение и масштаб стопы не представлены стандартным диагностическим крупным планом."
+      }
+    ],
+    "features": [
+      {
+        "label": "В современном определении R. arvalis и R. temporaria используют сочетание формы морды, пяточного бугорка, окраски и измеренных пропорций",
+        "correct": true,
+        "explanation": "Отдельный видовой признак варьирует; музейное препарирование может повлиять на позу и цвет."
+      },
+      {
+        "label": "Сравнительные экземпляры B и C — дополнительные ракурсы того же каталожного R. arvalis",
+        "correct": false,
+        "explanation": "Это независимые образцы другого вида — R. temporaria по каталогу; показываем их для сравнения рода, не как тот же экземпляр."
+      }
+    ],
+    "explanation": "Подлинный музейный натурализованный экземпляр A, MZB 82-5296, барселонская коллекция: Rana arvalis, сухая настоящая кожа, не реплика. Дополнительные сравнительные B и C — другой каталожный вид Rana temporaria (MZB 82-5295, сухая кожа, и MZB 83-0368, 70%-ный спирт с глицерином, Испания, 06.08.1983). Все три музейные, но только C имеет подтверждённое влажное хранение. Это не три ракурса одной особи: требуется общее определение рода. У A заметна тёмная область за глазом, длинные задние ноги и характер лягушачьей стопы; у B поза другая, у C пигментация более бедная. Точное современное видовое различение R. arvalis и R. temporaria опирается на строение внутреннего пяточного бугорка, форму морды и стандартизированные промеры; формы конечностей в натурализованных препаратах могут искажаться. Кузнецов (с. 114) называл остромордую лягушку Rana terrestris, современное название Rana arvalis. В учебной станции принимается Rana; каталог A приводится в разборе, сравнительные образцы не считаем дополнительным историческим охватом.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 1, с. 114 — Rana terrestris и Rana temporaria",
+        "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — Rana arvalis",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Rana/Rana-arvalis"
+      },
+      {
+        "title": "AMNH Amphibian Species of the World — Rana temporaria",
+        "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Rana/Rana-temporaria"
+      },
+      {
+        "title": "Каталожная запись — Экземпляр A: сухая натурализованная кожа, ноги разогнуты",
+        "url": "https://www.gbif.org/occurrence/1802525805"
+      },
+      {
+        "title": "Каталожная запись — Сравнительный экземпляр B: другая сухая музейная кожа, ноги согнуты",
+        "url": "https://www.gbif.org/occurrence/1802525707"
+      },
+      {
+        "title": "Каталожная запись — Сравнительный экземпляр C: целая спиртовая тушка, брюшная поверхность",
+        "url": "https://www.gbif.org/occurrence/858404108"
+      },
+      {
+        "title": "Исходное изображение — Экземпляр A: сухая натурализованная кожа, ноги разогнуты",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897344/full/max/0/default.jpg"
+      },
+      {
+        "title": "Исходное изображение — Сравнительный экземпляр B: другая сухая музейная кожа, ноги согнуты",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N897345/full/max/0/default.jpg"
+      },
+      {
+        "title": "Исходное изображение — Сравнительный экземпляр C: целая спиртовая тушка, брюшная поверхность",
+        "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N876152/full/max/0/default.jpg"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Rana arvalis",
+    "kuznetsovPack": true,
+    "showPhotoContext": true,
+    "museumReferenceOnly": true,
+    "wetSpecimenOnly": false,
+    "studyOnly": true
   }
 ]
