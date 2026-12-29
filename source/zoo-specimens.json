@@ -91333,5 +91333,911 @@
       }
     ],
     "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b826",
+    "group": "bird",
+    "name": "Сорокопут свиристелевый",
+    "latin": "Hypocolius ampelinus",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Гипоколиусовые — Hypocoliidae",
+    "genus": "Свиристелевые сорокопуты — Hypocolius",
+    "species": "Сорокопут свиристелевый — Hypocolius ampelinus",
+    "images": [
+      {
+        "file": "birds/zoo-b826-a.webp",
+        "view": "Тушка — профиль головы, крыло и хвост",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89172); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434196580",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b826-b.webp",
+        "view": "Тушка — спина и задняя сторона головы",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89172); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434196580",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Тёмная маска от глаза широкой полосой заходит на затылок",
+        "correct": true,
+        "explanation": "Верхний ракурс показывает почти поперечную чёрную полосу на светлой голове."
+      },
+      {
+        "label": "Основное оперение тела серовато-песочное без крупных контрастных пятен",
+        "correct": true,
+        "explanation": "Светлое туловище отличается от тёмной маски и маховых."
+      },
+      {
+        "label": "Удлинённый хвост с тёмными концами рулевых и более короткий крепкий клюв",
+        "correct": true,
+        "explanation": "Даже у повреждённых на концах старых рулевых часть чёрного пигмента хорошо различима."
+      },
+      {
+        "label": "На конце хвоста яркая жёлтая полоска, как у обыкновенного свиристеля",
+        "correct": false,
+        "explanation": "Концы рулевых тёмные, а не жёлтые."
+      },
+      {
+        "label": "Клюв длинный сильно загнутый с выраженным крючком, похож на клюв хищного сорокопута",
+        "correct": false,
+        "explanation": "Клюв относительно короткий; одного исторического русского названия недостаточно для отнесения к Laniidae."
+      },
+      {
+        "label": "Верх головы с длинным поднятым рыжим хохлом",
+        "correct": false,
+        "explanation": "У препарата такого хохла нет; видна контрастная полоса затылка."
+      }
+    ],
+    "features": [
+      {
+        "label": "Основной корм — мягкие плоды и ягоды, в том числе финики",
+        "correct": true,
+        "explanation": "Это преимущественно плодоядная птица, хотя иногда может брать мелких беспозвоночных."
+      },
+      {
+        "label": "Современная систематика выделяет этот род в отдельное монотипическое семейство",
+        "correct": true,
+        "explanation": "Hypocolius — единственный род семейства Hypocoliidae, где один вид."
+      },
+      {
+        "label": "Основное питание состоит из позвоночных, которых птица накалывает на шипы кустов",
+        "correct": false,
+        "explanation": "Такая специализированная стратегия характерна для некоторых настоящих сорокопутов, не для гипоколиуса."
+      },
+      {
+        "label": "Все самки имеют такую же контрастную чёрную маску, как взрослый самец",
+        "correct": false,
+        "explanation": "Самки обычно не имеют чёрной маски, здесь признаки взрослого самца."
+      }
+    ],
+    "explanation": "На правом и верхнем ракурсах старой музейной тушки сохранены светлое однотонное тело, тёмная маска с широким затылочным продолжением, чёрные элементы крыла и чёрный конец длинного хвоста. Комплекс отличает гипоколиуса от свиристелей с хохлом и яркой концевой полосой хвоста и от настоящих сорокопутов. Кончики рулевых повреждены, белые вершины маховых при сложенном крыле частично скрыты; их количество не оцениваем. Кузнецов включал птицу в свиристелевых Bombycillidae, но в современной системе это самостоятельное семейство Hypocoliidae. Название «свиристелевый сорокопут» не означает принадлежности к Laniidae.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 2, с. 175; историческое название и диагностический ключ",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — актуальная систематика",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Орнитологический справочник: сравнительные признаки",
+        "url": "https://www.kuwaitbirds.org/birds/hypocolius"
+      },
+      {
+        "title": "Avibase — номенклатура и монотипическое семейство",
+        "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=D08193E075F2ED0A&lang=EN"
+      },
+      {
+        "title": "BirdLife — актуальный вид и местообитания",
+        "url": "https://datazone.birdlife.org/species/factsheet/hypocolius-hypocolius-ampelinus"
+      },
+      {
+        "title": "Музейная атрибуция, исходные изображения и лицензия: RMNH.AVES.89172 (GBIF 2434196580)",
+        "url": "https://www.gbif.org/occurrence/2434196580"
+      },
+      {
+        "title": "Исходный снимок — Тушка — профиль головы, крыло и хвост",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89172_c_T/format/large"
+      },
+      {
+        "title": "Исходный снимок — Тушка — спина и задняя сторона головы",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89172_b_T/format/large"
+      }
+    ],
+    "kuznetsovPack": true
+  },
+  {
+    "id": "zoo-b827",
+    "group": "bird",
+    "name": "Бюльбюль короткопалый",
+    "latin": "Hypsipetes amaurotis",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Бюльбюлевые — Pycnonotidae",
+    "genus": "Оливковые бюльбюли — Hypsipetes",
+    "species": "Бюльбюль короткопалый — Hypsipetes amaurotis",
+    "images": [
+      {
+        "file": "birds/zoo-b827-a.webp",
+        "view": "Тушка — бок головы и тела",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89051); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434195780",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b827-b.webp",
+        "view": "Тушка — спина и рулевые",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89051); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434195780",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b827-c.webp",
+        "view": "Тушка — грудь, брюхо и хвост",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89051); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434195780",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Рыжевато-каштановое пятно за глазом контрастирует с серыми перьями головы",
+        "correct": true,
+        "explanation": "Боковой фото показывает рыжую область ушных кроющих."
+      },
+      {
+        "label": "Верх головы с тонкими удлинёнными сероватыми перьями и мелкими светлыми линиями",
+        "correct": true,
+        "explanation": "Хорошо видно на боку и сверху; они не образуют жёсткого ярко окрашенного хохла."
+      },
+      {
+        "label": "Буровато-серая грудь со светлыми нерезкими отметинами и длинный хвост без широкой белой концевой полосы",
+        "correct": true,
+        "explanation": "Низ и раскрытые рулевые третьего ракурса показывают оба признака."
+      },
+      {
+        "label": "Щека белая на чёрной голове, а подхвостье ярко-жёлтое",
+        "correct": false,
+        "explanation": "На препарате щёка рыжевато-бурая и нет жёлтого подхвостья."
+      },
+      {
+        "label": "На хвосте широкая белая полоса поперёк всех рулевых",
+        "correct": false,
+        "explanation": "Рулевые в основном бурые, без такой полосы."
+      },
+      {
+        "label": "На груди крупные чёткие чёрные каплевидные пятна на белом фоне, как у певчего дрозда",
+        "correct": false,
+        "explanation": "Фон груди буровато-серый, светлые отметины расплывчаты; рисунок иной."
+      }
+    ],
+    "features": [
+      {
+        "label": "Питается плодами, ягодами и беспозвоночными",
+        "correct": true,
+        "explanation": "Разнообразный растительный и животный корм характерен для этого бюльбюля."
+      },
+      {
+        "label": "Встречается главным образом в древесной растительности, в том числе в лесах и садах",
+        "correct": true,
+        "explanation": "Само местообитание не показано музейным препаратом; это справочная биология."
+      },
+      {
+        "label": "Историческое название «дрозд короткопалый» означает современную принадлежность к семейству Turdidae",
+        "correct": false,
+        "explanation": "В актуальной классификации он относится к бюльбюлевым Pycnonotidae."
+      },
+      {
+        "label": "Пища исключительно водная и добывается нырянием",
+        "correct": false,
+        "explanation": "Такая специализация противоречит строению и известному рациону бюльбюля."
+      }
+    ],
+    "explanation": "На боковом ракурсе виден серый тон головы, рыже-каштановые перья в области уха и тонкие перья темени; сверху заметен длинный бурый хвост, а снизу — светлые отметины на серовато-буром фоне груди, без жёлтого подхвостья. Это хорошо отличает короткопалого бюльбюля Hypsipetes amaurotis от других бюльбюлей, особенно белощёких форм с контрастным чёрно-белым рисунком головы. Не используем ярко-красную музейную радужку как признак (глаз подвергался подготовке). Историческое Microscelis amaurotis соответствует современному Hypsipetes amaurotis. Сочетания родов Microscelis и Hypsipetes не создают отдельных исторических видов.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 2, с. 180; историческое название и диагностический ключ",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — актуальная систематика",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Орнитологический справочник: сравнительные признаки",
+        "url": "https://avifauna.hkbws.org.hk/species/0290/035700"
+      },
+      {
+        "title": "Avibase — синонимы и русские названия",
+        "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=59BEAB80AB846E86&lang=EN"
+      },
+      {
+        "title": "Музейная атрибуция, исходные изображения и лицензия: RMNH.AVES.89051 (GBIF 2434195780)",
+        "url": "https://www.gbif.org/occurrence/2434195780"
+      },
+      {
+        "title": "Исходный снимок — Тушка — бок головы и тела",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89051_c_T/format/large"
+      },
+      {
+        "title": "Исходный снимок — Тушка — спина и рулевые",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89051_b_T/format/large"
+      },
+      {
+        "title": "Исходный снимок — Тушка — грудь, брюхо и хвост",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89051_a_T/format/large"
+      }
+    ],
+    "kuznetsovPack": true,
+    "rankAliases": {
+      "genus": [
+        "Hypsipetes",
+        "Короткопалые дрозды — Microscelis",
+        "Microscelis"
+      ],
+      "species": [
+        "Hypsipetes amaurotis",
+        "Microscelis amaurotis",
+        "Дрозд короткопалый — Microscelis amaurotis"
+      ]
+    }
+  },
+  {
+    "id": "zoo-b828",
+    "group": "bird",
+    "name": "Мухоловка райская чёрная",
+    "latin": "Terpsiphone atrocaudata",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Монарховые — Monarchidae",
+    "genus": "Райские мухоловки — Terpsiphone",
+    "species": "Мухоловка райская чёрная — Terpsiphone atrocaudata",
+    "images": [
+      {
+        "file": "birds/zoo-b828-a.webp",
+        "view": "Чучело — общий боковой ракурс, хвост целиком",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89781); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434194442",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b828-b.webp",
+        "view": "Чучело — детали головы, крыла и окраски туловища (хвост вне кадра)",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89781); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434194442",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b828-c.webp",
+        "view": "Чучело — деталь головы и груди спереди",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.89781); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2434194442",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Центральные рулевые чрезвычайно длинные по отношению к туловищу",
+        "correct": true,
+        "explanation": "Первый общий ракурс показывает весь длинный хвост; другие снимки специально приближены."
+      },
+      {
+        "label": "Голова и грудь тёмные, на темени удлинённые перья, нижняя часть брюшка светлая",
+        "correct": true,
+        "explanation": "Особенно хорошо видны тёмная грудь и её контраст с брюшком спереди."
+      },
+      {
+        "label": "Верх тёмный с глубоким винно-бурым оттенком, а не светло-рыжий",
+        "correct": true,
+        "explanation": "На детальном боковом снимке отчётливо видно тёмное, почти винное оперение спины и крыла."
+      },
+      {
+        "label": "Хвост образуют две короткие ракетки на голых стержнях",
+        "correct": false,
+        "explanation": "Длинные рулевые имеют непрерывные узкие опахала, а не две концевые ракетки."
+      },
+      {
+        "label": "На спине преобладает яркий светлый каштановый цвет, резко контрастирующий с головой",
+        "correct": false,
+        "explanation": "Верх на данном чучеле очень тёмный, винно-чёрный."
+      },
+      {
+        "label": "Грудь и горло белые, а нижняя часть брюха чёрная",
+        "correct": false,
+        "explanation": "На фронтальном ракурсе наоборот, верх низа тёмный, нижнее брюшко светлое."
+      }
+    ],
+    "features": [
+      {
+        "label": "Ловит насекомых короткими бросками в воздухе среди древесной растительности",
+        "correct": true,
+        "explanation": "Райские мухоловки преимущественно насекомоядны."
+      },
+      {
+        "label": "У взрослого самца центральные рулевые могут быть значительно длиннее, чем у самки",
+        "correct": true,
+        "explanation": "Длиннохвостость ярко выражена у самцов в соответствующем наряде."
+      },
+      {
+        "label": "Историческое название «мухоловка» автоматически означает семейство Muscicapidae",
+        "correct": false,
+        "explanation": "Род Terpsiphone сейчас помещают в Monarchidae."
+      },
+      {
+        "label": "Длина удлинённых рулевых у каждого взрослого экземпляра одинакова и не зависит от пола, линьки и повреждений",
+        "correct": false,
+        "explanation": "Длина зависит от наряда и сохранности, поэтому не требуем точного числа сантиметров."
+      }
+    ],
+    "explanation": "Музейное чучело сохраняет необычно длинные центральные рулевые, тёмную голову с удлинёнными перьями, тёмную грудь, светлое брюшко и тёмный винно-бурый верх. Последний особенно важен для отличия чёрной райской мухоловки от близких амурских и других азиатских райских мухоловок, среди которых самцы с длинным хвостом часто имеют светлее окрашенный рыжий или белый верх. Кузнецов называл вид длиннохвостой мухоловкой тёмной; современное имя Terpsiphone atrocaudata сохранено, но семейство изменилось. Цвет искусственных глаз и клюва старого чучела не используем как строгий признак. Удлинённый хвост может быть хрупким, считаем только видимую форму, не измеряем точную длину.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 2, с. 190; историческое название и диагностический ключ",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — актуальная систематика",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Орнитологический справочник: сравнительные признаки",
+        "url": "https://avifauna.hkbws.org.hk/species/0250/033100"
+      },
+      {
+        "title": "Музейная атрибуция, исходные изображения и лицензия: RMNH.AVES.89781 (GBIF 2434194442)",
+        "url": "https://www.gbif.org/occurrence/2434194442"
+      },
+      {
+        "title": "Исходный снимок — Чучело — общий боковой ракурс, хвост целиком",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89781_lat_right/format/large"
+      },
+      {
+        "title": "Исходный снимок — Чучело — детали головы, крыла и окраски туловища (хвост вне кадра)",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89781_lat_detail/format/large"
+      },
+      {
+        "title": "Исходный снимок — Чучело — деталь головы и груди спереди",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.89781_ant/format/large"
+      }
+    ],
+    "kuznetsovPack": true,
+    "rankAliases": {
+      "genus": [
+        "Terpsiphone",
+        "Длиннохвостые мухоловки — Terpsiphone"
+      ],
+      "species": [
+        "Terpsiphone atrocaudata",
+        "Длиннохвостая мухоловка тёмная — Terpsiphone atrocaudata",
+        "Чёрная райская мухоловка — Terpsiphone atrocaudata"
+      ]
+    }
+  },
+  {
+    "id": "zoo-b829",
+    "group": "bird",
+    "name": "Скворец индийский",
+    "latin": "Sturnia pagodarum",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Скворцовые — Sturnidae",
+    "genus": "Пегие скворцы — Sturnia",
+    "species": "Скворец индийский — Sturnia pagodarum",
+    "images": [
+      {
+        "file": "birds/zoo-b829-a.webp",
+        "view": "Тушка — нижняя сторона и лапы",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.144318); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433928472",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b829-b.webp",
+        "view": "Тушка — бок головы и крыла",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.144318); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433928472",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Тёмное темя контрастирует с тепло-рыжеватыми лицом, шеей и нижней стороной",
+        "correct": true,
+        "explanation": "Чёрная область видна на боковом фото; низ на первом ракурсе равномерно тёплого оттенка."
+      },
+      {
+        "label": "Буровато-сероватое крыло с тёмными маховыми и светлой отметиной",
+        "correct": true,
+        "explanation": "Боковой снимок показывает тонкий светлый участок при сложенном крыле."
+      },
+      {
+        "label": "Подхвостье значительно светлее рыжеватого брюшка; ноги сильные",
+        "correct": true,
+        "explanation": "Первый ракурс показывает светлое подхвостье и пальцы."
+      },
+      {
+        "label": "Лицо и низ туловища чисто белые, а спина равномерно чёрная",
+        "correct": false,
+        "explanation": "У препарата обширное тепло-бурое поле на груди, шее и брюхе."
+      },
+      {
+        "label": "На груди и спине многочисленные белые точечные пестрины как у обыкновенного скворца зимой",
+        "correct": false,
+        "explanation": "Такой крапчатости на фоне рыжеватого оперения нет."
+      },
+      {
+        "label": "Подхвостье чёрное, как у розового скворца",
+        "correct": false,
+        "explanation": "Подхвостье светлое; это важное отличие от розового скворца в историческом ключе."
+      }
+    ],
+    "features": [
+      {
+        "label": "Вид использует дупла и другие полости для гнездования",
+        "correct": true,
+        "explanation": "Как и другие скворцы, нередко гнездится в полостях деревьев и построек."
+      },
+      {
+        "label": "Рацион смешанный, включает беспозвоночных и растительные корма",
+        "correct": true,
+        "explanation": "Индийский скворец всеяден, встречается в открытых местностях и поселениях."
+      },
+      {
+        "label": "Розовое оперение и тёмный хохол всегда доказывают именно Pastor roseus",
+        "correct": false,
+        "explanation": "Необходимо проверить также окраску нижней части тела и подхвостья — здесь она иная."
+      },
+      {
+        "label": "За основу рациона берёт только цветочный нектар с помощью трубчатого языка",
+        "correct": false,
+        "explanation": "Индийский скворец не настолько специализирован."
+      }
+    ],
+    "explanation": "Боковой снимок старой тушки показывает чёрное темя, тёплый рыже-бурый низ и серовато-бурое крыло с тёмными участками, снизу видно светлое подхвостье. Эта комбинация отличает индийского скворца от розового, у которого тёмное подхвостье и иное распределение розового и чёрного. Хохолок при подготовке может быть приглажен, поэтому не требуем, чтобы он стоял вертикально; цвет глаз не используем. Кузнецов отмечал единичную находку в Средней Азии, это исторически упомянутый вид, а не утверждение о современном обычном гнездовании в России. Его Temenuchus pagodarum и музейное Sturnus pagodarum соответствуют современному Sturnia pagodarum.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 2, с. 227; историческое название и диагностический ключ",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — актуальная систематика",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Орнитологический справочник: сравнительные признаки",
+        "url": "https://www.nfss.org/species/softbills/starlings/pagoda/"
+      },
+      {
+        "title": "Avibase — современные и исторические сочетания имени",
+        "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=E44DFDFAE59FC2D7&lang=EN"
+      },
+      {
+        "title": "Музейная атрибуция, исходные изображения и лицензия: RMNH.AVES.144318 (GBIF 2433928472)",
+        "url": "https://www.gbif.org/occurrence/2433928472"
+      },
+      {
+        "title": "Исходный снимок — Тушка — нижняя сторона и лапы",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.144318_2/format/large"
+      },
+      {
+        "title": "Исходный снимок — Тушка — бок головы и крыла",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.144318_1/format/large"
+      }
+    ],
+    "kuznetsovPack": true,
+    "rankAliases": {
+      "genus": [
+        "Sturnia",
+        "Индийские скворцы — Temenuchus",
+        "Temenuchus"
+      ],
+      "species": [
+        "Sturnia pagodarum",
+        "Temenuchus pagodarum",
+        "Sturnus pagodarum",
+        "Скворец индийский — Temenuchus pagodarum"
+      ]
+    }
+  },
+  {
+    "id": "zoo-b830",
+    "group": "bird",
+    "name": "Горихвостка большая",
+    "latin": "Phoenicurus erythrogastrus",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Мухоловковые — Muscicapidae",
+    "genus": "Горихвостки — Phoenicurus",
+    "species": "Горихвостка большая — Phoenicurus erythrogastrus",
+    "images": [
+      {
+        "file": "birds/zoo-b830-a.webp",
+        "view": "Тушка — грудь, брюхо и крыло",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.129868); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433894878",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b830-b.webp",
+        "view": "Тушка — бок головы, крыло и хвост",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.129868); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433894878",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Чёрная область головы и верхней части груди резко контрастирует с насыщенным рыжим низом",
+        "correct": true,
+        "explanation": "Вид со стороны брюшка показывает большой контраст двух цветов."
+      },
+      {
+        "label": "Светлое темя и чёрные перья по бокам головы",
+        "correct": true,
+        "explanation": "На боковом снимке видна беловатая верхняя часть головы, отличающаяся от чёрной."
+      },
+      {
+        "label": "На тёмном крыле крупное белое поле, хвост рыже-бурый",
+        "correct": true,
+        "explanation": "Белая панель на сложенном крыле и окрашенные рулевые отчётливо видны."
+      },
+      {
+        "label": "На крыле нет белых перьев, все маховые однотонно тёмные",
+        "correct": false,
+        "explanation": "Крупное белое поле отчётливо присутствует."
+      },
+      {
+        "label": "Низ тела равномерно чёрный до подхвостья",
+        "correct": false,
+        "explanation": "Основная часть низа ярко-рыжая."
+      },
+      {
+        "label": "Рулевые и надхвостье целиком чёрные, без рыжеватого пигмента",
+        "correct": false,
+        "explanation": "На втором снимке видны рыже-бурые рулевые."
+      }
+    ],
+    "features": [
+      {
+        "label": "Обитает высоко в горах, использует скалистые участки",
+        "correct": true,
+        "explanation": "Для вида типичны альпийские ландшафты, камни и обрывы."
+      },
+      {
+        "label": "Гнездо может устраиваться в скальных трещинах и укрытиях между камнями",
+        "correct": true,
+        "explanation": "Это характерно для вида в горах."
+      },
+      {
+        "label": "Эта окраска обязана одинаково выражаться у всех самок и молодых особей",
+        "correct": false,
+        "explanation": "Видовой рисунок на фото относится к ярко окрашенному взрослому самцу, другие наряды отличаются."
+      },
+      {
+        "label": "Окраска хвоста сама достаточна, чтобы исключить все остальные виды горихвосток",
+        "correct": false,
+        "explanation": "Много видов имеют рыжий хвост; нужны и крупное белое поле крыла, и рисунок головы, и характер низа."
+      }
+    ],
+    "explanation": "У настоящей тушки видна диагностическая трёхцветная комбинация большой горихвостки: беловатое темя и крупное белое поле крыла, чёрная голова и верх груди, ярко-рыжие брюхо и рулевые. Сибирская горихвостка также имеет светлую отметину крыла и рыжий низ, но у неё иной рисунок темени, грудной области и размер белой панели. Кузнецов дополнительно приводит измерения крыла и цевки; не определяем миллиметры по снимку со сложенными конечностями. Музейный подвид grandis не является отдельной исторической видовой записью. Написание Phoenicurus erythrogaster историческое, современное по AviList — Phoenicurus erythrogastrus.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 2, с. 202; историческое название и диагностический ключ",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — актуальная систематика",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Орнитологический справочник: сравнительные признаки",
+        "url": "https://kz.birding.day/v2taxon.php?l=en&s=659"
+      },
+      {
+        "title": "Avibase — актуальное написание и ареал",
+        "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=3B01E171"
+      },
+      {
+        "title": "Музейная атрибуция, исходные изображения и лицензия: RMNH.AVES.129868 (GBIF 2433894878)",
+        "url": "https://www.gbif.org/occurrence/2433894878"
+      },
+      {
+        "title": "Исходный снимок — Тушка — грудь, брюхо и крыло",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.129868_2/format/large"
+      },
+      {
+        "title": "Исходный снимок — Тушка — бок головы, крыло и хвост",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.129868_1/format/large"
+      }
+    ],
+    "kuznetsovPack": true,
+    "rankAliases": {
+      "species": [
+        "Phoenicurus erythrogastrus",
+        "Phoenicurus erythrogaster",
+        "Горихвостка большая — Phoenicurus erythrogaster"
+      ]
+    }
+  },
+  {
+    "id": "zoo-b831",
+    "group": "bird",
+    "name": "Певун миртовый",
+    "latin": "Setophaga coronata",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Древесницевые — Parulidae",
+    "genus": "Древесницы — Setophaga",
+    "species": "Певун миртовый — Setophaga coronata",
+    "images": [
+      {
+        "file": "birds/zoo-b831-a.webp",
+        "view": "Тушка — горло, грудь и брюхо",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.152954); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433948707",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b831-b.webp",
+        "view": "Тушка — бок, затылок, кроющие и область надхвостья",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.152954); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433948707",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Жёлтые пятна на боках груди и частично видимое жёлтое темя",
+        "correct": true,
+        "explanation": "На первом ракурсе жёлтые элементы видны по краям груди, на втором — в области головы."
+      },
+      {
+        "label": "В нижней части спины около основания хвоста видна жёлтая область",
+        "correct": true,
+        "explanation": "На втором снимке часть жёлтого надхвостья выступает из-под сложенного крыла."
+      },
+      {
+        "label": "Горло и остальная нижняя часть брюшка светлые, грудь с выраженными тёмными отметинами",
+        "correct": true,
+        "explanation": "Рисунок первого ракурса отличается от птиц с преимущественно жёлтой нижней стороной."
+      },
+      {
+        "label": "Всё горло и всё брюшко равномерно жёлтые без тёмных пятен",
+        "correct": false,
+        "explanation": "Тёмная пестрота груди и беловатое брюшко заметны."
+      },
+      {
+        "label": "Надхвостье и темя однотонно серые без жёлтых перьев",
+        "correct": false,
+        "explanation": "Жёлтый участок основания хвоста и головы различим."
+      },
+      {
+        "label": "Клюв массивный глубоко конический, как у зерноядных вьюрковых",
+        "correct": false,
+        "explanation": "Препарат имеет маленький тонкий заострённый клюв."
+      }
+    ],
+    "features": [
+      {
+        "label": "Насекомые входят в рацион, особенно в сезон размножения, зимой могут также использоваться ягоды",
+        "correct": true,
+        "explanation": "Миртовый певун более гибок в питании, чем многие другие древесницы."
+      },
+      {
+        "label": "Гнездовой ареал лежит в Северной Америке; исторический определитель упоминает редкий залёт на Чукотку",
+        "correct": true,
+        "explanation": "Это обозначает историческую находку, не обычное обитание по всей России."
+      },
+      {
+        "label": "Жёлтые отметины доказывают принадлежность к семейству овсянковых Emberizidae",
+        "correct": false,
+        "explanation": "Для древесниц характерно иное строение клюва; один цвет не диагностирует семейство."
+      },
+      {
+        "label": "Жёлтое надхвостье само позволяет доказать подвид и пол в любом сезонном оперении",
+        "correct": false,
+        "explanation": "Нужен комплекс признаков; сезон и возраст влияют на интенсивность окраски."
+      }
+    ],
+    "explanation": "Сочетание жёлтых полей по бокам груди, на темени и у основания хвоста, светлого горла и брюшка, тёмной пёстрой груди и узкого клюва позволяет определить Setophaga coronata. У похожей магнолиевой древесницы жёлтое надхвостье тоже бывает, но нижняя сторона имеет более обширное жёлтое поле и иной рисунок головы. Старый препарат скрывает часть надхвостья; мы не требуем точного размера пятна или числа белых рулевых. Кузнецов приводил Dendroica coronata как редкий американский залёт. Сейчас вид относится к роду Setophaga; у AviList комплекс миртового и одюбоновского певунов рассматривается единым видом. Номинативный coronata у данной тушки — каталожная атрибуция, самостоятельно подвид не оцениваем.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 2, с. 238; историческое название и диагностический ключ",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — актуальная систематика",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Орнитологический справочник: сравнительные признаки",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/yellow-rumped-warbler"
+      },
+      {
+        "title": "Cornell Lab of Ornithology — определение и экология",
+        "url": "https://www.allaboutbirds.org/guide/Yellow-rumped_Warbler"
+      },
+      {
+        "title": "BTO — название восточной формы",
+        "url": "https://www.bto.org/learn/about-birds/birdfacts/yellow-rumped-warbler"
+      },
+      {
+        "title": "Музейная атрибуция, исходные изображения и лицензия: RMNH.AVES.152954 (GBIF 2433948707)",
+        "url": "https://www.gbif.org/occurrence/2433948707"
+      },
+      {
+        "title": "Исходный снимок — Тушка — горло, грудь и брюхо",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.152954_2/format/large"
+      },
+      {
+        "title": "Исходный снимок — Тушка — бок, затылок, кроющие и область надхвостья",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.152954_1/format/large"
+      }
+    ],
+    "kuznetsovPack": true,
+    "rankAliases": {
+      "genus": [
+        "Setophaga",
+        "Миртовые певуны — Dendroica",
+        "Dendroica"
+      ],
+      "species": [
+        "Setophaga coronata",
+        "Dendroica coronata",
+        "Певун миртовый — Dendroica coronata"
+      ]
+    }
+  },
+  {
+    "id": "zoo-b832",
+    "group": "bird",
+    "name": "Белоглазка буробокая",
+    "latin": "Zosterops erythropleurus",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Белоглазковые — Zosteropidae",
+    "genus": "Белоглазки — Zosterops",
+    "species": "Белоглазка буробокая — Zosterops erythropleurus",
+    "images": [
+      {
+        "file": "birds/zoo-b832-a.webp",
+        "view": "Тушка — бок, горло и бока туловища",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.132988); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433901505",
+        "specimen": true
+      },
+      {
+        "file": "birds/zoo-b832-b.webp",
+        "view": "Тушка — спина и закрытый глаз",
+        "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.132988); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://www.gbif.org/occurrence/2433901505",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "У закрытого глаза сохраняется светлый участок мелких перьев",
+        "correct": true,
+        "explanation": "Цельное кольцо на старой тушке не видно, но светлая область около глаза ещё различима."
+      },
+      {
+        "label": "Горло желтоватое, грудь светлее; на боках ближе к брюху заметны рыжеватые участки",
+        "correct": true,
+        "explanation": "Первый ракурс показывает характерное распределение оттенков."
+      },
+      {
+        "label": "Спина тёмная оливково-бурая, клюв небольшой и узкий",
+        "correct": true,
+        "explanation": "Второй ракурс показывает тонкий клюв и верх."
+      },
+      {
+        "label": "Клюв толстый почти круглый, как у суторы",
+        "correct": false,
+        "explanation": "Он узкий и заострённый."
+      },
+      {
+        "label": "На голове крупный чёрный хохол с белой щекой, как у ряда бюльбюлей",
+        "correct": false,
+        "explanation": "Такого крупного хохла на тушке нет."
+      },
+      {
+        "label": "Грудь от горла до хвоста равномерно чёрная",
+        "correct": false,
+        "explanation": "Низ светлый, с отдельными жёлтыми и рыжеватыми участками."
+      }
+    ],
+    "features": [
+      {
+        "label": "Кормится среди ветвей и листьев, используя мелких беспозвоночных и другие доступные корма",
+        "correct": true,
+        "explanation": "Белоглазковые собирают мелкую добычу и могут питаться растительными кормами."
+      },
+      {
+        "label": "Белые перья вокруг глаза важны для узнавания многих представителей рода, но не гарантируют видового диагноза",
+        "correct": true,
+        "explanation": "Практическое отличие между родовым и видовым уровнем."
+      },
+      {
+        "label": "У всех белоглазок одинаковый рисунок рыжих полей на боках",
+        "correct": false,
+        "explanation": "Виды различаются распределением цвета низа и деталями оперения."
+      },
+      {
+        "label": "Окрашенное пятно старого препарата всегда сохраняется в исходном виде, без выцветания",
+        "correct": false,
+        "explanation": "Музейное хранение может менять оттенки; старую окраску сравнивают осторожно."
+      }
+    ],
+    "explanation": "Тонкий клюв, желтоватое горло, светлые перья у закрытого глаза и рыжеватые бока указывают на белоглазок рода Zosterops. Каталог атрибутирует экземпляр буробокой белоглазке Zosterops erythropleurus, у которой обычно выражены каштановые боковые поля и широкое светлое окологлазное кольцо. Здесь кольцо сохранилось неполностью из-за подготовки, а первоначальные оттенки выцвели. Для исключения близких видов, например белоглазки Суинхо, нужны чёткие лицевые признаки и сравнение проекции маховых, чего эти фото не обеспечивают. Поэтому принимаем род Zosterops; точный вид приводим как музейную атрибуцию. Историческое написание Zosterops erythropleura сохранено в реестре.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А. (1974), ч. 2, с. 179; историческое название и диагностический ключ",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — актуальная систематика",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Орнитологический справочник: сравнительные признаки",
+        "url": "https://avifauna.hkbws.org.hk/species/0360/043300"
+      },
+      {
+        "title": "Орнитологический список юга Дальнего Востока: российское название",
+        "url": "https://biosoil.ru/storage/entities/publication/9616/00009616.pdf"
+      },
+      {
+        "title": "Музейная атрибуция, исходные изображения и лицензия: RMNH.AVES.132988 (GBIF 2433901505)",
+        "url": "https://www.gbif.org/occurrence/2433901505"
+      },
+      {
+        "title": "Исходный снимок — Тушка — бок, горло и бока туловища",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.132988_2/format/large"
+      },
+      {
+        "title": "Исходный снимок — Тушка — спина и закрытый глаз",
+        "url": "https://medialib.naturalis.nl/file/id/RMNH.AVES.132988_1/format/large"
+      }
+    ],
+    "kuznetsovPack": true,
+    "speciesUncertain": true,
+    "speciesUncertaintyNote": "Тонкий клюв, желтоватое горло, светлые перья у закрытого глаза и рыжеватые бока указывают на белоглазок рода Zosterops. Каталог атрибутирует экземпляр буробокой белоглазке Zosterops erythropleurus, у которой обычно выражены каштановые боковые поля и широкое светлое окологлазное кольцо. Здесь кольцо сохранилось неполностью из-за подготовки, а первоначальные оттенки выцвели. Для исключения близких видов, например белоглазки Суинхо, нужны чёткие лицевые признаки и сравнение проекции маховых, чего эти фото не обеспечивают. Поэтому принимаем род Zosterops; точный вид приводим как музейную атрибуцию. Историческое написание Zosterops erythropleura сохранено в реестре.",
+    "rankAliases": {
+      "species": [
+        "Zosterops erythropleurus",
+        "Zosterops erythropleura",
+        "Белоглазка — Zosterops erythropleura"
+      ]
+    }
   }
 ]

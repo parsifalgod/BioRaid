@@ -5930,5 +5930,144 @@
         "sha256": "478fd98fbe47c4869b992fb980ba89fcf7134e4edf33945a66968cbbb7ac65cd"
       }
     ]
+  },
+  {
+    "taskId": "realbotany189-wall-siz1",
+    "photo": {
+      "id": "h4041",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Liu C, Yu H, Li L (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1007928",
+      "alt": "Подлинные световые и электронные микрофотографии волокон и сосудов, окраска лигнина, количественные измерения стенок, иммуноблоты и генетические контроли.",
+      "adaptation": "Fig. 1, 2, 5, S1, S5, S7 целиком; Fig. 4 только B–D (A не используется). Изображения объединены с внешними русскими названиями, размер и формат изменены. Все шкалы, клеточные структуры, графики и полосы иммуноблотов сохранены.",
+      "width": 2324,
+      "height": 3850
+    },
+    "path": "source/histo/h4041.jpg",
+    "sha256": "da84db2dd19fed28b9af49f8ebe09040b0e4733fa614c635f60f2bf7744cea7c",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007928.g001",
+        "sha256": "7039ca504234164487aec3b38cc74e9ec4e83a25a5c246693de162cb5795f8a0"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007928.s001",
+        "sha256": "57681ef699300bb77aa035ff8a266f405c69a085750dfc4191c3bd62982fece7"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007928.g002",
+        "sha256": "b3d2709b390146234bb46b0d2be162f7bb12acca57797ca2e8d579ee0cde1937"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007928.g004",
+        "sha256": "de6996fcf0099143df18d68fa9084e4a2b21df5a42f928578ef9ccedcacc7b25"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007928.g005",
+        "sha256": "b0ee11b887186f954888d3fca8e761a98b0ab81ade44a56824c2d0d8b85bef92"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007928.s005",
+        "sha256": "6eab88d2512f48dfe57bb9d19d361d999ce0b005f30de7747c6f9ff0a4d9758f"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007928.s007",
+        "sha256": "555a7c9ff242929f554853cd241c4e9e855cbfb4f0d259ace439f46ea492843c"
+      }
+    ]
+  },
+  {
+    "taskId": "neuroW3-07-real189",
+    "photo": {
+      "id": "h4040",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Adam C Lu, Christine Kyuyoung Lee, Max Kleiman-Weiner, Brian Truong, Megan Wang, John R Huguenard, Mark P Beenhakker (2020), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.59548",
+      "width": 2680,
+      "height": 3265,
+      "alt": "I: исходные кривые проводимости и реальные записи двух нейронов с вероятностью пачек. II: экспериментальные осцилляции срезов таламуса. III: модельные траектории доступности и вероятностей открытия. IV: модель при изменении постоянной времени. V: модель при изменении амплитуды либо длительности. VI: модель с одинаковой площадью проводимости.",
+      "adaptation": "Собраны Fig.2 A–E, Fig.1 D, Fig.5 B(iii–vi)/C, Fig.6 A/B (три верхних ряда), Fig.7 A/B, Fig.7 supplement 1. Только равномерное масштабирование, кадрирование и внешние русские заголовки. Все оси, цвета, легенды, точки и кривые оригинальные; I/II явно экспериментальные, III–VI модельные."
+    },
+    "path": "source/histo/h4040.jpg",
+    "sha256": "cc4b33e57a70a0909510c66aaf680e80cd16dfeec4c41dbb4a59740fce61401a",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig1-v2.jpg",
+        "sha256": "1334d7b859275925239909ad98302ba78f233bd1585fce06172f530fc55768e2"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig2-v2.jpg",
+        "sha256": "fca3ff7bafef29fa09c325da8be6212bd4b7899b7c268f0302afd6adc930ae2a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig5-v2.jpg",
+        "sha256": "64652de55360556923cc86b4e0fbfdbed11ea3e6cd2bddbd4343cb54d24459df"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig6-v2.jpg",
+        "sha256": "6cfd4c818cba55881578fcd30d2a911040471ee9c23582cf39770929d6b1ec27"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig7-v2.jpg",
+        "sha256": "2805682dbdfb64fcfdc41d4dd01542415fb15a2b050a7f0a03da0ed1f5c1b8d6"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig7-figsupp1-v2.jpg",
+        "sha256": "3013a9c2449eaa513df29de40e5cfcf27535110c86bca9b27495c2cc01199d42"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig2-data1-v2.zip",
+        "sha256": "acb3cc056e1a460832d5681366b0e6751213e88ea0e945db94b2aa76f389631c"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig5-data1-v2.zip",
+        "sha256": "632d1f0e29267e58c114f0069e33c518c345f483611617ca32ad448555908a27"
+      }
+    ],
+    "previousTaskSHA256": "5f87483d23d57b9d8e179761839f8a6f08fb5338fc0fce0afef9e2d2775237a0"
+  },
+  {
+    "taskId": "realcarbon189-ed-isoleucine",
+    "photo": {
+      "id": "h4042",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Kuo-Hsiang Tang, Xueyang Feng, Yinjie J. Tang, Robert E. Blankenship (2009), PLOS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0007233",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1800,
+      "height": 2035,
+      "alt": "Первичные опубликованные графики экспрессии ферментных генов и изотопомерного спектра, структурные схемы расщепления KDPG и двух биосинтезов изолейцина.",
+      "adaptation": "Кроп Fig.2b, Fig.3, Fig.6 и Fig.S3 (график и только первые три числовые колонки таблицы); равномерное масштабирование, нейтральные внешние подписи. Схемы принадлежат авторам, а не являются микрофотографиями. Красный ряд Fig.S3 — эксперимент; чёрный/синий — модели. Колонка смешанного прогноза скрыта, чтобы не раскрыть ответ. Исходная измеренная графика не ретуширована."
+    },
+    "path": "source/histo/h4042.jpg",
+    "sha256": "53bb940d8ee3f83fa866a81061f47637c9439a9dae6f90b9c8f913a96ab7d110",
+    "originals": [
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0007233.g002",
+        "sha256": "9afe8d08698b4ec371dbb15ff292b1146b96f21ca39b118520a607c4c8c1689c"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0007233.g003",
+        "sha256": "39778a10ef8cec75c1e16b5524553c7af622f95e7f170ff877c43bd45659acf0"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0007233.g006",
+        "sha256": "99c9f35c590feb07f2b53eb4428257a36113036cfd68a22dd4dd7baaa0ef75dd"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0007233.s003",
+        "sha256": "539912bf35cfaf77c58eda443d4b35cd8c63e05bd6f56b8f5b2c71dfd44ba45b"
+      }
+    ]
   }
 ]

@@ -5,6 +5,8 @@ project_root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 dist_root="$project_root/dist"
 
 node "$project_root/scripts/test-question-bank.mjs"
+node "$project_root/scripts/test-projection-priority154.mjs"
+node "$project_root/scripts/test-verified-mini189.mjs"
 node "$project_root/scripts/test-sprint.mjs"
 python3 "$project_root/build-game.py"
 node "$project_root/scripts/test-lesson-registry168.mjs"

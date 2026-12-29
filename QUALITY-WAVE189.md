@@ -1,0 +1,10 @@
+# Wave 189 — mechanisms, raw data and a strict mini-exam
+
+Three genuine OA primary-publication cases, 17 fields, 14 timed (1 independently A, 13 B), three integrated study-camp lessons.
+- `realbotany189-wall-siz1`: Liu et al. PLOS Genet 1007928 CC BY4, seven primary figures; cell-type-specific secondary wall control, SUMO-LBD30 epistasis, model geometry and binomial bound. Field 0/1/2 B; 3–5 practice. 369 grader checks. No claim measured mechanical weakness.
+- `neuroW3-07-real189`: Lu et al. eLife59548 CC BY4; true thalamus slice recordings, actual dynamic clamp, explicitly separated channel model and causal interventions. 47 common cells, 2760 model sweeps, exact key reaggregation. Six B timed, 7870 grader checks. Older theoretical model and its keys archived. ∫g not charge except fixed equal driving force.
+- `realcarbon189-ed-isoleucine`: Tang et al. PLOS One 10.1371/journal.pone.0007233 CC BY4 actual carbon skeletons, qPCR, isotopomer spectrum and original supplementary values. 45 primary cells; A for two-tracer feasible lower bound; least-squares six-class spectrum conservatively B. Five timed B/A/B/B/B; 7858 grader checks. Existing ED drawing tasks unchanged.
+
+UI: new 45-minute 12-case round (2 II, 4 III, 4 IV, 2 V) uses only separate field A/B ratings, excludes all C and unrated, no false claim of a full official variant. Existing 80/83 modes and saved attempts unchanged. Session, draft, scoring and journal paths reused. Named panel jumps for all three actual collages. Whole-case rubric count shown dynamically and its author vs independent provenance clarified. Projection test now allows explicitly excluded C practice audits, with all active A/B required present.
+
+Actual browser QA on isolated mock profile QA-189: started 12-field round, saw A2/B10/C0/unrated0, timer 45:00 and correct II/III/IV/V navigation; typed 42,5 in numeric field, reloaded and recovered exact draft; saved/advanced, completed with intentionally blank other fields, saw 0/43 olympiad points with correct per-part maxima and explanatory text. History showed 12 fields, preserved grade mix and a session-specific journal link. No production user writes.
