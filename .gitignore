@@ -4,3 +4,6 @@ site.tar.gz
 game.html
 offline.html
 worker/index.js
+
+# Editable byte-exact copy of the compressed export.
+source/base.html

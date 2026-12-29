@@ -1,0 +1,54 @@
+{
+  "id": "dnanew14",
+  "track": "dna",
+  "title": "Лишний AUG перед геном",
+  "topic": "Трансляция · контроль через uORF",
+  "text": "Авторская задача; В модели репортера у млекопитающих измерены относительные количества мРНК и белка. WT = 100/100, A = 100/20, B = 20/20, C = 100/95; A содержит новый короткий uORF перед главным AUG, B — ослабленный промотор, C — A с разрушенным стартом uORF.",
+  "fields": [
+    {
+      "type": "diagram",
+      "olympPart": 3,
+      "label": "Установи соответствие. Каждую позицию справа используй один раз.",
+      "left": [
+        "WT",
+        "A",
+        "B",
+        "C",
+        "A и C при одинаковом количестве мРНК",
+        "Измерение только белка A и B"
+      ],
+      "right": [
+        "Поддерживают зависимость эффекта от дополнительного старта",
+        "Не различает снижение мРНК от снижения выхода на мРНК",
+        "Отношение белок/РНК снижается до 0,2",
+        "Отношение белок/РНК остаётся 1",
+        "Отношение белок/РНК почти возвращается к контролю",
+        "Базовое отношение белок/РНК равно 1"
+      ],
+      "answer": [
+        5,
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "explanation": "WT — Базовое отношение белок/РНК равно 1. 100/100. A — Отношение белок/РНК снижается до 0,2. Белка меньше даже при прежней мРНК. B — Отношение белок/РНК остаётся 1. 20/20, то есть обе величины снизились одинаково. C — Отношение белок/РНК почти возвращается к контролю. 95/100. A и C при одинаковом количестве мРНК — Поддерживают зависимость эффекта от дополнительного старта. Разрушение AUG снимает подавление репортера. Измерение только белка A и B — Не различает снижение мРНК от снижения выхода на мРНК. Оба образца имеют 20 единиц белка.",
+      "responseType": "match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 260\"><rect width=\"540\" height=\"260\" rx=\"7\" fill=\"#172836\"/><text x=\"270.0\" y=\"20\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"14\">Репортер uORF</text><text x=\"55\" y=\"43\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"10\">отн. ед.</text><path d=\"M55 48V207H520\" fill=\"none\" stroke=\"#adbfcc\"/><path d=\"M55 207H520\" stroke=\"#405568\"/><text x=\"35\" y=\"211\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"10\">0.0</text><path d=\"M55 169H520\" stroke=\"#405568\"/><text x=\"35\" y=\"173\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"10\">25.0</text><path d=\"M55 131H520\" stroke=\"#405568\"/><text x=\"35\" y=\"135\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"10\">50.0</text><path d=\"M55 93H520\" stroke=\"#405568\"/><text x=\"35\" y=\"97\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"10\">75.0</text><path d=\"M55 55H520\" stroke=\"#405568\"/><text x=\"35\" y=\"59\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"10\">100.0</text><text x=\"104.0\" y=\"230\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"11\">WT</text><rect x=\"70.0\" y=\"55.0\" width=\"20\" height=\"152.0\" fill=\"#5ed2bd\"/><rect x=\"93.0\" y=\"55.0\" width=\"20\" height=\"152.0\" fill=\"#eab765\"/><text x=\"214.0\" y=\"230\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"11\">A</text><rect x=\"180.0\" y=\"55.0\" width=\"20\" height=\"152.0\" fill=\"#5ed2bd\"/><rect x=\"203.0\" y=\"176.6\" width=\"20\" height=\"30.400000000000002\" fill=\"#eab765\"/><text x=\"324.0\" y=\"230\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"11\">B</text><rect x=\"290.0\" y=\"176.6\" width=\"20\" height=\"30.400000000000002\" fill=\"#5ed2bd\"/><rect x=\"313.0\" y=\"176.6\" width=\"20\" height=\"30.400000000000002\" fill=\"#eab765\"/><text x=\"434.0\" y=\"230\" text-anchor=\"middle\" fill=\"#dceaf2\" font-family=\"sans-serif\" font-size=\"11\">C</text><rect x=\"400.0\" y=\"55.0\" width=\"20\" height=\"152.0\" fill=\"#5ed2bd\"/><rect x=\"423.0\" y=\"62.599999999999994\" width=\"20\" height=\"144.4\" fill=\"#eab765\"/><text x=\"110\" y=\"248\" text-anchor=\"middle\" fill=\"#5ed2bd\" font-family=\"sans-serif\" font-size=\"11\">РНК</text><text x=\"290\" y=\"248\" text-anchor=\"middle\" fill=\"#eab765\" font-family=\"sans-serif\" font-size=\"11\">Белок</text></svg>",
+      "alt": "Варианты WT 100/100; A 100/20; B 20/20; C 100/95."
+    }
+  ],
+  "why": "WT — Базовое отношение белок/РНК равно 1. 100/100. A — Отношение белок/РНК снижается до 0,2. Белка меньше даже при прежней мРНК. B — Отношение белок/РНК остаётся 1. 20/20, то есть обе величины снизились одинаково. C — Отношение белок/РНК почти возвращается к контролю. 95/100. A и C при одинаковом количестве мРНК — Поддерживают зависимость эффекта от дополнительного старта. Разрушение AUG снимает подавление репортера. Измерение только белка A и B — Не различает снижение мРНК от снижения выхода на мРНК. Оба образца имеют 20 единиц белка.",
+  "sources": [
+    {
+      "title": "Kwan & Thompson, Noncanonical Translation Initiation in Eukaryotes",
+      "url": "https://doi.org/10.1101/cshperspect.a032672"
+    },
+    {
+      "title": "Формат биологии ВсОШ, 10 класс, заключительный этап 2024/25",
+      "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-teor-final-24-25.pdf"
+    }
+  ],
+  "qualityUpgrade": "qualityw19-03"
+}
