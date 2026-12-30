@@ -11,9 +11,9 @@ async function req(path,{id='user-A',body,orig=origin}={}){
 }
 const pairs=JSON.parse(readFileSync(new URL('../source/zoo-contrasts.json',import.meta.url),'utf8'));
 const zoo=JSON.parse(readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));
-assert.equal(pairs.length,58);assert.equal(pairs.reduce((n,q)=>n+q.questions.length,0),168);
+assert.equal(pairs.length,59);assert.equal(pairs.reduce((n,q)=>n+q.questions.length,0),171);
 assert.deepEqual(pairs.filter(q=>q.historicalPhotoReference).map(q=>q.id),["skull-contrast-09", "skull-contrast-wave27-09", "skull-contrast-wave27-10", "skull-contrast-wave31-03"]);
-assert.equal(pairs.filter(q=>q.group==='bird').length,31);assert.equal(pairs.filter(q=>q.group==='skull').length,23);assert.equal(pairs.filter(q=>q.group==='amphibian').length,4);
+assert.equal(pairs.filter(q=>q.group==='bird').length,31);assert.equal(pairs.filter(q=>q.group==='skull').length,23);assert.equal(pairs.filter(q=>q.group==='amphibian').length,5);
 for(const q of pairs){
  assert.equal(q.stationIds.length,2);assert.equal(q.photos.length,2);assert.equal(q.photoSets.length,2);
  for(let i=0;i<2;i++){const s=zoo.find(x=>x.id===q.stationIds[i]);assert(s&&(!s.retired||(q.historicalPhotoReference===true&&s.legacyRoundSafe===true))&&s.group===q.group);assert.equal(q.photos[i],q.photoSets[i][0]);assert(q.photoSets[i].every(f=>s.images.some(x=>x.file===f)));}
@@ -48,6 +48,6 @@ const amph=pairs.find(x=>x.group==='amphibian'),amphAns=amph.questions.map(f=>f.
 const amphFirst=await req('/api/zoo-contrast',{body:amphEvent});assert.equal(amphFirst.status,200);assert.equal(amphFirst.body.attempt.score,3);assert.equal(amphFirst.body.attempt.total,3);
 assert.deepEqual((await req('/api/zoo-contrast',{body:amphEvent})).body,amphFirst.body);
 assert.equal((await req('/api/zoo-contrast',{body:{...amphEvent,answers:[0,0,9]}})).status,400);
-const amphProgress=(await req('/api/progress')).body;assert.equal(amphProgress.contrast.total,58);assert.equal(amphProgress.contrast.attempts,3);assert.equal(amphProgress.contrast.mastered,1);assert.equal(amphProgress.zoology.attempts,0);
+const amphProgress=(await req('/api/progress')).body;assert.equal(amphProgress.contrast.total,59);assert.equal(amphProgress.contrast.attempts,3);assert.equal(amphProgress.contrast.mastered,1);assert.equal(amphProgress.zoology.attempts,0);
 assert.equal((await req('/api/zoo-progress')).body.history.length,0);assert.equal((await req('/api/attempts?mode=contrast')).body.total,3);
-console.log('PASS 58 validated contrast pairs/168 questions, amphibian server grade, exact idempotency/rejection, scope/origin isolation, separate mastery/ordinary history, MCP filter.');
+console.log('PASS 59 validated contrast pairs/171 questions, amphibian server grade, exact idempotency/rejection, scope/origin isolation, separate mastery/ordinary history, MCP filter.');

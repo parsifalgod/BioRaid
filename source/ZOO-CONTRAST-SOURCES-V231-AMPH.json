@@ -1,0 +1,95 @@
+{
+  "doi": "10.1038/s41598-021-81240-5",
+  "sourceURL": "https://www.nature.com/articles/s41598-021-81240-5",
+  "figureURL": "https://www.nature.com/articles/s41598-021-81240-5/figures/1",
+  "sourceFile": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-81240-5/MediaObjects/41598_2021_81240_Fig1_HTML.png",
+  "sourceSHA256": "710f9761c8d17f7f512ae0bfc2d7002b09fa86c7f6557b80ee96cbbbd3b53083",
+  "sourceDimensions": [
+    2007,
+    1593
+  ],
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Marie Doležálková-Kaštánková, Glib Mazepa, Daniel L. Jeffries, Nicolas Perrin, Marcela Plötner, Jörg Plötner, Gaston-Denis Guex, Peter Mikulíček, Albert J. Poustka, Jose Grau, Lukáš Choleva",
+  "assets": [
+    {
+      "file": "amphibians/v231-parent-a.webp",
+      "view": "Лабораторное фото · родитель, вид со спины",
+      "url": "https://www.nature.com/articles/s41598-021-81240-5/figures/1",
+      "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-81240-5/MediaObjects/41598_2021_81240_Fig1_HTML.png",
+      "credit": "Marie Doležálková-Kaštánková и соавт. · Scientific Reports, 2021 · DOI 10.1038/s41598-021-81240-5, рис. 1A · кадрирование одного родителя без подписей; WebP без потерь.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "experimental-individual",
+      "sha256": "d0cf211a55cd8a158fcc5b21ff552e6f3e1e56e06a183be8c8955a760cb3b6bf",
+      "bytes": 129796,
+      "cropXYWH": [
+        16,
+        73,
+        336,
+        427
+      ],
+      "specimenStatus": "живой участник исследования, не музейная тушка",
+      "figurePart": "1A, родитель слева вверху"
+    },
+    {
+      "file": "amphibians/v231-parent-b.webp",
+      "view": "Лабораторное фото · родитель, вид со спины",
+      "url": "https://www.nature.com/articles/s41598-021-81240-5/figures/1",
+      "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-81240-5/MediaObjects/41598_2021_81240_Fig1_HTML.png",
+      "credit": "Marie Doležálková-Kaštánková и соавт. · Scientific Reports, 2021 · DOI 10.1038/s41598-021-81240-5, рис. 1A · кадрирование одного родителя без подписей; WebP без потерь.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "experimental-individual",
+      "sha256": "2dd420c478ff6fb4d1d81a6595ed740e5cda8490e7c427ca0d425c94c34a615b",
+      "bytes": 108318,
+      "cropXYWH": [
+        409,
+        120,
+        334,
+        361
+      ],
+      "specimenStatus": "живой участник исследования, не музейная тушка",
+      "figurePart": "1A, родитель справа вверху"
+    }
+  ],
+  "table2": {
+    "columns": [
+      "RR male",
+      "RR female",
+      "RR undetermined",
+      "RL male",
+      "RL female",
+      "RL undetermined"
+    ],
+    "27-2013": [
+      0,
+      14,
+      1,
+      11,
+      0,
+      0
+    ],
+    "30-2013": [
+      0,
+      28,
+      0,
+      21,
+      0,
+      0
+    ],
+    "sire": "M11",
+    "sourceURL": "https://www.nature.com/articles/s41598-021-81240-5/tables/2"
+  },
+  "specimenStationIds": [
+    "amph-103-v231",
+    "amph-104-v231"
+  ],
+  "contrastId": "amph-contrast-v231-01",
+  "strictCoverageIncrement": 0,
+  "museumCoverageIncrement": 0,
+  "rankByPhoto": "genus",
+  "rankWithStudyData": "study genotypes RR and RL, not species-level photo examinations",
+  "reusedThirdPartyMaterial": false,
+  "notes": "Only the authors’ adult organism portraits from Fig. 1A, no labels, arrows, scale reconstruction or borrowed micrograph. Two independent individuals, no assumed individual ID for the portrait beyond its role. Excluded from exam and historical strict counts."
+}

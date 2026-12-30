@@ -78,7 +78,7 @@ for(const q of real){
 }
 console.log('PASS: all station canonical keys and blank answers; complete dental variations remain accepted.');
 const kz=real.filter(q=>q.kuznetsovPack);
-assert.equal(kz.length,638);for(const id of ["skull-kuz-03-v217","skull-kuz-25-v217"])assert(kz.some(q=>q.id===id&&!q.retired));for(const n of [810,811,812,813,814,815,816,817,818,819,820,821,822,823,824,825,826,827,828,829,830,831,832,833,834,835,836,837,838,839,840,841,842,843,844,845,846,847,848,849,850,851,853,854,855,856,857,858,859,860,861,868,869,870,871,872,873,874,875,876,877,878,879,880,881,882])assert(kz.some(q=>q.id==='zoo-b'+n));
+assert.equal(kz.length,639);for(const id of ["skull-kuz-03-v217","skull-kuz-25-v217"])assert(kz.some(q=>q.id===id&&!q.retired));for(const n of [810,811,812,813,814,815,816,817,818,819,820,821,822,823,824,825,826,827,828,829,830,831,832,833,834,835,836,837,838,839,840,841,842,843,844,845,846,847,848,849,850,851,853,854,855,856,857,858,859,860,861,868,869,870,871,872,873,874,875,876,877,878,879,880,881,882])assert(kz.some(q=>q.id==='zoo-b'+n));
 for(const id of ['skull-33-v210','skull-36-v210','skull-37-v210','skull-27-v210','skull-31-v210'])assert(kz.some(q=>q.id===id&&!q.retired));
 const kzLatest=new Map(kz.filter(q=>q.group==='bird').slice(0,2).map(q=>[q.id,{score:6,total:6}]));
 const kzQueue=ctxReal.module.exports.mixedZooQueue84(kzLatest,kz);

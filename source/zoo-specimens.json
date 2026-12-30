@@ -41196,7 +41196,10 @@
     ],
     "identificationRank": "genus",
     "referenceSpecies": "Myocastor coypus",
-    "kuznetsovPack": true
+    "kuznetsovPack": true,
+    "retired": true,
+    "supersededBy": "skull-kuz-44-v231",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-kuz-45",
@@ -101033,5 +101036,290 @@
     "referenceAfterIdentity": true,
     "showPhotoContext": true,
     "revisionOf": "skull-43-v2"
+  },
+  {
+    "id": "amph-103-v231",
+    "group": "amphibian",
+    "name": "Зелёные лягушки (род Pelophylax)",
+    "latin": "Pelophylax sp.",
+    "order": "Бесхвостые (Anura)",
+    "family": "Настоящие лягушки (Ranidae)",
+    "genus": "Зелёные лягушки (Pelophylax)",
+    "species": "Вид не определяется однозначно по снимку",
+    "acceptedNames": [
+      "Зелёные лягушки",
+      "Зеленая лягушка",
+      "Pelophylax",
+      "Род Pelophylax",
+      "Pelophylax ridibundus",
+      "Озёрная лягушка"
+    ],
+    "images": [
+      {
+        "file": "amphibians/v231-parent-a.webp",
+        "view": "Лабораторное фото · родитель, вид со спины",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5/figures/1",
+        "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-81240-5/MediaObjects/41598_2021_81240_Fig1_HTML.png",
+        "credit": "Marie Doležálková-Kaštánková и соавт. · Scientific Reports, 2021 · DOI 10.1038/s41598-021-81240-5, рис. 1A · кадрирование одного родителя без подписей; WebP без потерь.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "context": "experimental-individual"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Pelophylax ridibundus",
+    "showPhotoContext": true,
+    "studyOnly": true,
+    "wetSpecimenOnly": false,
+    "traits": [
+      {
+        "label": "У этой лягушки буроватая спина с тёмными пятнами; по краям спины видны продольные складки.",
+        "correct": true,
+        "explanation": "Это прямое наблюдение, но не метка одного из двух родительских геномов."
+      },
+      {
+        "label": "Виден профиль внутреннего пяточного бугорка и можно измерить его высоту.",
+        "correct": false,
+        "explanation": "Верхний ракурс не показывает внутренний пяточный бугорок сбоку; для промеров нужен другой вид стопы."
+      }
+    ],
+    "features": [
+      {
+        "label": "У близких зелёных лягушек и гибридов перекрываются признаки внешности.",
+        "correct": true,
+        "explanation": "Для видового или гибридного происхождения здесь важны независимые генетические данные тех же особей."
+      }
+    ],
+    "explanation": "У этой лягушки буроватая спина с тёмными пятнами; по краям спины видны продольные складки. На рис. 1A это самка озёрной лягушки с двумя наборами R (RR). Авторы сопоставили морфологическое определение взрослых с ядерными микросателлитами. Один дорсальный снимок генотипа не доказывает: засчитывается род. По размеру картинки нельзя сравнивать длины тел без общей шкалы. Это фото участника эксперимента, а не спиртовая тушка. В зоопрактикуме открой «Сравнение» → «Земноводные» → «Два родителя, два класса потомков», чтобы разобраться, что добавляют данные о потомстве.",
+    "sources": [
+      {
+        "title": "Doležálková-Kaštánková et al., Scientific Reports (2021), рис. 1A",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5/figures/1"
+      },
+      {
+        "title": "Таблица 2: генотипы и пол потомков в каждой семье",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5/tables/2"
+      },
+      {
+        "title": "Первичная публикация: методы, результаты и ограничения",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5"
+      }
+    ]
+  },
+  {
+    "id": "amph-104-v231",
+    "group": "amphibian",
+    "name": "Зелёные лягушки (род Pelophylax)",
+    "latin": "Pelophylax sp.",
+    "order": "Бесхвостые (Anura)",
+    "family": "Настоящие лягушки (Ranidae)",
+    "genus": "Зелёные лягушки (Pelophylax)",
+    "species": "Вид не определяется однозначно по снимку",
+    "acceptedNames": [
+      "Зелёные лягушки",
+      "Зеленая лягушка",
+      "Pelophylax",
+      "Род Pelophylax",
+      "Pelophylax esculentus",
+      "Съедобная лягушка"
+    ],
+    "images": [
+      {
+        "file": "amphibians/v231-parent-b.webp",
+        "view": "Лабораторное фото · родитель, вид со спины",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5/figures/1",
+        "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-81240-5/MediaObjects/41598_2021_81240_Fig1_HTML.png",
+        "credit": "Marie Doležálková-Kaštánková и соавт. · Scientific Reports, 2021 · DOI 10.1038/s41598-021-81240-5, рис. 1A · кадрирование одного родителя без подписей; WebP без потерь.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "context": "experimental-individual"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Pelophylax esculentus",
+    "showPhotoContext": true,
+    "studyOnly": true,
+    "wetSpecimenOnly": false,
+    "traits": [
+      {
+        "label": "На спине видны узкая яркая продольная линия и тёмные пятна по обе стороны от неё.",
+        "correct": true,
+        "explanation": "Это прямое наблюдение, но не метка одного из двух родительских геномов."
+      },
+      {
+        "label": "Виден профиль внутреннего пяточного бугорка и можно измерить его высоту.",
+        "correct": false,
+        "explanation": "Верхний ракурс не показывает внутренний пяточный бугорок сбоку; для промеров нужен другой вид стопы."
+      }
+    ],
+    "features": [
+      {
+        "label": "У близких зелёных лягушек и гибридов перекрываются признаки внешности.",
+        "correct": true,
+        "explanation": "Для видового или гибридного происхождения здесь важны независимые генетические данные тех же особей."
+      }
+    ],
+    "explanation": "На спине видны узкая яркая продольная линия и тёмные пятна по обе стороны от неё. На рис. 1A это самец гибридной съедобной лягушки с наборами R и L (RL). Авторы сопоставили морфологическое определение взрослых с ядерными микросателлитами. Один дорсальный снимок генотипа не доказывает: засчитывается род. По размеру картинки нельзя сравнивать длины тел без общей шкалы. Это фото участника эксперимента, а не спиртовая тушка. В зоопрактикуме открой «Сравнение» → «Земноводные» → «Два родителя, два класса потомков», чтобы разобраться, что добавляют данные о потомстве.",
+    "sources": [
+      {
+        "title": "Doležálková-Kaštánková et al., Scientific Reports (2021), рис. 1A",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5/figures/1"
+      },
+      {
+        "title": "Таблица 2: генотипы и пол потомков в каждой семье",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5/tables/2"
+      },
+      {
+        "title": "Первичная публикация: методы, результаты и ограничения",
+        "url": "https://www.nature.com/articles/s41598-021-81240-5"
+      }
+    ]
+  },
+  {
+    "id": "skull-kuz-44-v231",
+    "group": "skull",
+    "name": "Нутрия",
+    "latin": "Myocastor coypus",
+    "acceptedNames": [
+      "нутрия",
+      "койпу",
+      "болотный бобр",
+      "Myocastor coypus"
+    ],
+    "formula": {
+      "upper": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "lower": [
+        1,
+        0,
+        1,
+        3
+      ]
+    },
+    "diet": "Растительноядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v231-44-a-side.webp",
+        "view": "А · профиль, передний конец слева",
+        "url": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+        "credit": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии); Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны. Кадрирование, уменьшение и WebP, без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v231-44-a-base.webp",
+        "view": "А · основание черепа и разъединённые нижние челюсти, вид на зубы",
+        "url": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+        "credit": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии); Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны. Кадрирование, уменьшение и WebP, без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v231-44-a-teeth.webp",
+        "view": "А · крупнее те же четыре зубные дуги",
+        "url": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+        "credit": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии); Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны. Кадрирование, уменьшение и WebP, без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v231-44-a-above.webp",
+        "view": "А · сверху, передний конец слева",
+        "url": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+        "credit": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии); Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны. Кадрирование, уменьшение и WebP, без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v231-44-b-front.webp",
+        "view": "Б · другой препарат, косой вид спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Em_-_Myocastor_coypus_-_1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Em_-_Myocastor_coypus_-_1.jpg",
+        "credit": "Emőke Dénes; University Museum of Zoology, Cambridge; отдельный экспонат, номер в подписи не опубликован. Кадрирование, уменьшение и WebP, без дорисовки. CC BY-SA 4.0.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "На одном препарате можно независимо сосчитать верхний и нижний щёчные ряды",
+        "correct": true,
+        "explanation": "На виде А снизу слева лежат нижние челюсти, справа — основание черепа. Найди по четыре отдельные коронки в каждом квадранте."
+      },
+      {
+        "label": "Ближе к резцам расстояние между верхними зубными рядами уменьшается",
+        "correct": true,
+        "explanation": "На виде А снизу резцы верхней челюсти внизу; сопоставь передние и задние концы рядов."
+      },
+      {
+        "label": "Каждая складка эмали отвечает одному отдельному моляру",
+        "correct": false,
+        "explanation": "У одного щёчного зуба несколько складок. Межзубная граница отделяет всю коронку."
+      },
+      {
+        "label": "Четырёх щёчных зубов и большого подглазничного отверстия достаточно, чтобы исключить дикобраза",
+        "correct": false,
+        "explanation": "Оба признака общие. Сравни высоту носолобного свода в профиль и нёбный вид; решает сочетание признаков."
+      }
+    ],
+    "features": [],
+    "explanation": "Определение: нутрия, Myocastor coypus. Диагноз дан среди соответствующей фауны определителя Кузнецова; для мировой фауны нужен более широкий ключ. А — один реальный учебный препарат. Сопоставь его профиль и зубные дуги: на снимке основания нижние челюсти лежат слева, а верхние ряды остаются на черепе справа. В каждом из четырёх рядов по четыре отдельные коронки. Извилистые складки эмали на одной коронке — не границы между зубами. Верхние ряды сближаются к резцам; за слуховыми барабанами видны удлинённые околозатылочные отростки, а в профиль нет высокого вздутого носолобного купола. У ондатры только три щёчных зуба на сторону; у бобра щёчных тоже четыре, но нет такого большого подглазничного отверстия. Индийский дикобраз тоже имеет большое отверстие и четыре щёчных зуба, зато его сильно вздутые носовые и лобные кости дают высокий купол. Значит, ни число зубов, ни оранжевые резцы в одиночку вид не доказывают. Б — независимый музейный экземпляр из Кембриджа. Между основанием резца и глазницей отчётливо видно большое подглазничное отверстие. Не складывай размеры препаратов А и Б. В современном роде Myocastor один ныне живущий вид; полное определение обосновано анатомией, а не табличкой музея.\nФормула (на одну сторону): I1 C0 P1 M3 / I1 C0 P1 M3. Один резец, затем диастема, затем одна предкоренная позиция и три моляра. Подсчёт: 2 × [(1+0+1+3)+(1+0+1+3)] = 20. Тонкость: в предкоренной позиции сохраняется молочный dP4; столбец P обозначает позицию, а не её смену. Сами снимки не показывают, сменялся ли зуб.",
+    "sources": [
+      {
+        "title": "Кузнецов Б. А. Определитель позвоночных животных фауны СССР, ч. 3, 1975, с. 77 (исторический состав)",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Woods et al., Mammalian Species 398, 1992, с. 1–2: диагноз, складки, dP4, околозатылочный отросток; рис. 2",
+        "url": "https://doi.org/10.2307/3504182"
+      },
+      {
+        "title": "Van Weers, 1994, с. 43: сравнительные признаки современного Hystrix и носолобное вздутие",
+        "url": "https://repository.naturalis.nl/pub/317541/SG1994106003.pdf#page=9"
+      },
+      {
+        "title": "Mammal Diversity Database: современное положение Myocastor coypus",
+        "url": "https://www.mammaldiversity.org/taxon/1001446/"
+      },
+      {
+        "title": "USGS: рацион; растительный корм преобладает",
+        "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=1089"
+      },
+      {
+        "title": "Препарат А: четыре ракурса одного учебного черепа, подготовленного и сфотографированного автором",
+        "url": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg"
+      },
+      {
+        "title": "Препарат Б: University Museum of Zoology, Cambridge, отдельное подтверждение подглазничной области",
+        "url": "https://commons.wikimedia.org/wiki/File:Em_-_Myocastor_coypus_-_1.jpg"
+      }
+    ],
+    "identificationRank": "species",
+    "referenceSpecies": "Myocastor coypus",
+    "kuznetsovPack": true,
+    "revisionOf": "skull-kuz-44",
+    "showPhotoContext": true,
+    "dietExplanation": "Преимущественно растительноядное. Резцами срезает растения; широкие складчатые коронки перетирают побеги и корневища. Износ превращает некоторые складки в замкнутые эмалевые островки. По одному цвету резцов нельзя определить ни вид, ни рацион; редкое поедание животной пищи не делает её главным кормом."
   }
 ]

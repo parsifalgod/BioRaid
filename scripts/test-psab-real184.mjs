@@ -25,7 +25,7 @@ assert(Math.abs(maximalAllocation(F[3].value)-.5)<1e-8);
 assert(maximalAllocation(1)>.5&&maximalAllocation(2)<.5);
 for(const [i,v,u] of [[0,'69,3','%'],[0,'69.33','%'],[3,'1,66',''],[3,'1.662','']])assert(mark26(F[i],v,u));
 for(const [i,v,u] of [[0,'30,7','%'],[0,'-69.3','%'],[0,'0.693','%'],[3,'1.20',''],[3,'2.84',''],[3,'0.831',''],[3,'1.66','мкм']])assert(!mark26(F[i],v,u));
-assert.deepEqual(F[1].answer,[5,3,0,4,1]);assert.deepEqual(F[2].answer,[1,0,0,1,1]);assert.deepEqual(F[4].answer,[1,0,1,0,1]);
+assert.deepEqual(F[1].answer,[5,3,0,4,1]);assert.equal(F[1].right.length-new Set(F[1].answer).size,2);assert.match(F[1].label,/два варианта лишние/i);assert.deepEqual(F[2].answer,[1,0,0,1,1]);assert.deepEqual(F[4].answer,[1,0,1,0,1]);
 assert.match(h,/scienceLesson\("photo-psab-donor184",/);assert.equal(q.levelCalibration.grade,'B');
 const grades=JSON.parse(clip('const olympProjectedGrades154=',';\n').slice('const olympProjectedGrades154='.length));for(const c of pack.newProjections)assert.equal(grades[c.id+':'+c.part+':'+c.index],c.index===3?'A':'B');
 console.log('PASS independent background-corrected donor deficit and PsaF allocation inequality, sign, rounding, distractors, source, lesson, projections.');

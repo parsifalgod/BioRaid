@@ -18,4 +18,4 @@ for(const p of pairs){
  }
  const html=api.contrastCredits(p);assert.equal((html.match(/<li>/g)||[]).length,api.contrastPhotoSets(p).flat().length+p.sources.length);
 }
-assert.equal(pairs.length,58);assert.equal(qCount,168);console.log('PASS actual bank: '+pairs.length+' pairs, '+qCount+' questions, '+photos+' evidence views, '+combinations+' complete combinations, all exact local grading and preanswer image neutrality.');
+assert.equal(pairs.length,59);assert.equal(qCount,171);console.log('PASS actual bank: '+pairs.length+' pairs, '+qCount+' questions, '+photos+' evidence views, '+combinations+' complete combinations, all exact local grading and preanswer image neutrality.');

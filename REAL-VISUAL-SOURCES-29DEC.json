@@ -11357,5 +11357,278 @@
       }
     ],
     "replaces": "qualitygeneco29-02"
+  },
+  {
+    "taskId": "bot3-12-real231",
+    "photo": {
+      "id": "h4261",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Hugo Hofhuis, Derek Moulton, Thomas Lessinnes, Anne-Lise Routier-Kierzkowska, Richard J. Bomphrey, Gabriella Mosca, Hagen Reinhardt, Penny Sarchet, Xiangchao Gan, Miltos Tsiantis, Yiannis Ventikos, Simon Walker, Alain Goriely, Richard Smith, Angela Hay (2016)",
+      "url": "https://doi.org/10.1016/j.cell.2016.05.002",
+      "sourceImages": [
+        {
+          "id": "Hofhuis2016-Fig2",
+          "author": "Hugo Hofhuis, Derek Moulton, Thomas Lessinnes, Anne-Lise Routier-Kierzkowska, Richard J. Bomphrey, Gabriella Mosca, Hagen Reinhardt, Penny Sarchet, Xiangchao Gan, Miltos Tsiantis, Yiannis Ventikos, Simon Walker, Alain Goriely, Richard Smith, Angela Hay (2016)",
+          "url": "https://pure.mpg.de/rest/items/item_2313738_3/component/file_2326354/content#page=5",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Hofhuis2016-Fig3",
+          "author": "Hugo Hofhuis, Derek Moulton, Thomas Lessinnes, Anne-Lise Routier-Kierzkowska, Richard J. Bomphrey, Gabriella Mosca, Hagen Reinhardt, Penny Sarchet, Xiangchao Gan, Miltos Tsiantis, Yiannis Ventikos, Simon Walker, Alain Goriely, Richard Smith, Angela Hay (2016)",
+          "url": "https://pure.mpg.de/rest/items/item_2313738_3/component/file_2326354/content#page=6",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Hofhuis2016-Fig5",
+          "author": "Hugo Hofhuis, Derek Moulton, Thomas Lessinnes, Anne-Lise Routier-Kierzkowska, Richard J. Bomphrey, Gabriella Mosca, Hagen Reinhardt, Penny Sarchet, Xiangchao Gan, Miltos Tsiantis, Yiannis Ventikos, Simon Walker, Alain Goriely, Richard Smith, Angela Hay (2016)",
+          "url": "https://pure.mpg.de/rest/items/item_2313738_3/component/file_2326354/content#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 2100,
+      "height": 2120,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.009524,
+          "y": 0.029717,
+          "w": 0.97,
+          "h": 0.276415
+        },
+        {
+          "label": "II",
+          "x": 0.009524,
+          "y": 0.341981,
+          "w": 0.212857,
+          "h": 0.368868
+        },
+        {
+          "label": "III",
+          "x": 0.231905,
+          "y": 0.341981,
+          "w": 0.472381,
+          "h": 0.090094
+        },
+        {
+          "label": "IV",
+          "x": 0.231905,
+          "y": 0.463208,
+          "w": 0.472381,
+          "h": 0.245283
+        },
+        {
+          "label": "V",
+          "x": 0.009524,
+          "y": 0.740566,
+          "w": 0.472381,
+          "h": 0.250472
+        },
+        {
+          "label": "VI",
+          "x": 0.491429,
+          "y": 0.740566,
+          "w": 0.500476,
+          "h": 0.235377
+        },
+        {
+          "label": "VII",
+          "x": 0.721429,
+          "y": 0.341981,
+          "w": 0.252381,
+          "h": 0.191509
+        }
+      ],
+      "alt": "Семь подписанных фрагментов: плоды после раскрытия и срезы створок сердечника, опыт с двумя аллелями, автофлуоресценция стенок до и после раскрытия, расчётная энергия, изменённая линия, конфокальные снимки эпидермы и параметры модели двух стадий.",
+      "adaptation": "Из издательского PDF извлечены оригинальные Fig. 2, 3 и 5. I = Fig. 2A–F; II = 2H–K; III = 3B–C; IV = 3E; V = 3F–H; VI = 5A–C; VII = 5H. Составлены из прямоугольных фрагментов без перерисовки и изменения масштаба внутри исходных панелей; сохранены буквы, линейки, оси и единицы. Внешние римские номера добавлены для навигации."
+    },
+    "path": "source/histo/h4261.jpg",
+    "sha256": "f07e65885c58cb035cb25c214ecdb75f26e859459edd7513e47098f23230b73a",
+    "originals": [
+      {
+        "id": "Hofhuis2016-Fig2",
+        "author": "Hugo Hofhuis, Derek Moulton, Thomas Lessinnes, Anne-Lise Routier-Kierzkowska, Richard J. Bomphrey, Gabriella Mosca, Hagen Reinhardt, Penny Sarchet, Xiangchao Gan, Miltos Tsiantis, Yiannis Ventikos, Simon Walker, Alain Goriely, Richard Smith, Angela Hay (2016)",
+        "url": "https://pure.mpg.de/rest/items/item_2313738_3/component/file_2326354/content#page=5",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "4d88c6c26950cabc3f41a24cc56d7803141bac675e1a85bc950764015a4ed128",
+        "filename": "fig-000.jpg"
+      },
+      {
+        "id": "Hofhuis2016-Fig3",
+        "author": "Hugo Hofhuis, Derek Moulton, Thomas Lessinnes, Anne-Lise Routier-Kierzkowska, Richard J. Bomphrey, Gabriella Mosca, Hagen Reinhardt, Penny Sarchet, Xiangchao Gan, Miltos Tsiantis, Yiannis Ventikos, Simon Walker, Alain Goriely, Richard Smith, Angela Hay (2016)",
+        "url": "https://pure.mpg.de/rest/items/item_2313738_3/component/file_2326354/content#page=6",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "f3b084943ec594ef5690a559dc1e18470f14348d63921a06a0c465ff7e36ccdb",
+        "filename": "fig-001.jpg"
+      },
+      {
+        "id": "Hofhuis2016-Fig5",
+        "author": "Hugo Hofhuis, Derek Moulton, Thomas Lessinnes, Anne-Lise Routier-Kierzkowska, Richard J. Bomphrey, Gabriella Mosca, Hagen Reinhardt, Penny Sarchet, Xiangchao Gan, Miltos Tsiantis, Yiannis Ventikos, Simon Walker, Alain Goriely, Richard Smith, Angela Hay (2016)",
+        "url": "https://pure.mpg.de/rest/items/item_2313738_3/component/file_2326354/content#page=8",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "791cb1bb36d54c189fc5f34e05f6c3311e7c793d3cf76908f9af0595c26706ec",
+        "filename": "osm-000.jpg"
+      }
+    ],
+    "sourcePDF": {
+      "url": "https://pure.mpg.de/rest/items/item_2313738_3/component/file_2326354/content",
+      "sha256": "79361c513395b3ea4e1f61e7d9299aca0781ce5ead42384ed68ad16f41a2492f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replaces": "bot3-12"
+  },
+  {
+    "taskId": "realhuman231-titin-moments",
+    "photo": {
+      "id": "h4262",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Yong Li, Anthony L Hessel, Andreas Unger, David Ing, Jannik Recker, Franziska Koser, Johanna K Freundt, Wolfgang A Linke (2020), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.64107",
+      "width": 1580,
+      "height": 1020,
+      "alt": "Три изображения с точками золота около тёмных Z-дисков: на I метки широко разнесены по сторонам диска, на III лежат возле него, на V промежуток заметен, но меньше, чем на I. На II отдельные каналы, их наложение и электронный снимок; на IV электронный снимок и выделенные на нём контуры.",
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.007595,
+          "y": 0.011765,
+          "w": 0.322785,
+          "h": 0.260784
+        },
+        {
+          "label": "II",
+          "x": 0.007595,
+          "y": 0.278431,
+          "w": 0.439873,
+          "h": 0.718627
+        },
+        {
+          "label": "III",
+          "x": 0.336709,
+          "y": 0.011765,
+          "w": 0.322785,
+          "h": 0.260784
+        },
+        {
+          "label": "IV",
+          "x": 0.513924,
+          "y": 0.278431,
+          "w": 0.381013,
+          "h": 0.526471
+        },
+        {
+          "label": "V",
+          "x": 0.665823,
+          "y": 0.011765,
+          "w": 0.325949,
+          "h": 0.260784
+        }
+      ],
+      "adaptation": "Кадрирование оригинальных Fig. 4C/D, 5A, 7A; составлен единый планшет, добавлены римские номера. Исходные цвета, точки меток, масштабные линейки и пропорции сохранены. Новых объектов на фотографиях не рисовали."
+    },
+    "path": "source/histo/h4262.jpg",
+    "sha256": "35ea567364f4713d503e49700d2aa94a39cf09bccb26490daf2bc5fcfaaaba1b",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig4-v2.jpg",
+        "sha256": "c770dc087079441611121a687e6ba3cef610b626b9fdb270fafe129325ccf165"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig5-v2.jpg",
+        "sha256": "35b527900520de0f905fb28f5ef96bacb06b6dbed5a23e51e1930f3f9155c9b4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig7-v2.jpg",
+        "sha256": "b20e30cb494bea536868c89f067a5ea6ef3e38493fbcc60532fa0490dcbab7ab"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig4-data1-v2.xlsx",
+        "sha256": "7e4e351d11775af7ade61a4096b84d59db2cc7f8d1e8633b358b81387db6463f"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig5-data1-v2.xlsx",
+        "sha256": "103bef8194efbbed929f5b6bf81cdb448a3a92b7af4b7ba5307f08a52d2930df"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig7-data1-v2.xlsx",
+        "sha256": "525e34f2351a329ca66d8b5a435484f9b9fa3a57a130046d675cfaeb12e99e7c"
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "label": "I",
+        "original": "fig5",
+        "box": [
+          204,
+          493,
+          704,
+          698
+        ]
+      },
+      {
+        "label": "III",
+        "original": "fig5",
+        "box": [
+          204,
+          36,
+          704,
+          241
+        ]
+      },
+      {
+        "label": "V",
+        "original": "fig5",
+        "box": [
+          204,
+          268,
+          704,
+          473
+        ]
+      },
+      {
+        "label": "II",
+        "original": "fig7",
+        "box": [
+          42,
+          76,
+          708,
+          733
+        ]
+      },
+      {
+        "label": "IV",
+        "original": "fig4",
+        "box": [
+          1425,
+          925,
+          1999,
+          1194
+        ]
+      },
+      {
+        "label": "IV",
+        "original": "fig4",
+        "box": [
+          1515,
+          1651,
+          1910,
+          1806
+        ]
+      }
+    ]
   }
 ]

@@ -13,10 +13,10 @@ const ctx=vm.createContext({ZOO_SPECIMENS:zoo,ZOO_CONTRASTS:pairs,ZOO_REGIONAL_I
 const source=read('worker/zoo-ui.js').toString('utf8');assert.equal(source.split('module.exports={grade,').length,2);
 vm.runInContext(source.replace('module.exports={grade,','module.exports={renderContrastList,grade,'),ctx);
 const api=ctx.module.exports;
-assert.equal(api.contrastById.size,58);
+assert.equal(api.contrastById.size,59);
 api.setContrastScope(null);api.renderContrastList();const html=node('contrastBody').innerHTML;
 assert.match(html,/<h3>Земноводные<\/h3>/);assert.match(html,/<h3>Птицы<\/h3>/);assert.match(html,/<h3>Черепа<\/h3>/);
-assert.equal((html.match(/data-contrast-pair=/g)||[]).length,58);
+assert.equal((html.match(/data-contrast-pair=/g)||[]).length,59);
 let total=0,photos=0;
 const active=new Set(zoo.filter(q=>!q.retired).map(q=>q.id));
 const l=J('source/kuznetsov-coverage.json').bird.records;
