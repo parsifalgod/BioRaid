@@ -7487,5 +7487,309 @@
         "sha256": "9bb639324f91a0e536df6febdd51ba66a1e1bf3a5cf53c8375fba915d238f04a"
       }
     ]
+  },
+  {
+    "taskId": "invnewb16-real158-quality205",
+    "previousTaskId": "invnewb16-real158",
+    "previousTaskSHA256": "2f0d45d9bf57b4f905c32ea55a897625bf2a6f413fa3867763a502371fdf1f9e",
+    "photo": {
+      "id": "h4120",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Huashan Feng, Ningli Chai & Wenhao Dong (2015)",
+      "url": "https://doi.org/10.1371/journal.pone.0140776",
+      "alt": "Подлинные кадры изменения формы задней присоски пиявки, СЭМ покровов, гистологические срезы и график силы отрыва.",
+      "adaptation": "Панель I: четыре кадра Fig.4B, Fig.2D, Fig.4D, Fig.2A, вырезки сохраняют вентральную часть, удалены верхние полосы с исходными буквами; масштабированы пропорционально, переназначены P/Q/R/S. II=Fig.1, III=Fig.7, IV=Fig.9, V=Fig.13 без обрезки; белые поля и русские заголовки добавлены. В исходных графиках и микрофотографиях данные не перерисованы.",
+      "width": 2410,
+      "height": 2290
+    },
+    "path": "source/histo/h4120.jpg",
+    "sha256": "7d4bb404a4e9e444478fe1777adf2f3a713ec7cef7ea87e43ba75599851070ca",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0140776.g001",
+        "sha256": "b43590f70deb682bfe1103a8c49c671246f573ee874d100b0bec9f2933bd888e"
+      },
+      {
+        "figure": 2,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0140776.g002",
+        "sha256": "90a7a00ed73149e9920c579407ab4f489a0f8edf6eaac58e5e63f580ca4d4642"
+      },
+      {
+        "figure": 4,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0140776.g004",
+        "sha256": "887ca97751260e0da7e036a2ba807cdbd2900adbfffc76579db1b3b66db7f416"
+      },
+      {
+        "figure": 7,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0140776.g007",
+        "sha256": "db6ef1ebd4e42183b51769b99946f7fb18c8fc3c1fc7adb165bffff58d69a027"
+      },
+      {
+        "figure": 9,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0140776.g009",
+        "sha256": "d5c3d38ebb4a5bcab2c381b5cdb4928a76c78fc7b2f22856d3e0f77c354d228d"
+      },
+      {
+        "figure": 13,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0140776.g013",
+        "sha256": "a78cd75a64db3189832533e4428d9d4580164a989fd873bf8f8207344dda83ba"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0140776",
+        "download": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140776&type=manuscript",
+        "sha256": "bb6a07477531bc6812bb53855652c58a9246bde6abf6801d2d278ad56b5730a7"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0140776.s001",
+        "download": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140776.s001&type=supplementary",
+        "sha256": "92f18bcb937d6fcd89cde48331d3f3d442b35cd9e8f392d5a9cec9dd0eb85676"
+      }
+    ]
+  },
+  {
+    "taskId": "realplant205-ammonium-endodermis",
+    "photo": {
+      "id": "h4121",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Fengying Duan, Ricardo F. H. Giehl, Niko Geldner, David E. Salt, Nicolaus von Wirén (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.2006024",
+      "width": 3104,
+      "height": 2881,
+      "alt": "Подлинные конфокальные микрофотографии корня Arabidopsis thaliana с метками суберина, йодида пропидия и зелёного флуоресцентного белка. Графики поступления меченого аммонийного азота и стронция у мутантов, с химическим ингибитором и генетическим восстановлением переносчиков.",
+      "adaptation": "Опубликованные Fig. 6, 1, 2, 4 и 5 целиком скомпонованы в две колонки с внешними русскими заголовками I–V; сохранены внутренние оси, подписи, исходные изображения и масштабные линейки; ресайз и перевод в JPEG. Схемы II-A и III-A принадлежат авторам, это не микрофотографии."
+    },
+    "path": "source/histo/h4121.jpg",
+    "sha256": "11035df17b3081814c31fc2b090b29730b9ecd5fa63edeb06a7551ebd134b72a",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2006024.g006",
+        "sha256": "6c528ecd88cc458d9a34f422bcd1dabe5d19880331bc712fa0f8af8547ed3a49"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2006024.g001",
+        "sha256": "e5b22d3935ac4c262aeb7746162b1c28676f56ff315560769c6e4e3194de62b2"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2006024.g002",
+        "sha256": "a2020756bfabebbda2fdfcc3e674e9d6b4a4642fcff75736a4f533a2b1d787eb"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2006024.g004",
+        "sha256": "c9431342660709cb248abf0f6ea9bd7e8d2ec241056298e2b8216afe2e762963"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2006024.g005",
+        "sha256": "773089d2685d1b1a4901587b118321c929f0781ed8528887a2b764b21402e462"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.2006024.s013",
+        "sha256": "f4af7692cb41e14a43b22957e80b40775fcb3a2d7f0db7a1970ffe9e99f81bb9"
+      }
+    ]
+  },
+  {
+    "taskId": "invnewb28-real158-quality208",
+    "previousTaskId": "invnewb28-real158",
+    "previousTaskSHA256": "226a23e754498dca4532f19c11fdcf0a751308de5124a659a1e663c2ed0dab90",
+    "photo": {
+      "id": "h4140",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Da Huo, Lina Sun, Xiaoshang Ru, Libin Zhang, Chenggang Lin, Shilin Liu, Xiaoke Xin & Hongsheng Yang (2018)",
+      "url": "https://doi.org/10.7717/peerj.4651",
+      "alt": "Подлинные гистологические снимки дыхательных деревьев морского огурца, графики удельного потребления кислорода, активности ферментов и уровней мРНК.",
+      "adaptation": "Fig.2 обрезана снизу на 35 пикселей по всей ширине, чтобы скрыть подписи групп, края тканей внизу частично обрезаны; остальные панели Fig.3,4,7,6,9 показаны целиком. Добавлены русские названия I–VI; графики и клеточные структуры не изменены.",
+      "width": 2440,
+      "height": 2850
+    },
+    "path": "source/histo/h4140.jpg",
+    "sha256": "a06037c4f7c7df7e59a67124cc0687cad8acf63168863081ba4a80b0bc6040d2",
+    "originals": [
+      {
+        "figure": 2,
+        "url": "https://dfzljdn9uc3pi.cloudfront.net/2018/4651/1/fig-2-2x.jpg",
+        "sha256": "5717fa31a73ed0692c0e479d9eea5c19f47b763109b2468076f51873fbeaa2c2"
+      },
+      {
+        "figure": 3,
+        "url": "https://dfzljdn9uc3pi.cloudfront.net/2018/4651/1/fig-3-2x.jpg",
+        "sha256": "59837e7c4132835e8b1cec76e7c0fe5a11ce343a5825039e4a80b9fe9422c21b"
+      },
+      {
+        "figure": 4,
+        "url": "https://dfzljdn9uc3pi.cloudfront.net/2018/4651/1/fig-4-2x.jpg",
+        "sha256": "dfd35a57a498c0537200a7e2012165a8b3986612fd58490f1ad74173d0dad818"
+      },
+      {
+        "figure": 6,
+        "url": "https://dfzljdn9uc3pi.cloudfront.net/2018/4651/1/fig-6-2x.jpg",
+        "sha256": "7386c3f1d8c9e7540bc73dd32117db1f4a29ab779e8f1fb0a287536a72f8947b"
+      },
+      {
+        "figure": 7,
+        "url": "https://dfzljdn9uc3pi.cloudfront.net/2018/4651/1/fig-7-2x.jpg",
+        "sha256": "1a9f12065cc1bc914e350f4a88a0810d875d20a00037dbdd43b43e824947c463"
+      },
+      {
+        "figure": 9,
+        "url": "https://dfzljdn9uc3pi.cloudfront.net/2018/4651/1/fig-9-2x.jpg",
+        "sha256": "026d4a2ca5868526fe1f93f18b496183897c2c863698f78055862d4e3e7473c4"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.7717/peerj.4651",
+        "description": "Точные опубликованные средние толщины, массы групп и p-значения из текста и Table 3; OCR приближённо снимается с Fig.3, исходный XLSX не удалось получить. Расчётные условные смеси и площади не выдаются за измерения авторов."
+      }
+    ]
+  },
+  {
+    "taskId": "realcell205-mtdna-selection",
+    "photo": {
+      "id": "h4122",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Aaron ZA Schwartz, Nikita Tsyba, Yusuff Abdu, Maulik R Patel, Jeremy Nance (2022), eLife",
+      "url": "https://doi.org/10.7554/eLife.80396",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 2400,
+      "height": 4050,
+      "alt": "Подлинные конфокальные фотографии митохондрий первичных половых клеток, клеточных выступов и их остатков; раздельные зелёный и пурпурный каналы; графики числа копий мтДНК, гетероплазмии и опытов с генетическими нарушениями.",
+      "adaptation": "Исходные Fig.1, 2, 3, 3S1, 4, 5 полностью; Fig.6 только A–D (без авторской итоговой модели E). Масштабирование и внешние заголовки; исходные цвета, буквы и шкалы сохранены. Fig.1A, 2A и 4A — схемы авторов исследования; остальные указанные изображения и кривые — измерения."
+    },
+    "path": "source/histo/h4122.jpg",
+    "sha256": "6ccfc10e54a504cc6a3444a7e8c078a8e9165b2f750016895c94d7a1942a852e",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax:80396%2Felife-80396-fig1-v2.tif/full/full/0/default.jpg",
+        "sha256": "60a6d5e69ba8402741d071601976a17eab73f3674529ace021a82e5407a04abb"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:80396%2Felife-80396-fig2-v2.tif/full/full/0/default.jpg",
+        "sha256": "331fc8f29d9951636ce966f3eccc88fdbc71d4c776bf0712aa746c0da2b180bf"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:80396%2Felife-80396-fig3-v2.tif/full/full/0/default.jpg",
+        "sha256": "9f3deb45d2111d45543caff62905719bcde23ef3496566f1022790c67d0d291b"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:80396%2Felife-80396-fig3-figsupp1-v2.tif/full/full/0/default.jpg",
+        "sha256": "1f525b15b79c276f7750adb1a1a50938d8c970b8a7fc5f741f4b61035533eba6"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:80396%2Felife-80396-fig4-v2.tif/full/full/0/default.jpg",
+        "sha256": "6e790a05a6ffa82decfb3bf4ff2bb93956c20eb38aa7c1551dcd72b9e92c38f3"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:80396%2Felife-80396-fig5-v2.tif/full/full/0/default.jpg",
+        "sha256": "da4f5cd74d3712c782fd2e8e3eba677c170caf30a457a88c8ee6f82477584e5e"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:80396%2Felife-80396-fig6-v2.tif/full/full/0/default.jpg",
+        "sha256": "ddc1bc1a93d2f7250133c3949e9671deec0aec3557aed5f59c0505c5af30c28f"
+      }
+    ]
+  },
+  {
+    "taskId": "annewb22-real159-quality209",
+    "photo": {
+      "id": "h4151",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Feng Sun, Xia Yuan, Qiufang Xu, Tong Zhou, Yongjian Fan, Yijun Zhou (2013)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0079514",
+      "width": 2812,
+      "height": 3454,
+      "alt": "Подлинные сравнительные электронные и световые микрофотографии двух групп X и Y с нейтральными метками, включая увеличенные фрагменты тканей и отдельный контроль опыления.",
+      "adaptation": "Fig. 3, 4, 5B, S2C, S3: в исходных полях надписи групп на фоне заменены нейтральными X/Y, стадии 12/13 указаны цифрами; сохранены исходные масштабы СЭМ и Fig.4, стрелки и окраски. III — увеличенные кадры стенок из Fig.4A (цифровые кадрирования из оригинальных микрофотографий, не дополнительное измерение и не сгенерированные детали). Fig.5B и S2C выделены из общего рисунка. Русские заголовки добавлены снаружи, JPEG."
+    },
+    "path": "source/histo/h4151.jpg",
+    "sha256": "703b9bf9df67fab6e2c9c0b242e5017568b168c5f6b99cd29cf63b9b19dadd43",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0079514.g003",
+        "sha256": "1b1b8e94e33cf126a23256a4086d1b6711991db2766500458594687106553826"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0079514.g004",
+        "sha256": "13e2085a570d92406529557d0be3fbed44077bc0058b2ade030dd7032098d785"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0079514.g005",
+        "sha256": "703e97c73589759316bddbc953a989c6e0f00b95fa20a5f3845c6ee06bd95d71"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0079514.s002",
+        "sha256": "4e038a4dc31c476831e3583328a671c4da603e65558cc0e7a3cd6995ceb5a578"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0079514.s003",
+        "sha256": "ff2a31400fdbccd7f5342c9e5267dea0a4371ea5053863676045a6af5bfdd7e3"
+      }
+    ],
+    "replaces": "annewb22-real159"
+  },
+  {
+    "taskId": "invnewb22-real158-quality209",
+    "previousTaskId": "invnewb22-real158",
+    "previousTaskSHA256": "e49f2b6347057aec7a5d0a7da9bbc156ec544bc31239944abaa0083cd84a6550",
+    "photo": {
+      "id": "h4150",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Hasna Akther, Mette Dalgaard Agersted & Jørgen Olesen (2015)",
+      "url": "https://doi.org/10.1371/journal.pone.0141955",
+      "alt": "Подлинные фотографии четырёх ранних стадий криля с нейтральными метками, хвостовые СЭМ-участки и крупный план постмандибулярных придатков, график индивидуальных размеров.",
+      "adaptation": "Fig.3: замаскированы англоязычные названия стадий/придатков и исходные буквы на чёрном фоне (у Q удалены только серые пиксели буквы A без синей ткани), добавлены P/Q/R/S и числовые точки 1–3. Fig.9: четыре вырезки M–P хвостовых участков (исходные цветовые выделения сохранены), обозначены P/Q/R/S. Fig.8D: вырезка; три исходные подписи придатков на чёрном фоне заменены нейтральными цифрами 4–6, сокращены подписи мандибулы и парагната, закрыты попавшие в вырезку следы соседних панелей; исходные стрелки сохранены. Fig.2 без изменения содержания. Все фото уменьшены пропорционально.",
+      "width": 2360,
+      "height": 1840
+    },
+    "path": "source/histo/h4150.jpg",
+    "sha256": "1192341f4407f8d0a928a0a2fec5fa7e7dcb331d124ea157884c5a73ff16185f",
+    "originals": [
+      {
+        "figure": 3,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0141955.g003",
+        "sha256": "40bdd62ffc004acec45a788e9be53331aef62da8e324782a05cc0913d8b8c4ca"
+      },
+      {
+        "figure": 9,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0141955.g009",
+        "sha256": "d87c687d545d339211dd101c232497bf4424ee240d981979c01c472d5c9bbdf8"
+      },
+      {
+        "figure": 8,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0141955.g008",
+        "sha256": "fa9fb806e19c4977a3406d16c359939e9efd1d76c99941a1c71ad677d1fddba9"
+      },
+      {
+        "figure": 2,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0141955.g002",
+        "sha256": "d1c3cdd6e325708afa0796ff7b3948fa085a044930f89791f46eea3c096b71e9"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0141955",
+        "download": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0141955&type=manuscript",
+        "sha256": "68fd72f4b33f1256ba13a257c14084aa0eda7d45544d2748fc9075a0093a1e4f"
+      }
+    ]
   }
 ]
