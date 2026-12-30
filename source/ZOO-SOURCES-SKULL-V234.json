@@ -1,0 +1,302 @@
+{
+  "revision": {
+    "oldID": "skull-21",
+    "newID": "skull-21-v234"
+  },
+  "oldSnapshot": {
+    "id": "skull-21",
+    "group": "skull",
+    "name": "Енот-полоскун",
+    "latin": "Procyon lotor",
+    "acceptedNames": [
+      "енот",
+      "енот-полоскун",
+      "енот полоскун",
+      "енотовые",
+      "Procyon lotor",
+      "Procyon",
+      "род Procyon"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "lower": [
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    "diet": "Всеядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные"
+    ],
+    "images": [
+      {
+        "file": "skulls/s21a.webp",
+        "view": "Сбоку",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Procyonidae/Procyon_lotor/lateral/",
+        "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+      },
+      {
+        "file": "skulls/s21b.webp",
+        "view": "Нижняя челюсть сбоку",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Procyonidae/Procyon_lotor/lower_lateral/",
+        "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+      }
+    ],
+    "traits": [
+      {
+        "label": "Два нижних моляра",
+        "correct": true,
+        "explanation": "Формула енота отличается от псовых."
+      },
+      {
+        "label": "Дробящие бугорчатые коренные",
+        "correct": true,
+        "explanation": "Соответствуют всеядности."
+      },
+      {
+        "label": "Длинные постоянно растущие резцы",
+        "correct": false,
+        "explanation": "Енот не грызун."
+      }
+    ],
+    "features": [],
+    "explanation": "40 зубов; по два M на каждой стороне обеих челюстей, в отличие от трёх нижних моляров у большинства псовых. Клыки развиты, но имеются широкие коренные с округлыми буграми, подходящие для смешанного рациона из животных и растений. Отличие от енотовидной собаки нужно проводить прежде всего по зубному ряду, не по окраске.\nUMMZ 98905, Флорида. Формула позволяет отличить этот череп от типичного Nyctereutes; род Procyon принимается. Видовая принадлежность референса известна по каталогу.",
+    "sources": [
+      {
+        "title": "Animal Diversity Web: описание вида",
+        "url": "https://animaldiversity.org/accounts/Procyon_lotor/"
+      },
+      {
+        "title": "Texas Tech Natural Science Research Laboratory: зубная формула енота",
+        "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Carnivora/Procyon_lotor.php"
+      },
+      {
+        "title": "Источник фотографий: Сбоку",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Procyonidae/Procyon_lotor/lateral/"
+      },
+      {
+        "title": "Источник фотографий: Нижняя челюсть сбоку",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Procyonidae/Procyon_lotor/lower_lateral/"
+      },
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 155 (исторический таксон)",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Проверка нормативной зубной формулы / морфологии",
+        "url": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Carnivora/Procyon_lotor.php"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Procyon lotor"
+  },
+  "priorLedger": {
+    "stationId": "skull-21",
+    "modernName": "Procyon lotor",
+    "status": "genus-only",
+    "historicalName": "Procyon lotor",
+    "page": 155,
+    "reviewNote": "Род Procyon; P. lotor был интродуцирован в СССР, исторически корректен; прежний «енотовые» принимается."
+  },
+  "strictCoverageIncrement": 0,
+  "assets": [
+    {
+      "file": "skulls/v234-21-a-side.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_01_MWNH_328.JPG",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Procyon_lotor_01_MWNH_328.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "provenance": "Museum Wiesbaden, MWNH 328",
+      "specimenGroup": "A",
+      "originalSHA1": "ce7accfb1383932d42ba891d88bb750db2417df8",
+      "originalSha256": "42891d646829ade6c566950dc62d32e639a4702f3f1e91d9f54cb4372ed3fd29",
+      "sha256": "8d3349af2d9aa5fb82e200d6bb00ae06a83cc3085d7b0253d54da0c999373fc8",
+      "bytes": 125752,
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1420,
+        1089
+      ],
+      "cropSource": [
+        670,
+        395,
+        3480,
+        2550
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v234-21-a-front.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_03_MWNH_328.JPG",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Procyon_lotor_03_MWNH_328.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "provenance": "Museum Wiesbaden, MWNH 328",
+      "specimenGroup": "A",
+      "originalSHA1": "eb1a54a1df5cd60e872a95889e764466af7eb03d",
+      "originalSha256": "78e243c0d824753c1fffe0f8b3fa939ef1f07c538b7c61df6bb5ba84367da0d9",
+      "sha256": "219253be49495d11f4aefe558cf6a3a6254eabc387cd9823cccbf91d6bfc615c",
+      "bytes": 107836,
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1319,
+        1100
+      ],
+      "cropSource": [
+        930,
+        520,
+        3340,
+        2530
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v234-21-a-base.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_04_MWNH_328.JPG",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Procyon_lotor_04_MWNH_328.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "provenance": "Museum Wiesbaden, MWNH 328",
+      "specimenGroup": "A",
+      "originalSHA1": "5f46301e9cc708ad1de52dcb25202d2f48395c0c",
+      "originalSha256": "30519cc61bc6490fb97009f4b87b1f3463f3eb96679ba087ea7dd989db7f815a",
+      "sha256": "6b58a65ce9e8ba03966253b8d93fde5505aba91c049b6ca664efe9500a49480d",
+      "bytes": 113492,
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1420,
+        1045
+      ],
+      "cropSource": [
+        470,
+        280,
+        3745,
+        2690
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v234-21-a-rows.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_04_MWNH_328.JPG",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Procyon_lotor_04_MWNH_328.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "provenance": "Museum Wiesbaden, MWNH 328",
+      "specimenGroup": "A",
+      "originalSHA1": "5f46301e9cc708ad1de52dcb25202d2f48395c0c",
+      "originalSha256": "30519cc61bc6490fb97009f4b87b1f3463f3eb96679ba087ea7dd989db7f815a",
+      "sha256": "fc6e3104b6fda9935eda965ccfd32c38260f61a8aca3bd0da98dcda553edc4f3",
+      "bytes": 106458,
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1395,
+        1100
+      ],
+      "cropSource": [
+        1950,
+        1280,
+        3700,
+        2660
+      ],
+      "detailOf": "skulls/v234-21-a-base.webp",
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v234-21-b-palate.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Naturalis Biodiversity Center (коллекция; фотограф отдельно не назван)",
+      "provenance": "Naturalis Biodiversity Center, коллекция ZMA, ZMA.MAM.21905",
+      "specimenGroup": "B",
+      "originalSHA1": "b9be1a1fdb547537dd56dd3030615e93733d51e9",
+      "originalSha256": "fbb278538a5e0e88e5890101876a56fc509d99108338893fc93a81a7aa0b3d1a",
+      "sha256": "9bd0947de1fe3f98825b3e7579775732f0172b5db3766f18450e943549cd9cc4",
+      "bytes": 78810,
+      "sourceSize": [
+        1920,
+        1282
+      ],
+      "size": [
+        708,
+        516
+      ],
+      "cropSource": [
+        126,
+        94,
+        834,
+        610
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v234-21-b-jaws.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Naturalis Biodiversity Center (коллекция; фотограф отдельно не назван)",
+      "provenance": "Naturalis Biodiversity Center, коллекция ZMA, ZMA.MAM.21905",
+      "specimenGroup": "B",
+      "originalSHA1": "b9be1a1fdb547537dd56dd3030615e93733d51e9",
+      "originalSha256": "fbb278538a5e0e88e5890101876a56fc509d99108338893fc93a81a7aa0b3d1a",
+      "sha256": "cdbeaa918295c11ef828f46302f03959459f5efbd6b25640a5c7a467fbea3fb9",
+      "bytes": 39436,
+      "sourceSize": [
+        1920,
+        1282
+      ],
+      "size": [
+        515,
+        397
+      ],
+      "cropSource": [
+        150,
+        606,
+        665,
+        1003
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    }
+  ],
+  "archivedAssets": {
+    "skulls/s21a.webp": "115ffbffa9cf6b7c6766b5b49ab29aa55027f260dbd335c2f3f334bc7331937e",
+    "skulls/s21b.webp": "4f56c721b78cbc6fa8ed166b207c51962a26497bf0b9dec99040fd5bec7220ff"
+  }
+}

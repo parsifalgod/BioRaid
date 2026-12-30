@@ -12448,5 +12448,194 @@
         ]
       }
     ]
+  },
+  {
+    "taskId": "realphoto234-p700-mixed-antenna",
+    "photo": {
+      "id": "h4268",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Asako Ishii, Jianyu Shan и соавт. (2023), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.84488",
+      "width": 2200,
+      "height": 2660,
+      "panels": [
+        {
+          "label": "I · Комплекс ФС I",
+          "x": 0.014545454545454545,
+          "y": 0.005639097744360902,
+          "w": 0.4218181818181818,
+          "h": 0.337218045112782
+        },
+        {
+          "label": "II · ЭМ-классы",
+          "x": 0.5045454545454545,
+          "y": 0.005639097744360902,
+          "w": 0.36863636363636365,
+          "h": 0.35601503759398495
+        },
+        {
+          "label": "III · P700, серия 1",
+          "x": 0.014545454545454545,
+          "y": 0.3609022556390977,
+          "w": 0.36454545454545456,
+          "h": 0.2883458646616541
+        },
+        {
+          "label": "IV · P700, серия 2",
+          "x": 0.5045454545454545,
+          "y": 0.3609022556390977,
+          "w": 0.3977272727272727,
+          "h": 0.2883458646616541
+        },
+        {
+          "label": "V · Свет, серия 1",
+          "x": 0.014545454545454545,
+          "y": 0.6654135338345865,
+          "w": 0.2963636363636364,
+          "h": 0.23684210526315788
+        },
+        {
+          "label": "VI · Свет, серия 2",
+          "x": 0.5045454545454545,
+          "y": 0.6654135338345865,
+          "w": 0.36045454545454547,
+          "h": 0.30526315789473685
+        }
+      ],
+      "alt": "Крио-ЭМ-модель фотосистемы I, ЭМ-классы суперкомплексов в двух фракциях и подлинные кривые окисления P700 в двух биологических сериях и при смене света; у графиков смены света есть числовые подписи.",
+      "adaptation": "Кадрирование оригиналов, сборка неизменённых шкал и кривых, обозначения I–VI и русские заголовки. На V и VI автором задания добавлены средние по исходным XLSX в окне 69–81 мс, вычислены отдельно для каждой кривой. Модель на I реконструирована авторами статьи из крио-ЭМ; II — экспериментальное негативное контрастирование, не изображение одиночной клетки."
+    },
+    "path": "source/histo/h4268.jpg",
+    "sha256": "13dabf2cd1803c0df07b85b53f3b5c8dbfca0663b6a216918e1751eae05900fa",
+    "originals": [
+      {
+        "name": "fig2.jpg",
+        "url": "https://iiif.elifesciences.org/lax:84488%2Felife-84488-fig2-v2.tif/full/full/0/default.jpg",
+        "sha256": "ed37eb7b87dd8ec39e9a41efe1fd67579cf75cad4a14bbcd9a080c6cb15292c4",
+        "bytes": 1124319
+      },
+      {
+        "name": "fig1s4.jpg",
+        "url": "https://iiif.elifesciences.org/lax:84488%2Felife-84488-fig1-figsupp4-v2.tif/full/full/0/default.jpg",
+        "sha256": "abb50c7c3b42adfbdb64924b4900ea4b93a2cb288a5c64811f1b7e5d9f5c3f51",
+        "bytes": 177595
+      },
+      {
+        "name": "fig1.jpg",
+        "url": "https://iiif.elifesciences.org/lax:84488%2Felife-84488-fig1-v2.tif/full/full/0/default.jpg",
+        "sha256": "2bce9cf90200fb9104600b45487a89404c506493436c3be896491acadbc6d895",
+        "bytes": 115029
+      },
+      {
+        "name": "fig1s3.jpg",
+        "url": "https://iiif.elifesciences.org/lax:84488%2Felife-84488-fig1-figsupp3-v2.tif/full/full/0/default.jpg",
+        "sha256": "5942374b091c085407ea1323da9e8de07de58a008e6df48e4763ec605efd3016",
+        "bytes": 56705
+      },
+      {
+        "name": "fig11.jpg",
+        "url": "https://iiif.elifesciences.org/lax:84488%2Felife-84488-fig11-v2.tif/full/full/0/default.jpg",
+        "sha256": "29540dd5d98d902277b219d42963aa806e6c1312ae4215c76b0deef4fea26830",
+        "bytes": 47125
+      },
+      {
+        "name": "fig11s2.jpg",
+        "url": "https://iiif.elifesciences.org/lax:84488%2Felife-84488-fig11-figsupp2-v2.tif/full/full/0/default.jpg",
+        "sha256": "f5128e7385ec7db71b4f3946f7bb0124e91fb59ba7433f8deba81a6f32b7e58a",
+        "bytes": 47926
+      }
+    ],
+    "dataOriginals": [
+      {
+        "name": "fig1sdata1.zip",
+        "url": "https://cdn.elifesciences.org/articles/84488/elife-84488-fig1-data1-v2.zip",
+        "sha256": "c7e59bc44a19afc377806b74f380f101eebfcfeb8133d6ca054a2a60dd62306f",
+        "bytes": 22702
+      },
+      {
+        "name": "fig1s3sdata1.zip",
+        "url": "https://cdn.elifesciences.org/articles/84488/elife-84488-fig1-figsupp3-data1-v2.zip",
+        "sha256": "36f9498c59cc200e9bb9c7aa7c6cc15c070f46dcad88aeda17d3b3711970e759",
+        "bytes": 22948
+      },
+      {
+        "name": "fig11sdata1.zip",
+        "url": "https://cdn.elifesciences.org/articles/84488/elife-84488-fig11-data1-v2.zip",
+        "sha256": "21dfdde4aea148b48ebac43316a2a8c056cfbd2dde5c06fbbc47acf931e39ab5",
+        "bytes": 62082
+      },
+      {
+        "name": "fig11s2sdata1.zip",
+        "url": "https://cdn.elifesciences.org/articles/84488/elife-84488-fig11-figsupp2-data1-v2.zip",
+        "sha256": "42f98d9a982f40491bed938bfb235a774fe0d9aadf609cba85204cc1ee69e3b7",
+        "bytes": 73908
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "I",
+        "original": "fig2.jpg",
+        "pixels": [
+          0,
+          0,
+          1420,
+          1300
+        ]
+      },
+      {
+        "panel": "II",
+        "original": "fig1s4.jpg",
+        "pixels": [
+          0,
+          0,
+          1496,
+          1661
+        ]
+      },
+      {
+        "panel": "III",
+        "original": "fig1.jpg",
+        "pixels": [
+          410,
+          687,
+          1299,
+          1485
+        ]
+      },
+      {
+        "panel": "IV",
+        "original": "fig1s3.jpg",
+        "pixels": [
+          0,
+          0,
+          986,
+          811
+        ]
+      },
+      {
+        "panel": "V",
+        "original": "fig11.jpg",
+        "pixels": [
+          670,
+          0,
+          1322,
+          508
+        ]
+      },
+      {
+        "panel": "VI",
+        "original": "fig11s2.jpg",
+        "pixels": [
+          0,
+          0,
+          847,
+          737
+        ]
+      }
+    ],
+    "dataConvention": "Fig11c XLSX находится в fig11-data1-v2.zip (Fig.11c_qdata.xlsx), несмотря на перестановку заголовков двух ZIP-аннотаций Fig11 в API. Источник фактических чисел проверен по листу и заголовкам LL/HL/re-LL. Все авторские рисунки и данные опубликованы в статье CC BY 4.0."
   }
 ]

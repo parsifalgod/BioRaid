@@ -7653,7 +7653,10 @@
       }
     ],
     "identificationRank": "genus",
-    "referenceSpecies": "Procyon lotor"
+    "referenceSpecies": "Procyon lotor",
+    "retired": true,
+    "supersededBy": "skull-21-v234",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-22",
@@ -101445,5 +101448,163 @@
     ],
     "revisionOf": "zoo-b17-v2",
     "showPhotoContext": true
+  },
+  {
+    "id": "skull-21-v234",
+    "group": "skull",
+    "name": "Енот (род Procyon)",
+    "latin": "Procyon lotor",
+    "acceptedNames": [
+      "енот",
+      "еноты",
+      "енот-полоскун",
+      "енот полоскун",
+      "обыкновенный енот",
+      "Procyon",
+      "род Procyon",
+      "Procyon lotor"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "lower": [
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    "diet": "Всеядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные"
+    ],
+    "images": [
+      {
+        "file": "skulls/v234-21-a-side.webp",
+        "view": "А · череп с сомкнутыми челюстями, сбоку и спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_01_MWNH_328.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Procyon_lotor_01_MWNH_328.JPG",
+        "credit": "Klaus Rassinger и Gerhard Cammerer; Museum Wiesbaden, MWNH 328. Обрезка фото, WebP; без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v234-21-a-front.webp",
+        "view": "А · тот же череп спереди, резцы и клыки",
+        "url": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_03_MWNH_328.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Procyon_lotor_03_MWNH_328.JPG",
+        "credit": "Klaus Rassinger и Gerhard Cammerer; Museum Wiesbaden, MWNH 328. Обрезка фото, WebP; без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v234-21-a-base.webp",
+        "view": "А · основание того же черепа, нижняя челюсть снята",
+        "url": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_04_MWNH_328.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Procyon_lotor_04_MWNH_328.JPG",
+        "credit": "Klaus Rassinger и Gerhard Cammerer; Museum Wiesbaden, MWNH 328. Обрезка фото, WebP; без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v234-21-a-rows.webp",
+        "view": "А · деталь предыдущего ракурса, две верхние зубные дуги",
+        "url": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_04_MWNH_328.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Procyon_lotor_04_MWNH_328.JPG",
+        "credit": "Klaus Rassinger и Gerhard Cammerer; Museum Wiesbaden, MWNH 328. Обрезка фото, WebP; без дорисовки. CC BY-SA 3.0.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v234-21-b-palate.webp",
+        "view": "Б · другой экземпляр, основание черепа прямо снизу",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+        "credit": "Naturalis Biodiversity Center (коллекция; фотограф отдельно не назван); Naturalis Biodiversity Center, коллекция ZMA, ZMA.MAM.21905. Обрезка фото, WebP; без дорисовки. CC0.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v234-21-b-jaws.webp",
+        "view": "Б · обе половины нижней челюсти того же экземпляра",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg",
+        "credit": "Naturalis Biodiversity Center (коллекция; фотограф отдельно не назван); Naturalis Biodiversity Center, коллекция ZMA, ZMA.MAM.21905. Обрезка фото, WebP; без дорисовки. CC0.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "На ближней стороне верхней челюсти А видны четыре премоляра и два моляра",
+        "correct": true,
+        "explanation": "Начинай от клыка и считай отдельные коронки, не каждый бугорок. Крупный последний премоляр P4 легко ошибочно принять за первый моляр."
+      },
+      {
+        "label": "На противоположной стороне А отдельная первая коронка за клыком не различается",
+        "correct": true,
+        "explanation": "Сравнение сторон отделяет наблюдаемую асимметрию от типичной формулы. Это не диагноз причины отсутствия зуба."
+      },
+      {
+        "label": "Разъединённые нижние челюсти Б принадлежат показанному выше черепу А",
+        "correct": false,
+        "explanation": "Б — независимый препарат Naturalis. Его нижний ряд нельзя использовать для подсчёта сохранных зубов А."
+      },
+      {
+        "label": "Одна и та же формула у нескольких видов не позволяет определить вид только подсчётом зубов",
+        "correct": true,
+        "explanation": "Сопоставляют форму и пропорции коронок и костного нёба; этикетка не заменяет видимых признаков."
+      }
+    ],
+    "features": [],
+    "explanation": "Определение до рода: енот (Procyon). Сначала посмотри на А спереди: между двумя мощными клыками стоят шесть верхних резцов. На виде А снизу найди задние, широкие бугорчатые коронки: они пригодны для раздавливания, а не только для разрезания. Не путай енота с енотовидной собакой: у обычного взрослого енота по два нижних моляра на сторону, у енотовидной собаки обычно три. Одни клыки их не различают.\n\nКак читать зубной ряд А: в крупном плане на ближней (нижней на экране) стороне иди от клыка к затылку. Сразу за клыком стоит маленькая первая коронка, за ней ещё три премоляра; последние две коронки — M1 и M2. На дальней стороне отдельная маленькая P1 у клыка не видна. Не удваивай подсчёт неполной стороны: в задаче нужна типичная формула на одну сторону, I 3/3, C 1/1, P 4/4, M 2/2. Всего 2 × (3+1+4+2+3+1+4+2) = 40 зубов. В серии из Германии у 32% из 93 черепов отмечалось отсутствие хотя бы одной P1; это наблюдение из конкретной выборки, а не доказательство врождённого отсутствия зуба у экземпляра А.\n\nЧто проверить на Б: это другой музейный экземпляр, а не нижняя челюсть А. На прямом нёбном ракурсе видно, что костное нёбо продолжается за последними молярами. Для сравнения полоскуна с енотом-ракоедом в исследовании измеряли долю длины нёба позади M2: больше четверти у P. lotor, меньше у P. cancrivorus. Из косого ракурса А эту долю не вычисляй. Даже такая проверка не исключает всех видов рода: у карликового енота P. pygmaeus важны также промеры и пропорции черепа и зубов. Потёртые коронки Б не заменяют эти измерения. Вид обоих эталонов по каталогу — P. lotor; здесь достаточно рода. Формула сама по себе не является видовым диагнозом.",
+    "sources": [
+      {
+        "title": "Кузнецов Б. А., 1975, ч. 3, с. 155: енот-полоскун в исторической фауне СССР",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Rodriguez et al., 2016: сравнительная морфология P. lotor и P. cancrivorus, формула и нёбо",
+        "url": "https://doi.org/10.4404/hystrix-27.2-11647"
+      },
+      {
+        "title": "Lutz, 1995: 93 черепа, отсутствие P1, табл. 6 и разд. 3.4",
+        "url": "https://www.annzool.net/PDF/anzf32/anz32-015-020.pdf#page=5"
+      },
+      {
+        "title": "Goldman, 1950: сравнительные музейные серии енотов",
+        "url": "https://pubs.usgs.gov/publication/naf60"
+      },
+      {
+        "title": "Mammalian Species 877: диагноз и промеры карликового енота",
+        "url": "https://doi.org/10.1644/877.1"
+      },
+      {
+        "title": "Препарат А, Museum Wiesbaden MWNH 328: нёбный ракурс",
+        "url": "https://commons.wikimedia.org/wiki/File:Procyon_lotor_04_MWNH_328.JPG"
+      },
+      {
+        "title": "Препарат Б, Naturalis ZMA.MAM.21905: череп и две нижние челюсти",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.21905_pal_-_Procyon_lotor_Linnaeus_-_skull.jpeg"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Procyon lotor",
+    "revisionOf": "skull-21",
+    "showPhotoContext": true,
+    "dietExplanation": "Всеядное. Клыки позволяют удерживать животную пищу, а широкие коронки с бугорками — раздавливать и измельчать её и растительный корм. Еноты едят, среди прочего, беспозвоночных, плоды и орехи; по черепу нельзя восстановить последнюю трапезу."
   }
 ]
