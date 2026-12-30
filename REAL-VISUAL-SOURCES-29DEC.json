@@ -10971,5 +10971,391 @@
         "locator": "2015 correction of Fig.4 C/D misattributed gene, images and description (figure excluded)."
       }
     ]
+  },
+  {
+    "taskId": "anphoto214-real219",
+    "photo": {
+      "id": "h4252",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Martina Bottoni, Fabrizia Milani, Marta Mozzo, Daniele Armando Radice Kolloffel, Alessio Papini, Filippo Fratini, Filippo Maggi, Laura Santagostini (2021); Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021); Paul A. Nakata (2015)",
+      "url": "https://doi.org/10.3390/plants10051008",
+      "sourceImages": [
+        {
+          "id": "Bottoni Fig.1",
+          "author": "Martina Bottoni, Fabrizia Milani, Marta Mozzo, Daniele Armando Radice Kolloffel, Alessio Papini, Filippo Fratini, Filippo Maggi, Laura Santagostini (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8158694.1/plants-10-01008-g001.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Bottoni Fig.2",
+          "author": "Martina Bottoni, Fabrizia Milani, Marta Mozzo, Daniele Armando Radice Kolloffel, Alessio Papini, Filippo Fratini, Filippo Maggi, Laura Santagostini (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8158694.1/plants-10-01008-g002.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Costa Fig.2",
+          "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g002.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Costa Fig.3",
+          "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g003.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Costa Fig.4",
+          "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g004.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Costa Fig.5",
+          "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g005.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Nakata Fig.2",
+          "author": "Paul A. Nakata (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0141982.g002",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "id": "Nakata Fig.6",
+          "author": "Paul A. Nakata (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0141982.g006",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "id": "Nakata Fig.4",
+          "author": "Paul A. Nakata (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0141982.g004",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "id": "Nakata S1 Fig",
+          "author": "Paul A. Nakata (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0141982.s001",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "id": "Nakata S2 Fig",
+          "author": "Paul A. Nakata (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0141982.s002",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "width": 3480,
+      "height": 4303,
+      "panels": [
+        {
+          "label": "I-A",
+          "x": 0.010057,
+          "y": 0.008134,
+          "w": 0.321839,
+          "h": 0.306763
+        },
+        {
+          "label": "I-B",
+          "x": 0.010057,
+          "y": 0.320706,
+          "w": 0.321839,
+          "h": 0.307692
+        },
+        {
+          "label": "II-A",
+          "x": 0.010057,
+          "y": 0.634209,
+          "w": 0.321839,
+          "h": 0.163607
+        },
+        {
+          "label": "II-B",
+          "x": 0.010057,
+          "y": 0.803625,
+          "w": 0.321839,
+          "h": 0.182431
+        },
+        {
+          "label": "II-C",
+          "x": 0.33908,
+          "y": 0.008134,
+          "w": 0.321839,
+          "h": 0.322101
+        },
+        {
+          "label": "II-D",
+          "x": 0.33908,
+          "y": 0.336045,
+          "w": 0.321839,
+          "h": 0.210551
+        },
+        {
+          "label": "III-A",
+          "x": 0.33908,
+          "y": 0.552405,
+          "w": 0.321839,
+          "h": 0.321636
+        },
+        {
+          "label": "III-B",
+          "x": 0.668103,
+          "y": 0.008134,
+          "w": 0.321839,
+          "h": 0.193353
+        },
+        {
+          "label": "III-C",
+          "x": 0.668103,
+          "y": 0.207297,
+          "w": 0.321839,
+          "h": 0.300488
+        },
+        {
+          "label": "III-D",
+          "x": 0.668103,
+          "y": 0.513595,
+          "w": 0.321839,
+          "h": 0.160121
+        },
+        {
+          "label": "III-E",
+          "x": 0.668103,
+          "y": 0.679526,
+          "w": 0.321839,
+          "h": 0.18429
+        }
+      ],
+      "alt": "I: подлинные световые и флуоресцентные микрофотографии листа и молодых стеблей камфорного дерева, гистохимические реакции. II: настоящие срезы молодых и вторичных стеблей Kielmeyera, химическая окраска и хроматограммы. III: исходные световые, трансмиссионные и сканирующие электронные микрофотографии, спектр, эксперименты с растениями и графики.",
+      "adaptation": "I-A/B — целые Fig.1/2 Bottoni et al.; II-A/B/C/D — целые Fig.2/3/4/5 Costa et al.; III-A/B/C/D/E — целые Fig.2/S1/Fig.6/S2/Fig.4 Nakata. Добавлены только внешние заголовки и компоновка, изображения пропорционально масштабированы. Клетки, графики, цвет, изначальные подписи, масштабные черты и значения не изменялись. Обе работы MDPI CC BY 4.0, работа PLOS CC0. Для каждого оригинала отдельно указаны авторы и лицензия."
+    },
+    "path": "source/histo/h4252.jpg",
+    "sha256": "7f8ee6c8dc5c019ff06ee382fe0eeb15b002143dbc2d16e3cfd96d54056d7c4e",
+    "originals": [
+      {
+        "id": "Bottoni Fig.1",
+        "author": "Martina Bottoni, Fabrizia Milani, Marta Mozzo, Daniele Armando Radice Kolloffel, Alessio Papini, Filippo Fratini, Filippo Maggi, Laura Santagostini (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8158694.1/plants-10-01008-g001.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "d98d045d5f0792c1e52a4860a661e52d726c4fd097f0aba228354464b75004bf",
+        "filename": "plants-10-01008-g001.jpg"
+      },
+      {
+        "id": "Bottoni Fig.2",
+        "author": "Martina Bottoni, Fabrizia Milani, Marta Mozzo, Daniele Armando Radice Kolloffel, Alessio Papini, Filippo Fratini, Filippo Maggi, Laura Santagostini (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8158694.1/plants-10-01008-g002.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "90062b80153ae794be9e161df7742f6cb8b67f4d55b0ace786072ae471518e3e",
+        "filename": "plants-10-01008-g002.jpg"
+      },
+      {
+        "id": "Costa Fig.2",
+        "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g002.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "f58cefb59733fa6975dca49d0117303e0e91938b78c0e15dcf0aed66ca6024bd",
+        "filename": "plants-10-00877-g002.jpg"
+      },
+      {
+        "id": "Costa Fig.3",
+        "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g003.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "3eb02daaf5d5b4a84c5fb0a6de247e10201765e71c63baa409419514a08f3411",
+        "filename": "plants-10-00877-g003.jpg"
+      },
+      {
+        "id": "Costa Fig.4",
+        "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g004.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "27517cbe0448a8ea5136804190ad4ba446ac566f41e1cb0bb3a960131b3c21f6",
+        "filename": "plants-10-00877-g004.jpg"
+      },
+      {
+        "id": "Costa Fig.5",
+        "author": "Ellenhise R. Costa, Marcelo M. P. Tangerina, Marcelo J. P. Ferreira, Diego Demarco (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8146764.1/plants-10-00877-g005.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "aa60808de33ce4c95587ec0cbdb221d6859545e4504f6ae5f392234598af1f3c",
+        "filename": "plants-10-00877-g005.jpg"
+      },
+      {
+        "id": "Nakata Fig.2",
+        "author": "Paul A. Nakata (2015)",
+        "url": "https://doi.org/10.1371/journal.pone.0141982.g002",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "6038acf6217ae3a50fbbbd861e593e986305872361e8c38a9e2b1b2fd6a26cb0",
+        "filename": "Nakata-002.png"
+      },
+      {
+        "id": "Nakata Fig.6",
+        "author": "Paul A. Nakata (2015)",
+        "url": "https://doi.org/10.1371/journal.pone.0141982.g006",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "9251498d48cde34ef8f0b7fdac3df9656e9343d04e424dd3dd1bc2cf14347931",
+        "filename": "Nakata-006.png"
+      },
+      {
+        "id": "Nakata Fig.4",
+        "author": "Paul A. Nakata (2015)",
+        "url": "https://doi.org/10.1371/journal.pone.0141982.g004",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "89dab66cb81396029b6af49d3d1e73839ccf16efd0678a6be8c4268609c8eb2c",
+        "filename": "Nakata-004.png"
+      },
+      {
+        "id": "Nakata S1 Fig",
+        "author": "Paul A. Nakata (2015)",
+        "url": "https://doi.org/10.1371/journal.pone.0141982.s001",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "1bf4e4695f18ca04c6fb061076d25a8224b97651b969bc8b36a41e851dc3816b",
+        "filename": "Nakata-S001.tif"
+      },
+      {
+        "id": "Nakata S2 Fig",
+        "author": "Paul A. Nakata (2015)",
+        "url": "https://doi.org/10.1371/journal.pone.0141982.s002",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "d2336615d13af932932efeaa19060ed1984b4525a95c66b008d0c45fabf5cf0d",
+        "filename": "Nakata-S002.tif"
+      }
+    ],
+    "replaces": "h69"
+  },
+  {
+    "taskId": "qualitygeneco29-02-real218",
+    "photo": {
+      "id": "h4251",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Olivia C. Walton, Martin Stevens (2018); Laurence M. Cook, Bruce S. Grant, Ilik J. Saccheri, James Mallet (2012; эксперимент Michael Majerus)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1038/s42003-018-0126-3",
+      "width": 1900,
+      "height": 2180,
+      "alt": "Подлинные опубликованные фотографии музейных экземпляров берёзовой пяденицы, образцов коры и лишайника, визуальные преобразования по модели колбочек птиц, коробчатые графики цветового и яркостного контраста, фотографии бумажных мишеней и полевого размещения, исходные кривые Kaplan–Meier и долей оставшихся живых пядениц по годам.",
+      "adaptation": "V₁/V₂ и K — исходные Walton Fig.1a/b и Fig.2, страницы PDF с сохранёнными осями и числами; F — встроенное фото Walton Fig.3. Все CC BY 4.0. L — первичный Cook Fig.1, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Оригинальные графики и фотографии кадрированы по границам панелей и равномерно масштабированы, внешние обозначения русифицированы. Изображения V₁/V₂ — опубликованные преобразования реальной мультиспектральной фотографии в модель птичьего зрения, не фотографии зрительного восприятия птицы; K/F — настоящие фотографии искусственных бумажных мишеней, не живых насекомых. Измерения и структура объектов не изменены.",
+      "panels": [
+        {
+          "label": "V₁",
+          "x": 0.005263157894736842,
+          "y": 0.003669724770642202,
+          "w": 0.49473684210526314
+        },
+        {
+          "label": "V₂",
+          "x": 0.5,
+          "y": 0.003669724770642202,
+          "w": 0.49473684210526314
+        },
+        {
+          "label": "K",
+          "x": 0.005263157894736842,
+          "y": 0.47706422018348627,
+          "w": 0.49473684210526314
+        },
+        {
+          "label": "L",
+          "x": 0.5,
+          "y": 0.47706422018348627,
+          "w": 0.49473684210526314
+        },
+        {
+          "label": "F",
+          "x": 0.5,
+          "y": 0.7568807339449541,
+          "w": 0.49473684210526314
+        }
+      ]
+    },
+    "path": "source/histo/h4251.jpg",
+    "sha256": "4703f14782a13ac9415a351c56f45bb30efc3ebf1be64bdfb97cae4480b53d49",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6123793.1/PMC6123793.1.pdf",
+        "sha256": "f40b0c411ee8a7fb0e22f43c1416fe4da9fcb9e333bb963e5c82a832eee3bfe9",
+        "author": "Olivia C. Walton, Martin Stevens (2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6123793.1/PMC6123793.1.xml",
+        "sha256": "5d448d6dfb5cb181fac564da16e520afdea46fbc1921135103aaab3b11b8d741",
+        "author": "Olivia C. Walton, Martin Stevens (2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6123793.1/42003_2018_126_MOESM2_ESM.xlsx",
+        "sha256": "e44332940a913a7aabfe7f46bcdf47f94abb55e307ba9f3122bb539135273362",
+        "author": "Olivia C. Walton, Martin Stevens (2018)",
+        "license": "CC BY 4.0",
+        "figure": "Supplementary Data 1"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6123793.1/PMC6123793.1.pdf#page=3",
+        "sha256": "34bb83665da9e27c1494be6a0a0df20434fe2affc99b02e83517851a139c9a35",
+        "author": "Olivia C. Walton, Martin Stevens (2018)",
+        "license": "CC BY 4.0",
+        "figure": "Fig.1a/b, Fig.2",
+        "extraction": "pdftoppm 250dpi page 3, source 2067×2717"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6123793.1/PMC6123793.1.pdf#page=4",
+        "sha256": "892abbd254b377363a673fc6f158e8da50c0894a04b418498c9de4670a21f8f7",
+        "author": "Olivia C. Walton, Martin Stevens (2018)",
+        "license": "CC BY 4.0",
+        "figure": "Fig.3",
+        "extraction": "pdfimages embedded original JPEG 1005×862"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3391436.1/PMC3391436.1.pdf",
+        "sha256": "8b6ef58c3289a4a905920ca1c8ac1580551f059e24d944c0b922fec3e8f958b1",
+        "author": "Laurence M. Cook, Bruce S. Grant, Ilik J. Saccheri, James Mallet (2012; эксперимент Michael Majerus)",
+        "license": "CC BY 3.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3391436.1/PMC3391436.1.xml",
+        "sha256": "5d27878bebb2c185efb24a6890034058df318a2044a45d8cfabc6cba8e7f8822",
+        "author": "Laurence M. Cook, Bruce S. Grant, Ilik J. Saccheri, James Mallet (2012; эксперимент Michael Majerus)",
+        "license": "CC BY 3.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3391436.1/PMC3391436.1.pdf#page=3",
+        "sha256": "6cde43da2a1f9edb4e3352ca89bc01feaa34997aa4c57a0172138a601e52ace0",
+        "author": "Laurence M. Cook, Bruce S. Grant, Ilik J. Saccheri, James Mallet (2012; эксперимент Michael Majerus)",
+        "license": "CC BY 3.0",
+        "figure": "Fig.1",
+        "extraction": "pdftoppm 250dpi page 3, source 2067×2924"
+      }
+    ],
+    "replaces": "qualitygeneco29-02"
   }
 ]

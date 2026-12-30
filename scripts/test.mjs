@@ -111,7 +111,9 @@ const offlinePhotos=Object.fromEntries(readdirSync(new URL('../source/histo/',im
 const expectedOffline=readFileSync(new URL('../offline.html',import.meta.url),'utf8').replace('<script>\n',()=>Object.entries(offlinePhotos).map(([id,data])=>'<script type="application/octet-stream" id="br-photo-'+id+'">'+data+'</script>\n').join('')+'<script>\n');
 assert.equal(await offline.text(),expectedOffline,'standalone HTML reconstructed byte-exactly with photographs');
 const offlineHome=await site.fetch(new Request(origin+'/',{headers:{'oai-authenticated-user-id':'user-A'}}),{DB,BUCKET});
-assert.match(await offlineHome.text(),/href="\/download-migration" download="BioRaid-3.1-offline.html"/);
+const offlineHomeText=await offlineHome.text(),offlineMB=Math.ceil(Buffer.byteLength(expectedOffline,'utf8')/1000000);
+assert.match(offlineHomeText,/href="\/download-migration" download="BioRaid-3.1-offline.html"/);assert(offlineHomeText.includes('≈'+offlineMB+' МБ'));assert(offlineHomeText.includes('Зоопрактикум и облачный журнал доступны в онлайн-версии.'));
+const offlineDashboard=await site.fetch(new Request(origin+'/progress',{headers:{'oai-authenticated-user-id':'user-A'}}),{DB,BUCKET});assert((await offlineDashboard.text()).includes('≈'+offlineMB+' МБ'));
 console.log('PASS: histology branch, authenticated image routing, offline photo assets.');
 const botany=(await req('/api/progress')).body.metrics.sections.find(x=>x.id==='botany');
 assert.ok(botany&&botany.total===countTrack('botany')&&botany.total>=73&&botany.solved===0);

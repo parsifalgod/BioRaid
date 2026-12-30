@@ -86,8 +86,16 @@ parts=['const MECHANISM_IDS='+json.dumps(mechanism_ids)+';','const PHOTO_ASSETS=
 def split_html_script(content,filename):
  a=content.index('<script>');b=content.index('</script>',a)
  return content[:a]+'<script src="/'+filename+'" defer></script>'+content[b+len('</script>'):],content[a+len('<script>'):b]
-home,home_js=split_html_script((root/'home.html').read_text().replace('%TASK_COUNT%',str(len(tasks))),'home.js')
-dashboard,dashboard_js=split_html_script((root/'dashboard.html').read_text(),'dashboard.js')
+# The standalone theory/plant-anatomy file includes all reference JPEGs, so show
+# its actual rounded size before users start a large download. The separate
+# authenticated zoology practicum and cloud progress remain online.
+offline_bytes=len(offline.encode('utf-8'))+sum(4*((a['size']+2)//3)+len(('<script type="application/octet-stream" id="br-photo-'+k+'"></script>\n').encode()) for k,a in photo_keys.items())
+offline_mb=(offline_bytes+999999)//1000000
+def offline_notice(content,label):
+ marker=label+'</a>';assert content.count(marker)==1
+ return content.replace(marker,label+' · ≈'+str(offline_mb)+' МБ</a><p class="muted">Большой файл: лучше скачивать на компьютере при стабильном интернете. Зоопрактикум и облачный журнал доступны в онлайн-версии.</p>',1)
+home,home_js=split_html_script(offline_notice((root/'home.html').read_text().replace('%TASK_COUNT%',str(len(tasks))),'Скачать HTML для офлайна'),'home.js')
+dashboard,dashboard_js=split_html_script(offline_notice((root/'dashboard.html').read_text(),'Скачать игру (HTML)'),'dashboard.js')
 for name,content in [('GAME',s),('GAME_JS',game_js),('BRIDGE',(root/'bridge.js').read_text()),('HOME',home),('HOME_JS',home_js),('DASHBOARD',dashboard),('DASHBOARD_JS',dashboard_js)]:parts.append('const '+name+'='+json.dumps(content,ensure_ascii=False)+';')
 # The hosted and offline games are almost identical. Store only a small, byte-verified
 # offline delta so the picture collection has room in the Worker deployment.
