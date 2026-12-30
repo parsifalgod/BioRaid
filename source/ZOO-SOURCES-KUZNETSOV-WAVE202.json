@@ -1,0 +1,799 @@
+{
+  "birds/zoo-b847-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.149695_2/format/large",
+    "catalog": "RMNH.AVES.149695",
+    "occurrence": 2433938764,
+    "scientificName": "Spizella arborea arborea (A.Wilson, 1810)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "8a4d543d9a39129590be3d70524c590168c71b84c82106058e2ab32982af06ee",
+    "sha256": "63e227750ddfaa70056299ae3c65e392a1df8461ff652d5757d5cf84e43272b6",
+    "size": [
+      922,
+      307
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      50,
+      132,
+      242,
+      196
+    ],
+    "maskPreview": [],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b847-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.149695_1/format/large",
+    "catalog": "RMNH.AVES.149695",
+    "occurrence": 2433938764,
+    "scientificName": "Spizella arborea arborea (A.Wilson, 1810)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "df4a51e38f49fce6f1391df2167ba686514a72ef152f3da9ff5fcf4fb2874b8f",
+    "sha256": "3f210db58c1b83645c42c0ab253fa97cccfe8f3ed570f89e675c996d36439af4",
+    "size": [
+      677,
+      797
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      73,
+      88,
+      214,
+      254
+    ],
+    "maskPreview": [
+      [
+        [
+          199,
+          188
+        ],
+        [
+          294,
+          160
+        ],
+        [
+          299,
+          188
+        ],
+        [
+          205,
+          215
+        ]
+      ],
+      [
+        [
+          210,
+          123
+        ],
+        [
+          256,
+          123
+        ],
+        [
+          256,
+          166
+        ],
+        [
+          210,
+          166
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b848-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.8905_2/format/large",
+    "catalog": "RMNH.AVES.8905",
+    "occurrence": 2434070906,
+    "scientificName": "Ammodramus sandwichensis (J.F.Gmelin, 1789)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "f74924d9b5715d5763376b204584455745be33ee6c528cdabd57a717288387cf",
+    "sha256": "285f4eb8828488376ad8e092467d71efaa1ff2db0e4fa638df80e6de0f5a8352",
+    "size": [
+      715,
+      720
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      49,
+      69,
+      198,
+      219
+    ],
+    "maskPreview": [
+      [
+        [
+          150,
+          161
+        ],
+        [
+          224,
+          137
+        ],
+        [
+          229,
+          152
+        ],
+        [
+          159,
+          175
+        ]
+      ],
+      [
+        [
+          178,
+          197
+        ],
+        [
+          287,
+          155
+        ],
+        [
+          299,
+          184
+        ],
+        [
+          191,
+          225
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b848-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.8905_1/format/large",
+    "catalog": "RMNH.AVES.8905",
+    "occurrence": 2434070906,
+    "scientificName": "Ammodramus sandwichensis (J.F.Gmelin, 1789)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "4ac5d885cfed7d0d9468865a1f94fb0183a981d1dcd8a154a24054562fb4305e",
+    "sha256": "3625c75a968a57c8096b6054500291885181091fddb1b910f0ff4764a2747ce1",
+    "size": [
+      643,
+      399
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      47,
+      104,
+      181,
+      187
+    ],
+    "maskPreview": [
+      [
+        [
+          172,
+          167
+        ],
+        [
+          250,
+          187
+        ],
+        [
+          246,
+          206
+        ],
+        [
+          168,
+          184
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b849-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.154976_2/format/large",
+    "catalog": "RMNH.AVES.154976",
+    "occurrence": 2433952169,
+    "scientificName": "Carpodacus puniceus (Blyth, 1845)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "f38c568586aa71d919b7f1e4fe1e8f6bdc680a5927d8365db480958bbe67324a",
+    "sha256": "dcedcf48b811fb22f01483358e85ab987fbe2cfa8d589fc18b2b24436a2e6159",
+    "size": [
+      854,
+      845
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      75,
+      57,
+      253,
+      233
+    ],
+    "maskPreview": [
+      [
+        [
+          154,
+          163
+        ],
+        [
+          233,
+          126
+        ],
+        [
+          241,
+          150
+        ],
+        [
+          170,
+          181
+        ]
+      ],
+      [
+        [
+          177,
+          96
+        ],
+        [
+          207,
+          96
+        ],
+        [
+          207,
+          129
+        ],
+        [
+          177,
+          129
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b849-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.154976_1/format/large",
+    "catalog": "RMNH.AVES.154976",
+    "occurrence": 2433952169,
+    "scientificName": "Carpodacus puniceus (Blyth, 1845)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "535f4439d1a96446f0e1069d21922a03340cbf1770e5754f3687eab1c2cdbc80",
+    "sha256": "bef99488b6246bff3183e978d9da75795f65b7998a15f07f522de332c44ea41b",
+    "size": [
+      715,
+      864
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      86,
+      66,
+      235,
+      246
+    ],
+    "maskPreview": [
+      [
+        [
+          187,
+          127
+        ],
+        [
+          275,
+          127
+        ],
+        [
+          275,
+          154
+        ],
+        [
+          187,
+          154
+        ]
+      ],
+      [
+        [
+          208,
+          79
+        ],
+        [
+          238,
+          79
+        ],
+        [
+          238,
+          106
+        ],
+        [
+          208,
+          106
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b850-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.154608_2/format/large",
+    "catalog": "RMNH.AVES.154608",
+    "occurrence": 2433950433,
+    "scientificName": "Leucosticte nemoricola altaica (Eversmann, 1848)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "69a5ab54dadbcd552601fee01653dc9cdb2e7918377bd0f68637d45476a49aa7",
+    "sha256": "03208e5a2c84c31370600d93709d1a3f453e82d3ce859ac523e1a6c0ad048d86",
+    "size": [
+      946,
+      581
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      63,
+      76,
+      260,
+      197
+    ],
+    "maskPreview": [
+      [
+        [
+          211,
+          136
+        ],
+        [
+          319,
+          102
+        ],
+        [
+          329,
+          130
+        ],
+        [
+          224,
+          161
+        ]
+      ],
+      [
+        [
+          199,
+          83
+        ],
+        [
+          234,
+          83
+        ],
+        [
+          234,
+          116
+        ],
+        [
+          199,
+          116
+        ]
+      ],
+      [
+        [
+          179,
+          180
+        ],
+        [
+          211,
+          186
+        ],
+        [
+          205,
+          238
+        ],
+        [
+          165,
+          229
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b850-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.154608_1/format/large",
+    "catalog": "RMNH.AVES.154608",
+    "occurrence": 2433950433,
+    "scientificName": "Leucosticte nemoricola altaica (Eversmann, 1848)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "30520d4178a5a2bf0ffda9f0f295c206531b9870d56804d69570847567f4b658",
+    "sha256": "305e92d9cd7fd357ffe17a5f80a028c55a5d45a96f5d9eba1511a008ea96d22c",
+    "size": [
+      547,
+      729
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      64,
+      52,
+      178,
+      204
+    ],
+    "maskPreview": [
+      [
+        [
+          144,
+          218
+        ],
+        [
+          173,
+          193
+        ],
+        [
+          213,
+          230
+        ],
+        [
+          182,
+          254
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b851-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.148897_2/format/large",
+    "catalog": "RMNH.AVES.148897",
+    "occurrence": 2433938115,
+    "scientificName": "Emberiza buchanani buchanani Blyth, 1845",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "99e995b25eda8bb916f96c8a6bec53b07361b6aba922a59a1cd0e7d33050efdf",
+    "sha256": "206e584839145dff97a6f74d92b4317c1b4b8c9623d1d04b09618b63339b719b",
+    "size": [
+      835,
+      759
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      72,
+      78,
+      246,
+      236
+    ],
+    "maskPreview": [
+      [
+        [
+          195,
+          160
+        ],
+        [
+          202,
+          145
+        ],
+        [
+          310,
+          116
+        ],
+        [
+          320,
+          145
+        ],
+        [
+          210,
+          176
+        ]
+      ],
+      [
+        [
+          249,
+          167
+        ],
+        [
+          289,
+          167
+        ],
+        [
+          289,
+          192
+        ],
+        [
+          249,
+          192
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b851-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.148897_1/format/large",
+    "catalog": "RMNH.AVES.148897",
+    "occurrence": 2433938115,
+    "scientificName": "Emberiza buchanani buchanani Blyth, 1845",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "fd91fcc14a378efaafaee6ca14d38fdc4ef9e03ec8e4a81d8ca29898ea414a7b",
+    "sha256": "df9cdb27c68e9312145c2e5653f82aae586861af2e5a0c2194e4e2db3a8d743d",
+    "size": [
+      778,
+      797
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      83,
+      77,
+      245,
+      243
+    ],
+    "maskPreview": [
+      [
+        [
+          185,
+          163
+        ],
+        [
+          194,
+          146
+        ],
+        [
+          306,
+          134
+        ],
+        [
+          313,
+          165
+        ],
+        [
+          197,
+          180
+        ]
+      ],
+      [
+        [
+          239,
+          184
+        ],
+        [
+          280,
+          184
+        ],
+        [
+          280,
+          205
+        ],
+        [
+          239,
+          205
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b853-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.139475_2/format/large",
+    "catalog": "RMNH.AVES.139475",
+    "occurrence": 2433920735,
+    "scientificName": "Cettia diphone cantans (Temminck & Schlegel, 1847)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "35e5fc740dffbe319f61145d65d4e491e93a70e7e0f285b7dd713374381437ce",
+    "sha256": "d4a3ce2c893ebdfa05bbfe60ae51d18b1ccc2e2e40687e00475e9f157c109214",
+    "size": [
+      1100,
+      767
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      47,
+      18,
+      314,
+      204
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          157,
+          0
+        ],
+        [
+          157,
+          38
+        ],
+        [
+          0,
+          38
+        ]
+      ],
+      [
+        [
+          178,
+          160
+        ],
+        [
+          194,
+          142
+        ],
+        [
+          362,
+          142
+        ],
+        [
+          362,
+          194
+        ],
+        [
+          196,
+          192
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b853-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.139475_1/format/large",
+    "catalog": "RMNH.AVES.139475",
+    "occurrence": 2433920735,
+    "scientificName": "Cettia diphone cantans (Temminck & Schlegel, 1847)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "ee1fc6d823dbae6fe618c9c930cf0d208d04802f332c8fd96d0459934966fa52",
+    "sha256": "e456bf41ccaeadf9597a23cd71298e5c8738cff591011137515299084468de08",
+    "size": [
+      1100,
+      869
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      29,
+      13,
+      277,
+      209
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          157,
+          0
+        ],
+        [
+          157,
+          38
+        ],
+        [
+          0,
+          38
+        ]
+      ],
+      [
+        [
+          166,
+          158
+        ],
+        [
+          185,
+          138
+        ],
+        [
+          345,
+          142
+        ],
+        [
+          345,
+          191
+        ],
+        [
+          186,
+          190
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b854-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.195123_7/format/large",
+    "catalog": "RMNH.AVES.195123",
+    "occurrence": 2434032917,
+    "scientificName": "Nipponia nippon (Temminck, 1835)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "e8420bb2b3cdcc5614afc76e5174fccba4a95e887f0af06881b43493c16d535d",
+    "sha256": "98b5313433f3697c4fbdcd699eca6088b10edf55ac14ac8ad19166b10a7233f2",
+    "size": [
+      1030,
+      1000
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (mounted skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      8,
+      73,
+      239,
+      297
+    ],
+    "maskPreview": [],
+    "previewSize": [
+      254,
+      380
+    ]
+  },
+  "birds/zoo-b854-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.195123_3/format/large",
+    "catalog": "RMNH.AVES.195123",
+    "occurrence": 2434032917,
+    "scientificName": "Nipponia nippon (Temminck, 1835)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "e7a736beb2725bfc02794b0f0ded8076e87625b2ffa6f473a11cc3a3b090637b",
+    "sha256": "8bd4bd98152264c32d0473aa3a34334e5969002483490ee822daf8de0d43777a",
+    "size": [
+      1100,
+      726
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (mounted skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      69,
+      45,
+      375,
+      247
+    ],
+    "maskPreview": [],
+    "previewSize": [
+      400,
+      267
+    ]
+  }
+}

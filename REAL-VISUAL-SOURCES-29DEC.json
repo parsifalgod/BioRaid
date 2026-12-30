@@ -7103,5 +7103,389 @@
         "sha256": "2128acfcd36c8a9c4b37058d3c8dd6b515ae85f9d790d97633826ef472ea4acf"
       }
     ]
+  },
+  {
+    "taskId": "invnewb26-real158-quality201",
+    "photo": {
+      "id": "h4100",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.53824",
+      "author": "Tanvi Deora, Siddharth S Sane, Sanjay P Sane (2021)",
+      "alt": "Подлинная СЭМ грудного отдела мухи-чёрной львинки, исходные модели механических связей, реальные фотографии жужжалец с добавленными грузами и экспериментальные графики частоты, амплитуды и относительной фазы движений.",
+      "adaptation": "Fig. 1B/C обрезаны из полной Fig.1 (0,1320,2051,3158, удалена только схема постановки камер A); Fig. 2–5 и Fig. 5 suppl.3 целиком. Сборка JPEG, внешние русские названия и условные обозначения, масштабирование; без дорисовки объектов или данных. Fig.1B слева/1C — опубликованные модели, SEM справа — реальный препарат. Fig.1B адаптирована авторами статьи из предыдущей работы Deora et al. (2015), DOI 10.1073/pnas.1412279112.",
+      "width": 2460,
+      "height": 4450
+    },
+    "path": "source/histo/h4100.jpg",
+    "sha256": "225933d3dc533d02a68e70f9534f12bc1cfae61de368272fdb3e97a7d4737a83",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/53824/elife-53824-fig1-v2.jpg",
+        "sha256": "f16003553b3c511096097f8fccbe6b7ccf7d36c403c5d84c325c8c2790ecf251"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/53824/elife-53824-fig2-v2.jpg",
+        "sha256": "ca426b84fa6f434a8e29cb12d6a5c93c0a71b7e3b60d1db6a9872d07ca6d45ba"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/53824/elife-53824-fig3-v2.jpg",
+        "sha256": "95413446af864b320bfb16c6ed6d11d4f3c090c61b8fcb5b76aea2224bed30b0"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/53824/elife-53824-fig4-v2.jpg",
+        "sha256": "0ce6430113a01abb00d41d5d532fa53a815097ac016b81376bcbc35efae46a11"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/53824/elife-53824-fig5-v2.jpg",
+        "sha256": "bd5664497fffbc2cea21dff5e842b429a54fbab8c518e245951a76c695b61823"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/53824/elife-53824-fig5-figsupp3-v2.jpg",
+        "sha256": "29a158483647647f46661b0556d395615fbb8744c49ce6db82b55d53011c7daa"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.7554/eLife.53824",
+        "download": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-53824-v2.xml",
+        "sha256": "ad59fe121eaeb3f4668071a74d32d090eb6059700aaf906d2c51bea886b17227"
+      }
+    ],
+    "previousTaskId": "invnewb26-real158",
+    "previousTaskSHA256": "ab5cfc51ec28d48f850a8f85823887718ffe72506ea8bab9c049a7c3dc4fb1cd"
+  },
+  {
+    "taskId": "realplant201-cgl160-atpsynthase",
+    "photo": {
+      "id": "h4101",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Fristedt R, Martins NF, Strenkert D, Clarke CA, Suchoszek M, Thiele W, Schöttler MA, Merchant SS (2015)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0121658",
+      "alt": "Подлинные фотографии арабидопсиса, графики электронного транспорта и электрохромного сдвига, нативные и денатурирующие гели с иммуноблотами, генетическое восстановление белков АТФ-синтазы и qRT-PCR.",
+      "adaptation": "Опубликованные Fig. 4, 5, S3, 6, 7, 8, S5 и S2 Table целиком скомпонованы в три колонки с внешними русскими заголовками, пересчитаны размеры и формат. Оригинальные фото, полосы гелей, оси, подписи и данные не перерисованы.",
+      "width": 2970,
+      "height": 3410
+    },
+    "path": "source/histo/h4101.jpg",
+    "sha256": "cd7bee6982d3d60e506f806b766bd17a1bc350129ce40d30699bfee2bacd60d6",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.g004",
+        "sha256": "31ba485df7e31c8c88e546d3d312510868539ce77837cc5e658d343b13a7b6db"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.g005",
+        "sha256": "ff360ff25bc2c55cf37c83231e46df60f60c8afdc551cebf0758f617f0f02c73"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.s003",
+        "sha256": "d670a7c405c3cf49cde30fd46b9d8b7d9339e2e0247beba37f55f4342b516d43"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.g006",
+        "sha256": "1b93c08437bf6003b2cf4f903a8661c3614de637f2e034010bc1df5ac5c93f05"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.g007",
+        "sha256": "4475e6cdef91e783ca925a17cd092cb820063cea17a1323f7bd5ecfa19d55b37"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.g008",
+        "sha256": "d7a4cf20affe30328fe76b4b82192a042186827e493b4249f879c955cfafbb63"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.s005",
+        "sha256": "8c9770e4e3fd48494f966f42fe39c35442dddd1c1442ce07df0454b6578b87e3"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0121658.s007",
+        "sha256": "7b1b06273f5b381f57075e6f3367e660c5ce571ca31ff9a9185174d3a1b6999b"
+      }
+    ]
+  },
+  {
+    "taskId": "realmicro201-seph-ftsz",
+    "photo": {
+      "id": "h4102",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Félix Ramos-León, Matthew J Bush, Joseph W Sallmen, Govind Chandra, Jake Richardson, Kim C Findlay, Joseph R McCormick, Susan Schlimpert (2021), eLife",
+      "url": "https://doi.org/10.7554/eLife.63387",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 2200,
+      "height": 3650,
+      "alt": "Цепочки спор в крио-СЭМ, флуоресцентные метки перегородок, кимограммы FtsZ, электронные микрофотографии белковых нитей, гели и опубликованные экспериментальные кривые.",
+      "adaptation": "Исходные Fig.1, 1S2, 2, 2S2, 5, 6, 5S5, 6S1, 4S1 и фрагмент Fig.7C–F; равномерное масштабирование, нейтральные внешние подписи. Fig.1A–B — схемы авторов, остальные указанные микрофотографии, гели, кимограммы и графики — экспериментальные. Метки, шкалы и полосы гелей не перерисованы."
+    },
+    "path": "source/histo/h4102.jpg",
+    "sha256": "69823098c93e7c77e6c3b29c6adeb869cc639afcc41289a6a7c5a288d5133d35",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig1-v1.tif/full/full/0/default.jpg",
+        "sha256": "7f8ca22cfe1bccbdef29de8ae2e9cf5c54fd1e545d4a946db9a07b9fdb767341"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig1-figsupp2-v1.tif/full/full/0/default.jpg",
+        "sha256": "8cdebc0404f7fca5024cd3fd65b22f9e8e490b597db7e85106f9d0fb7e862ccc"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig2-v1.tif/full/full/0/default.jpg",
+        "sha256": "8618384064aa9e5360600b24e0abbfa5e02bf570160a130eab19d7d84c961189"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig2-figsupp2-v1.tif/full/full/0/default.jpg",
+        "sha256": "d5e427b9e35082e510a2f5c62e75566c96f0837ff5e6cfe833d22ea4662d4398"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig5-v1.tif/full/full/0/default.jpg",
+        "sha256": "f8a6518302d6c8951b7116b8342602b4a74f31a4945baacd64859d8802b32723"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig6-v1.tif/full/full/0/default.jpg",
+        "sha256": "d41c78a36ee9747d6830cbd4bb8e25ee2b95aac3617ef1efa59d52245cfc5630"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig5-figsupp5-v1.tif/full/full/0/default.jpg",
+        "sha256": "932ef280a6f618f697787ffa1d18e0c559d639a4499a39fe6c90714f245d0039"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig6-figsupp1-v1.tif/full/full/0/default.jpg",
+        "sha256": "201f9375c651b53e5990464576a8383e1ee7c1588c693973b33f4e55566ac8a9"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig7-v1.tif/full/full/0/default.jpg",
+        "sha256": "96573fe068cc5e542419abd7b43e4e445b95e2db9691cfbc1d578b73bee7f326"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/63387%2Felife-63387-fig4-figsupp1-v1.tif/full/full/0/default.jpg",
+        "sha256": "5bc25f663c415e459799a861751a5fd04e7c134db2b8b9c4cd6532c4aa9c6072"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman201-clc2-double-gate",
+    "photo": {
+      "id": "h4103",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Mengyuan Xu, Torben Neelands, Alexander S Powers, Yan Liu, Steven D Miller, Grigore D Pintilie, J Du Bois, Ron O Dror, Wah Chiu, Merritt Maduke (2024), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.90648",
+      "width": 4536,
+      "height": 4311,
+      "alt": "I: экспериментальная крио-ЭМ плотность CLC-2 и исходная микрофотография; II: наложения гомологичных структур и рассчитанные профили пор; III: две конформации C-концевых доменов; IV: плотность пептида, оценка вариантов и совмещение с рассчитанной порой; V: токи, блоты, временные ряды и оценка выпрямления; VI: экспериментальная структура с ингибитором AK-42.",
+      "adaptation": "Полные Fig.2, Fig.2 suppl.4, Fig.3, Fig.4, Fig.5, Fig.5 suppl.1/5, Fig.6, Fig.6 suppl.2, Fig.7 и кадрированный оригинал Fig.2 suppl.1 A с масштабной линейкой. Пропорциональное масштабирование, внешние русские заголовки. Структурные модели из экспериментальной cryo-EM явно различаются с вычисленными Caver-профилями; без генерации изображений или данных."
+    },
+    "path": "source/histo/h4103.jpg",
+    "sha256": "33886ca6df077283380a529c9ee3d1ac08915c64b5fe726a2cfbe29c1fc1244c",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig2-v1.jpg",
+        "sha256": "8629965fe8ea45be7adfd6f5a858293e98d47f8ed538c3dd8dca605c1cae7fb4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig2-figsupp1-v1.jpg",
+        "sha256": "27fc32287be4145abb6523937b88c7cdcc69dff7920d2e8b0bc147e7f79ec357"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig2-figsupp4-v1.jpg",
+        "sha256": "6023f524c86c48dfc7af4badb595783788399e2ac3a6f8e202df6132c0c13bfd"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig3-v1.jpg",
+        "sha256": "616a4f89cb3b7a79fc47dc067872850f0e533827724544de4b30d38451f0b480"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig4-v1.jpg",
+        "sha256": "97dec15e62ae67a0c65e9728bef9c3b003a5e6371ca1e10137eb80ea7f4ba21b"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig5-v1.jpg",
+        "sha256": "eb16f55ac1eec6007683ab0c93f4080176da8ce86d944d9c22899c022ce2bf2a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig5-figsupp1-v1.jpg",
+        "sha256": "bcbe3799f1eb455199d04c6a2653701b9ea8bc1f687598e462fc5535c3bbfcf4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig5-figsupp5-v1.jpg",
+        "sha256": "de6ae136583f636a1b1feec54e82f7df492c9760f010f023ec648148891d38ae"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig6-v1.jpg",
+        "sha256": "0f19dd0624f96f92a8c2f13f50952752867f3db5573776894c323e2fe811b9d0"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig6-figsupp2-v1.jpg",
+        "sha256": "59793a57558bedad814dad70292295ebabc12410c4a2fb2f652417a6fc0fad87"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig7-v1.jpg",
+        "sha256": "482eaa98520b1ac3d447051b0d806467be747f33d872ee198c3524217e52b3fa"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig6-data1-v1.zip",
+        "sha256": "388c3b484a0e1eb615de1f046c16251b2c37c511cecb9079e7810c8b4a67bdb6"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig6-data2-v1.zip",
+        "sha256": "ba44507accdf01166cbcff20c934fdc9abd6b3c7ada234b7ebd60caf97913e42"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/90648/elife-90648-fig6-data3-v1.zip",
+        "sha256": "87c63832451dde2ddb522897dbc944865666a0a596d6a53ce04fb3b1847305e0"
+      }
+    ]
+  },
+  {
+    "taskId": "invnewb30-real158-quality203",
+    "previousTaskId": "invnewb30-real158",
+    "previousTaskSHA256": "1af24a19919bdeffce791f20c1d957f92dda9223557c78950667a53aec555f55",
+    "photo": {
+      "id": "h4110",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Emily Y. Chen & Diane K. Adams (2022)",
+      "url": "https://doi.org/10.1038/s41598-022-15583-y",
+      "alt": "Подлинные флуоресцентные микрофотографии личинок морских ежей до и после начала питания, опыт с концентрацией водорослей и дозой агониста. Две учебные метки обозначают точки измерения на одной фотографии.",
+      "adaptation": "Опубликованные Fig.2, 5 и 3 помещены целиком, без изменения пропорций и гаммы. Добавлены три русских заголовка; на Fig.5C к позднему препарату добавлены жёлтые метки P/Q. Ошибка регистра единицы на оси Y Fig.3 (длина) пояснена в заголовке; новая геометрическая модель не является измерением авторов.",
+      "width": 1880,
+      "height": 3250
+    },
+    "path": "source/histo/h4110.jpg",
+    "sha256": "44082a3b8973b028cba350c3ac3c8a7505cfdefc8716d2868048a358bb98d1e0",
+    "originals": [
+      {
+        "figure": 2,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-15583-y/MediaObjects/41598_2022_15583_Fig2_HTML.png",
+        "sha256": "a42472b9c343f1975483b6c943b5257f80eb34dc84545c34ec8c0556a2eb7860"
+      },
+      {
+        "figure": 5,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-15583-y/MediaObjects/41598_2022_15583_Fig5_HTML.png",
+        "sha256": "61daa873daa159639d6794d9c20ff610ff979ace53bd9ed309e36bb0b83d05fa"
+      },
+      {
+        "figure": 3,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-15583-y/MediaObjects/41598_2022_15583_Fig3_HTML.png",
+        "sha256": "2196c8d93958d6984c889b590453b197254479eccf9b50c90e926f36c7032bc4"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1038/s41598-022-15583-y",
+        "description": "Оригинальные панели Fig. 2, 3 и 5 и Table 2; числа для графического задания снимаются с опубликованных столбцов, сырые измерения не имитируются."
+      }
+    ]
+  },
+  {
+    "taskId": "realplant203-sedum-cam",
+    "photo": {
+      "id": "h4111",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Ching Man Wai, Sean E. Weise, Philip Ozersky, Todd C. Mockler, Todd P. Michael, Robert VanBuren (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1008209",
+      "width": 2584,
+      "height": 3484,
+      "alt": "Фотографии очитка до и после засухи; опубликованные графики кислотности, раскрытия устьиц, суточных уровней транскриптов и углеводов. Цифрами I–V обозначены группы панелей.",
+      "adaptation": "Пять оригинальных рисунков (2, 5, 7, 8, 6) скомпонованы в две колонки с внешними русскими заголовками, уменьшены и переведены в JPEG; в IV-C показана опубликованная гипотеза, не микрофотография. Исходные оси, подписи и точки сохранены."
+    },
+    "path": "source/histo/h4111.jpg",
+    "sha256": "3168d7d92cc0544e147d2d156fb624113cd502a91fe4fc313d26668b662cdeae",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1008209.g002",
+        "sha256": "23593b9cffb4492658db59d6708cd7b78a28c6b9262bf7f2edb03184e87db91c"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1008209.g005",
+        "sha256": "e25af9b19bd93a83b19956a08fab39ea56eb26f4e8cc196687bb99eb3d0c4fa8"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1008209.g007",
+        "sha256": "4be46f7bea375e8058b20fb9d274f502462f2c204f7a08e4552974f9d73b00a1"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1008209.g008",
+        "sha256": "2a7f32cad9a26e5bde75f21a1bd436841006eb2c12d18515dfd723b5f845c812"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1008209.g006",
+        "sha256": "3d1cb633716b8bb6fb82546c84a416f392b6bbabf65f9058f9e478b2b8516543"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1008209.s024",
+        "sha256": "71fce838e740edc74d1ae0d248ff9008fd529614d8f2df82a82877d00e73f66b"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman203-v2r-compartments",
+    "photo": {
+      "id": "h4113",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Carole Daly, Akim Abdul Guseinov, Hyunggu Hahn, Adam Wright, Irina G Tikhonova, Alex Rojas Bie Thomsen, Bianca Plouffe (2023), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.87754",
+      "width": 4140,
+      "height": 3812,
+      "alt": "Подлинные конфокальные микрофотографии, распределение mini-G и маркеров Lck/EEA1, микрофотографии β-аррестина, временные и дозовые кривые, исходные графики DAG, ELISA-контроли поверхностной экспрессии.",
+      "adaptation": "Полные авторские Fig.2, 3, 1, 4 и Fig.4 supplements 1 и 3 сведены в две колонки с внешними русскими заголовками. Без генерации, перекраски или изменения осей и масштабных линеек. Исходные условные схемы биосенсоров в Fig.1, 3 и 4 — иллюстрации методов, а не микрофотографии."
+    },
+    "path": "source/histo/h4113.jpg",
+    "sha256": "4ba194ddd8802297da46efb18c43b3ff24aba01813d8078e22d6b3e9ff92518a",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig2-v1.jpg",
+        "sha256": "54a49e55ceca27eaf6925d89ca3accd2807c6e92bcbddc0f150d2e5fe7e33779"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig3-v1.jpg",
+        "sha256": "d6a84bd3f62700325cf28e638c40986e8760edb39289d81bdbfebd4dca203a7a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig1-v1.jpg",
+        "sha256": "dd30c2acce940802cbd3fc65ee1ef44d7dddd6300b9e9e740e1801c4c30259aa"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig4-v1.jpg",
+        "sha256": "061d705b4dfba340dd42dceda382f0d6f0b3627eb72052d16a4e4d1e68399ce5"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig4-figsupp1-v1.jpg",
+        "sha256": "636bc4992ef3ce90c8ef3c3d5f627132422603efacdb45f9f0448c9195ff2ccf"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig4-figsupp3-v1.jpg",
+        "sha256": "b2b706cce0fd11a08d62a34fbed18d0e4ac3e812d8c24058e46fd719812e1497"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig1-data1-v1.xlsx",
+        "sha256": "bd7b9ee3e51215423c6c4c6e85d88d7995486ff918623f5f73265385cc09b2ad"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/87754/elife-87754-fig4-data1-v1.xlsx",
+        "sha256": "9bb639324f91a0e536df6febdd51ba66a1e1bf3a5cf53c8375fba915d238f04a"
+      }
+    ]
   }
 ]
