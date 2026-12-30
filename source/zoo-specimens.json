@@ -101606,5 +101606,118 @@
     "revisionOf": "skull-21",
     "showPhotoContext": true,
     "dietExplanation": "Всеядное. Клыки позволяют удерживать животную пищу, а широкие коронки с бугорками — раздавливать и измельчать её и растительный корм. Еноты едят, среди прочего, беспозвоночных, плоды и орехи; по черепу нельзя восстановить последнюю трапезу."
+  },
+  {
+    "id": "regional-specimen-236",
+    "group": "bird",
+    "name": "РЭ · тушка: Полевой воробей (автопроверка)",
+    "latin": "Passer montanus",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Воробьиные — Passeridae",
+    "genus": "Воробьи — Passer",
+    "species": "Полевой воробей — Passer montanus",
+    "images": [
+      {
+        "file": "birds/v233-tree-a-skin.webp",
+        "view": "А · тушка, голова и передняя часть туловища сбоку",
+        "url": "https://www.gbif.org/occurrence/2570356689",
+        "originalUrl": "https://www.nmr-pics.nl/PICTURES/NMR998900001513A.jpg",
+        "credit": "Natural History Museum Rotterdam / Natural History Museum Rotterdam; NMR998900001513; кадрирование и WebP, без изменения рисунка и цвета; CC BY 4.0.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "birds/v233-tree-b-mount.webp",
+        "view": "Б · чучело, полный вид",
+        "url": "https://www.gbif.org/occurrence/858398679",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N892799/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi / Museu de Ciències Naturals de Barcelona; MZB 82-0621; кадрирование и WebP, без изменения рисунка и цвета; CC BY 4.0.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "birds/v233-tree-b-detail.webp",
+        "view": "Б · тот же экземпляр, крупный план головы",
+        "url": "https://www.gbif.org/occurrence/858398679",
+        "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N892799/full/max/0/default.jpg",
+        "credit": "Vidal Fugardo, Jordi / Museu de Ciències Naturals de Barcelona; MZB 82-0621; кадрирование и WebP, без изменения рисунка и цвета; CC BY 4.0.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "specimen": true
+      },
+      {
+        "file": "birds/v236-passer-57245.webp",
+        "view": "В · отдельная музейная тушка, спинная проекция",
+        "credit": "Naturalis Biodiversity Center / Wikimedia Commons; RMNH.AVES.57245; цифровая маскировка этикеток и WebP, без изменения оперения; CC0.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.57245_1_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Naturalis_Biodiversity_Center_-_RMNH.AVES.57245_1_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+        "sourceSha256": "96c5b1087b1639fffcf6b68e564085e97febbe6fe06cc1f0246ed2447b7b8a1c",
+        "sha256": "c9e8d0d695cee485ceef89d9913b4c11493a25caaddf44d9c62d3ab1e2901011",
+        "specimen": true
+      },
+      {
+        "file": "birds/v236-passer-57240.webp",
+        "view": "Г · отдельная музейная тушка, брюшная проекция",
+        "credit": "Naturalis Biodiversity Center / Wikimedia Commons; RMNH.AVES.57240; цифровая маскировка этикеток и WebP, без изменения оперения; CC0.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.57240_2_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Naturalis_Biodiversity_Center_-_RMNH.AVES.57240_2_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+        "sourceSha256": "fd42e5b78f2a21cd1d98b5a3648e29106eff55c6fa34517a26b713e05979117f",
+        "sha256": "58e13e72bb37861e76d6aa9e92843cc769341671d93057bde70bb84dd4c22e9e",
+        "specimen": true
+      }
+    ],
+    "explanation": "Определение: полевой воробей, Passer montanus. Здесь А — взрослая музейная тушка (Роттердам), Б — другое музейное чучело (Барселона); крупный план Б сделан из той же фотографии, не из третьего препарата. На двух независимых препаратах видны ровная каштаново-бурая шапочка, светлая щека с отдельным чёрным участком ушных кроющих, тёмное горло; на Б также короткий конический клюв, пёстрый верх и серо-светлый низ. Небольшой чёрный нагрудник отделён от щёчного пятна светлыми перьями. Кузнецов (1974, с. 251) различает настоящих воробьёв по рисунку спины, цвету надхвостья и наличию отдельного тёмного пятна у уха. У полевого воробья это пятно имеется; в противоположной ветви ключа домового, черногрудого и саксаульного воробьёв отделяют по другим признакам. Рыжий воробей в ключе отделяется раньше по рисунку надхвостья. У самца домового воробья вдобавок типично серое темя, у черногрудого — выраженные тёмные пестрины по бокам. Похожий рыжий воробей тоже имеет каштановый верх головы, поэтому одного темени недостаточно. Пёстрые перья и небольшой тёмный нагрудник сами по себе не доказывают вид. В рамках определителя совокупность признаков на фотографиях достаточна для Passer montanus; подвид, точный возраст и пол чучела Б не определяются. У взрослых обоих полов полевого воробья сходный лицевой рисунок. У тушки А пол указан в коллекционной записи; определять его только по окраске нельзя. В и Г — независимые новые музейные тушки Naturalis 57245 и 57240, цифровые маски скрывают этикетки, цвет сохранён; в старой карточке семейство обозначено Ploceidae, по современной систематике — Passeridae. В письменных особенностях жюри принимало любые корректные специфичные факты; приведённые примеры не закрытый список.",
+    "sources": [
+      {
+        "title": "Кузнецов Б. А., Определитель позвоночных животных фауны СССР, ч. 2, 1974, с. 251: таблица настоящих воробьёв",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "Cornell Lab of Ornithology: Eurasian Tree Sparrow identification and comparison with House Sparrow",
+        "url": "https://www.allaboutbirds.org/guide/Eurasian_Tree_Sparrow/id"
+      },
+      {
+        "title": "Australian Bird Study Association / BirdLife Australia: Eurasian Tree Sparrow — признаки взрослых обоих полов и отличия от домового",
+        "url": "https://absa.asn.au/wp-content/uploads/2016/01/Eurasian-Tree-Sparrow.pdf"
+      },
+      {
+        "title": "Naturhistorisch Museum Rotterdam NMR998900001513: взрослая тушка",
+        "url": "https://www.gbif.org/occurrence/2570356689"
+      },
+      {
+        "title": "Museu de Ciències Naturals de Barcelona MZB 82-0621: чучело, Jordi Vidal Fugardo",
+        "url": "https://www.gbif.org/occurrence/858398679"
+      },
+      {
+        "title": "ВсОШ, регион 2025/26 · бланк, с. 7–8",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/reg/biol/tasks-biol-10-prak-reg-25-26.pdf#page=8"
+      },
+      {
+        "title": "ЦПМ · критерии 2025/26, с. 11–12",
+        "url": "https://biocpm.ru/web/moxiemanager/data/files/%D0%A0%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%8D%D1%82%D0%B0%D0%BF/krit-biol-10-prak-reg-25-26.pdf#page=11"
+      },
+      {
+        "title": "Cornell Lab of Ornithology · рацион, поведение, размножение",
+        "url": "https://www.allaboutbirds.org/guide/Eurasian_Tree_Sparrow/lifehistory"
+      },
+      {
+        "title": "British Trust for Ornithology · наблюдения, гнездование, корм птенцов",
+        "url": "https://www.bto.org/learn/about-birds/birdfacts/tree-sparrow"
+      },
+      {
+        "title": "BTO Research Report 485 (2007), с. 69 · экология гнездования и питания",
+        "url": "https://www.bto.org/sites/default/files/shared_documents/publications/research-reports/2007/rr485v2.pdf#page=69"
+      }
+    ],
+    "showPhotoContext": true,
+    "regionalSheet": true,
+    "regionalSpecimen236": true,
+    "studyOnly": false
   }
 ]

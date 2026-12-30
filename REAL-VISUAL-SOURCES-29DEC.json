@@ -12637,5 +12637,233 @@
       }
     ],
     "dataConvention": "Fig11c XLSX находится в fig11-data1-v2.zip (Fig.11c_qdata.xlsx), несмотря на перестановку заголовков двух ZIP-аннотаций Fig11 в API. Источник фактических чисел проверен по листу и заголовкам LL/HL/re-LL. Все авторские рисунки и данные опубликованы в статье CC BY 4.0."
+  },
+  {
+    "taskId": "anregion235-spruce",
+    "photo": {
+      "id": "h4269",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "А: Taavi Niittee/Tõrva Astronoomiaklubi/Tõrva Astronomy Club; Б: Biooid 99",
+      "license": "Пластина CC BY-SA 4.0; А CC BY 4.0; Б CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Pineneedle_microscope.jpg",
+      "alt": "Две реальные микрофотографии поперечных срезов листа: А сверху, Б снизу. Это разные образцы.",
+      "adaptation": "Полные независимые кадры без перекрашивания; уменьшение и полосы с обозначениями. Панели сохраняют свои исходные лицензии.",
+      "width": 1280,
+      "height": 1903,
+      "panels": [
+        {
+          "label": "А · Общий срез",
+          "x": 0,
+          "y": 0.027325275880189175,
+          "w": 1,
+          "h": 0.44088281660535994
+        },
+        {
+          "label": "Б · Свечение",
+          "x": 0,
+          "y": 0.4955333683657383,
+          "w": 1,
+          "h": 0.5044666316342616
+        }
+      ]
+    },
+    "path": "source/histo/h4269.jpg",
+    "sha256": "bad25b3d5b70897df8c4873d30b274c4bfce48c4eb7debb287c76ec934f5e2c8",
+    "originals": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Pineneedle_microscope.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Pineneedle_microscope.jpg",
+        "author": "Taavi Niittee/Tõrva Astronoomiaklubi/Tõrva Astronomy Club",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "0c26fd9bf5d91a97e86280db4928004cd2cd308c784e25f19c99b2cc81ca83e9",
+        "width": 3511,
+        "height": 2301
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Norway_spruce_needle_cross_sectionl_age_6_weeks_healthy_plant.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Norway_spruce_needle_cross_sectionl_age_6_weeks_healthy_plant.JPG",
+        "author": "Biooid 99",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "8b875929823c9d13f5584c0e755d9913955e445aba0b1254bb7873e180c85cc2",
+        "width": 4000,
+        "height": 3000
+      }
+    ],
+    "dataOriginals": [],
+    "cropCoordinates": "Полные кадры, без обрезки; Б — другая особь и способ съёмки, не увеличение А.",
+    "dataConvention": "Оригинальные учебные поля; балл жюри за приготовление препарата не симулируется."
+  },
+  {
+    "taskId": "human-region236-neubauer",
+    "photo": {
+      "id": "h4270",
+      "kind": "micrograph",
+      "author": "Bhavya akula",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:RBC_seen_in_neubars_chamber.jpg",
+      "width": 1060,
+      "height": 1100,
+      "alt": "Подлинная микрофотография эритроцитов на счётной сетке Нейбауэра. Синие линии выделяют четыре области: A сверху слева, B справа, C снизу слева, D справа.",
+      "adaptation": "Перспективное выравнивание исходного изображения и обводка четырёх зон; клетки не изменены и не дорисованы. Производное изображение CC BY-SA 4.0."
+    },
+    "path": "source/histo/h4270.jpg",
+    "sha256": "68f4d9e09c3f8e8805570e226da639abd25f73c53497af42e1858f149ce6e2c8",
+    "originals": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/RBC_seen_in_neubars_chamber.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:RBC_seen_in_neubars_chamber.jpg",
+        "sha256": "8c805b4f31c32d841bd43919d57d7593f7fcc3ca8789567fa44837dc1d3826d0",
+        "width": 1825,
+        "height": 1800,
+        "author": "Bhavya akula",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "dataOriginals": [],
+    "cropCoordinates": {
+      "quadInOriginal": [
+        [
+          352.11764705882354,
+          495.97058823529414
+        ],
+        [
+          1271.0588235294117,
+          453.02941176470586
+        ],
+        [
+          1307.5588235294117,
+          1412.764705882353
+        ],
+        [
+          384.3235294117647,
+          1429.9411764705883
+        ]
+      ],
+      "quadInRectified": [
+        [
+          60,
+          60
+        ],
+        [
+          940,
+          60
+        ],
+        [
+          940,
+          940
+        ],
+        [
+          60,
+          940
+        ]
+      ],
+      "plateOffset": [
+        30,
+        50
+      ]
+    },
+    "dataConvention": "Реальный счёт клеточных центров, модельные геометрия и разведение; ручной контроль двух наблюдателей, не клиническое значение концентрации."
+  },
+  {
+    "taskId": "anregion237-sorghum",
+    "photo": {
+      "id": "h4271",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "А: Sven Heckwolf, Marlies Heckwolf, Shawn M. Kaeppler, Natalia de Leon, Edgar P. Spalding (2015); Б, В: Tesfamichael H. Kebrom, Brian McKinley, John E. Mullet (2017)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1186/s13068-017-0848-3",
+      "alt": "Три достоверные фотографии стебля Sorghum bicolor. А: обзор поперечного среза. Б: увеличенный фрагмент четвёртого междоузлия. В: сектор третьего междоузлия со шкалой 250 мкм.",
+      "adaptation": "Фрагменты опубликованных оригинальных фотографий, без перекрашивания и дорисовки; добавлены обозначения А/Б/В и русский заголовок. А и Б/В из разных исследований.",
+      "width": 1280,
+      "height": 959,
+      "panels": [
+        {
+          "label": "А · Обзор",
+          "x": 0.0,
+          "y": 0.056308654848800835,
+          "w": 0.4296875,
+          "h": 0.616266944734098
+        },
+        {
+          "label": "Б · Зрелый пучок",
+          "x": 0.4453125,
+          "y": 0.056308654848800835,
+          "w": 0.5546875,
+          "h": 0.6308654848800834
+        },
+        {
+          "label": "В · Сектор стебля",
+          "x": 0.0,
+          "y": 0.7382690302398331,
+          "w": 1.0,
+          "h": 0.26173096976016685
+        }
+      ]
+    },
+    "path": "source/histo/h4271.jpg",
+    "sha256": "dbcd2dddbd90ad2b4a10b72b67bf8aac53c59052b214a57ee8f1673292105c7f",
+    "originals": [
+      {
+        "url": "https://plantmethods.biomedcentral.com/counter/pdf/10.1186/s13007-015-0070-x.pdf",
+        "source": "https://doi.org/10.1186/s13007-015-0070-x",
+        "author": "Sven Heckwolf, Marlies Heckwolf, Shawn M. Kaeppler, Natalia de Leon, Edgar P. Spalding (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "03c24fe6f33d8b6b0ac32cc3aa52529ca2ed69b50feaa1613d856a3f47bce1d7",
+        "imageSha256": "b8d0fd1d83ce257b6dd4e100d0b1b712347a1bc329bb8f0b3638d94c7853683a",
+        "pdfPage": 8,
+        "pdfXref": 189,
+        "figure": "Fig. 8A",
+        "width": 591,
+        "height": 630,
+        "crops": [
+          [
+            0,
+            0,
+            292,
+            314
+          ]
+        ]
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s13068-017-0848-3.pdf",
+        "source": "https://doi.org/10.1186/s13068-017-0848-3",
+        "author": "Tesfamichael H. Kebrom, Brian McKinley, John E. Mullet (2017)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "699aa69ad8941e555b73d3d313b70e62dd08cf397ab2914b0ce9ee6d46cea574",
+        "imageSha256": "88c8d6c52426b2a730f9553bb75e8a8bb9268d10d61840c5064405af034f8bd0",
+        "pdfPage": 3,
+        "pdfXref": 92,
+        "figure": "Fig. 1 Int4 and Int3",
+        "width": 1772,
+        "height": 1178,
+        "crops": [
+          [
+            330,
+            896,
+            660,
+            1177
+          ],
+          [
+            60,
+            591,
+            1531,
+            880
+          ]
+        ]
+      }
+    ],
+    "dataOriginals": [],
+    "cropCoordinates": "Fig. 8A и два фрагмента Fig. 1; координаты исходных кадров перечислены в originals.crops; сохранена шкала В. Б увеличен независимо.",
+    "dataConvention": "Оригинальные учебные упражнения. Измерение из пикселей В — оценка ~31 мкм, не опубликованное численное значение. Отработаны разметка и доказательная интерпретация, не приготовление препарата."
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "worksheetId": "regional-specimen-236",
+  "ordinaryStationId": "zoo-b17-v233",
+  "newAssets": [
+    {
+      "file": "birds/v236-passer-57245.webp",
+      "view": "В · отдельная музейная тушка, спинная проекция",
+      "credit": "Naturalis Biodiversity Center / Wikimedia Commons; RMNH.AVES.57245; цифровая маскировка этикеток и WebP, без изменения оперения; CC0.",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.57245_1_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Naturalis_Biodiversity_Center_-_RMNH.AVES.57245_1_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+      "sourceSha256": "96c5b1087b1639fffcf6b68e564085e97febbe6fe06cc1f0246ed2447b7b8a1c",
+      "sha256": "c9e8d0d695cee485ceef89d9913b4c11493a25caaddf44d9c62d3ab1e2901011",
+      "specimen": true,
+      "bytes": 366470,
+      "dimensions": [
+        1920,
+        1277
+      ],
+      "specimenCatalog": "RMNH.AVES.57245",
+      "sourceDescription": "Naturalis CC0; label masks, unchanged visible plumage; original source links, distinct specimen"
+    },
+    {
+      "file": "birds/v236-passer-57240.webp",
+      "view": "Г · отдельная музейная тушка, брюшная проекция",
+      "credit": "Naturalis Biodiversity Center / Wikimedia Commons; RMNH.AVES.57240; цифровая маскировка этикеток и WebP, без изменения оперения; CC0.",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.57240_2_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Naturalis_Biodiversity_Center_-_RMNH.AVES.57240_2_-_Passer_montanus_montanus_%28Linnaeus%2C_1758%29_-_Ploceidae_-_bird_skin_specimen.jpeg",
+      "sourceSha256": "fd42e5b78f2a21cd1d98b5a3648e29106eff55c6fa34517a26b713e05979117f",
+      "sha256": "58e13e72bb37861e76d6aa9e92843cc769341671d93057bde70bb84dd4c22e9e",
+      "specimen": true,
+      "bytes": 397638,
+      "dimensions": [
+        1920,
+        1277
+      ],
+      "specimenCatalog": "RMNH.AVES.57240",
+      "sourceDescription": "Naturalis CC0; label masks, unchanged visible plumage; original source links, distinct specimen"
+    }
+  ],
+  "reusedAssets": [
+    "birds/v233-tree-a-skin.webp",
+    "birds/v233-tree-b-mount.webp",
+    "birds/v233-tree-b-detail.webp"
+  ],
+  "coverageIncrement": 0
+}

@@ -182,6 +182,8 @@ for q in contrast:
 parts.append('const ZOO_CONTRASTS='+json.dumps(contrast,ensure_ascii=False)+';')
 
 parts.append('const ZOO_ASSETS='+json.dumps(zoo_assets)+';')
+parts.append(zoo_ui.split('// BEGIN regional skull rubric v235',1)[1].split('\n',1)[1].split('// END regional skull rubric v235',1)[0])
+parts.append(zoo_ui.split('// BEGIN regional specimen rubric v236',1)[1].split('\n',1)[1].split('// END regional specimen rubric v236',1)[0])
 parts.append((root/'worker/backend.js').read_text())
 (root/'worker/index.js').write_text('\n'.join(parts))
 import subprocess

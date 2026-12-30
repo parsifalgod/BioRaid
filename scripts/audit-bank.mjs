@@ -23,9 +23,10 @@ for(const [id,label] of Object.entries(names)){
 }
 const lab=tasks.filter(q=>q.track==='botany'&&(q.plantLab||/^botphoto\d+$/.test(q.id)));
 const theory=metrics(tasks.filter(q=>q.track==='botany'&&!lab.includes(q)));
-const z=JSON.parse(fs.readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));
+const allZooRecords=JSON.parse(fs.readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));const z=allZooRecords.filter(q=>!q.regionalSheet),regionalWritten=allZooRecords.filter(q=>q.regionalSheet);
 const photoCount=lab.filter(q=>q.photo).length, uniquePhotoCount=new Set(lab.filter(q=>q.photo).map(q=>q.photo.id)).size, supplements=photoCount-uniquePhotoCount;
 console.log('\nОсновной банк: '+tasks.length+' записей ('+(tasks.length-supplements)+' самостоятельных + '+supplements+' дополнительных заданий на уже встречавшихся фото). Анатомия растений: '+lab.length+' станций, '+(lab.length-supplements)+' самостоятельных (включены в ботанику; '+photoCount+' фото-станций, '+uniquePhotoCount+' различных фотографий).');
 console.log('Ботаника вне кабинета: '+theory.total+' самостоятельных задач; '+theory.match+' на соответствие, '+theory.visual+' визуальных; до 100: '+theory.missing100+'.');
 console.log('Зоопрактикум отдельно: '+z.length+' станций, '+new Set(z.flatMap(q=>q.images.map(a=>a.file))).size+' фотографий: '+Object.entries(Object.fromEntries(['bird','skull','amphibian'].map(g=>[g,z.filter(q=>q.group===g).length]))).map(([g,n])=>g+'='+n).join(', ')+'.');
+console.log('Отдельные письменные бланки РЭ: '+regionalWritten.length+' (не включены в число таксонов/обычных станций).');
 console.log('Интерактивные считаются по уникальным задачам, а не полям; обычный multiple choice без других механик сюда не включается.');

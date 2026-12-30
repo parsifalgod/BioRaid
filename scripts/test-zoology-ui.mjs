@@ -65,7 +65,7 @@ assert(ctxReal.module.exports.allDietChoices.includes('Питание кровь
 console.log('PASS: modern goshawk catalogue taxonomy plus legacy synonyms; every skull uses the full six diet choices.');
 
 for(const [id,genus] of [['amph-003','Bufo'],['amph-007','Lissotriton'],['amph-008','Triturus']]){const a=real.find(q=>q.id===id);assert.equal(realGrade(a,{animal:genus}).score,1);assert.equal(realGrade(a,{animal:'крокодил'}).score,0);assert.equal(realGrade(a,{animal:a.latin}).score,1);}
-for(const q of real){
+for(const q of real.filter(q=>!q.regionalSheet)){
  assert.equal(realGrade(q,{}).score,0,q.id+' blank');
  const choices=key=>q[key].flatMap((t,i)=>t.correct?[i]:[]);
  const answer=q.group==='bird'?{order:q.order,family:q.family,genus:q.genus,species:q.species,traits:choices('traits'),features:choices('features')}:q.group==='skull'?{animal:q.acceptedNames[0],diet:q.diet,formula:[...q.formula.upper,...q.formula.lower]}:{animal:q.acceptedNames[0]};
@@ -76,7 +76,14 @@ for(const q of real){
   assert.equal(r.score,r.total,q.id+' complete documented alternative');
  }
 }
-console.log('PASS: all station canonical keys and blank answers; complete dental variations remain accepted.');
+console.log('PASS: all ordinary station canonical keys and blank answers; complete dental variations remain accepted.');
+const writtenWorksheet=real.find(q=>q.regionalSpecimen236);assert(writtenWorksheet&&writtenWorksheet.regionalSheet);assert.equal(realGrade(writtenWorksheet,{}).score,0);
+const wKey={class236:'Птицы',order236:'Воробьинообразные',family236:'Воробьиные',genus236:'Воробьи',species236:'Полевой воробей',role236:'консумент',orders236:'1,2'};
+assert.equal(realGrade(writtenWorksheet,wKey).score,9.5);
+assert.equal(realGrade(writtenWorksheet,wKey).total,9.5);
+assert.equal(realGrade(writtenWorksheet,wKey).manualMax236,6);
+assert.ok(!ctxReal.module.exports.makeQueue('bird','practice').includes(writtenWorksheet.id));
+assert.ok(ctxReal.module.exports.makeQueue('bird','exam',[writtenWorksheet.id]).includes(writtenWorksheet.id));
 const kz=real.filter(q=>q.kuznetsovPack);
 assert.equal(kz.length,639);for(const id of ["skull-kuz-03-v217","skull-kuz-25-v217"])assert(kz.some(q=>q.id===id&&!q.retired));for(const n of [810,811,812,813,814,815,816,817,818,819,820,821,822,823,824,825,826,827,828,829,830,831,832,833,834,835,836,837,838,839,840,841,842,843,844,845,846,847,848,849,850,851,853,854,855,856,857,858,859,860,861,868,869,870,871,872,873,874,875,876,877,878,879,880,881,882])assert(kz.some(q=>q.id==='zoo-b'+n));
 for(const id of ['skull-33-v210','skull-36-v210','skull-37-v210','skull-27-v210','skull-31-v210'])assert(kz.some(q=>q.id===id&&!q.retired));
@@ -95,7 +102,7 @@ const wet=ctxReal.module.exports.wetAmphIds;assert(wet.length>=12);assert(wet.ev
 
 assert(wet.includes('amph-090')&&!wet.includes('amph-092'));assert(!ctxReal.module.exports.makeQueue('amphibian','exam',['amph-090']).length);console.log('PASS museum atlas retained in practice only, unconfirmed fluid excluded from wet-only filter.');
 
-const displayOrders=new Set();for(const q of real.filter(q=>q.group==='bird'&&!q.retired)){for(const key of ['traits','features']){const order=Array.from(ctxReal.module.exports.choiceOrder118(q.id,key,q[key].length));assert.deepEqual([...order].sort((a,b)=>a-b),q[key].map((_,i)=>i));assert.deepEqual(Array.from(ctxReal.module.exports.choiceOrder118(q.id,key,q[key].length)),order);if(key==='features')displayOrders.add(order.join(','))}}assert(displayOrders.size>8);
+const displayOrders=new Set();for(const q of real.filter(q=>q.group==='bird'&&!q.retired&&!q.regionalSheet)){for(const key of ['traits','features']){const order=Array.from(ctxReal.module.exports.choiceOrder118(q.id,key,q[key].length));assert.deepEqual([...order].sort((a,b)=>a-b),q[key].map((_,i)=>i));assert.deepEqual(Array.from(ctxReal.module.exports.choiceOrder118(q.id,key,q[key].length)),order);if(key==='features')displayOrders.add(order.join(','))}}assert(displayOrders.size>8);
 console.log('PASS stable visual shuffle preserves canonical checkbox indices and strengthens pattern resistance; safe archived active rounds retained.');
 const familyLimited=real.find(q=>q.id==='zoo-b142-v2');assert(familyLimited.familyUncertain&&familyLimited.studyOnly);const qaFamily={order:familyLimited.order,family:familyLimited.family,genus:ctxReal.module.exports.genusUncertainChoice,species:speciesUncertainChoice,traits:familyLimited.traits.flatMap((x,i)=>x.correct?[i]:[]),features:familyLimited.features.flatMap((x,i)=>x.correct?[i]:[])};assert.equal(realGrade(familyLimited,qaFamily).score,6);assert(realGrade(familyLimited,{...qaFamily,family:'Воробьиные'}).score<6);assert(!ctxReal.module.exports.makeQueue('bird','exam',[familyLimited.id]).length);assert(ctxReal.module.exports.makeQueue('bird','practice',[familyLimited.id]).includes(familyLimited.id));const tax=real.find(q=>q.id==='zoo-b108-v2'),legacyTax=real.find(q=>q.id==='zoo-b108');assert.equal(tax.latin,'Nannus troglodytes');assert(legacyTax.retired&&legacyTax.latin==='Troglodytes troglodytes');const qaTax={order:tax.order,family:tax.family,genus:legacyTax.genus,species:legacyTax.species,traits:tax.traits.flatMap((x,i)=>x.correct?[i]:[]),features:tax.features.flatMap((x,i)=>x.correct?[i]:[])};assert.equal(realGrade(tax,qaTax).score,6);console.log('PASS family-only uncertainty needs correct family; restricted training excluded from blind exam; old scientific names remain aliases.');
 assert(!ctxReal.module.exports.makeQueue('skull','exam',['skull-kuz-78']).length);assert(ctxReal.module.exports.makeQueue('skull','practice',['skull-kuz-78']).includes('skull-kuz-78'));console.log('PASS partial lower jaw available as explicitly instructional reference, excluded from blind control.');

@@ -4,14 +4,15 @@ import {mockDB} from './mock-db.mjs';
 import {mockZooBucket} from './mock-r2.mjs';
 import site from '../worker/index.js';
 const zoo=JSON.parse(readFileSync(new URL('../source/zoo-specimens.json', import.meta.url)));
+const catalogue=zoo.filter(q=>!q.regionalSheet),worksheets=zoo.filter(q=>q.regionalSheet);
 const db=mockDB(),BUCKET=mockZooBucket(),origin='https://bio.test';
 const ids=new Set(),assets=new Set(),taxa=new Set();
 const groups=['bird','skull','amphibian'];
 for(const q of zoo){
  assert.ok(q.id&&!ids.has(q.id),`duplicate ID: ${q.id}`);ids.add(q.id);
  assert.ok(groups.includes(q.group)&&q.name&&q.latin&&q.explanation&&q.sources?.length&&q.images?.length,q.id);
- if(q.group!=='amphibian'&&!q.retired){assert.ok(!taxa.has(q.latin),'Repeated taxon '+q.latin);taxa.add(q.latin)}
- if(q.group==='bird')for(const field of ['traits','features'])assert.ok(q[field]?.length>=4&&q[field].some(x=>x.correct)&&q[field].some(x=>!x.correct),q.id+' '+field);
+ if(q.group!=='amphibian'&&!q.retired&&!q.regionalSheet){assert.ok(!taxa.has(q.latin),'Repeated taxon '+q.latin);taxa.add(q.latin)}
+ if(q.group==='bird'&&!q.regionalSheet)for(const field of ['traits','features'])assert.ok(q[field]?.length>=4&&q[field].some(x=>x.correct)&&q[field].some(x=>!x.correct),q.id+' '+field);
  for(const a of q.images){assert.match(a.file,/^[a-z0-9_-]+\/[a-zA-Z0-9_-]+\.(jpg|jpeg|png|webp|avif)$/);assert.ok(a.credit&&a.license&&/^https:\/\//.test(a.url)&&a.view,q.id);assert.ok(statSync(new URL('../source/zoo-assets/'+a.file,import.meta.url)).size>2000);assets.add(a.file)}
  if(q.group==='skull'){
   assert.ok(q.formula&&q.diet&&q.dietOptions.includes(q.diet),q.id);
@@ -19,7 +20,10 @@ for(const q of zoo){
  }else assert.ok(q.order&&q.family&&q.genus&&q.species,q.id);
  for(const field of ['traits','features'])for(const x of q[field]??[])assert.ok(typeof x.label==='string'&&typeof x.correct==='boolean'&&x.explanation,q.id);
 }
-for(const group of groups)assert.ok(zoo.filter(q=>q.group===group).length>=6,`not enough ${group}`);
+for(const group of groups)assert.ok(catalogue.filter(q=>q.group===group).length>=6,`not enough ${group}`);
+assert.equal(worksheets.length,1);
+const [worksheet]=worksheets;assert.equal(worksheet.id,'regional-specimen-236');assert.equal(worksheet.regionalSpecimen236,true);assert.equal(worksheet.group,'bird');assert.equal(worksheet.retired,undefined);
+const template=catalogue.find(q=>q.id==='zoo-b17-v233');assert.ok(template&&!template.retired);assert.equal(worksheet.latin,template.latin);assert.deepEqual(worksheet.images.slice(0,3),template.images);assert.equal(worksheet.images.length,5);assert(!worksheet.kuznetsovPack);assert(!worksheet.revisionOf);
 const request=async(path,{id='qa-user',body,originHeader=origin}={})=>{
  const headers={};if(id)headers['oai-authenticated-user-id']=id;
  if(body){headers.Origin=originHeader;headers['Content-Type']='application/json'}
@@ -45,6 +49,20 @@ for(let i=0;i<202;i++)assert.equal((await request('/api/zoo-progress',{body:{...
 const restored=(await(await request('/api/zoo-progress')).json()).history;assert.equal(restored.length,201);assert.ok(restored.some(a=>a.id===otherEntry.id&&a.score===a.total));
 const after=(await(await request('/api/bootstrap')).json());assert.deepEqual(before,after);
 const report=(await(await request('/api/attempts?mode=zoology')).json());assert.equal(report.total,204);assert.equal(report.attempts[0].partsTotal,2);assert.equal(report.attempts[0].answer[1].correct,false);
+const countsBefore=(await(await request('/api/progress')).json()).zoology;
+const written={class236:'Aves',order236:'Passeriformes',family236:'Passeridae',genus236:'Passer',species236:'Passer montanus',role236:'Консумент',orders236:'1, 2','fact236-0':'Гнездится в полостях деревьев'};
+const special={id:'zoo-regional-written-v236',group:'bird',taskId:worksheet.id,mode:'exam',at:Date.now(),answers:written,score:15.5,total:15.5,results:[],manualEligible236:false};
+assert.equal((await request('/api/zoo-progress',{body:special})).status,200);
+assert.equal((await request('/api/zoo-progress',{body:special})).status,200); // idempotent
+const savedSpecial=(await(await request('/api/zoo-progress?attempt_id='+special.id)).json()).attempt;
+assert.equal(savedSpecial.score,9.5);assert.equal(savedSpecial.total,9.5);assert.equal(savedSpecial.manualMax236,6);assert.equal(savedSpecial.manualEligible236,true);assert.equal(savedSpecial.answers['fact236-0'],written['fact236-0']);
+assert.equal((await request('/api/zoo-progress?attempt_id='+special.id,{id:'qa-other'})).status,404);
+const countsAfter=(await(await request('/api/progress')).json()).zoology;
+for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(countsAfter[k],countsBefore[k],k);
+assert.deepEqual(countsAfter.sections,countsBefore.sections);
+assert.equal(countsAfter.attempts,countsBefore.attempts+1);
+const writtenReport=(await(await request('/api/attempts?mode=zoology')).json()).attempts.find(a=>a.id===special.id);
+assert.ok(writtenReport&&writtenReport.answer.some(x=>x.answer===written['fact236-0']&&x.correct===null));
 assert.match(await(await request('/')).text(),/href="\/zoology"/);
 assert.match(await(await request('/game')).text(),/href="\/zoology"/);
 assert.match(await(await request('/zoology')).text(),/zoo-ui\.js/);
@@ -52,4 +70,4 @@ assert.equal((await request('/zoo-data.js')).status,200);
 for(const file of assets){let response=await request('/zoo-assets/'+file);assert.equal(response.status,200);assert.match(response.headers.get('content-type'),/^image\//);assert.ok((await response.arrayBuffer()).byteLength>2000)}
 assert.equal((await request('/zoo-assets/'+first.images[0].file,{id:null})).headers.get('Content-Type'),'text/html; charset=utf-8');
 const migrated=[...assets].find(f=>f.endsWith('.avif'));if(migrated){const alias=await request('/zoo-assets/'+migrated.replace(/\.avif$/,'.webp'));assert.equal(alias.status,200);assert.equal(alias.headers.get('Content-Type'),'image/avif')}
-console.log(`PASS: ${zoo.length} specimens, ${assets.size} photos, 3 groups, taxon/dental data, authenticated asset routes, validated idempotent submissions, independent account history and old snapshot intact.`);
+console.log(`PASS:  ${catalogue.length} specimen records + ${worksheets.length} independent written worksheet, ${assets.size} photos, 3 groups, taxon/dental data, authenticated asset routes, validated idempotent submissions, independent account history and old snapshot intact.`);

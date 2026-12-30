@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {webcrypto} from 'node:crypto';
 const src=readFileSync(new URL('../worker/zoo-ui.js',import.meta.url),'utf8');
 const all=JSON.parse(readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));
-const birds=all.filter(q=>q.group==='bird'&&!q.retired),oldBirds=all.filter(q=>q.group==='bird'&&q.retired);
+const birds=all.filter(q=>q.group==='bird'&&!q.retired&&!q.regionalSheet),oldBirds=all.filter(q=>q.group==='bird'&&q.retired);
 const ctx={ZOO_SPECIMENS:all,module:{exports:{}},crypto:webcrypto};vm.runInNewContext(src,ctx);
 const {chooseRank,rankToken,rankOptions,filterRank,grade,norm,speciesUncertainChoice,genusUncertainChoice}=ctx.module.exports;
 const keys=['order','family','genus','species'];
