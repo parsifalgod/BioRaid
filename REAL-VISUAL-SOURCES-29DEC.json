@@ -11630,5 +11630,823 @@
         ]
       }
     ]
+  },
+  {
+    "taskId": "bot3-14-real232",
+    "photo": {
+      "id": "h4263",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015); Shan Jing, Anish Malladi (2020)",
+      "url": "https://doi.org/10.3389/fpls.2015.00679",
+      "sourceImages": [
+        {
+          "id": "Herremans2015-Fig7",
+          "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Herremans2015-Fig8",
+          "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Jing2020-Fig1",
+          "author": "Shan Jing, Anish Malladi (2020)",
+          "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12870-020-2280-2/MediaObjects/12870_2020_2280_Fig1_HTML.png",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Herremans2015-Fig9",
+          "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=9",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "Herremans2015-Fig12",
+          "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=11",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 2320,
+      "height": 3990,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.008621,
+          "y": 0.016291,
+          "w": 0.905172,
+          "h": 0.24787
+        },
+        {
+          "label": "II",
+          "x": 0.008621,
+          "y": 0.278195,
+          "w": 0.448276,
+          "h": 0.200752
+        },
+        {
+          "label": "III",
+          "x": 0.474138,
+          "y": 0.278195,
+          "w": 0.509052,
+          "h": 0.465664
+        },
+        {
+          "label": "IV",
+          "x": 0.008621,
+          "y": 0.496241,
+          "w": 0.448276,
+          "h": 0.203258
+        },
+        {
+          "label": "V",
+          "x": 0.008621,
+          "y": 0.714286,
+          "w": 0.448276,
+          "h": 0.27594
+        }
+      ],
+      "alt": "Подлинные микро-КТ изображения разных уровней и стадий яблока, поперечный срез с трассировкой пучков, опыт по росту разных частей плода, 3D сегментации проводящих пучков и графики ветвления.",
+      "adaptation": "I = Herremans Fig. 7; II = Fig. 8; III = Jing/Malladi Fig. 1; IV = Herremans Fig. 9; V = Fig. 12. Изображения целиком пропорционально масштабированы и собраны на белом поле, добавлены внешние римские номера. Исходные подписи, числа, масштабы и изображения не перерисовывались. III-A — опубликованная схема, III-B — фотографии опыта. Цветная разметка II и 3D реконструкции IV/V выполнены авторами статей."
+    },
+    "path": "source/histo/h4263.jpg",
+    "sha256": "85c0a248a6b790a6609ceb83f41c4202e657b9f53b581756418fd90a2631612a",
+    "originals": [
+      {
+        "id": "Herremans2015-Fig7",
+        "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=8",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "d829fcd94c3dbfc7655b5042d22514607f357e3f4165d4073f2d52c24e181adf",
+        "filename": "fig-001.jpg"
+      },
+      {
+        "id": "Herremans2015-Fig8",
+        "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=8",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "5793962c2c2812584842bbb0fecffe08d26026f7ee58c8edd0ab9f55efaa5a45",
+        "filename": "fig-002.jpg"
+      },
+      {
+        "id": "Jing2020-Fig1",
+        "author": "Shan Jing, Anish Malladi (2020)",
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12870-020-2280-2/MediaObjects/12870_2020_2280_Fig1_HTML.png",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "4465d495c6abcb9f2aa2df38e26b04aefc080537f9cd2a87bb7376337ae0a8ae",
+        "filename": "growth.png"
+      },
+      {
+        "id": "Herremans2015-Fig9",
+        "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=9",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "e639f07be83baec91dd8e62882558ea26984f28f2c615f9c2f06bc12b765c2e9",
+        "filename": "fig-003.jpg"
+      },
+      {
+        "id": "Herremans2015-Fig12",
+        "author": "Els Herremans, Pieter Verboven, Maarten L. A. T. M. Hertog, Dennis Cantre, Mattias van Dael, Thomas De Schryver, Luc Van Hoorebeke, Bart M. Nicolaï (2015)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf#page=11",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "ff7561ebd2e8931a1d53c76b583d7f4a67e48583148a45c1d0626bc6b50ef0da",
+        "filename": "p11-000.jpg"
+      }
+    ],
+    "sourcePDF": {
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2015.00679/pdf",
+      "sha256": "795acbd94fa9aeff44bd1e759f29edc8c80dca72624353a0423843f1f4d8a495",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "Лицензионная ссылка в Copyright издательской HTML-версии статьи ведёт на CC BY 4.0."
+    },
+    "replaces": "bot3-14"
+  },
+  {
+    "taskId": "realhuman232-renal-pressure-clearance",
+    "photo": {
+      "id": "h4264",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Ramesh Chennupati, Angela Wirth, Julie Favre, Rui Li, Rémy Bonnavion, Young-June Jin, Astrid Wietelmann, Frank Schweda, Nina Wettschureck, Daniel Henrion, Stefan Offermanns (2019), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.49374",
+      "width": 2970,
+      "height": 2740,
+      "alt": "Пять планшетов: I — зависимость миогенного тонуса артерий от давления; II — сигнал кальциевого индикатора; III — активность RhoA, действие ингибитора киназы и иммуноблот MYPT1; IV — нормированное сосудистое сопротивление изолированной почки; V — объём мочи, скорость клубочковой фильтрации, азот мочевины и концентрация креатинина.",
+      "adaptation": "Кадры первичных Fig.1A/B/I/J/E/F/G, Fig.2A и Fig.2 supplement 1 A–D собраны с пропорциональным масштабированием и заголовками I–V; сохранены графики, легенды, цвета, оси, точки, полосы иммуноблота. Не генерация новых данных.",
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.002694,
+          "y": 0.00219,
+          "w": 0.501684,
+          "h": 0.226642
+        },
+        {
+          "label": "II",
+          "x": 0.515152,
+          "y": 0.00219,
+          "w": 0.476431,
+          "h": 0.240146
+        },
+        {
+          "label": "III",
+          "x": 0.002694,
+          "y": 0.24635,
+          "w": 0.989899,
+          "h": 0.311314
+        },
+        {
+          "label": "IV",
+          "x": 0.002694,
+          "y": 0.563869,
+          "w": 0.360269,
+          "h": 0.429562
+        },
+        {
+          "label": "V",
+          "x": 0.37037,
+          "y": 0.563869,
+          "w": 0.622896,
+          "h": 0.348905
+        }
+      ]
+    },
+    "path": "source/histo/h4264.jpg",
+    "sha256": "8b4702eda102aca2254dc00d9e760bc7275cd94752ea775a6d4eaa1e8f19b086",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax/49374%2Felife-49374-fig1-v2.tif/full/full/0/default.jpg",
+        "sha256": "b3bde8bde205c53d8138cc55e57a2267bbe66b5c49205adb1695200121daac2d"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/49374%2Felife-49374-fig2-v2.tif/full/full/0/default.jpg",
+        "sha256": "75f451211c46490a2ab2a221b5bd8ceed63f82e84cc06ac8d84cba2406d1c7a3"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/49374%2Felife-49374-fig2-figsupp1-v2.tif/full/full/0/default.jpg",
+        "sha256": "17d00e0349b85c62914588302981d0f743119c9938ca874aef7678d5d9cf452d"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/49374/elife-49374-fig2-data1-v2.xlsx",
+        "sha256": "57b5c1a23ef25fec196ab97ef946a3bcfbc97023e367d636f46d8e2e5ffa6e46"
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "label": "I",
+        "original": "fig1",
+        "box": [
+          0,
+          0,
+          1510,
+          550
+        ]
+      },
+      {
+        "label": "II",
+        "original": "fig1",
+        "box": [
+          733,
+          1290,
+          2165,
+          1877
+        ]
+      },
+      {
+        "label": "III",
+        "original": "fig1",
+        "box": [
+          0,
+          562,
+          2875,
+          1320
+        ]
+      },
+      {
+        "label": "IV",
+        "original": "fig2",
+        "box": [
+          0,
+          0,
+          1090,
+          1120
+        ]
+      },
+      {
+        "label": "V",
+        "original": "fig2s1",
+        "box": [
+          0,
+          0,
+          2108,
+          1000
+        ]
+      }
+    ]
+  },
+  {
+    "taskId": "bot3-15-real233",
+    "photo": {
+      "id": "h4266",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Pablo Melgarejo, Juan José Martínez-Nicolás, Dámaris Núñez-Gómez, María Soledad Almansa, Pilar Legua (2024); Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+      "url": "https://doi.org/10.3390/foods13020201",
+      "sourceImages": [
+        {
+          "id": "foods-13-00201-g001.jpg",
+          "author": "Pablo Melgarejo, Juan José Martínez-Nicolás, Dámaris Núñez-Gómez, María Soledad Almansa, Pilar Legua (2024)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10814753.1/foods-13-00201-g001.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "foods-13-00201-g003a.jpg",
+          "author": "Pablo Melgarejo, Juan José Martínez-Nicolás, Dámaris Núñez-Gómez, María Soledad Almansa, Pilar Legua (2024)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10814753.1/foods-13-00201-g003a.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "foods-13-00201-g003b.jpg",
+          "author": "Pablo Melgarejo, Juan José Martínez-Nicolás, Dámaris Núñez-Gómez, María Soledad Almansa, Pilar Legua (2024)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10814753.1/foods-13-00201-g003b.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "fpls-12-725479-g003.jpg",
+          "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g003.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "fpls-12-725479-g001.jpg",
+          "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g001.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "fpls-12-725479-g004.jpg",
+          "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g004.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "fpls-12-725479-g005.jpg",
+          "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g005.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 2380,
+      "height": 1830,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.008403,
+          "y": 0.033333,
+          "w": 0.326891,
+          "h": 0.153005
+        },
+        {
+          "label": "II",
+          "x": 0.008403,
+          "y": 0.221858,
+          "w": 0.330672,
+          "h": 0.285792
+        },
+        {
+          "label": "III",
+          "x": 0.348739,
+          "y": 0.033333,
+          "w": 0.313445,
+          "h": 0.884153
+        },
+        {
+          "label": "IV",
+          "x": 0.008403,
+          "y": 0.544262,
+          "w": 0.315546,
+          "h": 0.44153
+        },
+        {
+          "label": "V",
+          "x": 0.672269,
+          "y": 0.033333,
+          "w": 0.313445,
+          "h": 0.461749
+        },
+        {
+          "label": "VI",
+          "x": 0.672269,
+          "y": 0.533333,
+          "w": 0.311765,
+          "h": 0.181967
+        }
+      ],
+      "alt": "Подлинные фотографии граната и его разрезанных семян разных стадий, электронные микрофотографии наружной кожицы плода, графики роста, кутикулярной массы и плотности эпидермальных клеток.",
+      "adaptation": "I = Melgarejo Fig. 1; II = Fig. 3A/B и C (публикуются двумя отдельными файлами, собраны вертикально). III = Joshi Fig. 3; IV = Fig. 1; V = Fig. 4; VI = Fig. 5. Добавлены только внешние римские номера и компоновка, без перерисовки изображений, числовых шкал, исходных подписей или изменения пропорций. Цветные метки III и подписи I/II — авторские."
+    },
+    "path": "source/histo/h4266.jpg",
+    "sha256": "00c39b244d9ae4ba9a2a7d918929ed3b019b78757d60c7bc3fea195bd7affc5e",
+    "originals": [
+      {
+        "id": "foods-13-00201-g001.jpg",
+        "author": "Pablo Melgarejo, Juan José Martínez-Nicolás, Dámaris Núñez-Gómez, María Soledad Almansa, Pilar Legua (2024)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10814753.1/foods-13-00201-g001.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "ab028e3a2be559981575e106b3e8d682d689385928ca9211675d00b39b2f6c23",
+        "filename": "foods-13-00201-g001.jpg"
+      },
+      {
+        "id": "foods-13-00201-g003a.jpg",
+        "author": "Pablo Melgarejo, Juan José Martínez-Nicolás, Dámaris Núñez-Gómez, María Soledad Almansa, Pilar Legua (2024)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10814753.1/foods-13-00201-g003a.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "1c4ea8ca4a659af571b6b5b728888088df983d1f88c13b6c7a136bb90324bd5d",
+        "filename": "foods-13-00201-g003a.jpg"
+      },
+      {
+        "id": "foods-13-00201-g003b.jpg",
+        "author": "Pablo Melgarejo, Juan José Martínez-Nicolás, Dámaris Núñez-Gómez, María Soledad Almansa, Pilar Legua (2024)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10814753.1/foods-13-00201-g003b.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "bf891b5bb29c7077fd6daa95b61c7a309066e8d0bc098b962c1141e9fe234b11",
+        "filename": "foods-13-00201-g003b.jpg"
+      },
+      {
+        "id": "fpls-12-725479-g003.jpg",
+        "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g003.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "720f8b98e94c4bad93a21dcefb0dbf25d169e4ce25ff3c59d206dbe71466742e",
+        "filename": "fpls-12-725479-g003.jpg"
+      },
+      {
+        "id": "fpls-12-725479-g001.jpg",
+        "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g001.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "c6f8a45e2a6b8ce52f35610380d5e72ab7da39d57a12787caf67c9161c8a1ca9",
+        "filename": "fpls-12-725479-g001.jpg"
+      },
+      {
+        "id": "fpls-12-725479-g004.jpg",
+        "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g004.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "b845b24a5a3a4a4a0a84e4c01a58a91058ac6b0af544504b0829e11c098866d3",
+        "filename": "fpls-12-725479-g004.jpg"
+      },
+      {
+        "id": "fpls-12-725479-g005.jpg",
+        "author": "Mukul Joshi, Ze’ev Schmilovitch, Idit Ginzberg (2021)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/fpls-12-725479-g005.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "723c39257d24687eeaac9d489dcc2de849a16b2e187dae44081a88dd612ea382",
+        "filename": "fpls-12-725479-g005.jpg"
+      }
+    ],
+    "sourceXML": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10814753.1/PMC10814753.1.xml",
+        "sha256": "56e1e3f30bd8e03556012ea96e1c2c4886e165f9dcc7ac76923167a06fef2ff4",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8417319.1/PMC8417319.1.xml",
+        "sha256": "5c043d27f7a9bfb969591bdebee5a919b2e3802ebe3933b7f991f3b2a8c966a7",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "replaces": "bot3-15"
+  },
+  {
+    "taskId": "invnewb06-real233",
+    "previousTaskId": "invnewb06",
+    "previousTaskSHA256": "e7be6c8e628b89ef4cf29301581023d5d3c9fddae0a946c17be77f0389c1afb1",
+    "photo": {
+      "id": "h4265",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Holly Stevens, Ashley B. Williams, W. Matthew Michael (2016)",
+      "url": "https://doi.org/10.1371/journal.pone.0164601",
+      "alt": "Подлинные ДИК-микрофотографии двухклеточного зародыша нематоды и оригинальные экспериментальные графики и таблицы времени межфазы.",
+      "adaptation": "Рис. 6A–C и 7C выделены по прямоугольным границам панелей; рисунок 8 приведён полностью. Исходные шкалы, числа и подписи сохранены. Добавлены русские названия серий, без дорисовки микроанатомии. Все материалы CC BY 4.0.",
+      "width": 2490,
+      "height": 2590,
+      "panels": [
+        {
+          "label": "I-A",
+          "x": 0.008032,
+          "y": 0.025097,
+          "w": 0.164659,
+          "h": 0.428571
+        },
+        {
+          "label": "I-B",
+          "x": 0.182731,
+          "y": 0.025097,
+          "w": 0.593173,
+          "h": 0.447876
+        },
+        {
+          "label": "I-C",
+          "x": 0.791165,
+          "y": 0.025097,
+          "w": 0.179518,
+          "h": 0.222008
+        },
+        {
+          "label": "II",
+          "x": 0.791165,
+          "y": 0.27027,
+          "w": 0.171888,
+          "h": 0.222008
+        },
+        {
+          "label": "III-A",
+          "x": 0.064257,
+          "y": 0.525097,
+          "w": 0.64257,
+          "h": 0.450193
+        },
+        {
+          "label": "III-B",
+          "x": 0.75502,
+          "y": 0.525097,
+          "w": 0.180723,
+          "h": 0.374517
+        }
+      ]
+    },
+    "sha256": "18faefb39225ec3bb1429b31502de0627fcb16fafabab164b8901f329e1b9416",
+    "path": "source/histo/h4265.jpg",
+    "originals": [
+      {
+        "figure": 6,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0164601.g006",
+        "sha256": "22ed794faf7c9a3ad64f8bec9c20d65072e6237064d90ac1db6b8ea404fb04db",
+        "size": [
+          1947,
+          1787
+        ],
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 7,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0164601.g007",
+        "sha256": "5a3ce43cd51acb37219a16985389ce6d7fa0b252f1022cca89b561bdadef4b20",
+        "size": [
+          1547,
+          2255
+        ],
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 8,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0164601.g008",
+        "sha256": "ac8f55a46ccfc82841d2b26ba85fae4f18570ee04a74b51a4ed4b5dc798e8e2a",
+        "size": [
+          2170,
+          1166
+        ],
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0164601",
+        "locator": "Results: developmental regulation, Fig.6–8; Methods: Timing interphase duration in early embryos."
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0164601&type=manuscript",
+        "sha256": "f55bebadcc80701fca636aa5bffe2047ab96413f9d996c75a8b4f0d2f611925a",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0164601",
+        "sha256": "2dce0d56f5e4143954c8588676b4dd69de1adc3b4a65895ca02647837da810d2",
+        "license": "CC BY 4.0",
+        "locator": "message.license[0].URL"
+      }
+    ],
+    "panels": [
+      {
+        "figure": 6,
+        "crop": [
+          0,
+          0,
+          410,
+          1110
+        ],
+        "place": [
+          20,
+          65,
+          410,
+          1110
+        ]
+      },
+      {
+        "figure": 6,
+        "crop": [
+          470,
+          0,
+          1947,
+          1160
+        ],
+        "place": [
+          455,
+          65,
+          1477,
+          1160
+        ]
+      },
+      {
+        "figure": 6,
+        "crop": [
+          0,
+          1170,
+          480,
+          1787
+        ],
+        "place": [
+          1970,
+          65,
+          447,
+          575
+        ]
+      },
+      {
+        "figure": 7,
+        "crop": [
+          0,
+          1630,
+          465,
+          2255
+        ],
+        "place": [
+          1970,
+          700,
+          428,
+          575
+        ]
+      },
+      {
+        "figure": 8,
+        "crop": [
+          0,
+          0,
+          2170,
+          1166
+        ],
+        "place": [
+          160,
+          1360,
+          2170,
+          1166
+        ]
+      }
+    ]
+  },
+  {
+    "taskId": "realcarbon233-tracer-positions",
+    "photo": {
+      "id": "h4267",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Courtney A Copeland, Benjamin A Olenchock, David Ziehr, Sarah McGarrity, Kevin Leahy, Jamey D Young, Joseph Loscalzo, William M Oldham (2023), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.82597",
+      "width": 1540,
+      "height": 2850,
+      "alt": "Четыре подлинные экспериментальные диаграммы изотопомеров цитрата для двух способов мечения глюкозы, мечения глутамина и лактата; красный и синий столбцы соответствуют 21% и 0,5% кислорода. Внизу первичная авторская схема переходов углерода в цикле трикарбоновых кислот и оценки обменных потоков.",
+      "adaptation": "Из Fig.4 supplement 1 взяты четыре панели CIT, сохранены подлинные столбцы, обозначения статистических различий, цвета, пропорции, сетка. Для чтения в выделенных кадрах рядом восстановлены обозначения исходной оси M0–M5, подписи 0–1 и дополнительные короткие деления между основными (не добавлены измерения); добавлены нейтральные заголовки I–IV. V — целая оригинальная Fig.6, VI — Fig.7A, без изменения стрелок, шкал и значений. Данные не генерировались.",
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.012987,
+          "y": 0.007018,
+          "w": 0.477273,
+          "h": 0.349123
+        },
+        {
+          "label": "II",
+          "x": 0.506494,
+          "y": 0.007018,
+          "w": 0.477273,
+          "h": 0.349123
+        },
+        {
+          "label": "III",
+          "x": 0.012987,
+          "y": 0.357895,
+          "w": 0.477273,
+          "h": 0.349123
+        },
+        {
+          "label": "IV",
+          "x": 0.506494,
+          "y": 0.357895,
+          "w": 0.477273,
+          "h": 0.349123
+        },
+        {
+          "label": "V",
+          "x": 0.012987,
+          "y": 0.727719,
+          "w": 0.655844,
+          "h": 0.203509
+        },
+        {
+          "label": "VI",
+          "x": 0.672078,
+          "y": 0.727719,
+          "w": 0.321429,
+          "h": 0.196491
+        }
+      ]
+    },
+    "path": "source/histo/h4267.jpg",
+    "sha256": "516354af2141dfb0c1d1386dc53bf21aee9a441bc98a428c8d3223b297dd849f",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax:82597%2Felife-82597-fig4-figsupp1-v1.tif/full/full/0/default.jpg",
+        "sha256": "8df3047dda063a90e0eb6a4cff783b4c31ffc7e857e9f5d6ba5e853d6b2da9b8"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:82597%2Felife-82597-fig6-v1.tif/full/full/0/default.jpg",
+        "sha256": "a8dfd25470cb66119d62725e7e02e2a4edb89899c034513868458647c0dcaed3"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:82597%2Felife-82597-fig7-v1.tif/full/full/0/default.jpg",
+        "sha256": "4eb83ca4edea99b2e8319ef85a38ced74d1bb5f78091b1f9213941cd1ded2022"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://raw.githubusercontent.com/oldhamlab/Copeland.2023.hypoxia.flux/354bd99459367f373c7b8a641bca4667bf96c779/analysis/modeling/matlab-input/lf_mids.csv",
+        "sha256": "3b08501629a2b5bac191e541bd56fb159e69f0dcd9307bcc1d9bd876c195ff5e"
+      }
+    ],
+    "dataLicense": {
+      "name": "MIT",
+      "copyright": "YEAR: 2022\nCOPYRIGHT HOLDER: Copeland.2023.hypoxia.flux authors",
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/oldhamlab/Copeland.2023.hypoxia.flux/354bd99459367f373c7b8a641bca4667bf96c779/DESCRIPTION",
+          "sha256": "2dd80e90721ca49ec73888a458519b640ddb11cdc30d7f856e73f391f9305063"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oldhamlab/Copeland.2023.hypoxia.flux/354bd99459367f373c7b8a641bca4667bf96c779/LICENSE",
+          "sha256": "d15a26e01da3adabad189023e2dceafc37237077da3b2ea90cbfcfd16826dcec"
+        }
+      ]
+    },
+    "cropCoordinates": [
+      {
+        "label": "I",
+        "original": "fig4s1",
+        "box": [
+          1400,
+          100,
+          1810,
+          670
+        ]
+      },
+      {
+        "label": "II",
+        "original": "fig4s1",
+        "box": [
+          1400,
+          667,
+          1810,
+          1237
+        ]
+      },
+      {
+        "label": "III",
+        "original": "fig4s1",
+        "box": [
+          1400,
+          1234,
+          1810,
+          1804
+        ]
+      },
+      {
+        "label": "IV",
+        "original": "fig4s1",
+        "box": [
+          1400,
+          1800,
+          1810,
+          2370
+        ]
+      },
+      {
+        "label": "V",
+        "original": "fig6",
+        "box": [
+          0,
+          0,
+          889,
+          464
+        ]
+      },
+      {
+        "label": "VI",
+        "original": "fig7",
+        "box": [
+          0,
+          0,
+          500,
+          559
+        ]
+      }
+    ]
   }
 ]
