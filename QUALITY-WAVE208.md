@@ -1,0 +1,2 @@
+# Wave 208 — titin, primary sarcomere research
+Li et al. eLife 64107; eight real scientific panels with electron and immunofluorescent microscopy, force curves and controls. Five fields / five independently audited B timed projections and study camp. Exact source data, conditional mechanics distinguished from measured force, PEVK range clarified by independent reviewer. Full-size original composite retained, named panel shortcuts; no fabricated microscopy or official-exam claim.

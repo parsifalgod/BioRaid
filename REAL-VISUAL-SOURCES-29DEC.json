@@ -7791,5 +7791,278 @@
         "sha256": "68fd72f4b33f1256ba13a257c14084aa0eda7d45544d2748fc9075a0093a1e4f"
       }
     ]
+  },
+  {
+    "taskId": "realmicro210-eet-mannitol-balance",
+    "photo": {
+      "id": "h4162",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Sara Tejedor-Sanz, Eric T Stevens, Siliang Li, Peter Finnegan, James Nelson, Andre Knoesen, Samuel H Light, Caroline M Ajo-Franklin, Maria L Marco (2022), eLife",
+      "url": "https://doi.org/10.7554/eLife.70684",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 2400,
+      "height": 3650,
+      "alt": "Подлинные фотографии индикаторных проб восстановления железа и овощного сока, графики тока, содержания АТФ, NAD⁺/NADH, метаболитов брожения, кислотности и генетических контролей.",
+      "adaptation": "Исходные Fig.1, 3, 3S2, 4, 4S1, 4S3, 5A–F, 5S1, 5S2, 6. Равномерное масштабирование, внешние русские заголовки. Fig.5G (итоговая схема авторов) исключена; Fig.1B и элемент Fig.6A являются схемами авторов, остальные указанные фотографии/графики — эксперимент. Без синтетических микрофотографий."
+    },
+    "path": "source/histo/h4162.jpg",
+    "sha256": "a60adb3494bf164b83b674c5b804d4a0fcd26afff791c0b2551f4b6584f8e0f3",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig1-v2.tif/full/full/0/default.jpg",
+        "sha256": "3488ad8ea2f76231eeabbf4d303a0909d0db944573cb02050ba3a769cfb1a8d8"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig3-v2.tif/full/full/0/default.jpg",
+        "sha256": "7a2d9ff9a1becb4816a624d16093054ea469ff685c414384d41f45f3829c4405"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig3-figsupp2-v2.tif/full/full/0/default.jpg",
+        "sha256": "26ceacfb7060286f295a0b2a11bedb6eab0ba30d4daa122f5e829cba2ee72fd0"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig4-v2.tif/full/full/0/default.jpg",
+        "sha256": "fbd4790e4919e28b9395ac16497df518f2485aa16c97dc2dc30528a875f6b5b6"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig4-figsupp1-v2.tif/full/full/0/default.jpg",
+        "sha256": "28fdcadce87a746d64de54c263659bafd83c5cdbd8ba30c52521e9978064cc09"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig4-figsupp3-v2.tif/full/full/0/default.jpg",
+        "sha256": "1aaf78db1d547406999bbf7542ecdee2f8c34afbcba3c737e681df16112c85dd"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig5-v2.tif/full/full/0/default.jpg",
+        "sha256": "75aadeef832b1a9bed6b3be555b8c961bb11fe019b6840987e631249563b352b"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig5-figsupp1-v2.tif/full/full/0/default.jpg",
+        "sha256": "6610999008fbb562158409e9b4bb85649196361c8b97f2e4b5dfb6c6ed7d1a0e"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig5-figsupp2-v2.tif/full/full/0/default.jpg",
+        "sha256": "50d15ef458abb58a58c0204ff1dd82013f14aeb6ec652ef09094bc422c55329e"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/70684%2Felife-70684-fig6-v2.tif/full/full/0/default.jpg",
+        "sha256": "3283a7ca460c6f2b54a934572b06e5a6e06563bd00be5911cdb1e3d8b9095b77"
+      }
+    ]
+  },
+  {
+    "taskId": "invnewb08-realv1-quality210",
+    "previousTaskId": "invnewb08-realv1",
+    "previousTaskSHA256": "f827cb4d65a4251266edaf3466c8106920205845ac53d32447486f098eb9fb2c",
+    "photo": {
+      "id": "h4165",
+      "kind": "scientific-illustration",
+      "author": "CDC DPDx",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Fasciola_LifeCycle_2013.png",
+      "width": 1136,
+      "height": 918,
+      "alt": "Официальный цикл печёночного сосальщика CDC: нейтральные буквенные узлы, исходные стрелки, моллюск, растительность, человек и жвачные.",
+      "adaptation": "Исходная официальная иллюстрация h3208 увеличена пропорционально; только десять маленьких кругов с исходными номерами заменены буквами. Подписи CDC и изображения сохранены. Нижняя русская подпись объясняет адаптацию. Никаких синтезированных анатомических картинок."
+    },
+    "path": "source/histo/h4165.jpg",
+    "sha256": "814ad10f757b9846692f1de05a7d69782bf5813e8d63249e8195dc8bde2b2c3a",
+    "originals": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Fasciola_LifeCycle_2013.png",
+        "sha256": "4f0423d474f533f0d37c7a095ae91eb204842ab9d4efb2707eb4cdd908500e2d",
+        "description": "Ранее сохранённая оригинальная иллюстрация h3208.jpg, без изменения содержания; метки заменены в новой копии"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://www.cdc.gov/dpdx/fascioliasis/index.html",
+        "description": "Официальное описание ветвлений и жизненного цикла. Все расчётные числа придуманы для математической модели."
+      }
+    ]
+  },
+  {
+    "taskId": "invnewb07-realv1-quality210",
+    "previousTaskId": "invnewb07-realv1",
+    "previousTaskSHA256": "c559a37c6534302302f5a0d0e8c143508080c91c47c0ebbadaa84c90b92ad9fc",
+    "photo": {
+      "id": "h4160",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Carolina De Marco Verissimo, Heather L. Jewhurst, József Dobó, Péter Gál, John P. Dalton & Krystyna Cwiklinski (2022)",
+      "url": "https://doi.org/10.1371/journal.ppat.1010226",
+      "alt": "Подлинные конфокальные препараты молодого печёночного сосальщика, сравнение MBL до/после фиксации, исходный блот с отрицательным контролем и контрольные графики.",
+      "adaptation": "Fig.2: две колонки Fixed-FhCL3/Fixed-ConA выделены и переставлены как X/Y, названия исходных маркеров удалены над кадрами; на их внутренние плоскости добавлены нейтральные метки 1–4. В II помещены rhMBL-MBL и Fixed(rhMBL)-MBL, на которых нет исходных букв-ответов; исходный сигнал не изменён. Линейки сохранены. Fig.3B целиком; Fig.3A только первые две контрольные колонки каждого покрытия без интервенционных столбцов, единая вертикальная шкала и одинаковый масштаб вырезок; удалены неполные скобки статистических сравнений с исключёнными столбцами, столбцы и усики ошибок сохранены. Fig.1A–C целиком (верхний ряд). Русские заголовки добавлены; данные не изменены.",
+      "width": 2025,
+      "height": 2005
+    },
+    "path": "source/histo/h4160.jpg",
+    "sha256": "1fb1839f0159d8e056419f2aa5876af0de917ed26f6786fb5d821c527a4b2cb5",
+    "originals": [
+      {
+        "figure": 2,
+        "url": "https://journals.plos.org/plospathogens/article/figure/image?size=large&id=10.1371/journal.ppat.1010226.g002",
+        "sha256": "daae9ecab08feddcabded271944de2c3bddd2a298f83557703ed5288f01a4d58"
+      },
+      {
+        "figure": 3,
+        "url": "https://journals.plos.org/plospathogens/article/figure/image?size=large&id=10.1371/journal.ppat.1010226.g003",
+        "sha256": "445b55516ee1d224d1b30b1675c1eeca0e47d91c355ed7343794907f03169873"
+      },
+      {
+        "figure": 1,
+        "url": "https://journals.plos.org/plospathogens/article/figure/image?size=large&id=10.1371/journal.ppat.1010226.g001",
+        "sha256": "6ed2f4d94961e1c4340da7ccc58b278fe690f828b3d4c30c7c74bb7926562af6"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.ppat.1010226",
+        "download": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1010226&type=manuscript",
+        "sha256": "b34bf08f31d71a3c3b06b1f8d45c2ce20e377133b01e660f1cffff9ea209e7bb"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman205-titin-force",
+    "photo": {
+      "id": "h4123",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Yong Li, Anthony L Hessel, Andreas Unger, David Ing, Jannik Recker, Franziska Koser, Johanna K Freundt, Wolfgang A Linke (2020), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.64107",
+      "width": 3740,
+      "height": 6674,
+      "alt": "Подлинные иммунофлуоресцентные и электронные микрофотографии волокон мышц, гели белков, кривые силы, маркировка титина на краю толстой нити, данные о дисперсии длин A-полосы.",
+      "adaptation": "Полные авторские Fig.1, 2, 4, 5, Fig.5 supplements 2 и 3, Fig.6, 7 сведены в две колонки, с пропорциональным масштабированием и русскими заголовками. Без генерации, перекраски или изменения осей и масштабных линеек. Исходные схемы I-A, II-A, III-A — объясняющие рисунки авторов, а не микрофотографии."
+    },
+    "path": "source/histo/h4123.jpg",
+    "sha256": "ef5f6b8cfe0e0bfb20deaf726792ecb8f0481f2135ae61b1a7999c8853261397",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig1-v2.jpg",
+        "sha256": "3af593762e9ab65424001fba1b7312367af968861acab6219d43a95620e2eab4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig2-v2.jpg",
+        "sha256": "979ca416de170477f78fc832a26ed40578b784d407bcba558212a10953608011"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig4-v2.jpg",
+        "sha256": "c770dc087079441611121a687e6ba3cef610b626b9fdb270fafe129325ccf165"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig5-v2.jpg",
+        "sha256": "35b527900520de0f905fb28f5ef96bacb06b6dbed5a23e51e1930f3f9155c9b4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig5-figsupp2-v2.jpg",
+        "sha256": "4c836232141f6e6d02773302f6d513925f1bfe02c1c0e7e74a3f3f1bf2009005"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig5-figsupp3-v2.jpg",
+        "sha256": "2e20d912a8e9b74f341c03ebee23f8b3e878291757f7c4df819837f186572b97"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig6-v2.jpg",
+        "sha256": "f67d7bf4d7e000a986ce4060fade85a76a1956ec6229cf8837d4e1451beeb993"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig7-v2.jpg",
+        "sha256": "b20e30cb494bea536868c89f067a5ea6ef3e38493fbcc60532fa0490dcbab7ab"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig1-data1-v2.xlsx",
+        "sha256": "ae3ba78b8a426fb7d49f3ea12f06932afa5b7f8607d2347091978966d648224a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig2-data1-v2.xlsx",
+        "sha256": "ab209130a00c5a6d35ebf5b6cd280529384072d7633695db23594d639fe62b4b"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig6-data1-v2.xlsx",
+        "sha256": "3fe3526c6873046a323b4fc26695aa876b5db0c2e5dd960552cbdb7e3f078d5c"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/64107/elife-64107-fig7-data1-v2.xlsx",
+        "sha256": "525e34f2351a329ca66d8b5a435484f9b9fa3a57a130046d675cfaeb12e99e7c"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman210-ncx-icc",
+    "photo": {
+      "id": "h4163",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Zheng, Haifeng, Drumm, Bernard T., Zhu, Mei Hong, Xie, Yeming, O’Driscoll, Kate E., Baker, Salah A., Perrino, Brian A., Koh, Sang Don, Sanders, Kenton M. (2020), Frontiers in Physiology",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fphys.2020.00230",
+      "width": 4230,
+      "height": 6393,
+      "alt": "Подлинные кривые STIC и slow-wave currents, контроль ANO1 и кальциевых каналов, живые изображения сети ICC с картами кальциевых событий, иммуноблоты и PLA, отдельно обозначенная гипотетическая модель.",
+      "adaptation": "Полные авторские Fig.3–12 сведены в три колонки с пропорциональным масштабированием и русскими заголовками. Без генерации, перекраски или изменения осей и масштабных линеек. X (Fig.12) — явно обозначенная гипотетическая схема авторов, не экспериментальное фото; VII содержит оригинальные микрофотографии, тепловые карты и временные ряды, IX — оригинальную микроскопию и блоты."
+    },
+    "path": "source/histo/h4163.jpg",
+    "sha256": "950d22cfcdd9ab8a6a2b7295cb6133c5587b9e7c4b2b0e8ebddbdbffb71f12fb",
+    "originals": [
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g003.webp",
+        "sha256": "06fe45a65506e0ecee46d087a83dac24e5025894daef37efcba86d8f932dbefc"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g004.webp",
+        "sha256": "68ae3ec5f4f1523cb3d3f64bbd3f528e2e8f0b9c6369f748f8e19ebc1042d9e8"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g005.webp",
+        "sha256": "872c377cae88c6d08a05cff200a612d23873ed8c64a1cd94287a2abd8b3f126a"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g006.webp",
+        "sha256": "2f680a80fa0cccd4467a775a2c75c3d46bef4864ce5375ff243ee93fbc9e1b34"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g007.webp",
+        "sha256": "e2683059400d3ada937c13fa360e5a12394efe5ada19a74dc9a75059f3153803"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g008.webp",
+        "sha256": "64000d33a8332765ac2cbff11b4983dad13c9802559c72841b465877ef9299cc"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g009.webp",
+        "sha256": "1316cf6b86bd444ed71f54adba3e23225a2d55ff2e53a6c379017afc36153b9b"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g010.webp",
+        "sha256": "9ee04e98ac18aba5f1d4b7c5f6bdbdc1f63237f9649c356f0a37fbf80b4d0911"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g011.webp",
+        "sha256": "31bbc0c1ef4add6525f7913f6a9bcd453873b7cc31e2cfe140e4610fb0103c47"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/513023/xml-images/fphys-11-00230-g012.webp",
+        "sha256": "629bdc37444cc33538c2f0f4a92c611513bb22b82bfa45c528cfcd2952a984c8"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2020.00230/full",
+        "sha256": "e7f846f48b34b302ed99810c10c677a6b61167ca2ddcd65f4350b654b331c483",
+        "note": "Опубликованные средние из текста, не raw XLSX. Индивидуальные данные по запросу к авторам."
+      }
+    ]
   }
 ]

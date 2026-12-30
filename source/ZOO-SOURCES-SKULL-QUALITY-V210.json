@@ -1,0 +1,390 @@
+{
+  "assets": [
+    {
+      "file": "skulls/v210-beaver-front.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Castor_fiber_01_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Castor_fiber_01_MWNH_1717.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Castor_fiber_01_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "2b3cfbd829195c8c3afa0e6e6796459a4b0ddcc9b04623364a773546f0f06787",
+      "crop": [
+        1117,
+        235,
+        3316,
+        2747
+      ],
+      "size": [
+        1401,
+        1600
+      ],
+      "sha256": "21d46c93b05ec6c36753c6fa19c423c4c8ddd46a4926f18c93a0bfb979750a4a",
+      "bytes": 174558
+    },
+    {
+      "file": "skulls/v210-beaver-side.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Castor_fiber_02_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Castor_fiber_02_MWNH_1717.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Castor_fiber_02_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "ec50f0e80bd70d087a6df11159b6a2fb4e878c94cc2aaa931775e953b36cb061",
+      "crop": [
+        436,
+        101,
+        3462,
+        2703
+      ],
+      "size": [
+        1800,
+        1548
+      ],
+      "sha256": "184fecdbf1f7190c80e7059dfa2794b808224c0b2c0198942b253ca10216dff3",
+      "bytes": 195604
+    },
+    {
+      "file": "skulls/v210-beaver-teeth.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Castor_fiber_03_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Castor_fiber_03_MWNH_1717.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Castor_fiber_03_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "1c9fddd1912b25a7a008289fe1282bc2a92b539a967d87fd3c3d9755e191a70e",
+      "crop": [
+        123,
+        89,
+        3629,
+        2770
+      ],
+      "size": [
+        1800,
+        1376
+      ],
+      "sha256": "96ca8d7fcccf77906ef4371fdf5cb656f9a9228da8b758836f456de3d3f06322",
+      "bytes": 177314
+    },
+    {
+      "file": "skulls/v210-beaver-oblique.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Castor_fiber_04_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Castor_fiber_04_MWNH_1717.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Castor_fiber_04_MWNH_1717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "fa181fc3b85ed2a990ca3d943feee20ed903612973c4d50e916283bcb642f6a4",
+      "crop": [
+        678,
+        164,
+        2998,
+        2617
+      ],
+      "size": [
+        1513,
+        1600
+      ],
+      "sha256": "909438ebcbb314b654d4871305ce33d4cabd75041050b1eb7d877f04399ef1ed",
+      "bytes": 245584
+    },
+    {
+      "file": "skulls/v210-hamster-front.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cricetus_cricetus_01_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cricetus_cricetus_01_MWNH_244.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cricetus_cricetus_01_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "739a7261c21278592502e887fcc66ecdad19930d6dc9b084bbca367ef11e1631",
+      "crop": [
+        1731,
+        1340,
+        2736,
+        2345
+      ],
+      "size": [
+        1005,
+        1005
+      ],
+      "sha256": "faa4362ca338e98839ceabd5f52df61a1d329da5c19296b1bc7c6b15796f24a9",
+      "bytes": 76888
+    },
+    {
+      "file": "skulls/v210-hamster-side.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cricetus_cricetus_02_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cricetus_cricetus_02_MWNH_244.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cricetus_cricetus_02_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "9cdf5e788363b4621dcf60be56e7f73474c6d02bb619f4afdedb58a7c9da282e",
+      "crop": null,
+      "size": [
+        1642,
+        972
+      ],
+      "sha256": "3d2598076557ed528af1c7d7acae5181b7159b6262c50c9337074f698d312be9",
+      "bytes": 100544
+    },
+    {
+      "file": "skulls/v210-hamster-teeth.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cricetus_cricetus_03_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cricetus_cricetus_03_MWNH_244.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cricetus_cricetus_03_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "e183c126145c5eb3c8c252359878712a04984eea633e9dc188a998ff1b15960e",
+      "crop": [
+        860,
+        536,
+        3283,
+        2412
+      ],
+      "size": [
+        1800,
+        1394
+      ],
+      "sha256": "7046867e2fb004eafcd3339f19b82dd35a13512ab5e24896c580245ee787e4c7",
+      "bytes": 235926
+    },
+    {
+      "file": "skulls/v210-hamster-oblique.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cricetus_cricetus_04_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cricetus_cricetus_04_MWNH_244.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cricetus_cricetus_04_MWNH_244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "490d947702168b0241ba720fda2ac9d37724aa3bd5bf7ca69e9f8f43775f5f6d",
+      "crop": [
+        1619,
+        1128,
+        3071,
+        2368
+      ],
+      "size": [
+        1452,
+        1240
+      ],
+      "sha256": "df73b62a5fdcbe0792b5728177f94cbf15f4e46fc56e28983e15fc69ea72dc35",
+      "bytes": 123426
+    },
+    {
+      "file": "skulls/v210-dormouse-side.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/Glis_glis_01_MWNH_911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Glis_glis_01_MWNH_911.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/7/71/Glis_glis_01_MWNH_911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "cdec6b705ca7fae27c90ecf678ccce1c6dc6222eba5bd8892dcbd0ed9a216675",
+      "crop": [
+        681,
+        871,
+        3328,
+        2290
+      ],
+      "size": [
+        1800,
+        965
+      ],
+      "sha256": "de6045bb42a45b73e162af1ea6a1987bb149b948cc4910008198c793121fb0a9",
+      "bytes": 90022
+    },
+    {
+      "file": "skulls/v210-dormouse-teeth.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Glis_glis_02_MWNH_911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Glis_glis_02_MWNH_911.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Glis_glis_02_MWNH_911.jpg/3840px-Glis_glis_02_MWNH_911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "rawSHA256": "147476715621f78c915b5287c3390610593462a285475caa04ba48dfc61bade3",
+      "crop": [
+        70,
+        100,
+        3520,
+        2460
+      ],
+      "size": [
+        1800,
+        1231
+      ],
+      "sha256": "217f38bed03c556c6dd8581c7a1b1fca506989eb505d9e0cb063b469b99aa1d6",
+      "bytes": 197710
+    },
+    {
+      "file": "skulls/v210-dormouse-oblique.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Glis_glis_03_MWNH_911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Glis_glis_03_MWNH_911.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Glis_glis_03_MWNH_911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "rawSHA256": "0707da0e5f7e33e9011354a8832c9484733fcf5044166d060013b57b95adfe02",
+      "crop": [
+        960,
+        804,
+        3015,
+        2334
+      ],
+      "size": [
+        1800,
+        1340
+      ],
+      "sha256": "693be57aa53abcde0d5fe408244d4841ce56fd9f40af69cd909efecea735b6ec",
+      "bytes": 117038
+    },
+    {
+      "file": "skulls/v210-muskrat-front.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ondatra_zibethica_01_MWNH_873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ondatra_zibethica_01_MWNH_873.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ondatra_zibethica_01_MWNH_873.jpg/3840px-Ondatra_zibethica_01_MWNH_873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "rawSHA256": "309e1308015fc73da7ecd1c82531cc5a498c05edc457b30df995c88f8dcef6f9",
+      "crop": [
+        1240,
+        760,
+        2540,
+        2180
+      ],
+      "size": [
+        1300,
+        1420
+      ],
+      "sha256": "b773a8661cde545f615635bd995bb90b4484e73bd42e34db2503e4b3b362484e",
+      "bytes": 104152
+    },
+    {
+      "file": "skulls/v210-muskrat-teeth.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Ondatra_zibethica_03_MWNH_873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ondatra_zibethica_03_MWNH_873.jpg",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ondatra_zibethica_03_MWNH_873.jpg/1280px-Ondatra_zibethica_03_MWNH_873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "rawSHA256": "f9b20c9bc187a90ed5ff1d68a486b2cea11137d4b92a39a26a88625a663b518d",
+      "crop": [
+        123,
+        98,
+        866,
+        721
+      ],
+      "size": [
+        743,
+        623
+      ],
+      "sha256": "b4add45b2aa1049ba61f15389bde83857d34620cdf0720232d8f01a08a24c231",
+      "bytes": 58338
+    },
+    {
+      "file": "skulls/v210-rabbit-dorsal.webp",
+      "source": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=05e2aaa4-d552-47bf-a036-f55e40826376",
+      "sourcePage": "https://www.gbif.org/occurrence/1272780529",
+      "institution": "Museums Victoria",
+      "author": "Rawlinson, Marnie | Accurso, Cathy | Walker, Ken",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rawSource": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=05e2aaa4-d552-47bf-a036-f55e40826376",
+      "rawSHA256": "4354e1b99b6e9055313bf22704efeb283d9f9de79775ced5a5c2a4ad89a2ab04",
+      "crop": null,
+      "size": [
+        650,
+        630
+      ],
+      "sha256": "5a80672102870c8369440dbf660ddbd3f9a369773ba3cd76fd57ec5514c2ecd6",
+      "bytes": 37988
+    },
+    {
+      "file": "skulls/v210-rabbit-ventral.webp",
+      "source": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=edbef26a-b901-4be4-ae05-16db78e52938",
+      "sourcePage": "https://www.gbif.org/occurrence/1272780529",
+      "institution": "Museums Victoria",
+      "author": "Rawlinson, Marnie | Accurso, Cathy | Walker, Ken",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rawSource": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=edbef26a-b901-4be4-ae05-16db78e52938",
+      "rawSHA256": "a6f52b3b8353e14bcf50f8a22fbca8988965539104f9aeffbd77d4fd56c87111",
+      "crop": null,
+      "size": [
+        650,
+        606
+      ],
+      "sha256": "c9b46922cecaed102f3a554476e41ef03fc69bf97fd56dbb642181546d853685",
+      "bytes": 39304
+    },
+    {
+      "file": "skulls/v210-rabbit-lateral.webp",
+      "source": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=53581a59-3a15-4685-b261-d584ac09cd12",
+      "sourcePage": "https://www.gbif.org/occurrence/1272780529",
+      "institution": "Museums Victoria",
+      "author": "Rawlinson, Marnie | Accurso, Cathy | Walker, Ken",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rawSource": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=53581a59-3a15-4685-b261-d584ac09cd12",
+      "rawSHA256": "bb9686959bf60d45ef028445912848613882e65ff969b4c1c23e72eab2333420",
+      "crop": null,
+      "size": [
+        650,
+        434
+      ],
+      "sha256": "2b747aa64429bb924cf303a50b25ff5e09a0630e7f29e764ede7a88016b02596",
+      "bytes": 36964
+    }
+  ],
+  "revisions": [
+    {
+      "oldID": "skull-33",
+      "newID": "skull-33-v210",
+      "historicalName": "Castor fiber",
+      "page": 76,
+      "rank": "genus"
+    },
+    {
+      "oldID": "skull-36",
+      "newID": "skull-36-v210",
+      "historicalName": "Cricetus cricetus",
+      "page": 110,
+      "rank": "genus"
+    },
+    {
+      "oldID": "skull-37-v2",
+      "newID": "skull-37-v210",
+      "historicalName": "Glis glis",
+      "page": 88,
+      "rank": "genus"
+    },
+    {
+      "oldID": "skull-27",
+      "newID": "skull-27-v210",
+      "historicalName": "Oryctolagus cuniculus",
+      "page": 68,
+      "rank": "genus"
+    },
+    {
+      "oldID": "skull-31",
+      "newID": "skull-31-v210",
+      "historicalName": "Ondatra zibethica",
+      "page": 124,
+      "rank": "species"
+    }
+  ],
+  "strictCoverageIncrement": 1
+}

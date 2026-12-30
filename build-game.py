@@ -164,7 +164,7 @@ for q in contrast:
     assert re.fullmatch(r'[a-z0-9-]{4,80}',q['id']) and q['group'] in ('bird','skull')
     assert len(q['stationIds'])==len(q['photos'])==len(q['photoSets'])==2 and len(set(q['stationIds']))==2 and len(set(q['photos']))==2
     for station,img,views in zip(q['stationIds'],q['photos'],q['photoSets']):
-        x=zoo_by_id[station];assert x['group']==q['group'] and not x.get('retired') and 1<=len(views)<=4 and img==views[0] and len(set(views))==len(views)
+        x=zoo_by_id[station];assert x['group']==q['group'] and (not x.get('retired') or (q.get('historicalPhotoReference') is True and x.get('legacyRoundSafe') is True)) and 1<=len(views)<=4 and img==views[0] and len(set(views))==len(views)
         assert all(v in [a['file'] for a in x['images']] for v in views)
     assert 2<=len(q['questions'])<=3 and all(isinstance(q[k],str) and q[k] for k in ['title','prompt','comparison','limits'])
     for f in q['questions']:

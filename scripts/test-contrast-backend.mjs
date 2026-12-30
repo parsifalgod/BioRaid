@@ -12,10 +12,11 @@ async function req(path,{id='user-A',body,orig=origin}={}){
 const pairs=JSON.parse(readFileSync(new URL('../source/zoo-contrasts.json',import.meta.url),'utf8'));
 const zoo=JSON.parse(readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));
 assert.equal(pairs.length,48);assert.equal(pairs.reduce((n,q)=>n+q.questions.length,0),138);
+assert.deepEqual(pairs.filter(q=>q.historicalPhotoReference).map(q=>q.id),['skull-contrast-wave27-10']);
 assert.equal(pairs.filter(q=>q.group==='bird').length,26);assert.equal(pairs.filter(q=>q.group==='skull').length,22);
 for(const q of pairs){
  assert.equal(q.stationIds.length,2);assert.equal(q.photos.length,2);assert.equal(q.photoSets.length,2);
- for(let i=0;i<2;i++){const s=zoo.find(x=>x.id===q.stationIds[i]);assert(s&&!s.retired&&s.group===q.group);assert.equal(q.photos[i],q.photoSets[i][0]);assert(q.photoSets[i].every(f=>s.images.some(x=>x.file===f)));}
+ for(let i=0;i<2;i++){const s=zoo.find(x=>x.id===q.stationIds[i]);assert(s&&(!s.retired||(q.historicalPhotoReference===true&&s.legacyRoundSafe===true))&&s.group===q.group);assert.equal(q.photos[i],q.photoSets[i][0]);assert(q.photoSets[i].every(f=>s.images.some(x=>x.file===f)));}
  for(const f of q.questions){assert(Number.isInteger(f.answer)&&f.answer>=0&&f.answer<f.options.length&&f.explanation);}
 }
 assert.equal((await req('/api/zoo-contrast',{id:null})).status,401);

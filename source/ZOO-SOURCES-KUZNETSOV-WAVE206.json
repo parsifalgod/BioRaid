@@ -1,0 +1,992 @@
+{
+  "birds/zoo-b868-a.webp": {
+    "source": "https://bellatlas-images.s3.msi.umn.edu/MMNH_Birds/00048/048040_S_lg.jpg",
+    "catalog": "048040",
+    "occurrence": 2266015345,
+    "scientificName": "Calidris melanotos (Vieillot, 1819)",
+    "rightsHolder": "bellbirds",
+    "creator": null,
+    "institution": "Bell Museum, University of Minnesota",
+    "originalSha256": "1d34aa5eed9a29f1ab1f3dd8d4b6f36b7bc986e09b851f0884fe0349445237cd",
+    "sha256": "69289fc69ffd94d2429c79b1bc1113c6bddc00b465e12de7020df9791a50d61e",
+    "size": [
+      1200,
+      339
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "Round Skin",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      48,
+      81,
+      352,
+      167
+    ],
+    "maskPreview": [
+      [
+        [
+          72,
+          139
+        ],
+        [
+          91,
+          137
+        ],
+        [
+          88,
+          218
+        ],
+        [
+          61,
+          218
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      267
+    ]
+  },
+  "birds/zoo-b868-b.webp": {
+    "source": "https://bellatlas-images.s3.msi.umn.edu/MMNH_Birds/00048/048040_V_lg.jpg",
+    "catalog": "048040",
+    "occurrence": 2266015345,
+    "scientificName": "Calidris melanotos (Vieillot, 1819)",
+    "rightsHolder": "bellbirds",
+    "creator": null,
+    "institution": "Bell Museum, University of Minnesota",
+    "originalSha256": "4f1b74d14fc2632668e5184c4153372c470ca3235bc9b769aaec1946a80b5807",
+    "sha256": "16801278c0f93219dc9fa87cd1cb9f24423aa54436d8f479071addee14de4b35",
+    "size": [
+      1200,
+      309
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "Round Skin",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      56,
+      88,
+      358,
+      166
+    ],
+    "maskPreview": [
+      [
+        [
+          73,
+          143
+        ],
+        [
+          104,
+          145
+        ],
+        [
+          88,
+          226
+        ],
+        [
+          60,
+          227
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      267
+    ]
+  },
+  "birds/zoo-b869-a.webp": {
+    "source": "https://images.collections.yale.edu/iiif/2/ypm:68c49f79-73ba-4147-9fd3-cd429723b949/full/full/0/default.jpg",
+    "catalog": "YPM ORN 152604",
+    "occurrence": 2460523696,
+    "scientificName": "Calidris bairdii (Coues, 1861)",
+    "rightsHolder": "Yale Peabody Museum",
+    "creator": "Florence S. McBride",
+    "institution": "Yale Peabody Museum",
+    "originalSha256": "15f687192493306bbfe18dae0d1b68573915b5d02d3f84cb11011a37e8163d6a",
+    "sha256": "5189de4fb5fbb1504abd3914271d7a30ee1f2a7c95ad7d3ba27b8fef118085d3",
+    "size": [
+      1144,
+      1100
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin, mounted",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      55,
+      18,
+      400,
+      350
+    ],
+    "maskPreview": [],
+    "previewSize": [
+      400,
+      360
+    ]
+  },
+  "birds/zoo-b869-b.webp": {
+    "source": "https://images.collections.yale.edu/iiif/2/ypm:cca0b7bf-0a4c-46ce-b3ad-0436ca3ebb41/full/full/0/default.jpg",
+    "catalog": "YPM ORN 152604",
+    "occurrence": 2460523696,
+    "scientificName": "Calidris bairdii (Coues, 1861)",
+    "rightsHolder": "Yale Peabody Museum",
+    "creator": "Florence S. McBride",
+    "institution": "Yale Peabody Museum",
+    "originalSha256": "a3ed9385469cfa766cd76ca32b15e6058dc9d3851e96c0288cd7b77dff7e30dd",
+    "sha256": "c8f17bfd4ba272fbd17ccf410ee1a6f8356921bff337530a1937e1796eb14b40",
+    "size": [
+      1200,
+      651
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin, mounted",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      50,
+      61,
+      400,
+      251
+    ],
+    "maskPreview": [],
+    "previewSize": [
+      400,
+      268
+    ]
+  },
+  "birds/zoo-b870-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.145653_2/format/large",
+    "catalog": "RMNH.AVES.145653",
+    "occurrence": 2433930232,
+    "scientificName": "Oenanthe picata (Blyth, 1847)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "d67a2ad9b0b34414d35d6a3f838fb428755f1dddd062c832b96f51fe9bef429c",
+    "sha256": "4e58ff6a8fd9020dd6bcf206d350cf4093e8ef781c4f877b6fb44eeaabcead02",
+    "size": [
+      1200,
+      354
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      2,
+      84,
+      301,
+      172
+    ],
+    "maskPreview": [
+      [
+        [
+          210,
+          89
+        ],
+        [
+          218,
+          60
+        ],
+        [
+          354,
+          77
+        ],
+        [
+          354,
+          130
+        ],
+        [
+          234,
+          119
+        ]
+      ],
+      [
+        [
+          222,
+          144
+        ],
+        [
+          257,
+          130
+        ],
+        [
+          295,
+          151
+        ],
+        [
+          296,
+          168
+        ],
+        [
+          256,
+          184
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b870-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.145653_1/format/large",
+    "catalog": "RMNH.AVES.145653",
+    "occurrence": 2433930232,
+    "scientificName": "Oenanthe picata (Blyth, 1847)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "1f7913e28b71ba048d7466ea40856ec93df2c6cbb4720638a2b6db8ec4c290e6",
+    "sha256": "1c6c698c6560b984ce8c819df2ffe767aa65e995803caf196d4e03ac2011e3a8",
+    "size": [
+      1200,
+      638
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      43,
+      38,
+      331,
+      191
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          168,
+          0
+        ],
+        [
+          168,
+          53
+        ],
+        [
+          0,
+          53
+        ]
+      ],
+      [
+        [
+          96,
+          156
+        ],
+        [
+          101,
+          135
+        ],
+        [
+          158,
+          138
+        ],
+        [
+          166,
+          176
+        ],
+        [
+          127,
+          178
+        ]
+      ],
+      [
+        [
+          116,
+          194
+        ],
+        [
+          336,
+          194
+        ],
+        [
+          336,
+          239
+        ],
+        [
+          116,
+          239
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b871-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.145616_2/format/large",
+    "catalog": "RMNH.AVES.145616",
+    "occurrence": 2433930570,
+    "scientificName": "Oenanthe finschii finschii (Heuglin, 1869)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "fe1a03a1f51d0fbf94d49f3b01ed95e8c100561c34e4e83a576a731c99d850dd",
+    "sha256": "f6d7a4bd21c91332e3114e194697a28fc6bebdd462a75e3b77ed52dfbf8fc4e3",
+    "size": [
+      934,
+      1100
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (study skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      25,
+      12,
+      228,
+      251
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          154,
+          0
+        ],
+        [
+          154,
+          37
+        ],
+        [
+          0,
+          37
+        ]
+      ],
+      [
+        [
+          219,
+          18
+        ],
+        [
+          394,
+          18
+        ],
+        [
+          394,
+          59
+        ],
+        [
+          219,
+          59
+        ]
+      ],
+      [
+        [
+          210,
+          66
+        ],
+        [
+          270,
+          66
+        ],
+        [
+          270,
+          105
+        ],
+        [
+          210,
+          105
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b871-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.145616_1/format/large",
+    "catalog": "RMNH.AVES.145616",
+    "occurrence": 2433930570,
+    "scientificName": "Oenanthe finschii finschii (Heuglin, 1869)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "5179f073e22e1bae5da182728cedc948487d32f7845509d095cb33628cde9131",
+    "sha256": "9c754f9dc1feb67bd42621a84ada47430fb1acb596df7db33d8822994606736f",
+    "size": [
+      886,
+      1100
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (study skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      20,
+      13,
+      224,
+      266
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          155,
+          0
+        ],
+        [
+          155,
+          37
+        ],
+        [
+          0,
+          37
+        ]
+      ],
+      [
+        [
+          212,
+          32
+        ],
+        [
+          390,
+          32
+        ],
+        [
+          390,
+          86
+        ],
+        [
+          212,
+          86
+        ]
+      ],
+      [
+        [
+          180,
+          88
+        ],
+        [
+          240,
+          88
+        ],
+        [
+          240,
+          126
+        ],
+        [
+          180,
+          126
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b872-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.29140_2/format/large",
+    "catalog": "RMNH.AVES.29140",
+    "occurrence": 2434118082,
+    "scientificName": "Hippolais pallida elaeica (Lindermayer, 1843)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "c44ac95fe7369c7fb164066eb90b4ccccac6877654c2f0fbf776eeb073db6ad4",
+    "sha256": "f83162b275f8cbab7be5ae3dfdd8b15a2706ab58dd41edd406e472a504aeb729",
+    "size": [
+      1200,
+      504
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      46,
+      62,
+      384,
+      204
+    ],
+    "maskPreview": [
+      [
+        [
+          3,
+          80
+        ],
+        [
+          197,
+          80
+        ],
+        [
+          197,
+          140
+        ],
+        [
+          3,
+          140
+        ]
+      ],
+      [
+        [
+          185,
+          188
+        ],
+        [
+          391,
+          188
+        ],
+        [
+          391,
+          243
+        ],
+        [
+          185,
+          243
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b872-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.29140_1/format/large",
+    "catalog": "RMNH.AVES.29140",
+    "occurrence": 2434118082,
+    "scientificName": "Hippolais pallida elaeica (Lindermayer, 1843)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "6d0e8b56a2d90e2c7518b93d7b639714633fff6fb7054b63ad8b4d46354ca613",
+    "sha256": "c6cddc49c7a24190e64c42944f856abe33c4ff33be7dc3313a51bef7ac4834cd",
+    "size": [
+      1200,
+      983
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      18,
+      17,
+      294,
+      243
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          166,
+          0
+        ],
+        [
+          166,
+          35
+        ],
+        [
+          0,
+          35
+        ]
+      ],
+      [
+        [
+          165,
+          146
+        ],
+        [
+          388,
+          146
+        ],
+        [
+          388,
+          202
+        ],
+        [
+          165,
+          202
+        ]
+      ],
+      [
+        [
+          105,
+          203
+        ],
+        [
+          296,
+          203
+        ],
+        [
+          296,
+          262
+        ],
+        [
+          105,
+          262
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b873-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.138983_2/format/large",
+    "catalog": "RMNH.AVES.138983",
+    "occurrence": 2433917779,
+    "scientificName": "Locustella ochotensis (Middendorff, 1853)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "c68f4b62540444757c29a6d336cf97d2d2ba6d6975b384d317f83db8c6e2c8c2",
+    "sha256": "165f0741c0cc252537dcf1306bbf84339fa8362d5bae9d40be92cd892cebb6d9",
+    "size": [
+      1200,
+      555
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      79,
+      35,
+      371,
+      170
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          160,
+          0
+        ],
+        [
+          160,
+          40
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      [
+        [
+          26,
+          55
+        ],
+        [
+          86,
+          55
+        ],
+        [
+          86,
+          252
+        ],
+        [
+          26,
+          252
+        ]
+      ],
+      [
+        [
+          244,
+          161
+        ],
+        [
+          301,
+          161
+        ],
+        [
+          301,
+          201
+        ],
+        [
+          244,
+          201
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b873-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.138983_1/format/large",
+    "catalog": "RMNH.AVES.138983",
+    "occurrence": 2433917779,
+    "scientificName": "Locustella ochotensis (Middendorff, 1853)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "6e2937d47dc7fc62c26d3457e7ee8556637e8b662f5614d37579f7471bd2d4d9",
+    "sha256": "0d1b27104d42d71f2d2316c1b03a4a1f5d3b004ad1385e2aaaff51a6d2947bf7",
+    "size": [
+      1200,
+      835
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      29,
+      19,
+      341,
+      236
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          164,
+          34
+        ],
+        [
+          0,
+          34
+        ]
+      ],
+      [
+        [
+          224,
+          130
+        ],
+        [
+          281,
+          130
+        ],
+        [
+          281,
+          175
+        ],
+        [
+          224,
+          175
+        ]
+      ],
+      [
+        [
+          147,
+          195
+        ],
+        [
+          343,
+          195
+        ],
+        [
+          343,
+          254
+        ],
+        [
+          147,
+          254
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b874-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.258646_lat_right/format/large",
+    "catalog": "RMNH.AVES.258646",
+    "occurrence": 2980342304,
+    "scientificName": "Capella solitaria (Hodgson, 1831)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "2cc3d1341544eee417f918975adaac73283894903c32a4154caeda8733602824",
+    "sha256": "d338ede29ca83145e89dae4fe4f2d855e3326b6a6acc2a791583ae805675d85c",
+    "size": [
+      1080,
+      1095
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (mounted skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      69,
+      10,
+      294,
+      238
+    ],
+    "maskPreview": [
+      [
+        [
+          151,
+          194
+        ],
+        [
+          182,
+          194
+        ],
+        [
+          182,
+          239
+        ],
+        [
+          151,
+          239
+        ]
+      ],
+      [
+        [
+          200,
+          192
+        ],
+        [
+          263,
+          192
+        ],
+        [
+          263,
+          239
+        ],
+        [
+          200,
+          239
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      267
+    ]
+  },
+  "birds/zoo-b874-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.258646_lat_left/format/large",
+    "catalog": "RMNH.AVES.258646",
+    "occurrence": 2980342304,
+    "scientificName": "Capella solitaria (Hodgson, 1831)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "922953ac4a5299e4570793e38dd2e4470b757f0fd92075a456562a0d0cc9513e",
+    "sha256": "13b86ed6f8549d5e155745d5629e1fe7ce6030b9d8a23985d79eb947c4d4f420",
+    "size": [
+      1008,
+      927
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (mounted skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      110,
+      15,
+      320,
+      208
+    ],
+    "maskPreview": [],
+    "previewSize": [
+      400,
+      267
+    ]
+  },
+  "birds/zoo-b875-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.87043_7/format/large",
+    "catalog": "RMNH.AVES.87043",
+    "occurrence": 2434190705,
+    "scientificName": "Phalacrocorax capillatus (Temminck & Schlegel, 1849)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "153b5350b6fe4c299a7ec187def0b56870e208290010e4e5977d3bf50e2f483b",
+    "sha256": "25492ccfff7a9bb98f9ba18f0b2a332c3527e5f481038af5da1ee701ae524347",
+    "size": [
+      877,
+      1100
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (mounted skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      17,
+      56,
+      215,
+      304
+    ],
+    "maskPreview": [
+      [
+        [
+          80,
+          282
+        ],
+        [
+          96,
+          258
+        ],
+        [
+          103,
+          262
+        ],
+        [
+          94,
+          286
+        ]
+      ]
+    ],
+    "previewSize": [
+      254,
+      380
+    ]
+  },
+  "birds/zoo-b875-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.87043_5_BEWERKT/format/large",
+    "catalog": "RMNH.AVES.87043",
+    "occurrence": 2434190705,
+    "scientificName": "Phalacrocorax capillatus (Temminck & Schlegel, 1849)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "edbbfc2226866d2e1492989a23d057af9ef57bbf89f263419bae106d1b3e0e2a",
+    "sha256": "31fc7f1bd1e02ef8a869b902da138ba0f9d717d0bd9fbdd372a7e062faf41a70",
+    "size": [
+      1004,
+      843
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (mounted skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      98,
+      37,
+      307,
+      213
+    ],
+    "maskPreview": [],
+    "previewSize": [
+      400,
+      215
+    ]
+  }
+}
