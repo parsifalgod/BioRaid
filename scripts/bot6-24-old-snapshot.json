@@ -1,0 +1,95 @@
+{
+  "id": "bot6-24",
+  "track": "botany",
+  "title": "Два половых органа харовой водоросли",
+  "topic": "Глобула и нукула Chara",
+  "text": "Авторский учебный кейс; объекты и численные данные условные, если не указано иное. На зрелом гаплоидном талломе Chara у узлов вторичных ветвей образованы две структуры: A — округлая, содержит многочисленные нити, на которых развиваются подвижные мужские гаметы; B — яйцевидная, окружена спирально расположенными стерильными клетками и содержит крупную яйцеклетку. Эти органы не семязачатки.",
+  "fields": [
+    {
+      "type": "diagram",
+      "label": "Изучи авторскую схему и выполни соответствие",
+      "left": [
+        "A",
+        "B",
+        "Яйцеклетка B",
+        "Ооспора после оплодотворения"
+      ],
+      "right": [
+        "2n",
+        "Нукула (оогоний)",
+        "n",
+        "Глобула (антеридий)"
+      ],
+      "answer": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "explanation": "Глобула — мужской, нукула — женский гаметангий хары. Половые клетки возникают в гаплоидной фазе, после оплодотворения зигота диплоидна.",
+      "responseType": "match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\"><rect width=\"360\" height=\"200\" rx=\"8\" fill=\"#142238\"/><path d=\"M60 175V36 M60 100L150 66\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"155\" cy=\"57\" rx=\"20\" ry=\"34\" fill=\"#b68d52\" stroke=\"#fde68a\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"121\" r=\"26\" fill=\"#9b4858\" stroke=\"#f9a8d4\" stroke-width=\"3\"/><path d=\"M136 32Q155 44 174 38\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 43Q155 55 174 49\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 54Q155 66 174 60\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 65Q155 77 174 71\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 76Q155 88 174 82\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"172.0\" cy=\"121.0\" r=\"6\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"163.5\" cy=\"135.7\" r=\"6\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"146.5\" cy=\"135.7\" r=\"6\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"138.0\" cy=\"121.0\" r=\"6\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"146.5\" cy=\"106.3\" r=\"6\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"163.5\" cy=\"106.3\" r=\"6\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><path d=\"M178 57H230 M182 121H230\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"265\" y=\"57\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">B</text><text x=\"265\" y=\"121\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">A</text></svg>",
+      "alt": "Авторская условная схема. Хара: B яйцевидная структура со спирально расположенными клетками, A округлая структура с мужскими половыми клетками."
+    },
+    {
+      "type": "tf",
+      "label": "Матрица В/Н · Оцени выводы независимо",
+      "options": [
+        "Нукула Chara является семязачатком хвойного растения.",
+        "Гаметы Chara формируются мейозом из диплоидного спорофита типичного наземного растения.",
+        "После слияния гамет ооспора диплоидна.",
+        "Многоклеточное строение оболочек гаметангиев не доказывает их полную морфологическую гомологию всем гаметангиям эмбриофитов.",
+        "Глобула относится к мужским половым органам."
+      ],
+      "answer": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "explanation": "1 — оогоний водоросли; 2 — гаплоидный таллом; 3,4,5 — да.",
+      "olympPart": 2
+    },
+    {
+      "type": "choice",
+      "label": "Какой признак наиболее прямо различает A и B?",
+      "options": [
+        "Только зелёная окраска таллома",
+        "Тип образующихся половых клеток",
+        "Длина ризоидов",
+        "Размер всего растения"
+      ],
+      "answer": 1,
+      "explanation": "Репродуктивные органы определяются их клеточной функцией и строением."
+    }
+  ],
+  "why": "Морфология гаметангиев Chara, дополнение к прежнему вопросу филогении стрептофит. Визуализация — авторская условная схема, размеры и масштаб не реальные.",
+  "sources": [
+    {
+      "title": "Patterning and Evolution of the Land Plant Gametangia",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/737170"
+    },
+    {
+      "title": "OpenStax Biology 2e · Groups of Protists",
+      "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+    }
+  ],
+  "table": [
+    [
+      "Орган",
+      "Форма",
+      "Гамета"
+    ],
+    [
+      "A",
+      "Сферическая структура",
+      "Подвижная мужская"
+    ],
+    [
+      "B",
+      "Яйцевидная, спиральные клетки",
+      "Крупная яйцеклетка"
+    ]
+  ]
+}

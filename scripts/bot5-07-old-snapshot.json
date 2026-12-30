@@ -1,0 +1,96 @@
+{
+  "id": "bot5-07",
+  "track": "botany",
+  "title": "Колючие структуры трёх происхождений",
+  "topic": "Гомология защитных органов",
+  "text": "Авторский учебный кейс; объекты и численные данные условные, если не указано иное. Образец X имеет острый одревесневший орган в пазухе листа, с собственной проводящей системой, продолжает архитектуру побегов. Y острый орган заменяет лист и в его пазухе находится отдельная почка. Z поверхностный вырост эпидермы и подлежащих тканей, легко отделяется без глубокой связи с проводящей системой.",
+  "fields": [
+    {
+      "type": "diagram",
+      "label": "Изучи авторскую схему и выполни соответствие",
+      "left": [
+        "X",
+        "Y",
+        "Z",
+        "Критерий происхождения"
+      ],
+      "right": [
+        "Положение, онтогенез, проводящая связь",
+        "Колючка побега",
+        "Шип (эмергенц)",
+        "Колючка листового происхождения"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanation": "X — побег, Y — лист, Z — поверхностный вырост; одинаковая защитная форма не означает гомологию.",
+      "responseType": "match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\"><rect width=\"360\" height=\"200\" rx=\"8\" fill=\"#142238\"/><text x=\"60\" y=\"22\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">X</text><path d=\"M60 45V165\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"180\" y=\"22\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">Y</text><path d=\"M180 45V165\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"300\" y=\"22\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">Z</text><path d=\"M300 45V165\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 113Q29 107 15 85Q38 81 53 106\" fill=\"#2d785c\" stroke=\"#6ee7b7\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 105L96 63L64 114Z\" fill=\"#3b7653\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 105L84 77\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 110Q153 83 145 57L185 105Z\" fill=\"#2d785c\" stroke=\"#6ee7b7\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"187\" cy=\"103\" r=\"7\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><path d=\"M304 98L335 71Q332 99 306 113Z\" fill=\"#8a5579\" stroke=\"#f9a8d4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "alt": "Авторская условная схема. X — острый боковой побег в пазухе, Y — острый лист с пазушной почкой, Z — поверхностный шип."
+    },
+    {
+      "type": "tf",
+      "label": "Матрица В/Н · Оцени выводы независимо",
+      "options": [
+        "Шип розы — поверхностный вырост, а не преобразованный лист.",
+        "Пазушная почка может помочь установить листовую природу колючки.",
+        "Защитная функция может конвергентно возникать у различных органов.",
+        "Любая острая структура обязательно имеет узлы и междоузлия.",
+        "Колючки побегового и листового происхождения гомологичны как органы."
+      ],
+      "answer": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "explanation": "1,2,3 — да; 4 — нет; 5 — происхождения различны.",
+      "olympPart": 2
+    },
+    {
+      "type": "choice",
+      "label": "Как отличить Y от X при сомнении?",
+      "options": [
+        "Оценить только остроту",
+        "Посчитать хлоропласты в эпидермисе",
+        "Измерить только жёсткость",
+        "Проследить положение относительно пазушной почки и развитие зачатка"
+      ],
+      "answer": 3,
+      "explanation": "Органная гомология устанавливается по положению и онтогенезу."
+    }
+  ],
+  "why": "Сравнение защитных структур по происхождению, а не внешнему виду. Визуализация — авторская условная схема, размеры и масштаб не реальные.",
+  "sources": [
+    {
+      "title": "OpenStax Biology 2e · Stems",
+      "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+    },
+    {
+      "title": "OpenStax Biology 2e · Leaves",
+      "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+    }
+  ],
+  "table": [
+    [
+      "Объект",
+      "Положение / происхождение"
+    ],
+    [
+      "X",
+      "В пазухе листа"
+    ],
+    [
+      "Y",
+      "Вместо листа, почка в пазухе"
+    ],
+    [
+      "Z",
+      "Поверхностный вырост"
+    ]
+  ]
+}

@@ -4129,11 +4129,67 @@
         "page": 28,
         "speciesIdentification": "genus-only",
         "reviewNote": "Профиль клюва с крючком, длинная шея, вытянутый хвост и плавательные перепонки дают полезную диагностику баклана Phalacrocorax. Музейный экземпляр из Японии зарегистрирован как незрелый P. capillatus. Большой и уссурийский бакланы внешне сходны, особенно в молодых нарядах. Крупный вид головы полезен для изучения границы голой кожи, но её форма на чучеле меняется; строгий вид здесь не требуем. Исторический P. filamentosus соответствует современному P. capillatus."
+      },
+      {
+        "stationId": "zoo-b876",
+        "historicalName": "Phoenicurus auroreus",
+        "modernName": "Phoenicurus auroreus",
+        "page": 204,
+        "speciesIdentification": "verified-species",
+        "reviewNote": "Обе фотографии одного музейного взрослого самца Naturalis RMNH.AVES.58532. Важно сопоставить четыре участка: серебристый верх головы, чёрное горло и лицо, белое поле крыла, рыжие нижнюю часть тела и хвост. Такая комбинация соответствует P. auroreus, в том числе при сравнении с красноспинной и краснобрюхой горихвостками. Не нужно требовать точную площадь белого пятна, зависящую от положения перьев."
+      },
+      {
+        "stationId": "zoo-b877",
+        "historicalName": "Pericrocotus roseus",
+        "modernName": "Pericrocotus divaricatus",
+        "page": 171,
+        "speciesIdentification": "genus-only",
+        "reviewNote": "Тушка RMNH.AVES.124145, зарегистрирована Naturalis как Pericrocotus divaricatus divaricatus. Исторический P. roseus Кузнецова описан для Приамурья и Приморья и соответствует дальневосточной форме P. roseus divaricatus в советском ключе Дементьева 1937 года. Светлый низ, вытянутый хвост и рисунок головы дают полезный образ личинкоеда, но отдельные серые виды сходны; точные затылочные и хвостовые поля не полностью открыты. Засчитывается род, современный вид приведён по музею."
+      },
+      {
+        "stationId": "zoo-b878",
+        "historicalName": "Podoces panderi",
+        "modernName": "Podoces panderi",
+        "page": 179,
+        "speciesIdentification": "genus-only",
+        "reviewNote": "Naturalis RMNH.AVES.101668, тушка из Кызылкума. Светлая голова, чёрное пятно на горле/груди, контраст крыла и тёмный хвост согласуются с Podoces panderi. Исторический ключ СССР даёт хорошее различие от P. hendersoni. Однако в современной мировой фауне имеется близкая P. pleskei с чёрной отметиной на горле, а промеры по этим снимкам не стандартизированы. Поэтому засчитываем род Podoces, вид указан по каталогизированному экземпляру."
+      },
+      {
+        "stationId": "zoo-b879",
+        "historicalName": "Podoces hendersoni",
+        "modernName": "Podoces hendersoni",
+        "page": 179,
+        "speciesIdentification": "genus-only",
+        "reviewNote": "Старинный экземпляр RMNH.AVES.101669 из Яркенда, зарегистрированный Naturalis как P. hendersoni. Длинноватый клюв, песочное туловище, контрастное крыло и чёрный хвост образуют полезный образ саксаульной сойки. На снимках старого предмета типичное чёрное темя P. hendersoni не проверяется достоверно, поэтому признаку не приписывается его ожидаемое состояние. Не требуем строгий вид, принимаем Podoces."
+      },
+      {
+        "stationId": "zoo-b880",
+        "historicalName": "Cyanopica cyana",
+        "modernName": "Cyanopica cyanus",
+        "page": 178,
+        "speciesIdentification": "genus-only",
+        "reviewNote": "Музейная атрибуция Naturalis RMNH.AVES.140251: азиатская форма Cyanopica cyanus swinhoei. Чёрная шапочка, светлые горло и туловище, голубоватые крылья и длинный хвост надёжно дают Cyanopica. В современном понимании азиатский и иберийский виды различаются, в том числе по морфометрии и рисунку концов рулевых; оба ракурса не позволяют проверить все эти признаки. Засчитывается род. Историческое имя Cyanopica cyana изменено на современное C. cyanus."
+      },
+      {
+        "stationId": "zoo-b881",
+        "historicalName": "Hylocichla minima",
+        "modernName": "Catharus minimus",
+        "page": 205,
+        "speciesIdentification": "genus-only",
+        "reviewNote": "Три настоящих ракурса одной тушки Bell Museum 042627. Основной контраст бурого верха и пятнистой груди согласуется с малым дроздом Catharus minimus; на фото нет сильного рыжего контраста хвоста или широкого охристого глазного кольца. Близкий C. bicknelli часто не определяется однозначно даже у живых молчащих птиц. Засчитываем род Catharus, современное видовое имя дано по каталогу. Кузнецов использовал Hylocichla minima; современный род Hylocichla — не синоним всего Catharus."
+      },
+      {
+        "stationId": "zoo-b882",
+        "historicalName": "Phragamaticola aedon",
+        "modernName": "Arundinax aedon",
+        "page": 218,
+        "speciesIdentification": "family-only",
+        "reviewNote": "В музее Naturalis RMNH.AVES.136885 зарегистрирована Acrocephalus aedon, ныне Arundinax aedon. Старое имя в ключе Кузнецова — Phragamaticola aedon. Однотонный бурый верх, охристый низ, вытянутый хвост и заострённый клюв полезны для первичного сравнения камышевок, но снимки не показывают полностью профиль лица и стандартизированные признаки крыла. Принимаем семейство Acrocephalidae и ответ о невозможности надёжно определить род/вид. Вид по каталогу не считается строгим визуальным определением."
       }
     ],
-    "strictCount": 272,
+    "strictCount": 273,
     "candidateCount": 0,
-    "strictCountLowerBound": 272
+    "strictCountLowerBound": 273
   },
   "amphibian": {
     "denominator": 33,

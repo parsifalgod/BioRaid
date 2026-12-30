@@ -1,0 +1,78 @@
+{
+  "id": "bot5-09",
+  "track": "botany",
+  "title": "Какой орган запасает крахмал?",
+  "topic": "Метаморфозы подземных органов",
+  "text": "Авторский учебный кейс; объекты и численные данные условные, если не указано иное. Три образца: A имеет глазки-почки и укороченные междоузлия (как клубень картофеля); B — короткое донце и утолщённые листовые основания; C — утолщённый придаточный корень без узлов, листьев и глазков (как корневые клубни георгина).",
+  "fields": [
+    {
+      "type": "diagram",
+      "label": "Изучи авторскую схему и выполни соответствие",
+      "left": [
+        "A",
+        "B",
+        "C",
+        "Донце B"
+      ],
+      "right": [
+        "Стеблевой клубень",
+        "Луковица",
+        "Корневой клубень",
+        "Укороченная стеблевая ось"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Картофель — метаморфизированный побег; луковица имеет донце и листья; утолщённый корень не несёт настоящих узлов.",
+      "responseType": "match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\"><rect width=\"360\" height=\"200\" rx=\"8\" fill=\"#142238\"/><text x=\"55\" y=\"20\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">A</text><text x=\"180\" y=\"20\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">B</text><text x=\"305\" y=\"20\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">C</text><ellipse cx=\"55\" cy=\"102\" rx=\"39\" ry=\"48\" fill=\"#846345\" stroke=\"#fde68a\" stroke-width=\"3\"/><circle cx=\"36\" cy=\"86\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"69\" cy=\"68\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"81\" cy=\"112\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><circle cx=\"34\" cy=\"125\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><path d=\"M55 54Q40 38 25 36\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M149 147H211\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"180\" cy=\"99\" rx=\"30\" ry=\"46\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><ellipse cx=\"180\" cy=\"99\" rx=\"21\" ry=\"37\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><ellipse cx=\"180\" cy=\"99\" rx=\"13\" ry=\"29\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><path d=\"M157 149l-6 28\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 149l-6 28\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M181 149l-6 28\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M194 149l-6 28\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M204 149l-6 28\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M305 44V80\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M305 80Q277 95 284 140Q293 165 305 178Q317 165 326 140Q333 95 305 80Z\" fill=\"#785d43\" stroke=\"#93c5fd\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "alt": "Авторская условная схема. A — утолщённый стебель с глазками, B — донце и мясистые листья, C — утолщённый корень без глазков."
+    },
+    {
+      "type": "tf",
+      "label": "Матрица В/Н · Оцени выводы независимо",
+      "options": [
+        "Подземное положение доказывает корневую природу органа.",
+        "В луковице запас может находиться в мясистых листьях.",
+        "Корневой клубень и стеблевой клубень различаются происхождением.",
+        "Все запасающие органы обязательно являются гомологичными корнями.",
+        "Глазки A соответствуют почкам."
+      ],
+      "answer": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "explanation": "1 — подземные побеги существуют; 2,3,5 — да; 4 — запасают разные органы.",
+      "olympPart": 2
+    },
+    {
+      "type": "choice",
+      "label": "Что лучше подтверждает стеблевое происхождение A?",
+      "options": [
+        "Белый цвет мякоти",
+        "Рост под землёй",
+        "Повторение узлов, междоузлий и пазушных почек",
+        "Большое содержание крахмала"
+      ],
+      "answer": 2,
+      "explanation": "Метамерия побега диагностична; крахмал запасают и корни, и листья."
+    }
+  ],
+  "why": "Гомология запасающих органов. Визуализация — авторская условная схема, размеры и масштаб не реальные.",
+  "sources": [
+    {
+      "title": "OpenStax Biology 2e · Stems",
+      "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+    },
+    {
+      "title": "OpenStax Biology 2e · Roots",
+      "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+    }
+  ]
+}

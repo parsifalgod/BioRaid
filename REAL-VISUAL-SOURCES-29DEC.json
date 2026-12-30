@@ -8698,5 +8698,1260 @@
         "sha256": "b87af1681a5633d4611f543007f204bf9b02695ac0b1b53fe33ea0ac83f41237"
       }
     ]
+  },
+  {
+    "taskId": "bot6-18-real211",
+    "photo": {
+      "id": "h4171",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Victor A. S. Jones, Liam Dolan (2017); Felix Althoff, Linus Wegner, Katrin Ehlers, Henrik Buschmann, Sabine Zachgo (2022); Wenrong Tan, Dawei Zhang, Huapeng Zhou, Ting Zheng, Yanhai Yin, Honghui Lin (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseScope": "Компоновка — CC BY 4.0; исходные фрагменты Jones & Dolan сохраняют CC BY 3.0, остальные CC BY 4.0. См. авторов, оригинальные лицензии и ссылки sourceImages.",
+      "url": "https://doi.org/10.1242/dev.144287",
+      "sourceImages": [
+        {
+          "id": "wip-Fig1AD",
+          "url": "https://ora.ox.ac.uk/objects/uuid:34ffeba4-942a-472a-96aa-3599c99ab77e/files/m083478135a1726dd80a4e33ed7c62008",
+          "author": "Victor A. S. Jones, Liam Dolan (2017)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "id": "wip-Fig2A",
+          "url": "https://ora.ox.ac.uk/objects/uuid:34ffeba4-942a-472a-96aa-3599c99ab77e/files/m083478135a1726dd80a4e33ed7c62008",
+          "author": "Victor A. S. Jones, Liam Dolan (2017)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "id": "wip-Fig3",
+          "url": "https://ora.ox.ac.uk/objects/uuid:34ffeba4-942a-472a-96aa-3599c99ab77e/files/m083478135a1726dd80a4e33ed7c62008",
+          "author": "Victor A. S. Jones, Liam Dolan (2017)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "id": "riccia-Fig3AI",
+          "url": "https://www.frontiersin.org/files/Articles/909327/fpls-13-909327-HTML/image_m/fpls-13-909327-g003.jpg",
+          "author": "Felix Althoff, Linus Wegner, Katrin Ehlers, Henrik Buschmann, Sabine Zachgo (2022)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "hat1-Fig2",
+          "url": "https://doi.org/10.1371/journal.pgen.1007336.g002",
+          "author": "Wenrong Tan, Dawei Zhang, Huapeng Zhou, Ting Zheng, Yanhai Yin, Honghui Lin (2018)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 2854,
+      "height": 3136,
+      "alt": "Сравнение трёх объектов P, Q, R на оригинальных СЭМ, конфокальных изображениях, гистологических и серийных срезах, фотографиях и количественных графиках.",
+      "adaptation": "Выделены только Fig.1 A–D, Fig.2 A и Fig.3 Jones & Dolan (Oxford PDF, CC BY 3.0); Fig.3 A–I Althoff et al. и Fig.2 Tan et al. (CC BY 4.0). Авторская схема Fig.2B исключена. Все биологические признаки и шкалы сохранены; размер изменён, компоновка, внешние русские метки I–V и P/Q/R, JPEG. В исходных графиках сохранены названия линий и условий. Новые детали не дорисованы."
+    },
+    "path": "source/histo/h4171.jpg",
+    "sha256": "a5a33740d6fcad6ecf2277c4d8b2697ea60216cf777b9bc4262fb255eaa634cb",
+    "originals": [
+      {
+        "url": "https://ora.ox.ac.uk/objects/uuid:34ffeba4-942a-472a-96aa-3599c99ab77e/files/m083478135a1726dd80a4e33ed7c62008",
+        "sha256": "9484924916509ed2c3c09ffc7acdae5bb5c93bf54a967272706a1dda1ffcf64a"
+      },
+      {
+        "url": "https://ora.ox.ac.uk/objects/uuid:34ffeba4-942a-472a-96aa-3599c99ab77e/files/m083478135a1726dd80a4e33ed7c62008#page=2",
+        "sha256": "195ca97b0eba98e439dd79047f68b610ac24b286f55bd377488871eb8b99b0ca",
+        "extraction": "pdfimages -png, embedded figure",
+        "license": "CC BY 3.0"
+      },
+      {
+        "url": "https://ora.ox.ac.uk/objects/uuid:34ffeba4-942a-472a-96aa-3599c99ab77e/files/m083478135a1726dd80a4e33ed7c62008#page=2",
+        "sha256": "785c84ce2d9cac8d3fbc5b7e81e4847dc1ee701d53f8308253c04e1a6ddbc5a1",
+        "extraction": "pdfimages -png, embedded figure",
+        "license": "CC BY 3.0"
+      },
+      {
+        "url": "https://ora.ox.ac.uk/objects/uuid:34ffeba4-942a-472a-96aa-3599c99ab77e/files/m083478135a1726dd80a4e33ed7c62008#page=3",
+        "sha256": "f79fb748c3415dce7dccb068f5967c38221c9f2e322c31cd0c33a0b80e9ec6c5",
+        "extraction": "pdfimages -png, embedded figure",
+        "license": "CC BY 3.0"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/909327/fpls-13-909327-HTML/image_m/fpls-13-909327-g003.jpg",
+        "sha256": "509f4b673e68843d09df970883f9b5a964d5d71178a53ad762aa230683bbb72f",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007336.g002",
+        "sha256": "d0146ac48d02e79dec3e18dbb920f50a327cb7bac97c00801a5341c57fbab495",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007336.s010",
+        "sha256": "ac5ba8132a22ab6a61f887b254b0bc69966128793df607fd1c84603d836d9795",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "replaces": "bot6-18"
+  },
+  {
+    "taskId": "bot6-25-real211",
+    "previousTaskId": "bot6-25",
+    "previousTaskSHA256": "ce76fc98ebaa733c40edde67f7d59d5f6dac4af4f2a13d87f8de63127b9183d6",
+    "photo": {
+      "id": "h4175",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Tomoyuki Takano, Sumio Higuchi, Hisato Ikegaya, Ryo Matsuzaki, Masanobu Kawachi, Fumio Takahashi, Hisayoshi Nozaki (2019), Scientific Reports",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1038/s41598-019-43454-6",
+      "width": 2400,
+      "height": 2240,
+      "alt": "Подлинный планшет дифференциально-интерференционных микрофотографий нитей Spirogyra с нейтральными метками A–E, C1/C2 и оптических сечений спор F–H. Масштабная линейка есть в каждом кадре.",
+      "adaptation": "Fig.2k→A, Fig.2f→B, Fig.4b→C1, Fig.4c→C2, Fig.1b→D, Fig.2j→E, Fig.3c→F, Fig.3g→G, Fig.3k→H. Выделены целые панели по исходным границам, масштабированы пропорционально, исходные линейки 20 мкм, буквы и стрелки сохранены. Добавлены только внешние нейтральные метки и вступительные подписи; микрофотографии не перекрашены и не синтезированы."
+    },
+    "path": "source/histo/h4175.jpg",
+    "sha256": "cd0f56d14f3544189939d0ac15818ee17dba5639150fbdd6daec2bd2e55075d2",
+    "originals": [
+      {
+        "url": "https://www.nature.com/articles/s41598-019-43454-6.pdf",
+        "sha256": "2dae7f64badcf4bbd75e096da55d8f1cd2effbdfc9134b199f57cd6debbe751f",
+        "description": "Оригинальное JPEG-изображение Fig.1, извлечённое из PDF статьи без перекодирования"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41598-019-43454-6.pdf",
+        "sha256": "143427c688f1e14f9e3a5bd71a10dd703e25078d50672a73035392cd1a20ac06",
+        "description": "Оригинальное JPEG-изображение Fig.2, извлечённое из PDF статьи без перекодирования"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41598-019-43454-6.pdf",
+        "sha256": "c6aea5e3c7d4d5530c1bd9ac27864817b93e96e57fb75c47a003fffcff30f40d",
+        "description": "Оригинальное JPEG-изображение Fig.3, извлечённое из PDF статьи без перекодирования"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41598-019-43454-6.pdf",
+        "sha256": "318b1c886808a9657b1a1a4d949e4fcceadea1845b79ad448bf891c4c20a7ef9",
+        "description": "Оригинальное JPEG-изображение Fig.4, извлечённое из PDF статьи без перекодирования"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://www.nature.com/articles/s41598-019-43454-6.pdf",
+        "sha256": "ab37b279dbaf280dfda6013173716e3f294f6ade557b521d998f29a46e04f677",
+        "description": "Исходная Table 1, диапазоны трёх размеров спор; фото Fig.1–4; описание культур. Условные факториальные данные специально сгенерированы для учебного расчёта, отдельно помечены."
+      }
+    ]
+  },
+  {
+    "taskId": "bot6-22-real212",
+    "photo": {
+      "id": "h4181",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Paul Kenrick и Emma J. Long (онлайн 2025, том 2026), New Phytologist",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1111/nph.70850",
+      "width": 1484,
+      "height": 1028,
+      "alt": "Три серии шлифов одного девонского растения: X1–X4, Y1–Y4, Z1–Z4. Коричневые снимки в проходящем свете, чёрно-белые оптические сечения и объёмные реконструкции тех же музейных препаратов.",
+      "adaptation": "Кадрированы и размещены рядом оригинальные панели: X1–X4 = Fig. 4a,b,c,d; Y1–Y4 = Fig. 7c,d,f,g; Z1–Z4 = Fig. 3e и Fig. 5j,k,m. Сохранены шкалы, стрелки и номера зон автора; добавлены внешние обозначения. Произведено цифровое масштабирование для компоновки, без дорисовки, восстановления ткани или добавления структур. Объёмные изображения построены авторами из конфокальных серий и не являются фотографиями одной плоскости."
+    },
+    "path": "source/histo/h4181.jpg",
+    "sha256": "594e898220c02a65c740d34ffb76eb61a3abd1fcc9db39bcfbdf50e8216d819d",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12917476.1/NPH-249-3149-g008.jpg",
+        "sha256": "7516433e36984893ba18da37ed410afe0f7be94bfb0cf64441d6ac3721644aa8",
+        "figure": "Fig. 4 (a–d)"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12917476.1/NPH-249-3149-g006.jpg",
+        "sha256": "4d85c684adedd7c9393966acb351af895b89947e204ba7f15c2333a5d602a324",
+        "figure": "Fig. 7 (c,d,f,g)"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12917476.1/NPH-249-3149-g005.jpg",
+        "sha256": "0bc8d141633d0b6913ffd39841c9a32b88548763cc2be1861baa94096ec7ac64",
+        "figure": "Fig. 3 (e)"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12917476.1/NPH-249-3149-g001.jpg",
+        "sha256": "da80f7ddce298bb55873f2ccc1a2446604f5eb74638fd8595ce4a71ec081c294",
+        "figure": "Fig. 5 (j,k,m)"
+      }
+    ],
+    "replaces": "bot6-22"
+  },
+  {
+    "taskId": "bot5-07-real213",
+    "photo": {
+      "id": "h4191",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "GoloNeumeyer, Stefan.lefnaer, Griensteidl (полевые фотографии); Ningning Zhou, Fabienne Simonneau, Tatiana Thouroude, Laurence Hibrand-Saint Oyant, Fabrice Foucher (2021)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://doi.org/10.1038/s41438-021-00689-7",
+      "width": 1740,
+      "height": 1830,
+      "alt": "Три растения: наземные оси X, Y1–Y2 с узлами и листьями; Z0 — наружное изображение; A1–A3, B1–B4 и C — микрофотографии сравнительных анатомических стадий.",
+      "adaptation": "Коллаж выпущен под CC BY-SA 4.0. X — CC BY 4.0 (GoloNeumeyer); Y1 — CC BY-SA 4.0 (Stefan.lefnaer); Y2 — CC BY-SA 3.0 (Griensteidl); Z0/A/B/C — CC BY 4.0, Zhou et al. 2021. X/Y — разрешённые уменьшенные копии из открытых результатов поиска Wikimedia, не заявка на SHA полноразмерных оригиналов. Гистологические изображения извлечены из подлинных растров PDF Fig. 1–2, сделано кадрирование по панелям (встроенный растр без наружного текстового слоя), сохранены имеющиеся масштабные линейки; макрокадры Z0 без шкалы и не предназначены для измерения. Добавлены только внешние обозначения и фон. Все ткани и цвета фотографические, не нарисованы или перекрашены."
+    },
+    "path": "source/histo/h4191.jpg",
+    "sha256": "3e3f287bb731b340529a02555ed228bbe0977aa83ad2d13390439e5fdd0b9f4d",
+    "originals": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Pyracantha_Cadrou_thorn_detail.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pyracantha_Cadrou_thorn_detail.jpg",
+        "author": "GoloNeumeyer",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "5602b53f4345e7272dfdfbe80d15cb477b9c0e73c9f53258ca121cb8e3305a1c",
+        "rendition": "public web search resized JPEG 1000-px longest edge, not original file hash",
+        "panel": "X"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Berberis_vulgaris_sl8.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Berberis_vulgaris_sl8.jpg",
+        "author": "Stefan.lefnaer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "b761a8261952b4f34e4d0d1cdc133948157ca6bfec0467b26ea8e532a94fe896",
+        "rendition": "public web search resized JPEG 1000-px longest edge, not original file hash",
+        "panel": "Y1"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Berberis_vulgaris_Zweig.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Berberis_vulgaris_Zweig.jpg",
+        "author": "Griensteidl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sha256": "a94f8504e77f21683526f46a1b4bad248f9dff964e76ede376377a5a74fb7347",
+        "rendition": "public web search resized JPEG 1000-px longest edge, not original file hash",
+        "panel": "Y2"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8460668.1/PMC8460668.1.pdf",
+        "sha256": "469f196b13383054ced2ac0ccf825ec437611379634580a8a6702372d6d32c1c",
+        "author": "Ningning Zhou, Fabienne Simonneau, Tatiana Thouroude, Laurence Hibrand-Saint Oyant, Fabrice Foucher (2021)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8460668.1/PMC8460668.1.pdf#page=3",
+        "sha256": "acf8bfc3ea6018cba13942e28d00a10e41d8d1cc408b76ac828bca3510a856ac",
+        "extraction": "pdfimages -f 3 -l 4 -j, original image 1965x1154",
+        "figure": "Fig. 1 b,c,d,f,i,m,o,r,q",
+        "author": "Ningning Zhou, Fabienne Simonneau, Tatiana Thouroude, Laurence Hibrand-Saint Oyant, Fabrice Foucher (2021)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8460668.1/PMC8460668.1.pdf#page=4",
+        "sha256": "e2287d7c1c08cf54c93460274055cad5ec0e275fcaa54ff0e17ad79de31125ab",
+        "extraction": "pdfimages -f 3 -l 4 -j, original image 1950x460",
+        "figure": "Fig. 2 d",
+        "author": "Ningning Zhou, Fabienne Simonneau, Tatiana Thouroude, Laurence Hibrand-Saint Oyant, Fabrice Foucher (2021)",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "replaces": "bot5-07"
+  },
+  {
+    "taskId": "invnewb05-realv1-quality216",
+    "previousTaskId": "invnewb05-realv1",
+    "previousTaskSHA256": "ebf5d1c2219c2484a365a184771b563a5e311ed4062b2590a54ec7a338d070df",
+    "photo": {
+      "id": "h4220",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY-SA 3.0 (компоновка и I); CC BY 4.0 (II–VII)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Doc. RNDr. Josef Reischig CSc.; Pieter Van de Walle, Ellen Geens, Geert Baggerman, Francisco José Naranjo-Galindo, Peter Askjaer, Liliane Schoofs & Liesbet Temmerman (2019)",
+      "url": "https://commons.wikimedia.org/wiki/File:Giant_roundworm_(265_11)_Cross-section.jpg",
+      "alt": "Подлинный поперечный срез аскариды с пятью нейтральными метками, исходные световые и флуоресцентные фотографии C. elegans, ТЭМ и графики барьерной функции, таблицы исходных экспериментальных чисел.",
+      "adaptation": "I: точная пропорциональная копия оригинала Reischig 3749×2399, уменьшена до 1400×896; добавлены нейтральные указатели, метка A перенесена внутрь реальной кутикулы, без ретуши ткани. II: Fig.4 по двум панелям; III: Fig.7 целиком; IV: Fig.5 целиком; V: Fig.6B/C, сохранены графики и легенды; VI/VII: подсчёт n,k и средних по S1 Data, без изменения первичных значений, таблицы на русском. Компоновка распространяется CC BY-SA3.0; панели PLOS остаются CC BY4.0.",
+      "width": 2220,
+      "height": 3000
+    },
+    "sha256": "5fb3ccdeb60956a553a137bb944bc9b9bd791dc11df3f2e2fbbb64d6121437d7",
+    "path": "source/histo/h4220.jpg",
+    "originals": [
+      {
+        "figure": "I",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Giant_roundworm_%28265_11%29_Cross-section.jpg",
+        "sha256": "b1ffdf1a6b6576f07df65eefe7a88db97a3c9729306ed05b17ce86a7a68fff0a",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "figure": 4,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000499.g004",
+        "sha256": "e25dd854d58a70d06dc3c5e83a2e9fa0969ec9401706d9bd23fa58803cc0d1b4",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 5,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000499.g005",
+        "sha256": "b7f9159bc0259e93432aa78d0efe6e0724ce700b9074ba9bcaf8880804eb95e7",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 6,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000499.g006",
+        "sha256": "d96456a6343eabcbaa8b9ba57428817c55b431face1e5dc945eaad28f3bdf972",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 7,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000499.g007",
+        "sha256": "524a4d0b6bb9bf914c575e55a4bd899487f0b4df1dfbbe0517d0f8954cced001",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Giant_roundworm_(265_11)_Cross-section.jpg",
+        "locator": "Commons structured data SHA1 6ecfb4342e29b2b8b74a66959173bfd97d38c620; 3749×2399, bright field, original source archive donated by heirs.",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.3000499",
+        "locator": "Figures 4,5,6,7 and S4 Fig. Primary paper, CC BY4.0; underlying data S1 Data Fig4 and Fig 6 panel C.",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3000499.s010&type=supplementary",
+        "sha256": "654273c4a8fb41ab00d3844b9055a55b269311563a768ccdcb5866907dcf2309",
+        "locator": "S1 Data Fig4 columns A–E; Fig 6 panel C rows 35–43, columns B:E,F:M,N:Q",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  {
+    "taskId": "bot6-14-real216",
+    "photo": {
+      "id": "h4221",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Tian-Ying Yu, Dong-Qiao Shi, Peng-Fei Jia, Jun Tang, Hong-Ju Li, Jie Liu, Wei-Cai Yang (2016); Xin-Qiao Du, Hong-Yan Yao, Pan Luo, Xing-Chun Tang, Hong-Wei Xue (2022)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1005933",
+      "width": 1740,
+      "height": 1910,
+      "alt": "Подлинные дифференциально-интерференционные микрофотографии зиготы Arabidopsis и дочерних клеток нескольких генотипов, репортёрные флуоресцентные микрофотографии и опубликованные экспериментальные графики.",
+      "adaptation": "P/Q — оригинал Yu Fig.1, верхние и нижние панели B–M; G — оригинал Yu Fig.2; R1–R5 — кадры Yu Fig.3 B,F,H,J,N, извлечённые из встраиваемых PDF JPEG 1546×1032, 1050×986, 2218×2621. AUX — оригинал Du Fig.4 из открытого архива PMC. Выполнены только кадрирование границ панелей и компоновка, внешние нейтральные метки, цифровое масштабирование; сохранены клеточные контуры, шкалы, оригинальные обозначения, ложные цвета репортёров авторов, стрелки и числовые подписи. Ткани и сигналы не дорисованы."
+    },
+    "path": "source/histo/h4221.jpg",
+    "sha256": "995b5fb270959af51ffdd6d80d8db9804d40b6f5bb9ff90058b1ce1fa797a3ee",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4807781.1/PMC4807781.1.pdf",
+        "sha256": "73427860047c632e13e434c0feb5e18e34aa3e3e1ca9d37eddb24446505823ef",
+        "author": "Tian-Ying Yu, Dong-Qiao Shi, Peng-Fei Jia, Jun Tang, Hong-Ju Li, Jie Liu, Wei-Cai Yang (2016)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4807781.1/PMC4807781.1.pdf#page=4",
+        "sha256": "64e158567b206fbd61f03718d7b1c244264feb699535cf79eade9f15c290b9bc",
+        "figure": "Fig.1 B–M",
+        "extraction": "pdfimages -f 4 -l 6 -j, 1546×1032",
+        "author": "Tian-Ying Yu, Dong-Qiao Shi, Peng-Fei Jia, Jun Tang, Hong-Ju Li, Jie Liu, Wei-Cai Yang (2016)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4807781.1/PMC4807781.1.pdf#page=5",
+        "sha256": "c423eea21fdfcc187e3421c625b987d3f1097d8796299cccbc79ec15fd51d57f",
+        "figure": "Fig.2",
+        "extraction": "pdfimages -f 4 -l 6 -j, 1050×986",
+        "author": "Tian-Ying Yu, Dong-Qiao Shi, Peng-Fei Jia, Jun Tang, Hong-Ju Li, Jie Liu, Wei-Cai Yang (2016)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4807781.1/PMC4807781.1.pdf#page=6",
+        "sha256": "9de9d996e18eb0de67eb582b05d615417ae20cd2c8d7a3f1f2efa326094f39a1",
+        "figure": "Fig.3 B/F/H/J/N",
+        "extraction": "pdfimages -f 4 -l 6 -j, 2218×2621",
+        "author": "Tian-Ying Yu, Dong-Qiao Shi, Peng-Fei Jia, Jun Tang, Hong-Ju Li, Jie Liu, Wei-Cai Yang (2016)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9352201.1/pgen.1010320.g004.jpg",
+        "sha256": "ad4955884a88e4132af3fbbf5097f0f724841416c07c20a17361513b59e2a9e9",
+        "figure": "Fig.4",
+        "author": "Xin-Qiao Du, Hong-Yan Yao, Pan Luo, Xing-Chun Tang, Hong-Wei Xue (2022)",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "replaces": "bot6-14"
+  },
+  {
+    "taskId": "bot6-04-real215",
+    "photo": {
+      "id": "h4211",
+      "kind": "specimen-photo",
+      "composite": true,
+      "author": "Micaela Lanzino, Anna Maria Palermo, Giuseppe Pellegrino (2022); Izabela Tałałaj, Jarosław Kotowicz, Emilia Brzosko, Beata Ostrowiecka, Olgierd Aleksandrowicz, Ada Wróblewska (2019)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/plants11101327",
+      "width": 1740,
+      "height": 1960,
+      "alt": "Подлинные фотографии цветка и поллинария, два хронометрированных ряда извлечённых поллинариев и опубликованные экспериментальные изображения изменяющейся формы ножки третьего вида, внутри цветка и на опоре.",
+      "adaptation": "Высококачественные растровые вырезки исходных PDF: Lanzino Fig.1 (K) и Fig.2 A–D (X), E–I (Y), p.3, 210 dpi; Tałałaj Fig.1 a–d (Z1), e–h (Z2), i–m (Z3), p.273 (страница PDF 5), 210 dpi. Добавлены только внешние обозначения и точное время кадров из оригинальной подписи; сохранены исходные структуры, цвета, буквы и масштабные линейки. Биологические признаки не дорисованы. Масштабные линейки исходные, длины объектов по этой компоновке не измеряются."
+    },
+    "path": "source/histo/h4211.jpg",
+    "sha256": "4058f92b9ecf370c3398fec55d2dfb7a992b6a5ae201b2e25a578d6544763269",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9145125.1/PMC9145125.1.pdf",
+        "sha256": "fae196a0bbf31ec77af77b5fb2bcf9dcdde72bb9c13a587ede5cab66d7e3dc55",
+        "author": "Micaela Lanzino, Anna Maria Palermo, Giuseppe Pellegrino (2022)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9145125.1/PMC9145125.1.pdf#page=3",
+        "sha256": "77ad99a1d2a25d76f20f1d7e2513b91c6e4c08e508bd7ce8789ef52322132c3b",
+        "figure": "Figs. 1–2 (K, X, Y)",
+        "extraction": "pdftoppm -f 3 -l 3 -r 210 -singlefile -png",
+        "author": "Micaela Lanzino, Anna Maria Palermo, Giuseppe Pellegrino (2022)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s00606-019-01570-w.pdf",
+        "sha256": "0cfbc346a170651fb22792a913eb0fb6a563d51ea3960c93c7342a1025a3828b",
+        "author": "Izabela Tałałaj, Jarosław Kotowicz, Emilia Brzosko, Beata Ostrowiecka, Olgierd Aleksandrowicz, Ada Wróblewska (2019)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s00606-019-01570-w.pdf#page=5",
+        "sha256": "ede8bd27269b17ced0dc8be1e0b1d665c76ad40d3dfa0c6d535bece8e060beb5",
+        "figure": "Fig. 1 (Z1,Z2,Z3)",
+        "extraction": "pdftoppm -f 5 -l 5 -r 210 -singlefile -png",
+        "author": "Izabela Tałałaj, Jarosław Kotowicz, Emilia Brzosko, Beata Ostrowiecka, Olgierd Aleksandrowicz, Ada Wróblewska (2019)",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "replaces": "bot6-04"
+  },
+  {
+    "taskId": "bot6-17-real214",
+    "photo": {
+      "id": "h4201",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Friederike Gallenmüller, Max Langer, Simon Poppinga, Hanns-Heinz Kassemeyer, Thomas Speck (2017/2018); Florian Zanatta, Alain Vanderpoorten, Lars Hedenäs, Victor Johansson, Jairo Patiño, Niklas Lönnell, Kristoffer Hylander (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1093/aobpla/plx075",
+      "width": 1740,
+      "height": 2100,
+      "alt": "Подлинные кадры зубцов коробочки при различной влажности, окрашенные продольные срезы, изолированные слои зубца, последовательные кадры движения спор и оригинальные экспериментальные графики.",
+      "adaptation": "Панели P (Gallenmüller Fig.5), Q (Fig.10), M (Fig.12), V (Fig.9), N (Fig.13) помещены в коллаж из подлинных JPEG архива PMC. W (Zanatta Fig.3) вырезан из растеризованной страницы 5 первичного PDF (210 dpi) без текста статьи; шкалы, стрелки, авторские буквы и точки не менялись. Добавлены только внешние обозначения P/Q/M/V/N/W и тёмный фон; цифровое масштабирование не добавляет измерительной информации. Графики подлинные, клетки и органы не дорисованы."
+    },
+    "path": "source/histo/h4201.jpg",
+    "sha256": "2b1a65f9fb040f786593b5d551d31e2e5af226771e47eaa1b1360746dd762d79",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5777488.1/plx07505.jpg",
+        "sha256": "5c4bfab143ebc15a6b482164b46a142603527688d424277089dff341ea8d6df0",
+        "figure": "Fig. 5, panel P",
+        "author": "Friederike Gallenmüller, Max Langer, Simon Poppinga, Hanns-Heinz Kassemeyer, Thomas Speck (2017/2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5777488.1/plx07510.jpg",
+        "sha256": "31ae8b5b30290b10be6229a9b2154dbccbbd608ad1bf41a94fe02b3e677b7ee0",
+        "figure": "Fig. 10, panel Q",
+        "author": "Friederike Gallenmüller, Max Langer, Simon Poppinga, Hanns-Heinz Kassemeyer, Thomas Speck (2017/2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5777488.1/plx07512.jpg",
+        "sha256": "3727dfc06f1655d61cea8af70ea310bf7df2a4b786f96f1577f88f5d5b2dd1ac",
+        "figure": "Fig. 12, panel M",
+        "author": "Friederike Gallenmüller, Max Langer, Simon Poppinga, Hanns-Heinz Kassemeyer, Thomas Speck (2017/2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5777488.1/plx07509.jpg",
+        "sha256": "66929bbf92eafe470d996bfde98d68d6d9a02665957121763f841e8590b401ea",
+        "figure": "Fig. 9, panel V",
+        "author": "Friederike Gallenmüller, Max Langer, Simon Poppinga, Hanns-Heinz Kassemeyer, Thomas Speck (2017/2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5777488.1/plx07513.jpg",
+        "sha256": "e16d6bd269e87e50cf0fe556271bf436917667ca1ffd5e5d84358eb107c3f4d8",
+        "figure": "Fig. 13, panel N",
+        "author": "Friederike Gallenmüller, Max Langer, Simon Poppinga, Hanns-Heinz Kassemeyer, Thomas Speck (2017/2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6303758.1/PMC6303758.1.pdf",
+        "sha256": "f17802d85bdfd5798c7c292c9afe56f44f14d0ddc7c0770811d47152a9aa63dc",
+        "author": "Florian Zanatta, Alain Vanderpoorten, Lars Hedenäs, Victor Johansson, Jairo Patiño, Niklas Lönnell, Kristoffer Hylander (2018)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6303758.1/PMC6303758.1.pdf#page=5",
+        "sha256": "27edb54412a3565c0ea14d4b805dbec2dbe7f4b3f1acdeff2183217306fc3590",
+        "figure": "Fig. 3; panel W",
+        "extraction": "pdftoppm -f 5 -l 5 -r 210 -singlefile -png; crop 132,132,1610,901",
+        "author": "Florian Zanatta, Alain Vanderpoorten, Lars Hedenäs, Victor Johansson, Jairo Patiño, Niklas Lönnell, Kristoffer Hylander (2018)",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "replaces": "bot6-17"
+  },
+  {
+    "taskId": "bot5-26-real216",
+    "photo": {
+      "id": "h4222",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Ryo Onuma, Neha Mishra, Shin-Ya Miyagishima (2017); Yoshihisa Hirakawa, Alexis Howe, Erick R. James, Patrick J. Keeling (2011)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1038/s41598-017-02668-2",
+      "sourceImages": [
+        {
+          "id": "hirakawa-Fig3CD",
+          "author": "Yoshihisa Hirakawa, Alexis Howe, Erick R. James, Patrick J. Keeling (2011)",
+          "url": "https://doi.org/10.1371/journal.pone.0023193.g003",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "onuma-Fig1b",
+          "author": "Ryo Onuma, Neha Mishra, Shin-Ya Miyagishima (2017)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=2",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "onuma-Fig2e",
+          "author": "Ryo Onuma, Neha Mishra, Shin-Ya Miyagishima (2017)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=5",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "onuma-Fig3bc",
+          "author": "Ryo Onuma, Neha Mishra, Shin-Ya Miyagishima (2017)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=6",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "onuma-Fig4bc",
+          "author": "Ryo Onuma, Neha Mishra, Shin-Ya Miyagishima (2017)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=7",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "onuma-Fig5bc",
+          "author": "Ryo Onuma, Neha Mishra, Shin-Ya Miyagishima (2017)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "onuma-FigS2",
+          "author": "Ryo Onuma, Neha Mishra, Shin-Ya Miyagishima (2017)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/41598_2017_2668_MOESM1_ESM.pdf#page=5",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 3000,
+      "height": 4120,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.005,
+          "y": 0.003641,
+          "w": 0.648333,
+          "h": 0.205097
+        },
+        {
+          "label": "II",
+          "x": 0.656667,
+          "y": 0.003641,
+          "w": 0.338333,
+          "h": 0.205097
+        },
+        {
+          "label": "III",
+          "x": 0.005,
+          "y": 0.211165,
+          "w": 0.485,
+          "h": 0.190534
+        },
+        {
+          "label": "IV",
+          "x": 0.493333,
+          "y": 0.211165,
+          "w": 0.501667,
+          "h": 0.190534
+        },
+        {
+          "label": "V",
+          "x": 0.005,
+          "y": 0.404126,
+          "w": 0.286667,
+          "h": 0.228155
+        },
+        {
+          "label": "VI",
+          "x": 0.295,
+          "y": 0.404126,
+          "w": 0.7,
+          "h": 0.228155
+        },
+        {
+          "label": "VII",
+          "x": 0.005,
+          "y": 0.634709,
+          "w": 0.99,
+          "h": 0.182039
+        },
+        {
+          "label": "VIII",
+          "x": 0.005,
+          "y": 0.819175,
+          "w": 0.99,
+          "h": 0.177184
+        }
+      ],
+      "alt": "I: подлинная ТЭМ Lotharella и увеличенный фрагмент оболочек. II: опубликованная научная схема G. theta. III/IV: EdU и DAPI и исходный график долей клеток. V/VI: иммунолокализация H2A и относительная экспрессия. VII/VIII: подлинные иммуноблот, клеточные стадии и контроль FdU.",
+      "adaptation": "I: Fig.3D и увеличенный в исходном рисунке Fig.3C Hirakawa et al., пропорциональное масштабирование. II: Fig.1b Onuma et al., опубликованная научная иллюстрация (не ТЭМ). III: Fig.4b Onuma et al., четыре исходных пары каналов перенесены целиком, переставлены как C1,C2,C3,C4; подписи классов снаружи удалены, стрелки и шкала сохранены; IV: Fig.4c. V: Fig.2e. VI: Fig.3b и первый ряд Fig.3c. VII: Fig.5b,c. VIII: оригинальные графики Fig.S2a,b,c, отрисованы из векторного PDF без изменения данных. Добавлены только внешние метки и компоновка, не дорисованы мембраны, сигналы и кривые. Сохранены оригинальные масштабные полосы."
+    },
+    "path": "source/histo/h4222.jpg",
+    "sha256": "0863f40026520a728397b5b8b74d088ea3aa5df0c36723232538fde50ec3fd6a",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf",
+        "sha256": "1f3c0b24b3accd5a581029778f2e0161a4b607f2e5d0587d3a3409852ed55164",
+        "license": "CC BY 4.0",
+        "extraction": "Published PDF of Onuma et al."
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=2",
+        "sha256": "41a51103b150e0b1a62a85d42a1fd86fa3023be015b1ce5a8199c3f21b6ce9f7",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png: published schematic Fig1b"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=5",
+        "sha256": "218db44e449afc282b51f2258234eb37492bdec89d23f8cc64427f367008955a",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png: Fig2e"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=6",
+        "sha256": "85b8e0dea98a00803ad0c0c6d736da951e0cae789a71074709f75e2177a27914",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png: Fig3b,c"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=7",
+        "sha256": "cc1cd73502d56b23ea8003d16086d022c5e57c94d136b6fb058ae825684b24c5",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png: Fig4b,c"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/PMC5443833.1.pdf#page=8",
+        "sha256": "f545b32b923a7afd836a9ace3d8825c8d34b2aa89f1ac610821c248132b92142",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png: Fig5b,c"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/41598_2017_2668_MOESM1_ESM.pdf",
+        "sha256": "eb67ac9f3898454c8bfb080fb0614b214e1b3d38aebb2ee8f5a48b4fc8209b05",
+        "license": "CC BY 4.0",
+        "extraction": "Published Supplementary Information"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5443833.1/41598_2017_2668_MOESM1_ESM.pdf#page=5",
+        "sha256": "5956db9ee01291ab50d0edb337dce87d2eafb12b55ac6e9a61525a1fa5406877",
+        "license": "CC BY 4.0",
+        "extraction": "pdftoppm -r 180: FigS2a,b,c"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3156133.1/PMC3156133.1.pdf",
+        "sha256": "782a693ef4c0c94b9eeb2c4d64347df9ad279fb3df98da182cdbf2f7705e1e43",
+        "license": "CC BY 4.0",
+        "extraction": "Published PLOS ONE PDF"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0023193.g003",
+        "sha256": "f0128d32c390f7a58642ea0e79b8a28210218d711762710b19791000898fb11d",
+        "license": "CC BY 4.0",
+        "extraction": "Original large PLOS Fig3, TEM panels C,D"
+      }
+    ],
+    "replaces": "bot5-26"
+  },
+  {
+    "taskId": "bot6-24-real212",
+    "photo": {
+      "id": "h4182",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Lenka Franková, Stephen C. Fry (2024); Jon Houseman, Matthew Ford (2014); Aneta Żabka, Justyna Teresa Polit, Konrad Krajewski, Patrycja Paciorek, Jolanta Juszczak, Mateusz Nowak, Janusz Maszewski (2016)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseScope": "Компоновка — CC BY-SA 4.0; исходные панели Franková–Fry и Żabka et al. — CC BY 4.0; микропрепараты Houseman–Ford — CC BY-SA 4.0. Ссылки и лицензии каждого компонента указаны в sourceImages.",
+      "url": "https://doi.org/10.1111/ppl.14134",
+      "sourceImages": [
+        {
+          "id": "frankova-fig1",
+          "author": "Lenka Franková, Stephen C. Fry (2024)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10962555.1/PMC10962555.1.pdf#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "houseman-oogonium",
+          "author": "Jon Houseman, Matthew Ford (2014)",
+          "url": "https://commons.wikimedia.org/wiki/File:Chara_oogonium.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "id": "houseman-antheridium",
+          "author": "Jon Houseman, Matthew Ford (2014)",
+          "url": "https://commons.wikimedia.org/wiki/File:Chara_antheridia.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "id": "zabka-fig2",
+          "author": "Aneta Żabka, Justyna Teresa Polit, Konrad Krajewski, Patrycja Paciorek, Jolanta Juszczak, Mateusz Nowak, Janusz Maszewski (2016)",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00299-016-1979-x.pdf#page=6",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "zabka-fig3b",
+          "author": "Aneta Żabka, Justyna Teresa Polit, Konrad Krajewski, Patrycja Paciorek, Jolanta Juszczak, Mateusz Nowak, Janusz Maszewski (2016)",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00299-016-1979-x.pdf#page=7",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "zabka-fig5",
+          "author": "Aneta Żabka, Justyna Teresa Polit, Konrad Krajewski, Patrycja Paciorek, Jolanta Juszczak, Mateusz Nowak, Janusz Maszewski (2016)",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00299-016-1979-x.pdf#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 2800,
+      "height": 2868,
+      "alt": "Подлинные микрофотографии четырёх структур Chara, микропрепараты X/Y и конфокальные/флуоресцентные данные о развитии сперматогенных нитей; нейтральные метки.",
+      "adaptation": "I-A/B/C/D: Fig.1 B/E/C/F Franková–Fry, выделены целые панели встроенного растра PDF (без отдельных векторных названий структур), линейки 200 мкм перенесены в поля под кадрами пропорционально исходным векторным линиям по координатам PDF. Биологические детали не дорисованы. II-X/Y: неразмеченные микроснимки Houseman/Ford, исходные линейки 0,2 мм сохранены, пропорциональное масштабирование. III-1/III-2/IV: Fig.2/Fig.3B/Fig.5 Żabka et al., исходные изображения, графики, числа и шкалы сохранены; выделена Fig.3B, добавлены внешние обозначения и русские заголовки. Все фрагменты расположены на белом фоне, сохранены в JPEG."
+    },
+    "path": "source/histo/h4182.jpg",
+    "sha256": "2a07f181cd82553214bdcc9113eac38d2c3b81bf6aa8c62ec442cb95c625af5d",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10962555.1/PMC10962555.1.pdf",
+        "sha256": "8e06a5b61a3fc6f0a691b8af6f204e07028a8f3622333ca9632367a028a2cd62",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10962555.1/PMC10962555.1.pdf#page=8",
+        "sha256": "1a9da2ddc19f566750d83bfb81eb1d8b64e0d4202d4be99ada951bded24e4a83",
+        "extraction": "pdfimages -f 8 -l 8 -png; image object 263; scale bars transferred from PDF vector geometry",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Chara_oogonium.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Chara_oogonium.jpg/960px-Chara_oogonium.jpg",
+        "sha256": "73b226980d7c2c6411df70317771dbe4eb7664cd85f7c2a9135d5fdbe48fb330",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Chara_antheridia.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Chara_antheridia.jpg/960px-Chara_antheridia.jpg",
+        "sha256": "f9ecdf1fd0670281d540839cbaa0890d7e28d4f85842ba0844598cd0cf3250d8",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s00299-016-1979-x.pdf",
+        "sha256": "729e65e0ba16a019b6dc0783d169eeb398c9ef5cd52262ae2e4a82963bd2486b",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s00299-016-1979-x.pdf#page=6",
+        "sha256": "67553aa6782d81eaed3bbaeccacfcc706af3844ccc8cd02b4b0744e584165cd2",
+        "extraction": "pdfimages -png; original image",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s00299-016-1979-x.pdf#page=7",
+        "sha256": "8ffc29e0afc44f7f0eb0295366d98080735bdb260f77de8a89e9f010ee4dee62",
+        "extraction": "pdfimages -png; original image",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s00299-016-1979-x.pdf#page=8",
+        "sha256": "6d1a240921fb697d31cca7475ef39495c11d2a59fb43906c002f11113b7e2936",
+        "extraction": "pdfimages -png; original image",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s00425-026-05085-w.pdf",
+        "sha256": "649cba9eec61ada157bb75c4af2c56a94c9a3bf33c899e5c62fca03d2cd0a72e",
+        "role": "published peak positions, not image"
+      }
+    ],
+    "replaces": "bot6-24"
+  },
+  {
+    "taskId": "bot5-08-real213",
+    "previousTaskId": "bot5-08",
+    "previousTaskSHA256": "7d8a03975fe37f89c31de9d956b5d17ad996c26f3c266f13e92d010e33202e1a",
+    "photo": {
+      "id": "h4195",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "JonRichfield, Luis Fernández García, Kingfiser, Nadiatalent (Wikimedia Commons); Ido Shwartz et al. (2022), PLOS Genetics",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1009633",
+      "width": 2600,
+      "height": 2500,
+      "alt": "Подлинные полевые фотографии развилки тройчатого листа и пазухи, укороченного побега с листьями и почкой, единой лопастной пластинки и её основания, а также первичные фотографии листьев томата различных генотипов и графики числа листочков.",
+      "adaptation": "Все полевые фотографии имеют индивидуальные ссылки и лицензии в sources и manifest. X1/X2 — один кадр Searsia и увеличение подлинного участка основания. Y1/Y2 — разные экземпляры Ginkgo; Z1/Z2 — отдельные снимки Ribes americanum. Источники CC BY-SA 2.1 ES, 3.0, 4.0; коллаж распространяется по CC BY-SA4.0. II — Fig.1 A–D и J/K, III — Fig.2 A–F, Shwartz et al. 2022 (CC BY 4.0), выделены целые панели с сохранением осей, генотипов, стрелок и шкал; пропорциональное масштабирование. Никаких синтезированных анатомических объектов, метки добавлены только снаружи.",
+      "sourceImages": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Searsia_angustifolia_%28Rhus_angustifolia%29_axillary_bud%2C_also_shoot_in_axil_of_trifoliate_leaf_5584.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Searsia_angustifolia_%28Rhus_angustifolia%29_axillary_bud%2C_also_shoot_in_axil_of_trifoliate_leaf_5584.jpg",
+          "author": "JonRichfield",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "X1/X2; primary whole photograph and enlarged crop"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ginkgo_braquiblasto.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ginkgo_braquiblasto.jpg",
+          "author": "Luis Fernández García",
+          "license": "CC BY-SA 2.1 ES",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/es/",
+          "description": "Y1; sprouting short shoot"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ginkgo_spur_shoot.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ginkgo_spur_shoot.jpg",
+          "author": "Kingfiser",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "description": "Y2; dormant short shoot"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ribes_americanum%2C_autumn_leaves_1.jpg/960px-Ribes_americanum%2C_autumn_leaves_1.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ribes_americanum%2C_autumn_leaves_1.jpg",
+          "author": "Nadiatalent",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "Z1; licensed 960px rendition, downloaded via thumbnail endpoint"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ribes_americanum%2C_axil.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ribes_americanum%2C_axil.jpg",
+          "author": "Nadiatalent",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "Z2; leaf axil"
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pgen.1009633.g001",
+          "author": "Ido Shwartz et al. (2022)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "description": "Исходное PNG PLOS large size"
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pgen.1009633.g002",
+          "author": "Ido Shwartz et al. (2022)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "description": "Исходное PNG PLOS large size"
+        }
+      ]
+    },
+    "path": "source/histo/h4195.jpg",
+    "sha256": "42c6002a4823b69808408c22d163fbe74c730bbe5763b5d301e15df5053008b4",
+    "originals": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Searsia_angustifolia_%28Rhus_angustifolia%29_axillary_bud%2C_also_shoot_in_axil_of_trifoliate_leaf_5584.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Searsia_angustifolia_%28Rhus_angustifolia%29_axillary_bud%2C_also_shoot_in_axil_of_trifoliate_leaf_5584.jpg",
+        "author": "JonRichfield",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sha256": "67e1f0ab6d543f31d8b6c8285fdca0fe6ef70ec391c5e462b6a1f27a94cbbb6c",
+        "description": "X1/X2; primary whole photograph and enlarged crop"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ginkgo_braquiblasto.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ginkgo_braquiblasto.jpg",
+        "author": "Luis Fernández García",
+        "license": "CC BY-SA 2.1 ES",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/es/",
+        "sha256": "23a033f82b9bb57f3a10e527e3385c0b27ddcce79bfdcb6ea9e287bc91e93a72",
+        "description": "Y1; sprouting short shoot"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ginkgo_spur_shoot.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ginkgo_spur_shoot.jpg",
+        "author": "Kingfiser",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "8c4f41782eb51da07c66982d4cb29d0fc4b45aaea8130d94a14566268df3abf4",
+        "description": "Y2; dormant short shoot"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ribes_americanum%2C_autumn_leaves_1.jpg/960px-Ribes_americanum%2C_autumn_leaves_1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ribes_americanum%2C_autumn_leaves_1.jpg",
+        "author": "Nadiatalent",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sha256": "fd2ce261c84cf81ec3ee3382f45108824fda6447891d2c7bd9c87d0bff27abea",
+        "description": "Z1; licensed 960px rendition, downloaded via thumbnail endpoint"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ribes_americanum%2C_axil.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ribes_americanum%2C_axil.jpg",
+        "author": "Nadiatalent",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sha256": "deb83f2b75aa557cab19dc34b4074c1391b28a2715957a96dc07b00a28036c66",
+        "description": "Z2; leaf axil"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1009633.g001",
+        "author": "Ido Shwartz et al. (2022)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "603d6e8e824ec2fa08635157869296bc677bf5b0aeea5f656a657b6905384fed",
+        "description": "Исходное PNG PLOS large size"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1009633.g002",
+        "author": "Ido Shwartz et al. (2022)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "453e06a87f100d58180c68679e11d198d10612df716350060d38b05e644314aa",
+        "description": "Исходное PNG PLOS large size"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1009633&type=manuscript",
+        "sha256": "5cf49ed66b71cab402f2ed45e7270e1b4265e0d30f81c9026ea3d049e24b8c0a",
+        "description": "Source JATS XML, captions/meta; Fig1K graphical values rounded to .1; pixel center coordinates and approximate values documented in source audit; not raw measurements."
+      }
+    ]
+  },
+  {
+    "taskId": "bot5-09-real214",
+    "photo": {
+      "id": "h4202",
+      "kind": "micrograph",
+      "composite": true,
+      "author": "Kaiyuan Zhao, Baozhen Jiao, Yuan Sun, Tingting Wang, Yongchao Wu, Binquan Huang (2026); Maryam Shirani-Bidabadi, Farhad Nazarian-Firouzabadi, Karim Sorkheh, Ahmad Ismaili (2024); Tingting Dong, Mingku Zhu, Jiawen Yu, Rongpeng Han, Cheng Tang, Tao Xu, Jingran Liu, Zongyun Li (2019); Vikram Singh, Lidiya Sergeeva, Wilco Ligterink, Roni Aloni, Hanita Zemach, Adi Doron-Faigenboim, Jun Yang, Peng Zhang, Sara Shabtai, Nurit Firon (2019); Antonino Crucitti, Wouter Kohlen, Annemarie Dechesne, Amber van Seters, Christian W. B. Bachem, Richard G. H. Immink, Olga E. Scholten (2024)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/ijms27177633",
+      "sourceImages": [
+        {
+          "id": "zhao-Fig1AB",
+          "author": "Kaiyuan Zhao, Baozhen Jiao, Yuan Sun, Tingting Wang, Yongchao Wu, Binquan Huang (2026)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13565819.1/PMC13565819.1.pdf#page=3",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "shirani-Fig1",
+          "author": "Maryam Shirani-Bidabadi, Farhad Nazarian-Firouzabadi, Karim Sorkheh, Ahmad Ismaili (2024)",
+          "url": "https://doi.org/10.1371/journal.pone.0297334.g001",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "dong-Fig1",
+          "author": "Tingting Dong, Mingku Zhu, Jiawen Yu, Rongpeng Han, Cheng Tang, Tao Xu, Jingran Liu, Zongyun Li (2019)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6458706.1/PMC6458706.1.pdf#page=3",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "singh-Fig6",
+          "author": "Vikram Singh, Lidiya Sergeeva, Wilco Ligterink, Roni Aloni, Hanita Zemach, Adi Doron-Faigenboim, Jun Yang, Peng Zhang, Sara Shabtai, Nurit Firon (2019)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6897044.1/PMC6897044.1.pdf#page=10",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "singh-Fig7",
+          "author": "Vikram Singh, Lidiya Sergeeva, Wilco Ligterink, Roni Aloni, Hanita Zemach, Adi Doron-Faigenboim, Jun Yang, Peng Zhang, Sara Shabtai, Nurit Firon (2019)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6897044.1/PMC6897044.1.pdf#page=11",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "crucitti-Fig1",
+          "author": "Antonino Crucitti, Wouter Kohlen, Annemarie Dechesne, Amber van Seters, Christian W. B. Bachem, Richard G. H. Immink, Olga E. Scholten (2024)",
+          "url": "https://mdpi-res.com/d_attachment/horticulturae/horticulturae-10-00975/article_deploy/horticulturae-10-00975.pdf#page=4",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "crucitti-Fig5",
+          "author": "Antonino Crucitti, Wouter Kohlen, Annemarie Dechesne, Amber van Seters, Christian W. B. Bachem, Richard G. H. Immink, Olga E. Scholten (2024)",
+          "url": "https://mdpi-res.com/d_attachment/horticulturae/horticulturae-10-00975/article_deploy/horticulturae-10-00975.pdf#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 2900,
+      "height": 3291,
+      "alt": "Подлинный планшет: боковая почка и её продольные срезы, стадийные снимки P; реальные утолщающиеся корни Q и срезы с метками лигнина/крахмала; продольные срезы луковиц R, контрольные графики.",
+      "adaptation": "I-1: вырезаны полные Fig.1A/B Zhao et al. из встроенного изображения PDF; графики C/D представлены исходными числовыми средними в таблице. I-2: Fig.1 Shirani-Bidabadi et al., фото три стадии, оригинальные обозначения сохранены. II-1: целая Fig.1 Dong et al. II-2/3: целые Fig.6/7 Singh et al. III-1: Fig.1 Crucitti et al., III-2A/B и общая легенда: оригинальные графики Fig.5 из PDF. Добавлены только внешние русские метки и компоновка, не дорисованы ткани; где были исходные шкалы, сохранены."
+    },
+    "path": "source/histo/h4202.jpg",
+    "sha256": "8281ede9fdc74d4808e31af2e6be629c1982a3757e256fad98f1b5382c74627f",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13565819.1/PMC13565819.1.pdf",
+        "sha256": "1feb37e77595c7dfe402546cdb2bebbd266c16563d35b2996a0501cb53aed870",
+        "license": "CC BY 4.0",
+        "extraction": "published PDF, real means in Results 2.1"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13565819.1/PMC13565819.1.pdf#page=3",
+        "sha256": "911ef53124fb1b0ac48f3fa0d9819b093156576a410844ba1077f74089a8e576",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.1A/B crop"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0297334.g001",
+        "sha256": "ac06b607a5de773d58ad7402caff96a1a504792ecc53ada8d356e54caaa68a7a",
+        "license": "CC BY 4.0",
+        "extraction": "published image"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6458706.1/PMC6458706.1.pdf",
+        "sha256": "cafed99c98da9f0bef49df378b80ead572906581a325782b0d3fada673672322",
+        "license": "CC BY 4.0",
+        "extraction": "published PDF"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6458706.1/PMC6458706.1.pdf#page=3",
+        "sha256": "4f6e69efe4b032c2b0c06aa3ffa06819b493094f0deed6899e67a3ff7cf71fad",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.1"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6897044.1/PMC6897044.1.pdf",
+        "sha256": "d4842311d58add570f0d5ec119887f8de131b6bcd1556b21cf594453ee63571a",
+        "license": "CC BY 4.0",
+        "extraction": "published PDF"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6897044.1/PMC6897044.1.pdf#page=10",
+        "sha256": "ac9230a2541ab34da24a69608efdcc5fc4ab757b3ecc400b5df9653aea76f353",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.6 complete"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6897044.1/PMC6897044.1.pdf#page=11",
+        "sha256": "2af573da48fb9db334ea1c27c4f7a3cb0a6de5eb8327fb33f4f1801a72b31e1a",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.7 complete"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/horticulturae/horticulturae-10-00975/article_deploy/horticulturae-10-00975.pdf",
+        "sha256": "c9b44d91b839365be928a3db13f7254dceac989407dde02abc2b64fe87859b9d",
+        "license": "CC BY 4.0",
+        "extraction": "published PDF"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/horticulturae/horticulturae-10-00975/article_deploy/horticulturae-10-00975.pdf#page=4",
+        "sha256": "97c068bf5dcf789b9bf8adea4d4412268ae4117357a775c670567d06c5f5669a",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.1"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/horticulturae/horticulturae-10-00975/article_deploy/horticulturae-10-00975.pdf#page=8",
+        "sha256": "26583a6dce7534a7481148c1cbc07985126bbcd3327a790e35544cbdf66c6372",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.5A"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/horticulturae/horticulturae-10-00975/article_deploy/horticulturae-10-00975.pdf#page=8",
+        "sha256": "8caed84bcf9de0cc4f0b34e552c71f01f980dbf6c0a25de8673489eca7972f75",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.5B"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/horticulturae/horticulturae-10-00975/article_deploy/horticulturae-10-00975.pdf#page=8",
+        "sha256": "86def20aaf4b5085f018bac805c9cc30e01d4565f4291e6bea004073aee0fdfe",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png; Fig.5 legend"
+      }
+    ],
+    "replaces": "bot5-09"
+  },
+  {
+    "taskId": "realhuman213-ppn-rebound",
+    "photo": {
+      "id": "h4193",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Michel Fallah, Kenea C Udobi, Aleksandra E Swiatek, Chelsea B Scott, Rebekah C Evans (2025), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.102308",
+      "width": 3400,
+      "height": 4169,
+      "alt": "Подлинные конфокальные снимки ножкомостового ядра и меченых аксонов, следы тока и потенциала, карты клеток, экспериментальные кривые и траектории движения мышей.",
+      "adaptation": "Полные авторские Fig. 1–4, 6, 7 сведены в две колонки с русскими заголовками. Пропорциональное масштабирование, JPEG; цвета, легенды, масштабные линейки, оси, обозначения панелей и реальные данные не изменены. Схемы установки — оригинал авторов.",
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.007353,
+          "y": 0.004318,
+          "w": 0.479412,
+          "h": 0.296714
+        },
+        {
+          "label": "II",
+          "x": 0.507353,
+          "y": 0.004318,
+          "w": 0.479412,
+          "h": 0.3207
+        },
+        {
+          "label": "III",
+          "x": 0.007353,
+          "y": 0.631326,
+          "w": 0.479412,
+          "h": 0.243464
+        },
+        {
+          "label": "IV",
+          "x": 0.007353,
+          "y": 0.307028,
+          "w": 0.479412,
+          "h": 0.318302
+        },
+        {
+          "label": "V",
+          "x": 0.507353,
+          "y": 0.331015,
+          "w": 0.479412,
+          "h": 0.411609
+        },
+        {
+          "label": "VI",
+          "x": 0.507353,
+          "y": 0.748621,
+          "w": 0.479412,
+          "h": 0.242984
+        }
+      ]
+    },
+    "path": "source/histo/h4193.jpg",
+    "sha256": "c8f92fc77ea5d4a3ef08c23866a6cfaced58653da9ea2a9758be8f772072c31e",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/102308/elife-102308-fig1-v1.jpg",
+        "sha256": "9b532113a7b637329088baaf5a65dfd61a00f4875b35eed00f9a101cd34f557d"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/102308/elife-102308-fig2-v1.jpg",
+        "sha256": "8634ee47fabc608d29bb94e1e084a3a10c4f1df0cb8df34898c961321dd91b49"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/102308/elife-102308-fig3-v1.jpg",
+        "sha256": "60cbc23dda58ab71f10b8f757344556df2ee00db96b0300d31649184dc5adca6"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/102308/elife-102308-fig4-v1.jpg",
+        "sha256": "97fe2d856f02fe5592e443a098029fa7565adb8caef8f48366856fe92a3d28c1"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/102308/elife-102308-fig6-v1.jpg",
+        "sha256": "b1a62c92cd3cb1c76766f0132714bd135e1ae99c79f5fcd43f926e672a8a4213"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/102308/elife-102308-fig7-v1.jpg",
+        "sha256": "2eacee84ca7fdf38612b11bdc1e2be64288f5848e375525a8e01dbd3bfd470bd"
+      }
+    ]
+  },
+  {
+    "taskId": "invnew11-realv1-quality213",
+    "previousTaskId": "invnew11-realv1",
+    "previousTaskSHA256": "a33453aab2a26b34fa23973a8c70a51d3598f95360eb189af2866238669e7d7e",
+    "photo": {
+      "id": "h4190",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Wencke Krings, Jan-Ole Brütt & Stanislav N. Gorb (2022); I-a/d originally Carolin Scheel, Stanislav N. Gorb, Matthias Glaubrecht & Wencke Krings (2020), CC BY4.0",
+      "url": "https://doi.org/10.1186/s12983-022-00465-w",
+      "alt": "Подлинные СЭМ и EDX-карты радулы хитона, микрофотографии созревающих зубных рядов и разрушенных зубов, первичные графики и точные таблицы механических экспериментов.",
+      "adaptation": "Fig.1 целиком (a,d воспроизведены авторами из Scheel et al. 2020, DOI 10.1242/bio.055699). Fig.2a,b,c выделены расположенными друг над другом частями, исходные оси и данные сохранены. Fig.3a–c целиком. Доп. Fig.2b,c вырезаны из стр.3 исходного PDF, сохранена авторская метка мест перелома и шкалы. В V и VI русская табличная транскрипция опубликованных средних, n и общего числа испытаний Доп. Table7 и Fig.3c; данные не изменены. Оригинальные изображения пропорционально уменьшены и сведены на белом поле.",
+      "width": 2020,
+      "height": 2550
+    },
+    "path": "source/histo/h4190.jpg",
+    "sha256": "37a5385dfa5c6e9d910627b662cfb15d49dbd9251f53067c452aaedc481837d7",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12983-022-00465-w/MediaObjects/12983_2022_465_Fig1_HTML.jpg",
+        "sha256": "5014d532368839a7d4fb172422ac681fa633385fc13714bef804d73d641bba99"
+      },
+      {
+        "figure": 2,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12983-022-00465-w/MediaObjects/12983_2022_465_Fig2_HTML.png",
+        "sha256": "208d63625cf6c898e8e6b404efd9c41f1fb409e972d8af52390391d39e3e216a"
+      },
+      {
+        "figure": 3,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12983-022-00465-w/MediaObjects/12983_2022_465_Fig3_HTML.png",
+        "sha256": "5138853076bf1c3ecd22ed3213aec233af938de460cabd4d5b88dd412b79384f"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1186/s12983-022-00465-w",
+        "locator": "Fig.1–3; Supplementary Figure 2 and Table 7, p.3,16; Fig.3c bottom numerator/denominator; 8 radulae for force tests, n only failures."
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12983-022-00465-w/MediaObjects/12983_2022_465_MOESM1_ESM.pdf",
+        "sha256": "ef824bb35c646c6e1e4854f6cb76bc58049e3e2ce500f754b869ac90befcfe6a",
+        "license": "CC BY4.0; data CC0 per article rights"
+      },
+      {
+        "url": "https://doi.org/10.1242/bio.055699",
+        "locator": "Credit for reused Fig.1a,d in Krings et al. 2022; source Biology Open 2020, CC BY4.0"
+      }
+    ]
   }
 ]
