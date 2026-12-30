@@ -6639,5 +6639,469 @@
         "sha256": "0bd86e63dff823d4a3da298c86c4c124cb7cca266739d7346a1a02cb37867f92"
       }
     ]
+  },
+  {
+    "taskId": "realeco197-epibiont-carbonate",
+    "photo": {
+      "id": "h4080",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0070455",
+      "author": "Vincent Saderne, Martin Wahl (2013)",
+      "alt": "Подлинные эпифлуоресцентные микрофотографии минеральных трубок взрослых кольчатых червей и молоди Spirorbis, оригинальная схема культивирования обрастаний фукуса и первичные графики прироста, оседания и роста мшанок.",
+      "adaptation": "Fig. 1–5 целиком (порядок в композите II, I, III, IV, V). Масштабирование, JPEG, внешние русские названия и обозначения режима. Fig. 1 — опубликованная схема, Fig. 2 — настоящие микрофотографии, Fig. 3–5 — опубликованные экспериментальные графики; без дорисовки материалов или чисел.",
+      "width": 2220,
+      "height": 3120
+    },
+    "path": "source/histo/h4080.jpg",
+    "sha256": "3d0bb94f8d2cb0b2f40454ab696332ae315959611d94f4060af0970994821958",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0070455.g001",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0070455.g001",
+        "sha256": "c7fece21fe2425959daf16ef4e86d46f3ec93915b94edc2f6b2c0dbf54884a35"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0070455.g002",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0070455.g002",
+        "sha256": "c58ba170df277244570ac23db746e152c3449402f18a95f630206e3a83450cbb"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0070455.g003",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0070455.g003",
+        "sha256": "9f0b5ccebbc8c514ab1bdfa5a90c9455cb3271bd9feead6e705f2c60063b7411"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0070455.g004",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0070455.g004",
+        "sha256": "888dfd1baf704241e4f8703c3bf96e19b68ee8f09168f47f9b2c9af9db97a090"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0070455.g005",
+        "download": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0070455.g005",
+        "sha256": "ba780cfedde46ac5717412cabbe640ef20123601c3d1a8c46b0e69386c4011f4"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0070455.t001",
+        "download": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0070455&type=manuscript",
+        "sha256": "465e3a2d1bb257cf2d95b1046da9ffe4cceb5fe017225dcd0360b3b97fe7880f"
+      }
+    ],
+    "licenseEvidence": {
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0070455",
+      "sha256": "e87d69804855b6aaef1825aa438b9762c24e9f1d10d727ac77e27fc91882ff8a"
+    }
+  },
+  {
+    "taskId": "realbotany197-ranunculus-heterophylly",
+    "photo": {
+      "id": "h4081",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Kim J, Joo Y, Kyung J, Jeon M, Park JY, Lee HG, Chung DS, Lee E, Lee I (2018)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1007208",
+      "alt": "Подлинные фотографии проростков лютика, ДИК-микрофотографии эпидермиса и сосудов, гибридизация РНК in situ, данные этилена, АБК, экспрессии и гормональных опытов.",
+      "adaptation": "Опубликованные Fig. 1, 3, 4, 5, 6, 7 целиком размещены в две колонки с внешними русскими заголовками, пересчитаны размеры и формат. Оригинальные шкалы, стрелки и подписи не перерисованы. Fig. 5E — оригинальная условная схема гипотезы авторов, явно отмечена; остальные диагностические изображения — подлинные.",
+      "width": 2584,
+      "height": 4415
+    },
+    "path": "source/histo/h4081.jpg",
+    "sha256": "e43376ccfd301b44048e9194e153c46810886301cf8f1f40f4a2c40a81cea79d",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007208.g001",
+        "sha256": "11d906d3166d26bb7e0b81ab4f2e2aae3e0b4179459e8381b2875c5f2ff86cc2"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007208.g003",
+        "sha256": "1160d3e3747a5b7fa01c7b99f6b819e9e36c2d1a5dba49e3bdd118157a60bd64"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007208.g004",
+        "sha256": "9c3cb1de81620ff174b492908844d8abe6fd587db5b0fd9828c6dd107d2e9096"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007208.g005",
+        "sha256": "e447f9fef0cc824d4fba90970c2a9a1a16a7bfdbf02be5c8209d7744353354ef"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007208.g006",
+        "sha256": "52f2482e117abe57df833cfe648284330fe1b91ba0e16f305271752499881ee5"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1007208.g007",
+        "sha256": "b038c55db1749312928e477bdab6eb069721f5147049e9de7d094efa25dfc2a5"
+      }
+    ]
+  },
+  {
+    "taskId": "realcarbon197-sodium-c11",
+    "photo": {
+      "id": "h4082",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Sarah Schulz, Marina Iglesias-Cans, Alexander Krah, Özkan Yildiz, Vanessa Leone, Doreen Matthies, Gregory M. Cook, José D. Faraldo-Gómez, Thomas Meier (2013), PLOS Biology",
+      "url": "https://doi.org/10.1371/journal.pbio.1001596",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 2000,
+      "height": 3290,
+      "alt": "Подлинная рентгеноструктурная карта c-кольца Na+-АТФ-синтазы, электронная плотность координации ионов, SDS-PAGE, масс-спектр, экспериментальные кривые ATPase, флуоресценции, ATP synthesis и индикатора протонов.",
+      "adaptation": "Fig.4,5,6,7,8,10 и Fig.S6,S10,S11 полностью, равномерное масштабирование, нейтральные внешние подписи. Изображения Fig.7–8 — опубликованные атомные модели на основе экспериментальной рентгеновской плотности, не микрофотографии белков. SDS-PAGE, масс-спектр, графики и карты плотности исходные; не ретушированы."
+    },
+    "path": "source/histo/h4082.jpg",
+    "sha256": "056196b5f075d335e47f1c7b432defcacde6b05a8d3a3fa56016fec9073bc175",
+    "originals": [
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1001596.g004",
+        "sha256": "3764fe2cf288680891fe1d1e1186a685aa551b7dea5b04733083a54a99f90bea"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1001596.g005",
+        "sha256": "4c234efade3945170c4d40edbf78b3e48fb0d384e4360b508a3769c1d2da436a"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1001596.g006",
+        "sha256": "5721ab97d16585b90b790a01d0815dc9e7d40d3be2de5da1b3860884f6dd4744"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1001596.g007",
+        "sha256": "69bb27b7eee15e6d4f45b96539e8c420c9520665e7c5e2c1136e8d02365c9173"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1001596.g008",
+        "sha256": "a5f5bda310452ae9226f441a59f60ea7b51503d757c60173e744a0c3fe81d91d"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1001596.g010",
+        "sha256": "6a5d8847eb172071642b936bc478a416e1f75158a7e9f809f4131fe68eba399c"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?type=supplementary&id=info:doi/10.1371/journal.pbio.1001596.s006",
+        "sha256": "906e58e52044b2b1a9d9ee42d4de276377fe4fb041628cbc72194f34280137d7"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?type=supplementary&id=info:doi/10.1371/journal.pbio.1001596.s010",
+        "sha256": "7eff699388069daad7ea003391f92e5f46b8e135a9fe68ff8932541fc15735ce"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?type=supplementary&id=info:doi/10.1371/journal.pbio.1001596.s011",
+        "sha256": "3a1f01d297e2e64427a05e04b49abc3737150087fd0cf829f0c487e65d73564e"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman197-carotid-oxygen",
+    "photo": {
+      "id": "h4083",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Alba Timón-Gómez, Alexandra L Scharr, Nicholas Y Wong, Erwin Ni, Arijit Roy, Min Liu, Julisia Chau, Jack L Lampert, Homza Hireed, Noah S Kim, Masood Jan, Alexander R Gupta, Ryan W Day, James M Gardner, Richard JA Wilson, Antoni Barrientos, Andy J Chang (2022), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.78915",
+      "width": 3152,
+      "height": 4679,
+      "alt": "I: экспрессия генов, иммуномикроскопия и гибридизация тканей каротидного тельца; II: дыхательные показатели живых мышей; III: записи сенсорного нерва и внутриклеточного кальция; IV: микрофотография и флуоресцентная оценка митохондриального потенциала; V: подлинные экспериментальные блоты и измерения дыхания; VI: спектры гемов и кислородные зависимости.",
+      "adaptation": "Полные оригинальные Fig.1–6, экспериментальные микрофотографии, гибридизация, блоты, записи, графики и спектры. Внешние русские заголовки и пропорциональное масштабирование; без генерации и перерисовки."
+    },
+    "path": "source/histo/h4083.jpg",
+    "sha256": "c53fb0af31949735e0dc884b38a271b153c5daeec1573cdeee651398bb79e05e",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig1-v3.jpg",
+        "sha256": "f15ac7fa8d6ab070444ce37683a16b0a6f3c2a336ae22bb14401ea22297d996a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig2-v3.jpg",
+        "sha256": "f953d07c3cf164057ab8e427801623725af96836c8573ba35a78837a06f11eb3"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig3-v3.jpg",
+        "sha256": "eb9b79d806df66fccad2f0b4f263d341d5710fcce46d488d2149d091fbb7cef3"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig4-v3.jpg",
+        "sha256": "6f1e713a427feeacbf0ac6cca0eaa2537bae06e400d1e3f279ffc2e503edf685"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig5-v3.jpg",
+        "sha256": "b3aa8c79c1aeac548cddb16b58f65bf19bde08bfadd5a265898e8b44139824c4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig6-v3.jpg",
+        "sha256": "a8fa126bcf6306924ec4125813c581a003d4666a30fcac1ad4e2e1168d6a0229"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig1-data1-v3.zip",
+        "sha256": "aff01c291352866673f93fc589c04b6b8d54dc988285e5fe6f4d9ea921725e58"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig2-data1-v3.zip",
+        "sha256": "8489b04fa7e225b50705b99ca8e999c36abad43b2cae09c4cb2b22baf7745ae3"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig3-data1-v3.zip",
+        "sha256": "759dac98006d395d5a1335345c7f28590ab9d21810ef93e24fa046653f3bb7bd"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig4-data1-v3.zip",
+        "sha256": "253c200aa1fe2ee537cd066b9573a0de891a685b8e806812fce433b6b3156af8"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig5-data1-v3.zip",
+        "sha256": "706ba8c98e6f1841cb55437674ee0048150329afe33511fb4ff9a6f37f632d1f"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/78915/elife-78915-fig6-data1-v3.zip",
+        "sha256": "085171ed79fd3dc678a1727ddce792a671da2a362e1bf56e8c0c658ce11f729b"
+      }
+    ]
+  },
+  {
+    "taskId": "invnewb25-real158-quality199",
+    "photo": {
+      "id": "h4090",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1006020",
+      "author": "Enric Ureña, Silvia Chafino, Cristina Manjón, Xavier Franch-Marro, David Martín (2016)",
+      "alt": "Подлинные фотографии личинок, куколок и имаго жука Tribolium, электронные микрофотографии конечностей, усиков, глаз и надкрылий, реальные фенотипы нимф и имаго таракана Blattella; графики экспрессии генов и эффекты одинарного и двойного подавления генов.",
+      "adaptation": "Fig. 1, 3, 4, 5, 8, 9 целиком с сохранёнными исходными буквами, шкалами и графиками. Сборка JPEG, внешняя русская легенда и нумерация; без дорисовки материала.",
+      "width": 2460,
+      "height": 3520
+    },
+    "path": "source/histo/h4090.jpg",
+    "sha256": "85e9dfc20255eee33e17563c85d9b5d47d3efe40b5d4ce3845304b6ae26f853e",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.g001",
+        "download": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1006020.g001",
+        "sha256": "3f67a1679e0bf49ec4b9c210a27c0df3f7a24f64b631dfb148d939aa73d99983"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.g003",
+        "download": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1006020.g003",
+        "sha256": "26a6a470f893c54659916e68fe2cfa935b9d2f37feb8685b0456b3e63fbee224"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.g004",
+        "download": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1006020.g004",
+        "sha256": "849ed95aff9d825f350173aff237766520cc7c04e059e0b74d43f67ecbc68913"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.g005",
+        "download": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1006020.g005",
+        "sha256": "8a9698e1740c75c93f8e9c96c16aa10660853b00c045e104ee5c7a200cd968f6"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.g008",
+        "download": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1006020.g008",
+        "sha256": "51eee0aec50885dd0133ad476c3624f622f8d84672ef8c68a2998bdc74d4ac9e"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.g009",
+        "download": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1006020.g009",
+        "sha256": "3c2e78274ab2586853451a701ee180457f589d76bb39f6cc5743a638477a8cc6"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.s005",
+        "download": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006020.s005",
+        "sha256": "822f4fa3afe77daa5378965762819485e4c960d796947979e9522bef505d82ec"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.s006",
+        "download": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006020.s006",
+        "sha256": "1dee62a7a774868d1826c46e5c3baf64d382a086c65a62a71e35e56a0772307c"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.s007",
+        "download": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006020.s007",
+        "sha256": "e84833133bdf33cd69ce0fd8c1efaa7455b330b45af02744ec6da5acba0855ad"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.s008",
+        "download": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006020.s008",
+        "sha256": "0e465cbbd1248a0ed536c50171fcd33293eccdd9c844ca0ed3f7fd143648bce7"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020.s009",
+        "download": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006020.s009",
+        "sha256": "fa9bc0be00b2dfac0913cf7836eba8ff7657cab7836f7668b8c35542c1d1db05"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pgen.1006020",
+        "download": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1006020&type=manuscript",
+        "sha256": "e8e66bc23ac679691b344d898268966f46a588b45b6f9654e4335f7f7b217133"
+      }
+    ],
+    "previousTaskId": "invnewb25-real158",
+    "previousTaskSHA256": "3b83368eefb75acab0ff2d377f59de0667b0705ad656cebd540dbbd4271948f9"
+  },
+  {
+    "taskId": "realbotany199-cereal-xylem",
+    "photo": {
+      "id": "h4091",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Degraeve S, De Baerdemaeker NJF, Ameye M, Leroux O, Haesaert GJW, Steppe K (2021)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2021.599824",
+      "alt": "Подлинный окрашенный поперечный срез полого стебля пшеницы Excalibur и микротомограмма того же участка, сосудистый пучок с флоэмой, мета- и протоксилемой; последовательные микротомограммы и кривые акустики, десорбции и сжатия.",
+      "adaptation": "Опубликованные Fig. 2, 3, 4 из издательских WEBP целиком скомпонованы с внешними русскими заголовками, пересчитаны размеры и формат. Исходные шкалы, анатомические подписи, микрофотографии и графики оставлены.",
+      "width": 2464,
+      "height": 2290
+    },
+    "path": "source/histo/h4091.jpg",
+    "sha256": "1d21b7d7fdd52f40f94e7601062a59312bb3b32427868fdeb13da1bc7b2a8b68",
+    "originals": [
+      {
+        "url": "https://www.frontiersin.org/files/Articles/599824/xml-images/fpls-12-599824-g002.webp",
+        "sha256": "297a2e8f10336f773afedf46f6a21eeef21845df9bef8df00d270a315fd7621e"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/599824/xml-images/fpls-12-599824-g003.webp",
+        "sha256": "74473f7cea9f3f60e538ca29e1b8a953b6738dd7edda1ea86f6723f5fbb31ff4"
+      },
+      {
+        "url": "https://www.frontiersin.org/files/Articles/599824/xml-images/fpls-12-599824-g004.webp",
+        "sha256": "c55d864a34f771477bf62f77151acd9bc4ef4f6affdb8678ee2f185616632251"
+      }
+    ]
+  },
+  {
+    "taskId": "realdna199-u1-checkpoint",
+    "photo": {
+      "id": "h4092",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Sarah R Hansen, David S White, Mark Scalf, Ivan R Corrêa, Lloyd M Smith, Aaron A Hoskins (2022), eLife",
+      "url": "https://doi.org/10.7554/eLife.70534",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 2200,
+      "height": 2400,
+      "alt": "Подлинная структура U1 из крио-ЭМ, реальные изображения двух каналов одномолекулярной флуоресценции, временные ряды связывания, гели секвенирования и сплайсинга, графики кинетики U1 и чистой РНК.",
+      "adaptation": "Fig.1, Fig.1—supplement 2 и Fig.2–6 полностью, равномерное масштабирование, нейтральные внешние подписи. Fig.1A–B — модели по экспериментальной структуре PDB 6G90; 1D — подлинная одномолекулярная микроскопия; 1S2 — подлинные гели; 1G и схемы — опубликованные кинетические/концептуальные модели. Измеренные сигналы не изменены."
+    },
+    "path": "source/histo/h4092.jpg",
+    "sha256": "e875fa29aee7bca9eb969f4c7222766b9303db8280bc5de27d7478dd3eb360d1",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax:70534%2Felife-70534-fig1-v2.tif/full/full/0/default.jpg",
+        "sha256": "ee57541774c9e7fb023e0e9850b034acd9fb4f530c7916026958439d1e7e9634"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:70534%2Felife-70534-fig1-figsupp2-v2.tif/full/full/0/default.jpg",
+        "sha256": "dfc76bab121eaa3a54706b6bb20982d38e05a9a171f3111c824ce02a054e08ff"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:70534%2Felife-70534-fig2-v2.tif/full/full/0/default.jpg",
+        "sha256": "c4eb6c4b8b6794f09775275cefc508de824b62ea598248059b5cc2c6eddbbfde"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:70534%2Felife-70534-fig3-v2.tif/full/full/0/default.jpg",
+        "sha256": "a3a5bcaaae1746884771e2f22babdfdd4145d9fa0daba7a8951bf9e2ade4822e"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:70534%2Felife-70534-fig4-v2.tif/full/full/0/default.jpg",
+        "sha256": "0722ba980c8728ff383360092396a109d5b3577a9a6bc47c5ce22100dcb7d2df"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:70534%2Felife-70534-fig5-v2.tif/full/full/0/default.jpg",
+        "sha256": "4d3355d845ced75f1f605a97d262fe511e0d104447bd174b4eb580ad14e27412"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax:70534%2Felife-70534-fig6-v2.tif/full/full/0/default.jpg",
+        "sha256": "11d2f210c63067d0f2ee0f14e8658b5de64eb5c722472692b734b7b441e7b63b"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman199-serotonin-preactive",
+    "photo": {
+      "id": "h4093",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Laurie Peverini, Sophie Shi, Karima Medjebeur, Pierre-Jean Corringer (2024), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.93174",
+      "width": 3352,
+      "height": 4978,
+      "alt": "I: пространственные модели 5-HT3A с четырьмя позициями датчиков, химические структуры и реальные записи; II: токи и флуоресценция у участка связывания; III: токи и флуоресценция удалённых датчиков; IV: проверка эффекта метки и прямого тушения красителя; V: десенситизация; VI: наложение пространственных моделей по cryo-EM.",
+      "adaptation": "Полные опубликованные Fig.1, Fig.2, Fig.3, Fig.1 supplements 1/2, Fig.4 supplement 1. Оригинальные экспериментальные записи, графики и структурные представления по PDB, русский заголовок и пропорциональное масштабирование. Fig.4 speculative model не включена в изображение задачи, отделена в источниках. Не сгенерированные биологические рисунки."
+    },
+    "path": "source/histo/h4093.jpg",
+    "sha256": "55668b141457d1ed52d61114cea1aab21633d33f0123c90cd6d7f6ed3a4390b7",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig1-v1.jpg",
+        "sha256": "b2d946f4d9fc683dda60f774af6dc99b473f1ab226fcf98b5d33eea75acdc326"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig2-v1.jpg",
+        "sha256": "91f55803b491d482e01d8e7dd82e9173d9e345bd380d806b6e255667494db5a4"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig3-v1.jpg",
+        "sha256": "d288b36e5ff584b24993dd594bb1554b32e947cb4e58914fa053913b31dec29b"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig1-figsupp1-v1.jpg",
+        "sha256": "8d7e1ca38cf472545882eab1ac473b310e235ffdc4a1d1aa779e27289e64e6ff"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig1-figsupp2-v1.jpg",
+        "sha256": "8145d0a5b0687a04a0b863bdecf665ddadf9b0c4c0287b3e19aa39caa754237b"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig4-figsupp1-v1.jpg",
+        "sha256": "abdfae73feb3928c96b20aa8e66f0323d9dae01d46b85a0333d64f0413597f2c"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig1-data1-v1.xlsx",
+        "sha256": "6041ed1422cf25b192a614e16cbe536836342a3415d828a8d1d4c6d05dc977de"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig2-data1-v1.xlsx",
+        "sha256": "2697f10d4358af3995db049e6bc2c735df7b1b7ad680999c1b621e258baab85d"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig2-data2-v1.xlsx",
+        "sha256": "e8628b82877b8471664426b685b1488032ac7bbc419daaea2a11133a7756cb54"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig3-data1-v1.xlsx",
+        "sha256": "d6b96db67267147d32657d26e7281c71cf982da72df1ee35b0e56d5754c62b04"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig3-data2-v1.xlsx",
+        "sha256": "7c9b4a9bf223556b42521aae62eb36db129b46f28dccca795a4b3b67049d8905"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig1-figsupp1-data1-v1.xlsx",
+        "sha256": "2b5e899cfd7fece7c6051a7e62dc000b31349e1b067289f50ec8ec107ad02ada"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/93174/elife-93174-fig1-figsupp2-data1-v1.xlsx",
+        "sha256": "2128acfcd36c8a9c4b37058d3c8dd6b515ae85f9d790d97633826ef472ea4acf"
+      }
+    ]
   }
 ]

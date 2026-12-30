@@ -2,7 +2,7 @@
 """Verify owner-private reference assets using a short-lived Sites service token on stdin.
 No account data access. Run from a built checkout, passing its verified live URL.
 """
-import base64, hashlib, json, sys, urllib.request, urllib.parse
+import base64, hashlib, json, sys, time, urllib.request, urllib.parse
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 url=sys.argv[1].rstrip('/')
@@ -25,8 +25,16 @@ def verify(path,expected):
  assert len(set(expected))==len(expected)
  verified=set();starts=batch_starts(expected,prior)
  for start in starts:
-  req=urllib.request.Request(url+path,data=json.dumps({'start':start}).encode(),headers=headers,method='POST')
-  with urllib.request.urlopen(req,timeout=60) as r: v=json.load(r)
+  # Sites may temporarily route individual requests to the immediately previous
+  # worker during deployment propagation. Retry only an older manifest count;
+  # mismatched keys at the expected count and newer versions still fail closed.
+  for attempt in range(5):
+   req=urllib.request.Request(url+path,data=json.dumps({'start':start}).encode(),headers=headers,method='POST')
+   with urllib.request.urlopen(req,timeout=60) as r: v=json.load(r)
+   total=v.get('total')
+   if not isinstance(total,int) or total>=len(expected) or attempt==4:break
+   print(path,'previous deployment count',total,'expected',len(expected),'retrying batch',start,flush=True)
+   time.sleep(min(2**attempt,8))
   exact=expected[start:start+12]
   assert v['total']==len(expected) and v['verified']==len(exact) and v['next']==start+len(exact) and v['keys']==exact,(path,start,v.get('total'),len(expected))
   verified.update(v['keys'])
