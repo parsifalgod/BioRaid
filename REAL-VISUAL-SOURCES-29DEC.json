@@ -10753,5 +10753,223 @@
         "license": "CC0 1.0"
       }
     ]
+  },
+  {
+    "taskId": "realphoto175-starch-cycle-quality218",
+    "photo": {
+      "id": "h4242",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Marouane Baslam, Edurne Baroja-Fernández, Adriana Ricarte-Bermejo, Ángela María Sánchez-López, Iker Aranjuelo, Abdellatif Bahaji, Francisco José Muñoz, Goizeder Almagro, Pablo Pujol, Regina Galarza, Pilar Teixidor, Javier Pozueta-Romero (2017)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0171245",
+      "alt": "Подлинные фотографии йодной пробы листьев Arabidopsis, графики изотопной метки, содержания крахмала и мальтозы. Дополнительные исходные фото растений и графики концентрации мальтозы, массы розетки и контроль с сахарозой.",
+      "adaptation": "Панели I–V исходного планшета h3840 (Fig.1,4,S4,5,6) сохранены в прежних координатах относительно левого края, исходные оси/метки/ткани не менялись; добавлена колонка VI: Fig.2A,C,D,E,F из той же научной статьи, исходные поля вырезаны и пропорционально масштабированы. E/F независимый опыт на среде MS без/с 90 мМ сахарозой. Добавлены исключительно внешние заголовки и панельные границы для увеличения. Без новых данных, биологических рисунков и ретуши. JPEG перекодирование.",
+      "width": 3980,
+      "height": 4671,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.359296,
+          "h": 0.488118
+        },
+        {
+          "label": "II-A",
+          "x": 0.361809,
+          "y": 0.0,
+          "w": 0.372613,
+          "h": 0.293299
+        },
+        {
+          "label": "II-B",
+          "x": 0.361809,
+          "y": 0.289017,
+          "w": 0.372613,
+          "h": 0.26975
+        },
+        {
+          "label": "III-A",
+          "x": 0.364322,
+          "y": 0.558767,
+          "w": 0.370101,
+          "h": 0.186256
+        },
+        {
+          "label": "III-B",
+          "x": 0.364322,
+          "y": 0.742882,
+          "w": 0.370101,
+          "h": 0.192678
+        },
+        {
+          "label": "IV",
+          "x": 0.0,
+          "y": 0.485977,
+          "w": 0.361809,
+          "h": 0.259045
+        },
+        {
+          "label": "V",
+          "x": 0.0,
+          "y": 0.745022,
+          "w": 0.361809,
+          "h": 0.254978
+        },
+        {
+          "label": "VI",
+          "x": 0.738693,
+          "y": 0.003211,
+          "w": 0.257538,
+          "h": 0.993363
+        },
+        {
+          "label": "VI-A",
+          "x": 0.743719,
+          "y": 0.041747,
+          "w": 0.247487,
+          "h": 0.252623
+        },
+        {
+          "label": "VI-C",
+          "x": 0.743719,
+          "y": 0.297581,
+          "w": 0.247487,
+          "h": 0.252623
+        },
+        {
+          "label": "VI-D",
+          "x": 0.743719,
+          "y": 0.553415,
+          "w": 0.247487,
+          "h": 0.086705
+        },
+        {
+          "label": "VI-E",
+          "x": 0.743719,
+          "y": 0.643331,
+          "w": 0.247487,
+          "h": 0.168058
+        },
+        {
+          "label": "VI-F",
+          "x": 0.743719,
+          "y": 0.814601,
+          "w": 0.247487,
+          "h": 0.176622
+        }
+      ]
+    },
+    "path": "source/histo/h4242.jpg",
+    "sha256": "9bcddab25d33a0609ee02592e34904ecca25a431980b1cc313bfe05fb529faca",
+    "originals": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g001",
+        "sha256": "16497b9e74336fedd56f44e7a3a13bed26047f6dc2908697ce04fe140659e0b1"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g004",
+        "sha256": "c8975b3f83d7a9e573ca1c8e16a15cab39b6e7d3b3527a519fdd5f5b52f79cc3"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.s004",
+        "sha256": "24b4396d22208e5d12426ecd5a0ac2ba64ed6b07dc525877cc7dde6742e38816"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g005",
+        "sha256": "1e9a6c2d62816606de8a55f03831ea912d9009190a8ddc93fb51bbc65f8f7ec9"
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0171245.g006",
+        "sha256": "7e4665d5e2d2f63b108dd0fea0a835654ec3214b41c5ce881e77f998d779f8cc"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0171245.g002",
+        "sha256": "abbafc171ea5af360a03c8b8a7aca4ba8a2a9007ed3a486127accc01dadc1e4c",
+        "license": "CC BY 4.0",
+        "extraction": "Original large Fig2; A,C,D,E,F cropped without changing graph values or image tissue"
+      }
+    ],
+    "revisionOf": "h3840",
+    "previousTaskSHA256": "4333db8b032cf9158811dae2017c384f74473cf605e4719e82b963b53614ee12"
+  },
+  {
+    "taskId": "invnewb11-realv1-quality219",
+    "previousTaskId": "invnewb11-realv1",
+    "previousTaskSHA256": "8d700284ff03f4eaa59c4cd801c7d93cdc94a45ad560d55a3638c71582ffafe3",
+    "photo": {
+      "id": "h4240",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Christopher J. Lowe, Mark Terasaki, Michael Wu, Robert M. Freeman Jr., Linda Runft, Kristen Kwan, Saori Haigo, Jochanan Aronowicz, Eric Lander, Chris Gruber, Mark Smith, Marc Kirschner, John Gerhart (2006)",
+      "url": "https://doi.org/10.1371/journal.pbio.0040291",
+      "alt": "Подлинные микрофотографии эмбрионов Saccoglossus kowalevskii при трёх экспериментальных условиях; двуцветная гибридизация и серии отдельных зондов.",
+      "adaptation": "Выбраны кадры исходных Fig.2,3,5,6; исходные буквы и стрелки сохранены. Фотографии выделены по прямоугольным границам панелей, пропорционально уменьшены и сведены на белом поле. Добавлены только русские обозначения групп и экспериментальных условий, не результатов. Fig.4 исключена (ошибочная атрибуция гена, изображения Fig.4C/D и описание исправлены в 2015 г.). Первоначальная статья указывает Creative Commons Attribution License без версии; официальная регистрационная запись DOI в Crossref указывает CC BY 4.0.",
+      "width": 2400,
+      "height": 2570
+    },
+    "sha256": "54537bd2dc185dba96279de1158893380dc8a8e893665a94d4c6ea107a013122",
+    "path": "source/histo/h4240.jpg",
+    "originals": [
+      {
+        "figure": 2,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.0040291.g002",
+        "sha256": "15a9429a7c4f869d5aeec31cdd460279da737f88382b2c030822e21e6b0f529f",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 3,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.0040291.g003",
+        "sha256": "2b48c719af783128daadab730a89014079220ede225290cbbbca3500876cd7f9",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 5,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.0040291.g005",
+        "sha256": "e2617d05954b550329f54cfa75da1d40428cdc27f30a5663122d54c68921d032",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 6,
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.0040291.g006",
+        "sha256": "8658e215ff7b4c0c56a94835706327854f94fc670a987af86013646432cbfaf8",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.0040291",
+        "locator": "Results: normal Bmp/Chordin axis, Bmp protein treatment, anti-bmp siRNA injection; captions Fig.2,3,5,6; Materials and Methods (siRNAs, in situ, treatment)."
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.0040291&type=manuscript",
+        "sha256": "555b68b5f6ea409df95c24669c88570f4d562a0ea8dd187043c6bcc34a6836c4",
+        "license": "CC BY"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.0040291&type=printable",
+        "sha256": "22b7f1e374f5741e5eb0104265c7e0b7f60e2328309ed4715e24ce1dafed6c5b",
+        "license": "CC BY"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1371/journal.pbio.0040291",
+        "sha256": "e0fb2a406ee69de31042572227092c88ecce8f6877589140d9f4ce40da4ded95",
+        "license": "CC BY 4.0",
+        "locator": "Authoritative DOI license registration: message.license[0].URL."
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.pbio.1002354",
+        "sha256": "eb33587d7a26541ed52dd2c1c3d429ba019786753f5640511370f66148a34c6b",
+        "locator": "2015 correction of Fig.4 C/D misattributed gene, images and description (figure excluded)."
+      }
+    ]
   }
 ]
