@@ -16591,7 +16591,10 @@
     ],
     "identificationRank": "species",
     "referenceSpecies": "Enhydra lutris",
-    "kuznetsovPack": true
+    "kuznetsovPack": true,
+    "retired": true,
+    "supersededBy": "skull-kuz-03-v217",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-kuz-04",
@@ -87338,7 +87341,10 @@
     ],
     "kuznetsovPack": true,
     "revisionOf": "skull-kuz-25",
-    "speciesDiagnosisScope": "Современные живые виды в историческом региональном сравнении; не определение подвида."
+    "speciesDiagnosisScope": "Современные живые виды в историческом региональном сравнении; не определение подвида.",
+    "retired": true,
+    "supersededBy": "skull-kuz-25-v217",
+    "legacyRoundSafe": true
   },
   {
     "id": "zoo-b351-v2",
@@ -100411,5 +100417,356 @@
         "Iduna aedon"
       ]
     }
+  },
+  {
+    "id": "skull-kuz-03-v217",
+    "group": "skull",
+    "name": "Калан",
+    "latin": "Enhydra lutris",
+    "acceptedNames": [
+      "калан",
+      "морская выдра",
+      "Enhydra lutris",
+      "Enhydra"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "lower": [
+        2,
+        1,
+        3,
+        2
+      ]
+    },
+    "diet": "Преимущественно беспозвоночные",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v217-otter-side.webp",
+        "view": "Образец А · сбоку, челюсти",
+        "url": "https://www.gbif.org/occurrence/1039520172",
+        "originalUrl": "https://images.collections.yale.edu/iiif/2/ypm:4beb870d-1a53-4024-8cda-9871962adedf/full/!1920,1920/0/default.jpg",
+        "credit": "Susan B. Hochgraf / Yale Peabody Museum; YPM MAM 007070; кадрирование и перекодирование в WebP без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true,
+        "masksBeforeAnswer": [
+          [
+            62.1212,
+            18.2795,
+            13.0304,
+            11.2904
+          ],
+          [
+            43.409,
+            46.0215,
+            7.5001,
+            10.6452
+          ]
+        ]
+      },
+      {
+        "file": "skulls/v217-otter-front.webp",
+        "view": "Образец А · спереди, резцы и клыки",
+        "url": "https://www.gbif.org/occurrence/1039520172",
+        "originalUrl": "https://images.collections.yale.edu/iiif/2/ypm:7199043e-97ab-4c80-8b50-53919980223d/full/!1920,1920/0/default.jpg",
+        "credit": "Susan B. Hochgraf / Yale Peabody Museum; YPM MAM 007070; кадрирование и перекодирование в WebP без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v217-otter-palate-jaws.webp",
+        "view": "Образец Б · нёбо и две отделённые нижние челюсти",
+        "url": "https://www.gbif.org/occurrence/1039528035",
+        "originalUrl": "https://images.collections.yale.edu/iiif/2/ypm:977dd242-b3b2-4023-93db-3e1573114c11/full/full/0/default.jpg",
+        "credit": "YPM Vertebrate Zoology staff / Yale Peabody Museum; YPM MAM 007069; кадрирование и перекодирование в WebP без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true,
+        "masksBeforeAnswer": [
+          [
+            84.5312,
+            5.3302,
+            15.4688,
+            33.7197
+          ],
+          [
+            25.7812,
+            21.7844,
+            3.3595,
+            10.0812
+          ],
+          [
+            48.0468,
+            30.2433,
+            5.0782,
+            9.2701
+          ],
+          [
+            71.3281,
+            14.3684,
+            7.1094,
+            7.532
+          ]
+        ]
+      },
+      {
+        "file": "skulls/v217-otter-dorsal.webp",
+        "view": "Образец А · вид сверху",
+        "url": "https://www.gbif.org/occurrence/1039520172",
+        "originalUrl": "https://images.collections.yale.edu/iiif/2/ypm:950030b7-a918-4bd2-bdd7-9ecd4526fe46/full/!1920,1920/0/default.jpg",
+        "credit": "Susan B. Hochgraf / Yale Peabody Museum; YPM MAM 007070; кадрирование и перекодирование в WebP без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true,
+        "masksBeforeAnswer": [
+          [
+            63.7037,
+            67.2448,
+            12.5926,
+            13.3675
+          ]
+        ]
+      }
+    ],
+    "traits": [
+      {
+        "label": "Шесть верхних и четыре нижних резца, то есть 3/2 на сторону",
+        "correct": true,
+        "explanation": "На втором ракурсе между клыками верхней челюсти видно шесть небольших резцов, нижней — четыре. Кузнецов использует именно два нижних резца на сторону."
+      },
+      {
+        "label": "У щёчных зубов широкие округлые жевательные поверхности",
+        "correct": true,
+        "explanation": "На третьем ракурсе верхние щёчные зубы имеют широкие, округлые, дробящие коронки."
+      },
+      {
+        "label": "На нижней челюсти три резца на сторону, как у речной выдры",
+        "correct": false,
+        "explanation": "На фронтальном ракурсе видно лишь по два нижних резца."
+      },
+      {
+        "label": "Судить о числе зубов взрослого вида можно только по количеству полностью сохранившихся коронок на образце Б",
+        "correct": false,
+        "explanation": "У музейного черепа могут отсутствовать отдельные зубы, особенно небольшие передние. Нормативную формулу отличают от инвентаризации конкретного экземпляра."
+      }
+    ],
+    "features": [],
+    "explanation": "Два подлинных музейных экземпляра Yale Peabody Museum: А (YPM MAM 007070, фото 1, 2, 4) и Б (YPM MAM 007069, фото 3). На фронтальном ракурсе А между клыками видно шесть верхних резцов и четыре нижних (I3/2 с каждой стороны). Это ключевой признак калана у Кузнецова (с. 144–146) и Mammalian Species 133. Б показывает широкие округлые жевательные поверхности с приспособлением к дроблению твёрдых оболочек добычи, но отдельные передние зубы на музейном препарате утрачены или скрыты. Ни число реально сохранившихся зубов в Б, ни совмещение двух черепов не подменяют норматив: 3.1.3.1 / 2.1.3.2 = 32 постоянных зуба. Короткий широкий череп и четыре нижних резца отличают живой вид Enhydra lutris от речных выдр. Фото А и Б не выдаются за один экземпляр.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 146",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Yale Peabody Museum, регистрация экземпляра A",
+        "url": "https://www.gbif.org/occurrence/1039520172"
+      },
+      {
+        "title": "Yale Peabody Museum, регистрация экземпляра Б",
+        "url": "https://www.gbif.org/occurrence/1039528035"
+      },
+      {
+        "title": "Источник фотографии — Образец А · сбоку, челюсти",
+        "url": "https://www.gbif.org/occurrence/1039520172"
+      },
+      {
+        "title": "Источник фотографии — Образец А · спереди, резцы и клыки",
+        "url": "https://www.gbif.org/occurrence/1039520172"
+      },
+      {
+        "title": "Источник фотографии — Образец Б · нёбо и две отделённые нижние челюсти",
+        "url": "https://www.gbif.org/occurrence/1039528035"
+      },
+      {
+        "title": "Источник фотографии — Образец А · вид сверху",
+        "url": "https://www.gbif.org/occurrence/1039520172"
+      },
+      {
+        "title": "Mammalian Species: Enhydra lutris",
+        "url": "https://academic.oup.com/mspecies/article-pdf/doi/10.2307/3503844/8070880/133-1.pdf#page=1"
+      },
+      {
+        "title": "Government of Canada: Sea Otter status report",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/sea-otter-2022.html"
+      }
+    ],
+    "identificationRank": "species",
+    "referenceSpecies": "Enhydra lutris",
+    "kuznetsovPack": true,
+    "revisionOf": "skull-kuz-03",
+    "dietExplanation": "Преимущественно беспозвоночные: морские ежи, моллюски, ракообразные; рыба также может входить в рацион. Речь идёт о наиболее характерной из предложенных групп рациона, а не об отсутствии животноядности; широкие щёчные коронки дробят твёрдые покровы."
+  },
+  {
+    "id": "skull-kuz-25-v217",
+    "group": "skull",
+    "name": "Гепард",
+    "latin": "Acinonyx jubatus",
+    "acceptedNames": [
+      "гепард",
+      "Acinonyx jubatus"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "lower": [
+        3,
+        1,
+        2,
+        1
+      ]
+    },
+    "diet": "Хищное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v217-cheetah-side.webp",
+        "view": "Череп сбоку, сомкнутые челюсти",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_02_MWNH_717.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Acinonyx_jubatus_02_MWNH_717.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 717; кадрирование и перекодирование в WebP без изменения анатомии; CC BY 3.0",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v217-cheetah-front.webp",
+        "view": "Тот же экземпляр · спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_01_MWNH_717.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Acinonyx_jubatus_01_MWNH_717.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 717; кадрирование и перекодирование в WebP без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v217-cheetah-upper.webp",
+        "view": "Тот же экземпляр · основание черепа и верхняя зубная дуга",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_03_MWNH_717.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Acinonyx_jubatus_03_MWNH_717.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 717; кадрирование и перекодирование в WebP без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v217-cheetah-lower.webp",
+        "view": "Тот же экземпляр · отдельная нижняя челюсть и зубные ряды",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_04_MWNH_717.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Acinonyx_jubatus_04_MWNH_717.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 717; кадрирование и перекодирование в WebP без изменения анатомии; CC BY 3.0",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Высокий выпуклый лобный свод, укороченная морда, относительно небольшие клыки",
+        "correct": true,
+        "explanation": "Сочетание высоких лобных костей с короткой лицевой частью видно сбоку, клыки видны спереди и сбоку."
+      },
+      {
+        "label": "Позади верхнего клыка при сомкнутых челюстях нет широкой щели; передняя зубная часть нижней челюсти не ступенчато приподнята",
+        "correct": true,
+        "explanation": "Это признаки сравнительной краниологии Acinonyx, видимые в первом ракурсе."
+      },
+      {
+        "label": "На нижней челюсти по два премоляра и по одному моляру за каждым клыком",
+        "correct": true,
+        "explanation": "В четвёртом ракурсе (нижняя дуга) различаются три специализированных щёчных зуба на сторону."
+      },
+      {
+        "label": "Один широкий окостеневший свод черепа без остальных признаков позволяет определить подвид",
+        "correct": false,
+        "explanation": "Для видового ответа используется сочетание нескольких признаков. Подвид по этим изображениям не определяют."
+      }
+    ],
+    "features": [],
+    "explanation": "Четыре ракурса подлинного музейного черепа Museum Wiesbaden MWNH 717: сомкнутые челюсти сбоку, фронтально, основание черепа и отдельная нижняя дуга. Сбоку видны высокий выпуклый лобный свод, очень короткая морда, относительно небольшие верхние клыки, отсутствие выраженной щели позади верхнего клыка и отсутствие ступенчатого приподнимания передней зубной части нижней челюсти. Сочетание признаков Acinonyx приведено в сравнительной краниологии DigiMorph. Непосредственно на отделённой нижней челюсти видны по два премоляра и моляру. Верхние задние коронки видны неравномерно из-за косого ракурса, поэтому норматив не выдаём за точный пересчёт всех зубов: 3.1.3.1 / 3.1.2.1 = 30; при двусторонней редукции малого верхнего P2 допустим полный вариант 28. Род Acinonyx имеет один ныне живущий вид A. jubatus, поэтому строгий видовой ответ применим в сравнении живых кошачьих исторического определителя (Кузнецов, с.165). Не утверждаем азиатский подвид, пол или место добычи по черепу.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 165",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Источник фотографии — Череп сбоку, сомкнутые челюсти",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_02_MWNH_717.jpg"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр · спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_01_MWNH_717.jpg"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр · основание черепа и верхняя зубная дуга",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_03_MWNH_717.jpg"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр · отдельная нижняя челюсть и зубные ряды",
+        "url": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_04_MWNH_717.jpg"
+      },
+      {
+        "title": "University of the Free State: формула 30",
+        "url": "https://www.ufs.ac.za/natagri/departments-and-divisions/animal-science-home/alpru/alpru-home/unlisted-pages/predator-species/cheetah"
+      },
+      {
+        "title": "Mammalian Species 771, Acinonyx jubatus, редукция P2",
+        "url": "https://academic.oup.com/mspecies/article/doi/10.1644/771/2600836"
+      },
+      {
+        "title": "University of Texas DigiMorph, P. Owen: отличительные признаки черепа и закрытых челюстей Acinonyx",
+        "url": "https://www2.geo.utexas.edu/specimens/Acinonyx_jubatus/female/"
+      },
+      {
+        "title": "MDD: Acinonyx jubatus и историческое региональное присутствие",
+        "url": "https://www.mammaldiversity.org/taxon/1005979/"
+      }
+    ],
+    "identificationRank": "species",
+    "referenceSpecies": "Acinonyx jubatus",
+    "formulaAlternatives": [
+      {
+        "upper": [
+          3,
+          1,
+          2,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "kuznetsovPack": true,
+    "revisionOf": "skull-kuz-25-v2",
+    "speciesDiagnosisScope": "Современные живые виды в историческом региональном сравнении; не определение подвида.",
+    "dietExplanation": "Хищное: профиль зубных рядов указывает на животноядность с режущими хищническими коронками; гепард обычно добывает копытных. Конкретный регион, состав рациона или пол по таким четырём фотографиям не определяются."
   }
 ]

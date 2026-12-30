@@ -9953,5 +9953,805 @@
         "locator": "Credit for reused Fig.1a,d in Krings et al. 2022; source Biology Open 2020, CC BY4.0"
       }
     ]
+  },
+  {
+    "taskId": "realhuman214-endolymph",
+    "photo": {
+      "id": "h4203",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Xiangming Li, Fei Zhou, Daniel C. Marcus, Philine Wangemann (2013), PLOS ONE",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0065977",
+      "width": 3070,
+      "height": 6670,
+      "alt": "Подлинные кривые калибровки ион-селективных электродов, записи эндокохлеарного потенциала, возрастные графики, количественная ПЦР и криосрезы улитки с иммунофлуоресцентными метками KCNQ1 и SLC12A2.",
+      "adaptation": "Полные авторские Fig. 1–7 пропорционально уменьшены и сведены под русскими заголовками в атлас; Fig.7 сохранена на всю ширину. Цвета, шкалы, буквенные метки, оси, оригинальные схемы установки и данные не изменены.",
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.008143,
+          "y": 0.002699,
+          "w": 0.481759,
+          "h": 0.167016
+        },
+        {
+          "label": "II",
+          "x": 0.508143,
+          "y": 0.002699,
+          "w": 0.481759,
+          "h": 0.173463
+        },
+        {
+          "label": "III",
+          "x": 0.008143,
+          "y": 0.173613,
+          "w": 0.481759,
+          "h": 0.147976
+        },
+        {
+          "label": "IV",
+          "x": 0.508143,
+          "y": 0.18006,
+          "w": 0.481759,
+          "h": 0.164318
+        },
+        {
+          "label": "V",
+          "x": 0.508143,
+          "y": 0.348276,
+          "w": 0.481759,
+          "h": 0.2991
+        },
+        {
+          "label": "VI",
+          "x": 0.008143,
+          "y": 0.325487,
+          "w": 0.481759,
+          "h": 0.321139
+        },
+        {
+          "label": "VII",
+          "x": 0.008143,
+          "y": 0.654273,
+          "w": 0.981759,
+          "h": 0.342129
+        }
+      ]
+    },
+    "path": "source/histo/h4203.jpg",
+    "sha256": "5f56748317630298eadbd7faff8e6698347a3c74c37ecb05f910c65a2b2037e2",
+    "originals": [
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0065977.g001",
+        "sha256": "8482d1344ec9039a93e497d6f535c142967f0eeab7871cd2394b5771199292d3"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0065977.g002",
+        "sha256": "d4581383099a60613c45d31e0373f3cd91da7805af7b0418e51b44fd786fcab6"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0065977.g003",
+        "sha256": "e3af26e935eaeaf2bb6315dcf46b6b48851e614ed40e1f3e34547d4f45c84bcd"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0065977.g004",
+        "sha256": "3f8a7285590c24e87049a49a5009dc61a0039b1e31d3da605cd58083a5929d9c"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0065977.g005",
+        "sha256": "c0fa857f5ee6d647dbdfb2a289bb96b4a2eac73de0e6b2d16fe4f92a01d8ecf3"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0065977.g006",
+        "sha256": "c530b9c243310e43a6cef5ecd17ba2d4959c9c44f3dfce72c46f33f8b49c6baf"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0065977.g007",
+        "sha256": "5b4ced8edaa4c41442acd77233ed61cb95f69fea2e492c4d55e3df0c05b1868c"
+      }
+    ]
+  },
+  {
+    "taskId": "realhuman215-klotho",
+    "photo": {
+      "id": "h4213",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Hannes Olauson, Karolina Lindberg, Risul Amin, Tadatoshi Sato, Ting Jia, Regina Goetz, Moosa Mohammadi, Göran Andersson, Beate Lanske, Tobias E. Larsson (2013), PLOS Genetics",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "url": "https://doi.org/10.1371/journal.pgen.1003975",
+      "width": 3220,
+      "height": 6045,
+      "alt": "Подлинные гистологические срезы щитовидной и паращитовидной железы, иммунофлуоресцентные метки Klotho, PTH, CaSR, VDR, NFATC2, MCIP1, pERK и экспериментальные графики острой секреции ПТГ.",
+      "adaptation": "Полные оригинальные Fig.1,3,4 и Figure S1,S3,S4 сведены в один атлас. Дополнительные рисунки растеризованы из авторских PDF; S3 сохранён на всю ширину. Только пропорциональное масштабирование, нейтральные русские заголовки и JPEG; оси, метки, масштабы, кривые, окраски и исходная схематика не изменены.",
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.507764,
+          "y": 0.002978,
+          "w": 0.481366,
+          "h": 0.096443
+        },
+        {
+          "label": "II",
+          "x": 0.007764,
+          "y": 0.002978,
+          "w": 0.481366,
+          "h": 0.152357
+        },
+        {
+          "label": "III",
+          "x": 0.007764,
+          "y": 0.159471,
+          "w": 0.448758,
+          "h": 0.462366
+        },
+        {
+          "label": "IV",
+          "x": 0.507764,
+          "y": 0.103557,
+          "w": 0.481366,
+          "h": 0.291811
+        },
+        {
+          "label": "V",
+          "x": 0.007764,
+          "y": 0.62928,
+          "w": 0.931677,
+          "h": 0.366584
+        },
+        {
+          "label": "VI",
+          "x": 0.507764,
+          "y": 0.399504,
+          "w": 0.481366,
+          "h": 0.185443
+        }
+      ]
+    },
+    "path": "source/histo/h4213.jpg",
+    "sha256": "66e229b20362c81cce2fca07cb2c680089574ce594737097dd5ca1baf6e82a38",
+    "originals": [
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1003975.s001",
+        "sha256": "e33962c49e698963e5364a7724f14db989288ca5b00dcd92d730bd59b34f6984"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1003975.g001",
+        "sha256": "1d99e7ec74e7a7607c61ca3589ce4a0244846ab5fd8e46909e5ebc292c2052d4"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1003975.g003",
+        "sha256": "eea25aa360d5463f33107e4bcd5b66e72534754a0a22fad57c8a71a51fef08b6"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1003975.g004",
+        "sha256": "2b7a4aac79b55b59c5dcdccb750459d0cf387139f473a5731485ba25e9aa5e1e"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1003975.s003",
+        "sha256": "d5fb2543402041f79b9f6babf3c004ad501d132c35a2ed6526142117cff7a57e"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1003975.s004",
+        "sha256": "9732eb366c9ee6c483ae1fa1b2895c051754d645cceac1a8dce8c3b34064af9a"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1003975.s006",
+        "sha256": "e9f48de1b01c2b1ad5d0d81ec62a241fafc46a4fe6a191f366d32c9d2056f8d8"
+      },
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1003975.s007",
+        "sha256": "ef5a647799d730c908bd483afb78e1587c0c72b39f09df53ccbdf7546a4d3201"
+      }
+    ]
+  },
+  {
+    "taskId": "invnewb04-realv1-quality214",
+    "previousTaskId": "invnewb04-realv1",
+    "previousTaskSHA256": "5147f08cc700af1b2f1a95c96f9bfc44c89eb02e6fce236e6ccdef3f6c6bb2de",
+    "photo": {
+      "id": "h4200",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 2.0 (I–III); CC BY 4.0 (IV–VI)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Thomas Schwaha, Timothy S. Wood & Andreas Wanninger (2010); Ana Fortič, Borut Mavrič, Petra Slavinec & Lovrenc Lipej (2025); Fig.1 photographs by T. Makovec, B. Mavrič, A. Fortič, as credited by Fortič et al.",
+      "url": "https://doi.org/10.1186/1742-9994-7-7",
+      "alt": "Подлинные реконструкции по серийным срезам, микрофотографии протонефридиев внутрипорошицевых; колонии мшанок, микрофотография фекалий, экспериментальные кривые и микрофотографии флуоресцентных частиц. Авторские метки сохранены. Два разных биологических исследования.",
+      "adaptation": "I: Schwaha Fig.1a–f без схематических g/h, II: Fig.3 целиком, III-a: Fig.5a, III-c/f: Fig.4c,f. Составлено из исходных авторских TIFF. IV: Fortič Fig.1 и Fig.4; V: Fig.7 и Fig.8, исходные PNG, шкалы и подписи сохранены. VI: точная русская транскрипция опубликованных средних по участкам 3.1. Панели пропорционально уменьшены и сведены на белом поле, биологические пиксели не дорисованы. Источники имеют разные лицензии, см. originals/sourceData.",
+      "width": 2110,
+      "height": 2665
+    },
+    "path": "source/histo/h4200.jpg",
+    "sha256": "4564e5a065a4426a9e7da1d6a1c4cd0cee4370bf2486368d24e2ea067dc971b8",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://static-content.springer.com/esm/art%3A10.1186%2F1742-9994-7-7/MediaObjects/12983_2009_127_MOESM1_ESM.tiff",
+        "sha256": "ed035ec331a805825a690fa06d11454cb62fb0b611e725623e0db1fd28620320",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "figure": 3,
+        "url": "https://static-content.springer.com/esm/art%3A10.1186%2F1742-9994-7-7/MediaObjects/12983_2009_127_MOESM3_ESM.tiff",
+        "sha256": "c70d8556d8bb2982337304236770aac75b9f2025e1bdf788906467b314ff171b",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "figure": 4,
+        "url": "https://static-content.springer.com/esm/art%3A10.1186%2F1742-9994-7-7/MediaObjects/12983_2009_127_MOESM4_ESM.tiff",
+        "sha256": "cb34c425604249a29107844afc94759179f2437c711e541659c277746733d126",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "figure": 5,
+        "url": "https://static-content.springer.com/esm/art%3A10.1186%2F1742-9994-7-7/MediaObjects/12983_2009_127_MOESM5_ESM.tiff",
+        "sha256": "2396da603bcd8d539e7e8f6a1abef61a1b94fae22feb6827dc1695ad71ba9000",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "figure": 1,
+        "url": "https://mdpi-res.com/jmse/jmse-13-01052/article_deploy/html/images/jmse-13-01052-g001.png",
+        "sha256": "eeda687e56e06bcc2e8c05df54c6ba57472cecf25443da3a45a9248ab1b837a0",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 4,
+        "url": "https://mdpi-res.com/jmse/jmse-13-01052/article_deploy/html/images/jmse-13-01052-g004.png",
+        "sha256": "1160923fdb8c002c231c65edc3559d397dcd8e348b55b867469d06730ee4b88c",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 7,
+        "url": "https://mdpi-res.com/jmse/jmse-13-01052/article_deploy/html/images/jmse-13-01052-g007.png",
+        "sha256": "2e04ecc57e7c0dc0915b326b2754cbadcd0cc72648fdcf625e9fb7da9d7b9970",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 8,
+        "url": "https://mdpi-res.com/jmse/jmse-13-01052/article_deploy/html/images/jmse-13-01052-g008.png",
+        "sha256": "eb11387298da49c9b0c41d801957868ac262ab8ee1ee074edf2de65b68bd48d4",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/1742-9994-7-7.pdf",
+        "sha256": "e3e088fd87ff3b00aec83a7acece69e1a91a5372850f426e3caf8c8209d0106e",
+        "locator": "Fig.1,3–5; p.1 abstract; p.3,7–8,12–13 results/discussion. Histology and immunochemistry, no direct flow measurement.",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/jmse/jmse-13-01052/article_deploy/jmse-13-01052-v2.pdf",
+        "sha256": "88343c7193543d8a0f37510cd932593790dcdc891141702d6442db725f822166",
+        "locator": "Fig.1,4,7,8; Methods p.4–6; Section 3.1 p.6–7; Section 3.2 p.8–9. Means from text, not CRmax of Table1.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "url": "https://doi.org/10.3390/jmse13061052",
+        "locator": "Photo credits in Fig.1 caption; peer-reviewed research."
+      }
+    ]
+  },
+  {
+    "taskId": "invnew03-realv1-quality217",
+    "previousTaskId": "invnew03-realv1",
+    "previousTaskSHA256": "ad79927a338c3a0e87091a0d8eafa5ad32f128c2bac4418dc9ef28facc0a8d26",
+    "photo": {
+      "id": "h4230",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Peter J. Bryant & Timothy E. Arehart (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0218848",
+      "alt": "Подлинные видеомикроскопические фотографии пяти форм Obelia с нейтральными буквами и данными индивидуальных баркодов, сравнительные изображения иных гидроидных, график накопления образцов и первичные гистограммы генетических расстояний.",
+      "adaptation": "I: фигура 12 разделена на оригинальные a–e, исходные буквы на однородном чёрном фоне замаскированы без изменения ткани; порядок переобозначен A=c B=e C=b D=a E=d. Таблицы I: точная транскрипция из подписи Fig.12, идентификаторы и BIN как напечатаны в статье; отсутствие находки обозначено 0, не отсутствие стадии. II, III, IV: Fig.10,16,1 целиком. V: верхние графики Fig.17, оси и столбцы сохранены; нижние сводные строки не включены, поскольку в источнике имеется внутренняя несогласованность Max:0 для левого распределения. Панели пропорционально уменьшены и сведены на белом поле.",
+      "width": 2220,
+      "height": 2790
+    },
+    "sha256": "690ef07959951bddf703f649bd68e7cbc0ee5117ce56459809f9b73ebf19e107",
+    "path": "source/histo/h4230.jpg",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0218848.g001",
+        "sha256": "d487b885f92ec4d939a426a436e755bba5d7222fa03a9ae5c9b4fb36df9ccfc5",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 10,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0218848.g010",
+        "sha256": "382e89577f5c36db03004041c558bb7131a8cb2108c1faf0fea4ab4cd2b4bf9e",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 12,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0218848.g012",
+        "sha256": "3c6b5f3ed109e5ac3039efa3388043ab047806dfc860885885e048750efde606",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 16,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0218848.g016",
+        "sha256": "000bb7597681c65b4ea289b9a2db4d425fbf4436f06ecbf4cf01b0ba81b8550a",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "figure": 17,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0218848.g017",
+        "sha256": "1441733acf0b8debc37126ea6485853d4144015735d9388227b6597aff4122dc",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "sourceData": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0218848",
+        "locator": "Methods: 19 locations, nonquantitative effort, collection methods/COI sequencing; Results: 843/497/97/39; captions Fig.10,12,16; Discussion and Fig.17."
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0218848&type=manuscript",
+        "sha256": "52b1eea445638105ea8956167cfcb98c0a1c642b6a6b510edb3c62fb8d068280",
+        "license": "CC BY 4.0"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0218848&type=printable",
+        "sha256": "38d123df829441a3e3a8816f2b96a60c48fc1a516fb353c41df354101c7fc31b",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  {
+    "taskId": "anphoto204-real217",
+    "photo": {
+      "id": "h4232",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Yixing Li, Meng Xu, Ning Wang, Youguo Li (2015); Yu Zhou, Tao Tian, Jie Ji, Liting Tan, Kexin Peng, Zhuocheng Liu, Wenlong Zhao, Chuanzhi Wang, Fawang Liu, Xingtao Zhang (2025)",
+      "url": "https://doi.org/10.1371/journal.pone.0139964",
+      "sourceImages": [
+        {
+          "id": "li-Fig3",
+          "author": "Yixing Li, Meng Xu, Ning Wang, Youguo Li (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0139964.g003",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "li-Fig4",
+          "author": "Yixing Li, Meng Xu, Ning Wang, Youguo Li (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0139964.g004",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "li-Fig6",
+          "author": "Yixing Li, Meng Xu, Ning Wang, Youguo Li (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0139964.g006",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "li-Fig7",
+          "author": "Yixing Li, Meng Xu, Ning Wang, Youguo Li (2015)",
+          "url": "https://doi.org/10.1371/journal.pone.0139964.g007",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "zhou-Fig3",
+          "author": "Yu Zhou, Tao Tian, Jie Ji, Liting Tan, Kexin Peng, Zhuocheng Liu, Wenlong Zhao, Chuanzhi Wang, Fawang Liu, Xingtao Zhang (2025)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12561041.1/PMC12561041.1.pdf#page=8",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "zhou-Fig4",
+          "author": "Yu Zhou, Tao Tian, Jie Ji, Liting Tan, Kexin Peng, Zhuocheng Liu, Wenlong Zhao, Chuanzhi Wang, Fawang Liu, Xingtao Zhang (2025)",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12561041.1/PMC12561041.1.pdf#page=9",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "width": 3000,
+      "height": 4140,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.005,
+          "y": 0.003623,
+          "w": 0.99,
+          "h": 0.200483
+        },
+        {
+          "label": "II",
+          "x": 0.005,
+          "y": 0.206522,
+          "w": 0.99,
+          "h": 0.304348
+        },
+        {
+          "label": "III-A",
+          "x": 0.005,
+          "y": 0.513285,
+          "w": 0.5,
+          "h": 0.194444
+        },
+        {
+          "label": "III-B",
+          "x": 0.508333,
+          "y": 0.513285,
+          "w": 0.486667,
+          "h": 0.194444
+        },
+        {
+          "label": "IV",
+          "x": 0.005,
+          "y": 0.710145,
+          "w": 0.493333,
+          "h": 0.286232
+        },
+        {
+          "label": "V",
+          "x": 0.501667,
+          "y": 0.710145,
+          "w": 0.493333,
+          "h": 0.286232
+        },
+        {
+          "label": "I-фото",
+          "x": 0.010667,
+          "y": 0.016908,
+          "w": 0.35,
+          "h": 0.183575
+        },
+        {
+          "label": "I-графики",
+          "x": 0.366667,
+          "y": 0.016908,
+          "w": 0.622667,
+          "h": 0.183575
+        },
+        {
+          "label": "II-A/B",
+          "x": 0.009333,
+          "y": 0.221498,
+          "w": 0.315,
+          "h": 0.285507
+        },
+        {
+          "label": "IV-A",
+          "x": 0.008333,
+          "y": 0.72343,
+          "w": 0.486667,
+          "h": 0.111111
+        },
+        {
+          "label": "IV-B–E",
+          "x": 0.008333,
+          "y": 0.835749,
+          "w": 0.486667,
+          "h": 0.157488
+        }
+      ],
+      "alt": "I: фотографии растений и корней Astragalus, графики подавления гена и числа клубеньков. II: настоящие световые и электронные микрофотографии клубеньков и бактерий с сохранёнными масштабами. III: опубликованные варианты белков, результаты двухгибридного теста и BiFC. IV: реальные клубеньки Lotus четырёх генотипов и графики ARA/роста. V: исходные хроматограммы, масс-спектры и количественный анализ.",
+      "adaptation": "I: из Fig.6 Li et al. выделены целые группы панелей B–D, A и E. II: целая Fig.7 Li et al. с оригинальными метками и масштабами. III-A/B: целые Fig.3/4 Li et al. IV: из встроенного изображения PDF Zhou et al. извлечены Fig.3A и Fig.3B–E; V: целая Fig.4 Zhou et al. Добавлены только внешние русские заголовки и компоновка, изображения пропорционально масштабированы. Мембраны, клетки, графики и сигналы не изменялись. Все исходные шкалы сохранены."
+    },
+    "path": "source/histo/h4232.jpg",
+    "sha256": "ac9f024c3c8cabb3d45614d78303b95421784e8a5169495203bd5a6014ddf8c2",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4603794.1/PMC4603794.1.pdf",
+        "sha256": "ef840b0f02dbf05be1b3a70fbfe470600483f3c137523b3eaad9b75b726aedbc",
+        "license": "CC BY 4.0",
+        "extraction": "Published Li et al. PDF; Table1 data verified via source XML"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0139964.g003",
+        "sha256": "63236568a8d02212b31cbc61eea3b4be86c3a0b61bfe06fd52fde17ba4ebe6f1",
+        "license": "CC BY 4.0",
+        "extraction": "Original large PLOS Fig3"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0139964.g004",
+        "sha256": "36f00be282ebccfc0e3d1e7e6b05b8ef6619bdd652f68a664e3681ba2017dc25",
+        "license": "CC BY 4.0",
+        "extraction": "Original large PLOS Fig4"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0139964.g006",
+        "sha256": "6ed467da91367d90008ab89ec2ee5d99a12c2c5c8d27d1d23eba84db7187f630",
+        "license": "CC BY 4.0",
+        "extraction": "Original large PLOS Fig6"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0139964.g007",
+        "sha256": "a120b60303b67f2a52558b3bc93f5709d3d451e1a546b7fa14c9a1eafe045e16",
+        "license": "CC BY 4.0",
+        "extraction": "Original large PLOS Fig7"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12561041.1/PMC12561041.1.pdf",
+        "sha256": "54ad2be7db3127823a5e9ac65665147d7fe52db675df35121a16ed1b9b777041",
+        "license": "CC BY 4.0",
+        "extraction": "Published Zhou et al. PDF"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12561041.1/PMC12561041.1.pdf#page=8",
+        "sha256": "2610a314e099edb5c5f5bb0328003a6f239a474bb9653c3811380a44fbf5662f",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png: Fig3"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12561041.1/PMC12561041.1.pdf#page=9",
+        "sha256": "6fe2b4aa58839e8b95a5e5586971bc43aefaf86fcc01e229af936ab9699efd14",
+        "license": "CC BY 4.0",
+        "extraction": "pdfimages -png: Fig4"
+      }
+    ],
+    "replaces": "anphoto204"
+  },
+  {
+    "taskId": "neuroW3-07-real189-quality216",
+    "photo": {
+      "id": "h4223",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Adam C Lu, Christine Kyuyoung Lee, Max Kleiman-Weiner, Brian Truong, Megan Wang, John R Huguenard, Mark P Beenhakker (2020), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.59548",
+      "width": 3100,
+      "height": 3800,
+      "alt": "I: исходные кривые проводимости и реальные записи двух нейронов с вероятностью пачек. II: экспериментальные осцилляции срезов таламуса. III–VI: исходные модельные траектории доступности, вероятностей открытия, параметров тормозного входа и напряжения. Цветовые шкалы и подписи условий оригинальные.",
+      "adaptation": "Пересобраны оригинальные CC BY 4.0 Fig.2 A–E, Fig.1 D, Fig.5 B(iii–vi)/C, Fig.6 A/B целиком, Fig.7 A/B и Fig.7 supplement 1; нейтральные русские заголовки, пропорциональное масштабирование, кадры и переходы по панелям. Fig.7 и Fig.7 supplement 1 сохранены в исходном разрешении. Нет новых смоделированных данных или перерисовки линий.",
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.483871,
+          "h": 0.449211
+        },
+        {
+          "label": "II",
+          "x": 0.0,
+          "y": 0.455263,
+          "w": 0.483871,
+          "h": 0.12
+        },
+        {
+          "label": "III",
+          "x": 0.498387,
+          "y": 0.0,
+          "w": 0.501613,
+          "h": 0.257895
+        },
+        {
+          "label": "IV",
+          "x": 0.498387,
+          "y": 0.261842,
+          "w": 0.498387,
+          "h": 0.327895
+        },
+        {
+          "label": "V",
+          "x": 0.0,
+          "y": 0.594737,
+          "w": 0.657097,
+          "h": 0.391053
+        },
+        {
+          "label": "V-A1",
+          "x": 0.0,
+          "y": 0.616316,
+          "w": 0.202581,
+          "h": 0.369474
+        },
+        {
+          "label": "V-A2",
+          "x": 0.206129,
+          "y": 0.616316,
+          "w": 0.148065,
+          "h": 0.369474
+        },
+        {
+          "label": "V-B1",
+          "x": 0.358065,
+          "y": 0.616316,
+          "w": 0.148387,
+          "h": 0.369474
+        },
+        {
+          "label": "V-B2",
+          "x": 0.509677,
+          "y": 0.616316,
+          "w": 0.147419,
+          "h": 0.369474
+        },
+        {
+          "label": "VI",
+          "x": 0.670968,
+          "y": 0.594737,
+          "w": 0.329032,
+          "h": 0.385526
+        }
+      ]
+    },
+    "path": "source/histo/h4223.jpg",
+    "sha256": "efe67e0e2028aa98ad5194e464be02569254575cb506d2db7d0a46f7b955f576",
+    "originals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig1-v2.jpg",
+        "sha256": "1334d7b859275925239909ad98302ba78f233bd1585fce06172f530fc55768e2"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig2-v2.jpg",
+        "sha256": "fca3ff7bafef29fa09c325da8be6212bd4b7899b7c268f0302afd6adc930ae2a"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig5-v2.jpg",
+        "sha256": "64652de55360556923cc86b4e0fbfdbed11ea3e6cd2bddbd4343cb54d24459df"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig6-v2.jpg",
+        "sha256": "6cfd4c818cba55881578fcd30d2a911040471ee9c23582cf39770929d6b1ec27"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig7-v2.jpg",
+        "sha256": "2805682dbdfb64fcfdc41d4dd01542415fb15a2b050a7f0a03da0ed1f5c1b8d6"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig7-figsupp1-v2.jpg",
+        "sha256": "3013a9c2449eaa513df29de40e5cfcf27535110c86bca9b27495c2cc01199d42"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig2-data1-v2.zip",
+        "sha256": "acb3cc056e1a460832d5681366b0e6751213e88ea0e945db94b2aa76f389631c"
+      },
+      {
+        "url": "https://cdn.elifesciences.org/articles/59548/elife-59548-fig5-data1-v2.zip",
+        "sha256": "632d1f0e29267e58c114f0069e33c518c345f483611617ca32ad448555908a27"
+      }
+    ],
+    "previousTaskSHA256": "cfe1ecf9fe555043e1b0305a12f8d02c09bec26b7a4aa1c59c0f96bd7a58acd9",
+    "revisionOf": "h4040"
+  },
+  {
+    "taskId": "realcarbon217-fumarate-fh-balance",
+    "photo": {
+      "id": "h4231",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0072179",
+      "width": 2020,
+      "height": 1880,
+      "alt": "Подлинные экспериментальные графики потребления кислорода до и после ингибиторов, спектры ЯМР фумарата и нуклеотидов, распределения изотопологов цитрата, глутамата, малата и аспартата, измерения меченого CO₂ и ПФП, вестерн-блоты и уровни жирных кислот.",
+      "adaptation": "Исходные встроенные JPEG из CC0 PDF: R — Fig.1 полностью; N — Fig.2 полностью; M — Fig.3 B–E (исключена схема A), P — Fig.4 B/C (исключена схема A), W — Fig.5 полностью. Кадрированы границы выбранных панелей; внешние обозначения R/N/M/P/W русифицированы; равномерное масштабирование, сохранены графики, ошибки измерений, легенды, шкалы, полосы и спектры; новые измерения не дорисованы. P-B и P-C интерпретируются по фактическим осям рисунка, поскольку их порядок в подписи Fig.4 перепутан; кроме того, подпись описывает нормировку к UOK262WT, тогда как на оси графика C указан процент от гликолиза.",
+      "panels": [
+        {
+          "label": "R",
+          "x": 0.0049504950495049506,
+          "y": 0.00425531914893617,
+          "w": 0.49504950495049505
+        },
+        {
+          "label": "N",
+          "x": 0.5,
+          "y": 0.00425531914893617,
+          "w": 0.49504950495049505
+        },
+        {
+          "label": "M",
+          "x": 0.0049504950495049506,
+          "y": 0.4521276595744681,
+          "w": 0.49504950495049505
+        },
+        {
+          "label": "P",
+          "x": 0.0049504950495049506,
+          "y": 0.7340425531914894,
+          "w": 0.49504950495049505
+        },
+        {
+          "label": "W",
+          "x": 0.5,
+          "y": 0.4521276595744681,
+          "w": 0.49504950495049505
+        }
+      ]
+    },
+    "path": "source/histo/h4231.jpg",
+    "sha256": "0f602654d58379d006461e5421690698d962da0604fdbf5adba9374812fbd305",
+    "originals": [
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/PMC3744468.1.pdf",
+        "sha256": "6ed83f809084261a1e6a86cc87cc9e70dac9f1bc678652a34611cdb919dafc4a",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/PMC3744468.1.xml",
+        "sha256": "1ee95209dc68676c6654312b744fcd3555de0749844acc7e947d5ddf09b32798",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0",
+        "figure": "Tables 1–3"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/pone.0072179.s001.docx",
+        "sha256": "23ef028dd9ffb2ff0e472940124660ab531bc114eb7b7c55d03616786e418ab2",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0",
+        "figure": "Table S1"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/PMC3744468.1.pdf#page=4",
+        "sha256": "60da00eb3a66e176f1b7db18c7d3195252fe5ab9b1b4e075febed6241f62a997",
+        "figure": "Fig.1",
+        "extraction": "pdfimages -f 4 -l 10 -j; 2049×1647",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/PMC3744468.1.pdf#page=5",
+        "sha256": "4b5ae1be4a42942778e1d62bb1dfe87208b1d65ee571b4db1501de39af3bf082",
+        "figure": "Fig.2",
+        "extraction": "pdfimages -f 4 -l 10 -j; 1609×1262",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/PMC3744468.1.pdf#page=6",
+        "sha256": "7ecaaecfb62ca9223248dc44a822faa42d8026e8b6aa4b0a10583849084b4243",
+        "figure": "Fig.3 B–E",
+        "extraction": "pdfimages -f 4 -l 10 -j; 1973×2316",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/PMC3744468.1.pdf#page=8",
+        "sha256": "b5dffb2bfdf3108713aea56cc567e0afb3d2d7f67b273901c8d74594622bb942",
+        "figure": "Fig.4 B/C",
+        "extraction": "pdfimages -f 4 -l 10 -j; 1716×2612",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3744468.1/PMC3744468.1.pdf#page=10",
+        "sha256": "1f2c9ea607e07db7d81f51681c6fdb064fb9f6411a2ba474bb94f82596f80ed4",
+        "figure": "Fig.5",
+        "extraction": "pdfimages -f 4 -l 10 -j; 1413×1391",
+        "author": "Youfeng Yang, Andrew N. Lane, Christopher J. Ricketts, Carole Sourbier, Ming-Hui Wei, Brian Shuch, Lisa Pike, Min Wu, Tracey A. Rouault, Laszlo G. Boros, Teresa W-M. Fan, W. Marston Linehan (2013)",
+        "license": "CC0 1.0"
+      }
+    ]
   }
 ]

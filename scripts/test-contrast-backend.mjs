@@ -12,7 +12,7 @@ async function req(path,{id='user-A',body,orig=origin}={}){
 const pairs=JSON.parse(readFileSync(new URL('../source/zoo-contrasts.json',import.meta.url),'utf8'));
 const zoo=JSON.parse(readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));
 assert.equal(pairs.length,58);assert.equal(pairs.reduce((n,q)=>n+q.questions.length,0),168);
-assert.deepEqual(pairs.filter(q=>q.historicalPhotoReference).map(q=>q.id),["skull-contrast-wave27-09", "skull-contrast-wave27-10", "skull-contrast-wave31-03"]);
+assert.deepEqual(pairs.filter(q=>q.historicalPhotoReference).map(q=>q.id),["skull-contrast-09", "skull-contrast-wave27-09", "skull-contrast-wave27-10", "skull-contrast-wave31-03"]);
 assert.equal(pairs.filter(q=>q.group==='bird').length,31);assert.equal(pairs.filter(q=>q.group==='skull').length,23);assert.equal(pairs.filter(q=>q.group==='amphibian').length,4);
 for(const q of pairs){
  assert.equal(q.stationIds.length,2);assert.equal(q.photos.length,2);assert.equal(q.photoSets.length,2);

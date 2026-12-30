@@ -1877,7 +1877,8 @@
         "title": "Музейный фотоисточник B",
         "url": "https://www.gbif.org/occurrence/665804920"
       }
-    ]
+    ],
+    "historicalPhotoReference": true
   },
   {
     "id": "skull-contrast-10",

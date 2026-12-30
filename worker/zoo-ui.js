@@ -298,7 +298,7 @@ function updateContrastSubmit(){
 }
 function readContrastAnswers(){const p=contrastById.get(contrastPairId);return p?p.questions.map((_,i)=>{const a=$('contrastBody').querySelector('input[name="contrastAnswer'+i+'"]:checked');return a?Number(a.value):null}):[]}
 function contrastHash(id){window.history.replaceState(null,'',location.pathname+location.search+(id?'#contrast-'+encodeURIComponent(id):'#contrast'))}
-function contrastHeadingFocus(){$('contrastBody').querySelector('h2')?.focus({preventScroll:true})}
+function contrastHeadingFocus(){$('contrastBody').querySelector('h2')?.focus()}
 function renderContrastList(){
  contrastPairId=null;contrastResult=null;
  const latest=new Map();for(const a of contrastHistory())if(!latest.has(a.taskId))latest.set(a.taskId,a);
