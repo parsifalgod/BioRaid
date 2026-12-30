@@ -78189,7 +78189,10 @@
     "studyOnly": true,
     "referenceAfterIdentity": true,
     "showPhotoContext": true,
-    "revisionOf": "skull-43"
+    "revisionOf": "skull-43",
+    "retired": true,
+    "supersededBy": "skull-43-v221",
+    "legacyRoundSafe": true
   },
   {
     "id": "zoo-b690",
@@ -100768,5 +100771,267 @@
     "revisionOf": "skull-kuz-25-v2",
     "speciesDiagnosisScope": "Современные живые виды в историческом региональном сравнении; не определение подвида.",
     "dietExplanation": "Хищное: профиль зубных рядов указывает на животноядность с режущими хищническими коронками; гепард обычно добывает копытных. Конкретный регион, состав рациона или пол по таким четырём фотографиям не определяются."
+  },
+  {
+    "id": "skull-43-v221",
+    "group": "skull",
+    "name": "Северный олень (род Rangifer)",
+    "latin": "Rangifer tarandus",
+    "acceptedNames": [
+      "северный олень",
+      "северные олени",
+      "карибу",
+      "rangifer",
+      "Rangifer tarandus",
+      "Rangifer",
+      "род Rangifer"
+    ],
+    "formula": {
+      "upper": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "lower": [
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    "diet": "Растительноядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v221-skull43-1.webp",
+        "view": "Левый бок · сомкнутые челюсти",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_01_MWNH_148.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rangifer_tarandus_01_MWNH_148.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 148; кадрирование и WebP, без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v221-skull43-2.webp",
+        "view": "Спереди · передний зубной ряд",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_02_MWNH_148.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Rangifer_tarandus_02_MWNH_148.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 148; кадрирование и WebP, без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v221-skull43-3.webp",
+        "view": "Правый бок · сомкнутые челюсти",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_03_MWNH_148.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Rangifer_tarandus_03_MWNH_148.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 148; кадрирование и WebP, без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v221-skull43-4.webp",
+        "view": "Косой ракурс спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_04_MWNH_148.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Rangifer_tarandus_04_MWNH_148.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 148; кадрирование и WebP, без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v221-skull43-5.webp",
+        "view": "Основание черепа · жевательные поверхности верхних зубов",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rangifer_tarandus_05_MWNH_148.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 148; кадрирование и WebP, без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true,
+        "masksBeforeAnswer": [
+          [
+            15.7519,
+            36.9807,
+            4.2088,
+            9.1693
+          ]
+        ]
+      },
+      {
+        "file": "skulls/v221-skull43-6.webp",
+        "view": "Деталь передней части верхней челюсти (фрагмент ракурса 5)",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rangifer_tarandus_05_MWNH_148.jpg",
+        "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 148; кадрирование и WebP, без изменения анатомии; CC BY-SA 3.0; фрагмент того же исходного ракурса 5, не отдельный экземпляр",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "В области основания черепа за твёрдым нёбом задние носовые отверстия разделены костным сошником на правую и левую части",
+        "correct": true,
+        "explanation": "Пятый ракурс: позади рядов верхних щёчных зубов видны две продольные хоаны, разделённые срединной костной пластинкой. По ключу Кузнецова это характерно для рода Rangifer, в отличие от Cervus."
+      },
+      {
+        "label": "В каждой верхней зубной дуге различимы шесть щёчных зубов; у задних моляров жевательная поверхность состоит из двух полулунных участков",
+        "correct": true,
+        "explanation": "Пятый ракурс: видны три передних премоляра и три задних моляра на каждой стороне. Два участка одной коронки не считаются двумя зубами."
+      },
+      {
+        "label": "Верхние резцы отсутствуют; две небольшие верхние клыковые коронки можно увидеть в передней части верхней челюсти",
+        "correct": true,
+        "explanation": "Шестой ракурс — увеличенный фрагмент пятого: вблизи перехода к предчелюстным костям по одной маленькой клыковой коронке с каждой стороны. Концы предчелюстных костей без резцов."
+      },
+      {
+        "label": "Число всех постоянных зубов данного ваучера можно надёжно вычислить только по боковому и фронтальному ракурсам",
+        "correct": false,
+        "explanation": "Несколько нижних передних коронок повреждены/стёрты, нижние щёчные коронки частично перекрываются верхними. Даже при видимых верхних зубах полный фактический инвентарный подсчёт невозможен."
+      },
+      {
+        "label": "Один вид без рогов и наличие верхних клыков позволяют отличить все современные виды северных оленей",
+        "correct": false,
+        "explanation": "Наличие или отсутствие клыков индивидуально изменчиво. По совокупности краниальных признаков и ключу здесь оценивается род Rangifer; видовая и подвидовая принадлежность остаются каталожной."
+      }
+    ],
+    "features": [],
+    "explanation": "Пять подлинных музейных ракурсов одного экземпляра MWNH 148 из Museum Wiesbaden и один увеличенный фрагмент пятого снимка (не отдельный экземпляр). В пятом ракурсе ищите задние носовые отверстия позади твёрдого нёба: срединный сошник разделяет эту область на левую и правую части. У благородных оленей Cervus эта развилка иначе устроена; в определителе Б. А. Кузнецова (с. 171–172, рис. 123) именно разделение хоан сошником вместе с другими признаками отделяет Rangifer от соседних родов. Поэтому достаточно рода, а не только семейства Cervidae; современный вид и подвид по такой костной морфологии не требуются. Полный нёбный ракурс показывает шесть верхних щёчных зубов на сторону — три премоляра и три моляра с полулунными жевательными гребнями. У концов предчелюстных костей резцов нет. Шестой увеличенный фрагмент показывает пару малых верхних клыков, по одному справа и слева, которые легко пропустить на общем снимке. Нижний резцевидный клык гомологичен клыку, функционально — четвёртый передний зуб. Однако нижние резцы изношены/повреждены, а щёчные коронки в сомкнутых челюстях частично закрыты: нельзя надёжно пересчитать все сохранённые зубы этого экземпляра. Для нормативной формулы взрослого Rangifer tarandus: I0/3 C1/1 P3/3 M3/3 = 34; отсутствие обеих малых верхних клыковых коронок известно и нормативный альтернативный вариант = 32. Запись резцевидного нижнего клыка в качестве четвёртого резца принимается функционально; гомологически это клык. Это согласованные полные формулы вида, а не утверждение, что вся формула непосредственно пересчитана на препарате.",
+    "sources": [
+      {
+        "title": "Описание вида: Animal Diversity Web",
+        "url": "https://animaldiversity.org/accounts/Rangifer_tarandus/"
+      },
+      {
+        "title": "Справка по зубной формуле и морфологии",
+        "url": "https://www.arlis.org/docs/vol2/Susitna-temp/APA/22/APA2249.pdf#page=5"
+      },
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 172 (исторический таксон)",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Проверка формулы, морфологии либо номенклатуры",
+        "url": "https://www.zoology.ubc.ca/~goheen/mammalogy%20course/diganostic%20characters_Perissodactyla%20and%20%20Artiodactyla_28-oct-07.pdf#page=3"
+      },
+      {
+        "title": "MDD: Rangifer tarandus",
+        "url": "https://www.mammaldiversity.org/taxon/1006306/"
+      },
+      {
+        "title": "Cervidae skull and dental morphology, total-evidence systematics",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034380/"
+      },
+      {
+        "title": "Alaska Dept Fish & Game museum skull guide: 34 typical, upper canines sometimes absent",
+        "url": "https://www.adfg.alaska.gov/static-f/education/educators/curricula/pdfs/skulls.pdf#page=57"
+      },
+      {
+        "title": "Primary Canadian dental study: vestigial upper and rare missing lower pair",
+        "url": "https://publications.gc.ca/collections/collection_2018/eccc/cw69-13/CW69-13-1-eng.pdf#page=10"
+      },
+      {
+        "title": "Кузнецов Б.А. (1975), ч. 3, с. 171–172, рис. 123: разделение хоан сошником",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Alaska Department of Fish & Game, Skulls of Alaska Mammals, caribou: типовая формула 34, верхние клыки иногда не видны или отсутствуют",
+        "url": "https://www.adfg.alaska.gov/static-f/education/educators/curricula/pdfs/skulls.pdf#page=57"
+      },
+      {
+        "title": "Artiodactyla, описание постоянной зубной формулы caribou (34)",
+        "url": "https://www.arlis.org/docs/vol2/Susitna-temp/APA/22/APA2249.pdf#page=5"
+      },
+      {
+        "title": "Сравнение: нёбный ракурс благородного оленя MWNH 859 (неразделённое хоанальное окно), Museum Wiesbaden, CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_female_03_MWNH_859.jpg"
+      },
+      {
+        "title": "Источник фотографии — Левый бок · сомкнутые челюсти",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_01_MWNH_148.jpg"
+      },
+      {
+        "title": "Источник фотографии — Спереди · передний зубной ряд",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_02_MWNH_148.jpg"
+      },
+      {
+        "title": "Источник фотографии — Правый бок · сомкнутые челюсти",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_03_MWNH_148.jpg"
+      },
+      {
+        "title": "Источник фотографии — Косой ракурс спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_04_MWNH_148.jpg"
+      },
+      {
+        "title": "Источник фотографии — Основание черепа · жевательные поверхности верхних зубов",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg"
+      },
+      {
+        "title": "Источник фотографии — Деталь передней части верхней челюсти (фрагмент ракурса 5)",
+        "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg"
+      }
+    ],
+    "formulaAlternatives": [
+      {
+        "upper": [
+          0,
+          1,
+          3,
+          3
+        ],
+        "lower": [
+          4,
+          0,
+          3,
+          3
+        ]
+      },
+      {
+        "upper": [
+          0,
+          0,
+          3,
+          3
+        ],
+        "lower": [
+          3,
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "upper": [
+          0,
+          0,
+          3,
+          3
+        ],
+        "lower": [
+          4,
+          0,
+          3,
+          3
+        ]
+      }
+    ],
+    "dietExplanation": "Растительноядное: селенодонтные щёчные зубы измельчают травы, побеги и лишайники. У живого северного оленя зубная подушка заменяет верхние резцы, нижние передние зубы захватывают растительный корм. По маленьким верхним клыкам нельзя заключить, что животное охотится на позвоночных.",
+    "identificationRank": "genus",
+    "referenceSpecies": "Rangifer tarandus",
+    "studyOnly": true,
+    "referenceAfterIdentity": true,
+    "showPhotoContext": true,
+    "revisionOf": "skull-43-v2"
   }
 ]
