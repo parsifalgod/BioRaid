@@ -6668,7 +6668,10 @@
       }
     ],
     "identificationRank": "genus",
-    "referenceSpecies": "Meles meles"
+    "referenceSpecies": "Meles meles",
+    "retired": true,
+    "supersededBy": "skull-05-v211",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-06",
@@ -9438,7 +9441,10 @@
     ],
     "dietExplanation": "Полный зубной ряд: клыки могут образовывать бивни, особенно у самцов; бугорчатые коренные приспособлены к дроблению разнообразной пищи. В отличие от жвачных, кабан сохраняет верхние резцы. Это всеядное копытное.",
     "identificationRank": "genus",
-    "referenceSpecies": "Sus scrofa"
+    "referenceSpecies": "Sus scrofa",
+    "retired": true,
+    "supersededBy": "skull-40-v211",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-41",
@@ -54518,7 +54524,10 @@
     "referenceSpecies": "Martes martes",
     "kuznetsovPack": true,
     "revisionOf": "skull-kuz-04",
-    "dietExplanation": "Лесная и каменная куницы обе всеядны, хотя лесная более плотоядна. Изотопное исследование сравнило рацион обоих видов; морфология режущих зубов сама по себе не доказывает строгую плотоядность."
+    "dietExplanation": "Лесная и каменная куницы обе всеядны, хотя лесная более плотоядна. Изотопное исследование сравнило рацион обоих видов; морфология режущих зубов сама по себе не доказывает строгую плотоядность.",
+    "retired": true,
+    "supersededBy": "skull-kuz-04-v211",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-kuz-90",
@@ -60444,7 +60453,10 @@
     "studyOnly": true,
     "referenceAfterIdentity": true,
     "showPhotoContext": true,
-    "revisionOf": "skull-kuz-02"
+    "revisionOf": "skull-kuz-02",
+    "retired": true,
+    "supersededBy": "skull-kuz-02-v211",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-kuz-05-v2",
@@ -98797,5 +98809,590 @@
     "referenceSpecies": "Ondatra zibethicus",
     "revisionOf": "skull-31",
     "kuznetsovPack": true
+  },
+  {
+    "id": "skull-40-v211",
+    "group": "skull",
+    "name": "Кабан (род Sus)",
+    "latin": "Sus scrofa",
+    "acceptedNames": [
+      "кабан",
+      "дикая свинья",
+      "свинья",
+      "вепрь",
+      "sus",
+      "Sus scrofa",
+      "род Sus"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "lower": [
+        3,
+        1,
+        4,
+        3
+      ]
+    },
+    "diet": "Всеядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v211-boar-front.webp",
+        "view": "MWNH 404d, вид спереди: рострум и скуловые дуги",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sus_scrofa_01_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-boar-side.webp",
+        "view": "Тот же экземпляр, сбоку: челюсти и очертания зубных рядов",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_02_MWNH_404d.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sus_scrofa_02_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-boar-upper.webp",
+        "view": "Тот же экземпляр: жевательные поверхности верхнего зубного ряда",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_03_MWNH_404d.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sus_scrofa_03_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-boar-lower.webp",
+        "view": "Тот же экземпляр: нижняя челюсть, все резцы и щёчные зубы",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_04_MWNH_404d.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sus_scrofa_04_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Крупные выступающие клыки не являются резцами",
+        "correct": true,
+        "explanation": "В нёбном ракурсе клык расположен позади переднего ряда резцов."
+      },
+      {
+        "label": "Щёчные зубы с округлыми бугорками; на заднем моляре много бугорков одной коронки",
+        "correct": true,
+        "explanation": "В третьем и четвёртом ракурсах можно различать границы зубов, а не пересчитывать каждый бугорок."
+      },
+      {
+        "label": "Верхняя челюсть лишена резцов, как у типичных жвачных",
+        "correct": false,
+        "explanation": "На третьем фото видно передний ряд верхних резцов."
+      },
+      {
+        "label": "Последний моляр следует считать несколькими зубами, потому что он имеет несколько задних бугорков",
+        "correct": false,
+        "explanation": "Границы коронки определяют число зубов; удлинённый M3 остаётся одним зубом."
+      }
+    ],
+    "features": [],
+    "explanation": "Четыре подлинных ракурса одного музейного черепа MWNH 404d: фронтальный, боковой, основание черепа и раскрытая нижняя зубная дуга. На последних двух фотографиях видно бугорчатый рельеф, удлинённый задний M3, отдельные выступающие клыки и резцы верхнего и нижнего передних рядов. У свиней норматив взрослого животного I3/C1/P4/M3 сверху и снизу — 44 зуба. Первый нижний премоляр (не клык) может быть маленьким и расположен отдельно от остальной щёчной цепочки; нельзя принять несколько бугорков M3 за несколько зубов. В отличие от жвачных, верхние резцы сохранены. Кузнецов с.170, род Sus. Нынешнее различение S. scrofa и других свиней требует, среди прочего, сравнения формы у основания нижних мужских клыков, которую нельзя проверить без специфического ракурса/измерения. Поэтому родовой ответ; не утверждаем точный пол или домашнее/дикое происхождение по одной морфологии.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 170",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Кузнецов, с. 17–18 и 170: бугорчатые коренные и признаки семейства Suidae",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Источник фотографии — MWNH 404d, вид спереди: рострум и скуловые дуги",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр, сбоку: челюсти и очертания зубных рядов",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_02_MWNH_404d.jpg"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр: жевательные поверхности верхнего зубного ряда",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_03_MWNH_404d.jpg"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр: нижняя челюсть, все резцы и щёчные зубы",
+        "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_04_MWNH_404d.jpg"
+      },
+      {
+        "title": "Описание вида: Animal Diversity Web",
+        "url": "https://animaldiversity.org/accounts/Sus_scrofa/"
+      },
+      {
+        "title": "Справка по зубной формуле и морфологии",
+        "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+      },
+      {
+        "title": "Проверка формулы, морфологии либо номенклатуры",
+        "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+      },
+      {
+        "title": "Первичная сравнительная краниодентальная морфология Sus, включая 7 ныне живущих Suinae",
+        "url": "https://doi.org/10.1002/jmor.70057"
+      },
+      {
+        "title": "Genov 2004: сравнительная краниометрия и вариативность формы черепа подрода Sus",
+        "url": "https://www.researchgate.net/publication/28203118_Craniometric_characteristics_of_the_subgenus_Sus_Linnaeus_1758_and_a_systematic_conclusion"
+      }
+    ],
+    "dietExplanation": "Всеядное: бугорчатые коренные дробят и измельчают разные корма, от растительных частей до мелких животных. Клыки также используются в демонстрациях, защите и конкуренции; сами по себе они не доказывают плотоядность.",
+    "identificationRank": "genus",
+    "referenceSpecies": "Sus scrofa",
+    "revisionOf": "skull-40",
+    "kuznetsovPack": true
+  },
+  {
+    "id": "skull-05-v211",
+    "group": "skull",
+    "name": "Барсук (род Meles)",
+    "latin": "Meles meles",
+    "acceptedNames": [
+      "барсук",
+      "обыкновенный барсук",
+      "европейский барсук",
+      "Meles meles",
+      "Meles",
+      "род Meles"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        4,
+        1
+      ],
+      "lower": [
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    "diet": "Всеядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v211-badger-teeth.webp",
+        "view": "Naturalis ZMA.MAM.23316.a — основание черепа и отделённая нижняя челюсть",
+        "url": "https://www.gbif.org/occurrence/2432527018",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/ZMA.MAM.23316.a_pal/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-badger-side.webp",
+        "view": "Тот же экземпляр сбоку: форма черепа и нижней челюсти",
+        "url": "https://www.gbif.org/occurrence/2432527018",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/ZMA.MAM.23316.a_lat/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Первый верхний моляр M1 имеет очень широкую жевательную площадку, больше соседнего хищнического P4",
+        "correct": true,
+        "explanation": "На первом фото хорошо виден широкий задний верхний зуб; такой контраст использует определитель Кузнецова."
+      },
+      {
+        "label": "Последний нижний моляр M2 сохраняется",
+        "correct": true,
+        "explanation": "На нижней дуге за удлинённым M1 имеется отдельная меньшая коронка."
+      },
+      {
+        "label": "Наличие клыков и хищнических зубов означает исключительно животный корм",
+        "correct": false,
+        "explanation": "Большой дробящий верхний моляр и разнообразный рацион показывают всеядное приспособление."
+      },
+      {
+        "label": "Отсутствующую или неразличимую маленькую коронку P1 обязательно надо интерпретировать как отсутствие зуба у всех барсуков",
+        "correct": false,
+        "explanation": "Первый премоляр у Meles индивидуально изменчив; неразличимый или утраченный зуб не меняет видовой норматив."
+      }
+    ],
+    "features": [],
+    "explanation": "Новые CC0-снимки Naturalis (ZMA.MAM.23316.a), один и тот же экземпляр. Верхняя зубная дуга и отделённая нижняя челюсть показаны с жевательными поверхностями. Очень широкий верхний M1 приближается по размерам в двух направлениях к округлой площадке и значительно превосходит соседний режущий P4 — именно этим соотношением Кузнецов (рис.107 и с.146) отделяет барсука от других куньих. Норматив 3.1.4.1 / 3.1.4.2 = 38. Маленький первый премоляр может отсутствовать, коронки сильно изношены, поэтому принимаются заранее предусмотренные целые симметричные варианты (34, 36 или 38 зубов). Если часть небольшой передней коронки не различима, это не означает новый норматив. Барсуки Meles в современной систематике включают несколько видов; внешний рисунок головы и иные различия по сухому черепу не видны. Вид M. meles указан по музейной документации, засчитывается род.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 146",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Источник фотографии — Naturalis ZMA.MAM.23316.a — основание черепа и отделённая нижняя челюсть",
+        "url": "https://www.gbif.org/occurrence/2432527018"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр сбоку: форма черепа и нижней челюсти",
+        "url": "https://www.gbif.org/occurrence/2432527018"
+      },
+      {
+        "title": "Animal Diversity Web: описание вида",
+        "url": "https://animaldiversity.org/accounts/Meles_meles/"
+      },
+      {
+        "title": "Вариабельность зубов барсука, Naturalis",
+        "url": "https://repository.naturalis.nl/pub/505061/BEAU1998048008001.pdf"
+      },
+      {
+        "title": "Проверка нормативной зубной формулы / морфологии",
+        "url": "https://repository.naturalis.nl/pub/505061/BEAU1998048008001.pdf"
+      }
+    ],
+    "formulaAlternatives": [
+      {
+        "upper": [
+          3,
+          1,
+          3,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "upper": [
+          3,
+          1,
+          3,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "upper": [
+          3,
+          1,
+          4,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          3,
+          2
+        ]
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Meles meles",
+    "revisionOf": "skull-05",
+    "dietExplanation": "Всеядное: дождевые черви, насекомые, мелкие позвоночные и разнообразные растительные корма. Широкая жевательная площадка M1 выполняет дробящую, а не только режущую функцию.",
+    "kuznetsovPack": true
+  },
+  {
+    "id": "skull-kuz-02-v211",
+    "group": "skull",
+    "name": "Выдра (род Lutra)",
+    "latin": "Lutra lutra",
+    "acceptedNames": [
+      "выдра",
+      "речная выдра",
+      "обыкновенная выдра",
+      "Lutra lutra",
+      "Lutra",
+      "род Lutra"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        4,
+        1
+      ],
+      "lower": [
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    "diet": "Хищное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v211-otter-side.webp",
+        "view": "Naturalis RMNH.5069913.a — боковой профиль черепа",
+        "url": "https://www.gbif.org/occurrence/2432516505",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_lat/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-otter-upper.webp",
+        "view": "Тот же экземпляр: нёбная сторона и верхняя зубная дуга",
+        "url": "https://www.gbif.org/occurrence/2432516505",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_pal/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-otter-dorsal.webp",
+        "view": "Тот же экземпляр: дорсальная сторона",
+        "url": "https://www.gbif.org/occurrence/2432516505",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_dor/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-otter-lower.webp",
+        "view": "Тот же экземпляр: отдельная нижняя челюсть, жевательные поверхности",
+        "url": "https://www.gbif.org/occurrence/2432516505",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_dor/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Череп уплощён по дорсовентральной оси",
+        "correct": true,
+        "explanation": "Боковой профиль низкий, а при виде сверху мозговая коробка относительно широкая."
+      },
+      {
+        "label": "На стороне верхней челюсти четыре премоляра, а на стороне нижней три",
+        "correct": true,
+        "explanation": "Сравните нёбный ракурс и крупный план нижней челюсти; крошечный верхний P1 расположен сразу за клыком."
+      },
+      {
+        "label": "На нижней челюсти в норме по два резца, как у калана",
+        "correct": false,
+        "explanation": "На четвёртом фото различимы три резца с каждой стороны передней дуги."
+      },
+      {
+        "label": "По одной зубной формуле можно различить все современные виды Lutra",
+        "correct": false,
+        "explanation": "У близкой L. sumatrana формула такая же; дополнительные краниометрические и наружные признаки необходимы."
+      }
+    ],
+    "features": [],
+    "explanation": "Экземпляр RMNH.5069913.a из Naturalis представлен боковым профилем, нёбной поверхностью, видом сверху и отдельным фрагментом снимка нижней челюсти. В сравнении с каланом у речной выдры три нижних резца на сторону; верхняя челюсть содержит четыре премоляра, включая маленький передний P1, нижняя — три. Боковой вид показывает плоский череп. Сочетание соответствует развилке рода Lutra у Кузнецова (с.144,146); оно существенно информативнее старого вида сомкнутых челюстей. Формула взрослого 3.1.4.1 / 3.1.3.2 = 36 зубов. В пределах исторического ключа можно принимать Lutra; в более широком мировом сравнении похожие выдры требуют иных признаков. Близкая современная L. sumatrana имеет ту же зубную формулу, поэтому вид не считается независимо определённым.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 146",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Wright, Olsson, Kanchanasaka, 2008: краниология и зубная формула Lutra sumatrana, IUCN Otter Specialist Group",
+        "url": "https://iucnosgbull.org/Volume25/Wright_et_al_2008.html"
+      },
+      {
+        "title": "Источник фотографии — Naturalis RMNH.5069913.a — боковой профиль черепа",
+        "url": "https://www.gbif.org/occurrence/2432516505"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр: нёбная сторона и верхняя зубная дуга",
+        "url": "https://www.gbif.org/occurrence/2432516505"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр: дорсальная сторона",
+        "url": "https://www.gbif.org/occurrence/2432516505"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр: отдельная нижняя челюсть, жевательные поверхности",
+        "url": "https://www.gbif.org/occurrence/2432516505"
+      },
+      {
+        "title": "Muséum national d’Histoire naturelle: Lutra lutra, зубная формула",
+        "url": "https://inpn.mnhn.fr/docs/cahab/fiches/1355.pdf#page=1"
+      },
+      {
+        "title": "Handbook of Mammals of the World: Lutra, 36 and seasonal fish diet",
+        "url": "https://tb.plazi.org/GgServer/html/038F87D4CA49FFA5CFA73028F5B9FE00"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Lutra lutra",
+    "kuznetsovPack": true,
+    "studyOnly": true,
+    "referenceAfterIdentity": true,
+    "showPhotoContext": true,
+    "revisionOf": "skull-kuz-02-v2",
+    "dietExplanation": "Хищное: прежде всего рыба, земноводные, другие позвоночные, а также ракообразные. Острые клыки помогают удерживать добычу; жевательные зубы способны дробить её твёрдые части."
+  },
+  {
+    "id": "skull-kuz-04-v211",
+    "group": "skull",
+    "name": "Куница (род Martes)",
+    "latin": "Martes martes",
+    "acceptedNames": [
+      "куница",
+      "лесная куница",
+      "Martes martes",
+      "Martes",
+      "род Martes"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        4,
+        1
+      ],
+      "lower": [
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    "diet": "Всеядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/v211-marten-side.webp",
+        "view": "Naturalis RMNH.MAM.7643.a — боковой профиль, шкала",
+        "url": "https://www.gbif.org/occurrence/2432560474",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.MAM.7643.a_lat/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-marten-upper.webp",
+        "view": "Тот же экземпляр: основание черепа, обе верхние зубные дуги и линейка",
+        "url": "https://www.gbif.org/occurrence/2432560474",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.MAM.7643.a_pal/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v211-marten-lower.webp",
+        "view": "Тот же экземпляр: отдельная нижняя челюсть, обе зубные дуги",
+        "url": "https://www.gbif.org/occurrence/2432560474",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.MAM.7643.a_pal/format/large",
+        "credit": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF) / Naturalis Biodiversity Center; кадрирование без изменения анатомии; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "В верхней зубной дуге 5 щёчных зубов на сторону, а в нижней 6",
+        "correct": true,
+        "explanation": "На крупных планах разделяются четыре премоляра и один моляр сверху, четыре премоляра и два моляра снизу."
+      },
+      {
+        "label": "Первый верхний моляр расположен за режущим P4, а не перед ним",
+        "correct": true,
+        "explanation": "Нёбный ракурс показывает поперечно вытянутую жевательную коронку за крупным режущим зубом."
+      },
+      {
+        "label": "Широкая дробящая площадка M1 намного больше P4, как у барсука",
+        "correct": false,
+        "explanation": "У куниц последняя верхняя коронка относительно поперечно вытянута; такого огромного округлого M1, как у барсука, нет."
+      },
+      {
+        "label": "Достаточно размера черепа и одной общей зубной формулы, чтобы отличить лесную куницу от каменной",
+        "correct": false,
+        "explanation": "Формулы совпадают; нужно сравнить детали коронок, слуховых капсул и прочие признаки."
+      }
+    ],
+    "features": [],
+    "explanation": "Один музейный ваучер Naturalis RMNH.MAM.7643.a показан сбоку, снизу и с отделённой нижней челюстью. Нёбная и нижняя зубные дуги теперь доступны отдельно крупным планом. На сторону верхнего ряда пять щёчных зубов, нижнего — шесть (четыре премоляра, далее один или два моляра); 3.1.4.1 / 3.1.4.2 = 38. Приблизительно 8 см бокового костного профиля и меньшая относительно режущего P4 коронка верхнего M1 согласуются с различением куниц от ласок и массивных барсуков у Кузнецова (с.144–149). Плоскость линейки не равна гарантированно плоскости зуба, и это не точная краниометрия. Для разделения лесной, каменной куниц и соболя нужно дополнительно сравнить форму коронки премоляра и расстояния между слуховыми капсулами, без однозначно калиброванного снимка не засчитываем вид. Род Martes.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 149",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Источник фотографии — Naturalis RMNH.MAM.7643.a — боковой профиль, шкала",
+        "url": "https://www.gbif.org/occurrence/2432560474"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр: основание черепа, обе верхние зубные дуги и линейка",
+        "url": "https://www.gbif.org/occurrence/2432560474"
+      },
+      {
+        "title": "Источник фотографии — Тот же экземпляр: отдельная нижняя челюсть, обе зубные дуги",
+        "url": "https://www.gbif.org/occurrence/2432560474"
+      },
+      {
+        "title": "Mammalian Species: Martes martes",
+        "url": "https://academic.oup.com/mspecies/article/54/1022/seac007/6754854"
+      },
+      {
+        "title": "Animal Diversity Web: Martes martes",
+        "url": "https://animaldiversity.org/accounts/Martes_martes/"
+      },
+      {
+        "title": "Сравнительное исследование рациона двух видов Martes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2305240/"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Martes martes",
+    "kuznetsovPack": true,
+    "revisionOf": "skull-kuz-04-v2",
+    "dietExplanation": "Всеядное: мелкие позвоночные, насекомые, ягоды и плоды. Семейство Carnivora и режущие коронки не означают исключительной плотоядности; по одному черепу нельзя восстановить точные доли различных пищевых ресурсов."
   }
 ]

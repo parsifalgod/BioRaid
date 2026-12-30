@@ -1,0 +1,751 @@
+{
+  "oldPairHashes": {
+    "bird-contrast-perdix-alectoris": "ae5fa47ad9efbf7abcd4fab8afafe55af79bdbea2e5f1068dc642a3f58848165",
+    "bird-contrast-picus": "9b32d04dfdae192c90050d2622960948e75aa9713c70ff04c16d416d1820c5a3",
+    "bird-contrast-pyrrhocorax": "546ab36c9ccea5e6cd46820a76a570064d29d1cff9018987704248b6e24573dc",
+    "bird-contrast-chlidonias": "42400f9030cc10832f41e35f2dc21a96ae5e9a0c5f0037cea413f6a636bce9eb",
+    "bird-contrast-strix": "ef5ad913b07615c9ae48c375480ebac50c1e99d1c43f75447e0ecb8ef6e5b009",
+    "bird-contrast-mergus": "7034db95408165476125ffa3cef6dbbc81c11a9bdfa32fa4bd3d6f5ac7dd8723",
+    "bird-contrast-aythya-scaup": "d697bb82b5badbb2f467a1ed5239df1f0cedf30659fc6f8fa73ad4408309c139",
+    "bird-contrast-aythya-redheads": "322738ae6b0444bfe66e45902379881cdf1184bb8dd8e4974eed1e32cd6cddb1",
+    "bird-contrast-podiceps-small": "7f90fcd78f78601fd311253f4ebdd2e6de0db5299ef5fc34be11713c4548c207",
+    "bird-contrast-somateria": "9a5191f5ade7b1d2b45b0d582f76ec2336812243fef61c3555de24d19e918e29",
+    "bird-contrast-lanius-grey": "540ce1637065ccbbd5c9fd9a38134385192366a28b486cc938d8f862a8ea23d3",
+    "bird-contrast-turdus-winter": "58f40624b3b08f60c3911761efd353e8d5d2ef76db4d68c4a1a169e1255e8cdf",
+    "bird-contrast-charadrius": "a5f9f0d706d3c2aba14cdde71783688bbb382994fdd0124770df50d53294cb4f",
+    "bird-contrast-certhia": "aae78ea7b081c7996f7d275f30bcf5d0560f693c52a39e7476dcba9375d15366",
+    "skull-contrast-01": "68c4cdb35286bcaa9f9bf517de041983c5f838903c7aea3e853713eb3fdfe2bf",
+    "skull-contrast-02": "dc62c7eec87c29dc7ca99c0f73dff8a6cff926e0344453fffe26990ab1845c08",
+    "skull-contrast-03": "aaf39dfa0db946472d7a81b7ac988223f6bb59b522b019bca28b5ba548d01c19",
+    "skull-contrast-04": "8148d71a8e1cb9a939cbec0fe1d71d9d38c55cd149a70aaf4b272a31675b2181",
+    "skull-contrast-05": "e60f2ed07f11e8b9a19763df2612dbfdba9b607b53d329a5743ac6789ab312b3",
+    "skull-contrast-06": "4eea537ce512b0b86dca34664bcdda953247b62c8d27d42225b3ee29ced26ad7",
+    "skull-contrast-07": "97185fa5f171844a15d16117e07cc105a9ec85a41d23df62c72488818e98e3be",
+    "skull-contrast-08": "7c4e405e98dc08d76714419ad98098c1eaed2af5507ff6aec132a9040a4d15a2",
+    "skull-contrast-09": "45e454912524b3f29cfee8e5a5c751e3c3c942c96fcf3b9bb24ca643ef38ce48",
+    "skull-contrast-10": "dca98dc2ff679188c8af295b782a39d496c391dee3413b4252b9a0ee7aba44bb",
+    "skull-contrast-11": "2e444e689560a464f08ae5c98a764606e6b9bcd2717d002d62cdb98999df690d",
+    "skull-contrast-12": "244aa497be59151c70c6f267bd06e38440499d170636d0379cf3913dd266eec1",
+    "bird-contrast-wave27-01": "65e9fe0e8d290587dde9b22ee7db637d7a87f028463516c6b1260b19c363414c",
+    "bird-contrast-wave27-02": "435220e61eb68352f02bab3f8436d0272aac469b6abb5264edcab4ab5c4eae81",
+    "bird-contrast-wave27-03": "3672e88ec58515034daec841e30594da5c46892c68ff5fe5410c16947ed0679a",
+    "bird-contrast-wave27-04": "9f7963fb8e20f905c31026d6a43c215efc9afb85e68e44255821d6a547dccdf9",
+    "bird-contrast-wave27-05": "10681f5b957f3d1d1f6b1cded6185218b17e731103a941499216a1f5c6d69f86",
+    "bird-contrast-wave27-06": "64ad76c0507b2127994555667d6b836a6bbddef35dc5b3a8c27118708b89bc32",
+    "bird-contrast-wave27-07": "418fed7237fbf6e6a68c68572310364b058878bd826a89cb34a1c02c19501637",
+    "bird-contrast-wave27-08": "2bd1042254867fbc200b079ab4f8872aae6d4cc689084f5cd910563b65f406d1",
+    "skull-contrast-wave27-09": "374bb41b85a28942bdbf9259d603dca5835508894ce7f44b9bc8cb256df13a94",
+    "skull-contrast-wave27-10": "c1318cf4dc6e4eae158be11ae312a842bd30bd59846468857b0955218fb0572e",
+    "skull-contrast-wave27-11": "80c105ecd63087a65cd8b91284f1c5fea36b64e6905688919c122fd4c15b5f15",
+    "skull-contrast-wave27-12": "7288c2541356fa0ee88cda803c4b878ae001ba819d04b20432549afcf6da8551",
+    "skull-contrast-wave31-01": "e56a0ec95d658bb1b6f89a76c09b7c0df3109c1504ba23ae4b2be3e975f3549f",
+    "skull-contrast-wave31-02": "89c5ee25bf7bfc8d0dc8d0bb1a392ee5a0a883bfcb93520b4b41534651b435f6",
+    "skull-contrast-wave31-03": "4372cece85c65c82ad8573135edb3ae0c83a3cebf6ac81180ab66fd88c86a208",
+    "bird-contrast-wave32-01": "600f36877abfaede06df71f76ab05d622a3a05c8883bf18bd493aa0056cd438d",
+    "bird-contrast-wave32-02": "e80bfa61ec5a660f301a30c7f7b90d648f11fbda613a8e48a5eb0e57109d1c08",
+    "bird-contrast-wave32-03": "4b01cd2d288906fe8952b6f43d145e8e897a3a20e977de222e1ce0d00947fa3a",
+    "skull-contrast-wave42-01": "1662c78d9c5194eee354536b02ddc17d1d599d1a20652681e0e8c6536215d30b",
+    "skull-contrast-wave42-02": "18c609be240639e6601e57473b85f0a4e645ed09b43ac8d30934145c0a5f9a55",
+    "skull-contrast-wave42-03": "b5f2fbc8deb98a9e1c7d7d78420f52645dbb70bc05ae936740fdaa54de68bdc1",
+    "bird-contrast-wave172-eophona": "955a2042956952704fc7a4aa3b0a73a3e794a1ac668ccf3b57c20a16f0ade1eb"
+  },
+  "pairs": [
+    {
+      "id": "amph-contrast-v212-01",
+      "group": "amphibian",
+      "stationIds": [
+        "amph-091",
+        "amph-080"
+      ],
+      "photos": [
+        "amphibians/7b6800fde00ea06c-kz7.webp",
+        "amphibians/49deecff4946e3b7-kz6.webp"
+      ],
+      "photoSets": [
+        [
+          "amphibians/7b6800fde00ea06c-kz7.webp",
+          "amphibians/49cd78d970be7929-kz7.webp",
+          "amphibians/454565a0bcfbab91-kz7.webp"
+        ],
+        [
+          "amphibians/49deecff4946e3b7-kz6.webp",
+          "amphibians/d0d025b824b86464-kz6.webp",
+          "amphibians/d722ac4985bc2051-kz6.webp"
+        ]
+      ],
+      "title": "Земноводные · Спина и брюшная поверхность",
+      "prompt": "Перед тобой два взрослых влажных музейных препарата; каждый представлен дорсальным, вентральным и боковым ракурсами. Сначала ищи независимые признаки, затем проверь вывод по другой поверхности тела. Яркость пигмента после фиксации не равна окраске живой особи.",
+      "questions": [
+        {
+          "label": "Какое сочетание наблюдаемых признаков лучше разделяет A и B на дорсальном ракурсе?",
+          "options": [
+            "На спине A много выступающих округлых бугорков; у B крупные плоские тёмные пятна и складки вдоль боков спины.",
+            "У обоих спина гладкая, без какого-либо рисунка.",
+            "У B кожа усеяна крупными бородавками, а A покрыт плоскими чёрными пятнами.",
+            "У B имеется длинный хвост, у A хвост отсутствует."
+          ],
+          "answer": 0,
+          "explanation": "На A виден объёмный бородавчатый рельеф, а на B контрастируют пятна на более гладкой поверхности и дорсолатеральные складки. Это независимые от точного оттенка наблюдения."
+        },
+        {
+          "label": "Проверь второй ракурс. Где контрастный мозаичный рисунок занимает почти всю брюшную поверхность?",
+          "options": [
+            "Только B",
+            "Ни у одного; оба брюха одинаково светлые",
+            "Только A",
+            "У обоих одинаковый сплошной мозаичный рисунок"
+          ],
+          "answer": 2,
+          "explanation": "На брюхе A сохраняется светло-тёмная мозаика, у B поверхность преимущественно светлая. Недостаточно смотреть только на спину."
+        },
+        {
+          "label": "Какой вывод о числе видов и окраске живых особей допустим?",
+          "options": [
+            "По бурой спине A исключаются все жерлянки.",
+            "Одни пятна позволяют отличить все виды обеих групп.",
+            "Если животные выцвели, никаких определительных признаков не остаётся.",
+            "Два рода сильно различаются по комбинации рельефа и брюшного рисунка; точные виды и исходные оттенки требуют дополнительных признаков и данных."
+          ],
+          "answer": 3,
+          "explanation": "У жерлянок классический ключ учитывает брюшной рисунок и форму зрачка; у бурых лягушек — в том числе височное пятно, внутренний пяточный бугорок и промеры. Фиксация меняет цвет, а оба набора признаков полезны на препарате не одинаково."
+        }
+      ],
+      "comparison": "A — Bombina orientalis, синтип BMNH 1947.2.25.59; B — Rana temporaria, NHMUK 1920.1.20.190. Это две независимые взрослые музейные особи. Три ракурса каждого дают более надёжную логику определения, чем один дорсальный кадр. Мозаичный рисунок брюха A хорошо сохранился; B показывает настоящий облик бурой лягушки.",
+      "limits": "Каталог определяет конкретный музейный экземпляр, но данных недостаточно для всех близких современных видов. Нельзя восстанавливать исходную яркость апосематической окраски и форму живого зрачка по этим фиксированным животным. Нить, складки фиксации и музейный разрез живота B не являются диагностическими признаками.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 1, с. 109, 114",
+          "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/1056645956"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/1056651570"
+        },
+        {
+          "title": "AMNH: Bombina orientalis",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bombinatoridae/Bombina/Bombina-orientalis"
+        },
+        {
+          "title": "AMNH: Rana temporaria",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Rana/Rana-temporaria"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "amph-contrast-v212-02",
+      "group": "amphibian",
+      "stationIds": [
+        "amph-006",
+        "amph-099"
+      ],
+      "photos": [
+        "amphibians/4b84cdb6d0a0c9.avif",
+        "amphibians/kuz-099a.webp"
+      ],
+      "photoSets": [
+        [
+          "amphibians/4b84cdb6d0a0c9.avif"
+        ],
+        [
+          "amphibians/kuz-099a.webp",
+          "amphibians/kuz-099b.webp"
+        ]
+      ],
+      "title": "Земноводные · Ложный признак светлой полосы",
+      "prompt": "На A и первом ракурсе B показаны разные реальные спиртовые препараты из одной музейной коллекции. Второй ракурс B — другая каталожная особь этого же эталонного таксона из другого музея, в банке. Проверь, почему одной продольной спинной полосы недостаточно.",
+      "questions": [
+        {
+          "label": "Сравни A и первый ракурс B. Где видна светлая срединная линия на спине?",
+          "options": [
+            "Только A",
+            "У обоих, но её форма и контраст различаются",
+            "Только B",
+            "Ни у одного"
+          ],
+          "answer": 1,
+          "explanation": "У A имеется неровная светлая срединная линия среди крупных тёмных пятен; у B1 — более отчётливая узкая линия на фоне множества круглых бугорков. Сам факт светлой полосы не разделяет эти образцы."
+        },
+        {
+          "label": "Что остаётся хорошим видимым различием между A и обоими образцами B?",
+          "options": [
+            "У B длинный хвост и наружные жабры.",
+            "На A и B одинаковое расположение ярких глазков на брюхе.",
+            "У A крупные тёмные пятна на сравнительно гладкой коже, у B1 и B2 сильнее выражен равномерный округлый бугорчатый рельеф.",
+            "У A и B отсутствуют задние конечности."
+          ],
+          "answer": 2,
+          "explanation": "У B2 пигментация сильно осветлена, но множество округлых возвышений сохранилось. У A поверхность относительно более гладкая с широкими тёмными пятнами. Объёмный рельеф устойчивее точного оттенка."
+        },
+        {
+          "label": "Какой дополнительный снимок наиболее информативен для проверки гипотезы о чесночнице A вместо настоящей жабы B?",
+          "options": [
+            "Подошва задней стопы крупным планом, включая внутренний пяточный бугорок, и боковой профиль головы с околоушной областью.",
+            "Ещё одно фото только средней линии спины.",
+            "Стеклянная банка сбоку без организма.",
+            "Один только увеличенный фрагмент края передней ноги."
+          ],
+          "answer": 0,
+          "explanation": "У чесночниц крупный специализированный копательный внутренний пяточный бугорок; для жаб характерны околоушные железы (паротиды). Положение и размер этих структур нельзя надёжно оценить на текущем дорсальном кадре."
+        }
+      ],
+      "comparison": "A — Pelobates fuscus, Naturalis RMNH.RENA.48224; B1 — Epidalea calamita, Naturalis RMNH.RENA.48228; B2 — другой экземпляр того же каталожного таксона, Museu de Ciències Naturals de Barcelona MZB 86-1758. Срединная полоска сама по себе не доказательство рода. Подготовленный ракурс подошвы проверяет признак копания, боковой — паротиды.",
+      "limits": "Нет полноценного вентрального ракурса A и измерения пяточного бугорка. B1 и B2 не один и тот же экземпляр, поэтому нельзя вычислить количественное влияние консервации. Современные границы Pelobates fuscus и P. vespertinus требуют самостоятельной проверки; новый strict-вид не начисляется.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 1, с. 110–111",
+          "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/4508896646"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/4508896353"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/858407165"
+        },
+        {
+          "title": "AMNH: Pelobates fuscus",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Pelobatidae/Pelobates/Pelobates-fuscus"
+        },
+        {
+          "title": "AMNH: Epidalea calamita",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Epidalea/Epidalea-calamita"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "amph-contrast-v212-03",
+      "group": "amphibian",
+      "stationIds": [
+        "amph-083",
+        "amph-093"
+      ],
+      "photos": [
+        "amphibians/ceb325d93808b534-kz6.webp",
+        "amphibians/a17d8fd67922f325-kz7.webp"
+      ],
+      "photoSets": [
+        [
+          "amphibians/ceb325d93808b534-kz6.webp",
+          "amphibians/05c215cc2e72ab4d-kz6.webp",
+          "amphibians/19b825c9edf4cfd5-kz6.webp"
+        ],
+        [
+          "amphibians/a17d8fd67922f325-kz7.webp",
+          "amphibians/5a9b55b1536371bc-kz7.webp"
+        ]
+      ],
+      "title": "Земноводные · Вентральный рисунок близких тритонов",
+      "prompt": "Сравни два влажных типовых музейных экземпляра хвостатых земноводных. Переключи оба образца на второй, вентральный ракурс; эта сторона информативнее равномерно потемневшего дорсального рисунка. Не пытайся угадывать вид по одному цвету.",
+      "questions": [
+        {
+          "label": "Как различается рисунок вентральной поверхности при втором ракурсе обоих образцов?",
+          "options": [
+            "У A горло и брюхо резко мозаичны, у B непрерывно чёрные.",
+            "У обоих брюшко одинаково мозаичное.",
+            "У A крупные пятна покрывают всё брюхо, у B виден только сплошной оранжевый цвет.",
+            "У A преимущественно однотонное оранжевое брюхо; у B светлый центр, тёмные боковые линии и пятна у горла."
+          ],
+          "answer": 3,
+          "explanation": "У A центральная вентральная область преимущественно оранжевая. B имеет контрастный продольный рисунок у боковых границ брюшной области, пятнистое горло и конечности."
+        },
+        {
+          "label": "Что показывает дорсальный ракурс B, если сопоставить его с видом сверху A?",
+          "options": [
+            "На B заметен пятнистый рисунок туловища, а A существенно темнее и относительно однотонен.",
+            "Только A имеет конечности.",
+            "У B полностью отсутствует хвост.",
+            "Оба экземпляра имеют одинаковую контрастную сетку на спине."
+          ],
+          "answer": 0,
+          "explanation": "Тёмный дорсальный A и пёстрый B дают второй, независимый видимый признак, однако потемнение и фиксация делают сравнение оригинальных оттенков ненадёжным."
+        },
+        {
+          "label": "Как корректно использовать хвост и гребень при определении этих двух взрослых тритонов?",
+          "options": [
+            "Длина хвоста по горизонтальному диапазону на экране равна его истинной длине.",
+            "Нужно учитывать изгиб, брачный сезон и пол: отсутствие высоких гребней у фиксированной особи не исключает вид, у которого гребень развит у самцов в сезон.",
+            "Тритоны без высокого гребня обязательно являются личинками.",
+            "По одному отсутствующему гребню можно гарантированно установить современный вид."
+          ],
+          "answer": 1,
+          "explanation": "Оба хвоста изогнуты по-разному; длину измеряют по анатомической оси стандартным методом. Брачные гребни и полосы меняются с сезоном и полом, а фиксация изменяет состояние мягких тканей."
+        }
+      ],
+      "comparison": "A — Ichthyosaura reiseri, синтип NHMUK 1946.9.6.86, бывший Triturus alpestris reiseri. B — Ommatotriton vittatus, синтип BMNH 1946.9.6.8. Исторический ключ был построен с широкими концептами Triturus alpestris и Triturus vittatus. Вентральная сторона показывает разные сохранённые рисунки, а не гарантированную исходную насыщенность окраски.",
+      "limits": "Оба экземпляра — подлинные типовые, но современные виды не тождественны историческим советским популяциям I. alpestris и O. ophryticus. Для незнакомого препарата потребуются география, пол/брачная фаза, морфометрия и сопоставление близких родов/видов. Никакого дополнительного исторического strict-охвата.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 1, с. 105–106",
+          "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/1057168067"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/1056594680"
+        },
+        {
+          "title": "AMNH: Ichthyosaura reiseri",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Pleurodelinae/Ichthyosaura/Ichthyosaura-reiseri"
+        },
+        {
+          "title": "AMNH: Ommatotriton vittatus",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Pleurodelinae/Ommatotriton/Ommatotriton-vittatus"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "amph-contrast-v212-04",
+      "group": "amphibian",
+      "stationIds": [
+        "amph-095",
+        "amph-086"
+      ],
+      "photos": [
+        "amphibians/kuz-095a.webp",
+        "amphibians/17575afde20c5b29-kz6.webp"
+      ],
+      "photoSets": [
+        [
+          "amphibians/kuz-095a.webp",
+          "amphibians/kuz-095b.webp",
+          "amphibians/kuz-095c.webp"
+        ],
+        [
+          "amphibians/17575afde20c5b29-kz6.webp",
+          "amphibians/dddc2452d35682fe-kz6.webp"
+        ]
+      ],
+      "title": "Земноводные · Сходные свёрнутые тушки",
+      "prompt": "Два влажных коллекционных хвостатых препарата свёрнуты после хранения. Осмотри контур головы, тело и хвост с нескольких сторон. Отличай анатомические структуры от положения коллекционной тушки.",
+      "questions": [
+        {
+          "label": "Что лучше описывает различие видимого облика?",
+          "options": [
+            "A — личинка бесхвостого земноводного; B — взрослый хвостатый.",
+            "Только B имеет четыре конечности.",
+            "У A очень длинный узкий хвост огибает туловище, голова и спина сильно пятнисты; B выглядит более коренастым, с широким туловищем и менее контрастными пятнами.",
+            "A лишён головы; B лишён хвоста."
+          ],
+          "answer": 2,
+          "explanation": "На A хвост образует большую петлю, отчётливо видна мелкая и крупная пятнистость головы и спины. B имеет массивное тёмное туловище, более малоконтрастные светлые отметины."
+        },
+        {
+          "label": "Какой вывод о длине хвоста и тела оправдан этими снимками?",
+          "options": [
+            "Они поддерживают качественное сравнение силуэта, но вычислять точное отношение длины хвоста и тела по ширине свёрнутых тушек нельзя.",
+            "Оба хвоста равны по фактической длине, потому что на экране похожи.",
+            "У A длина хвоста равна диаметру всей петли.",
+            "Линейка под тушкой устраняет любую ошибку измерения изогнутого тела в проекции."
+          ],
+          "answer": 0,
+          "explanation": "Шкала задаёт масштаб в плоскости снимка, но диаметр петли не равен длине хвоста; положение частей тела и анатомическая ось нужны для корректной морфометрии."
+        },
+        {
+          "label": "Какие дополнительные наблюдения помогут подтвердить семейство и род, а не только общий облик?",
+          "options": [
+            "Только число цветных пятен по одному фото.",
+            "По наличию хвоста автоматически можно доказать лёгочное дыхание.",
+            "Достаточно серийного номера музея, поскольку он виден у всех тушек.",
+            "Оценить пальцы крупным планом, область околоушных желёз, нёбные зубы и географию; не утверждать наличие/отсутствие лёгких по поверхности тела."
+          ],
+          "answer": 3,
+          "explanation": "Кузнецов использует признаки нёбных зубов и другие структурные детали, а у когтистых тритонов полезно проверять концы пальцев. Внутренние органы по внешней фотографии не исследованы."
+        }
+      ],
+      "comparison": "A — Onychodactylus fischeri, настоящий синтип NHMUK 1946.9.6.71; B — Salamandra salamandra gallaica, неотип NHMUK 1885.1.29.10. Форма тела, рисунок головы и размеры хвоста могут направить определение, но диагностические развилки нужно подтверждать соответствующим ракурсом. Названия конкретных ваучеров получены из коллекционных карточек, а не только из рисунка кожи.",
+      "limits": "Onychodactylus часто требует географической и краниальной проверки; отсутствие лёгких — не видимый признак этого фото. У старой тушки Salamandra пигментация изменилась, подвид не оценивается по цвету. Оба препарата принадлежат существующим музейным референсам; строгие охваты не изменяются.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 1, с. 104–106",
+          "url": "https://djvu.online/file/lT0tEzwo5x8yq"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/1057322694"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/1056377916"
+        },
+        {
+          "title": "AMNH: Onychodactylus fischeri",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Hynobiidae/Onychodactylus/Onychodactylus-fischeri"
+        },
+        {
+          "title": "AMNH: Salamandra salamandra",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Salamandrinae/Salamandra/Salamandra-salamandra"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "skull-contrast-v212-01",
+      "group": "skull",
+      "stationIds": [
+        "skull-kuz-40",
+        "skull-40-v211"
+      ],
+      "photos": [
+        "skulls/kuz-40a.webp",
+        "skulls/v211-boar-side.webp"
+      ],
+      "photoSets": [
+        [
+          "skulls/kuz-40a.webp",
+          "skulls/kuz-40b.webp"
+        ],
+        [
+          "skulls/v211-boar-side.webp",
+          "skulls/v211-boar-upper.webp",
+          "skulls/v211-boar-lower.webp",
+          "skulls/v211-boar-front.webp"
+        ]
+      ],
+      "title": "Черепа · Когда клыки не являются признаком хищника",
+      "prompt": "У двух музейных черепов крупные клыки, но они по-разному перерабатывают корм. Сравни боковой профиль, верхнюю и нижнюю зубные дуги: у A второй ракурс — музейная таблица шести видов, у B отдельные жевательные поверхности. Разделяй видимые зубы и норматив полного взрослого зубного ряда.",
+      "questions": [
+        {
+          "label": "Где видны верхние резцы, а не только клыки?",
+          "options": [
+            "У обоих верхний ряд резцов отсутствует.",
+            "Только B",
+            "Только A",
+            "У обоих по три верхних резца на сторону."
+          ],
+          "answer": 1,
+          "explanation": "У A верхняя передняя зона между длинными клыками без резцов, как у кабарог. У B верхний ряд резцов сохранён и виден на нёбном снимке."
+        },
+        {
+          "label": "Сравни верхние щёчные зубы. Как различается их рельеф?",
+          "options": [
+            "У обоих одинаково гладкая плоская поверхность.",
+            "У A окклюзионная область бугорчатая, у B только режущие лезвия.",
+            "У A выражены лунчатые жевательные поверхности; у B округлые бугорки, задний M3 удлинён и многобугорчат.",
+            "У обоих щёчных зубов нет."
+          ],
+          "answer": 2,
+          "explanation": "Лунчатый (селенодонтный) рельеф у A характерен для растительноядных жвачных. B сохраняет бугорчатые коренные, более универсальные для дробления разных кормов."
+        },
+        {
+          "label": "Нормативные формулы: у A 0.1.3.3 / 3.1.3.3, у B 3.1.4.3 / 3.1.4.3. Что именно увеличивает полное число зубов у B на 10?",
+          "options": [
+            "Дополнительные 6 верхних резцов и 4 премоляра в обеих челюстях, с учётом симметрии.",
+            "Четыре новых клыка и шесть новых моляров.",
+            "Обе формулы имеют одинаковое число зубов; удлинение моляра создаёт различие.",
+            "Дополнительные 10 нижних резцов."
+          ],
+          "answer": 0,
+          "explanation": "На каждой верхней половине B на три резца больше (+6 всего). Премоляров по одному больше сверху и снизу на каждой стороне (+4). Число клыков и моляров неизменно. A имеет 34, B 44 зуба."
+        }
+      ],
+      "comparison": "A — Moschus moschiferus (Toulouse): растительноядная кабарга с длинными верхними клыками самца. B — Sus scrofa (MWNH 404d): всеядная свинья с выступающими клыками и бугорчатыми коренными. Клыки могут служить демонстрациям/защите и не определяют кормовую специализацию без остальных признаков.",
+      "limits": "По фотографиям сравниваем функциональную морфологию и взрослый норматив, а не идентифицируем каждый современный вид Moschus или Sus. Не присваиваем точный возраст/пол B, и не оцениваем размеры между двумя несопоставимо масштабированными музейными препаратами.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 167–170",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://commons.wikimedia.org/wiki/File:Porte_musc_Profil_2.jpg"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://commons.wikimedia.org/wiki/File:Porte_musc_global.jpg"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_02_MWNH_404d.jpg"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_03_MWNH_404d.jpg"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_04_MWNH_404d.jpg"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg"
+        },
+        {
+          "title": "MSD Veterinary Manual, dentition and dental nomenclature",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        }
+      ],
+      "priority": false
+    }
+  ],
+  "assets": [
+    {
+      "file": "amphibians/7b6800fde00ea06c-kz7.webp",
+      "sha256": "535b3675e03a5357bfeac17e1c024da4815a6f750cac029972bbdb8fa5c4e76f",
+      "stationId": "amph-091",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056645956",
+      "sourcePage": "https://www.gbif.org/occurrence/1056645956",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1947.2.25.53-64 / GBIF · https://data.nhm.ac.uk/media/65bf5403-b4ef-4604-96a8-53d783d58f57 · размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/49cd78d970be7929-kz7.webp",
+      "sha256": "cb5e42afabbd8a4b47ec30fc8c7eeae4483905cd98f8d3215acedf0965bdef67",
+      "stationId": "amph-091",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056645956",
+      "sourcePage": "https://www.gbif.org/occurrence/1056645956",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1947.2.25.53-64 / GBIF · https://data.nhm.ac.uk/media/1f30d7b2-14b5-40da-a438-d274a13c0183 · размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/454565a0bcfbab91-kz7.webp",
+      "sha256": "0b00dd4f56d7197f6fb3ab5a736873072e81a43d4fa51e08807fcc4aeda05bbd",
+      "stationId": "amph-091",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056645956",
+      "sourcePage": "https://www.gbif.org/occurrence/1056645956",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1947.2.25.53-64 / GBIF · https://data.nhm.ac.uk/media/22e67bac-8ef4-486a-94dc-c93152f1650d · размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/49deecff4946e3b7-kz6.webp",
+      "sha256": "27df9609030a923de0052b6b30fdd9d2d37eec83ad8ee41164ca2da1029ff2d8",
+      "stationId": "amph-080",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056651570",
+      "sourcePage": "https://www.gbif.org/occurrence/1056651570",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1920.1.20.190 / GBIF · https://data.nhm.ac.uk/media/6b98386e-b8ed-4019-9abd-fa24b65c1bfb · размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/d0d025b824b86464-kz6.webp",
+      "sha256": "4da56544996b8969beef6da49cbf6bc4f4b9df93e56ba061d2582e5ee7af9745",
+      "stationId": "amph-080",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056651570",
+      "sourcePage": "https://www.gbif.org/occurrence/1056651570",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1920.1.20.190 / GBIF · https://data.nhm.ac.uk/media/a4a6b5dc-b5e7-46e0-b224-4d98923fe4e2 · кадрировано; размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/d722ac4985bc2051-kz6.webp",
+      "sha256": "90ae300b4335ec381afd254443db5e0b589690597a4b2ae5aca5fc71418868ca",
+      "stationId": "amph-080",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056651570",
+      "sourcePage": "https://www.gbif.org/occurrence/1056651570",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1920.1.20.190 / GBIF · https://data.nhm.ac.uk/media/fe1c612b-246a-4289-98be-cb6b7a2b6ab5 · кадрировано; размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/4b84cdb6d0a0c9.avif",
+      "sha256": "d37a17542e6ac03a69a9fff6bc057a7ba5ef8886ab55e11dab12b9f3bf65a539",
+      "stationId": "amph-006",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/4508896646",
+      "sourcePage": "https://www.gbif.org/occurrence/4508896646",
+      "credit": "Naturalis Biodiversity Center · RMNH.RENA.48224 · размер уменьшен; перекодировано в AVIF для тренажёра"
+    },
+    {
+      "file": "amphibians/kuz-099a.webp",
+      "sha256": "d780947345b9e7e16483a1a38fb059d1e6b3db24eb2800ec65f22c00a7a980ef",
+      "stationId": "amph-099",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.RENA.48228/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/4508896353",
+      "credit": "Naturalis Biodiversity Center · RMNH.RENA.48228; кадрирование/уменьшение, WebP, без дорисовки"
+    },
+    {
+      "file": "amphibians/kuz-099b.webp",
+      "sha256": "1c6fa9e41b1b578cc0400d9d609c2a7c5fc1dc93c44a3913a21d63397d35f21d",
+      "stationId": "amph-099",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878881/full/max/0/default.jpg",
+      "sourcePage": "https://www.gbif.org/occurrence/858407165",
+      "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 86-1758; кадрирование/уменьшение, WebP, без дорисовки"
+    },
+    {
+      "file": "amphibians/ceb325d93808b534-kz6.webp",
+      "sha256": "448206fdde2cbcd52a9a4c3d382aaac5efcb5b4d143496a5c3351353259e562b",
+      "stationId": "amph-083",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1057168067",
+      "sourcePage": "https://www.gbif.org/occurrence/1057168067",
+      "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · NHMUK · 1946.9.6.86 / GBIF · https://data.nhm.ac.uk/media/f171f77b-b6f9-4d2f-9864-d4ed6b662c16 · размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/05c215cc2e72ab4d-kz6.webp",
+      "sha256": "5b01868628e65ee966d31a3263dc2e0b6a38cdcb5510f7e778b6fac9f24210ae",
+      "stationId": "amph-083",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1057168067",
+      "sourcePage": "https://www.gbif.org/occurrence/1057168067",
+      "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · NHMUK · 1946.9.6.86 / GBIF · https://data.nhm.ac.uk/media/487bc0a9-952e-4f98-afbc-1db2172a86d9 · размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/19b825c9edf4cfd5-kz6.webp",
+      "sha256": "34484717cbacf0c6165d34c7ef26a8b9108c270be9397e8df8a12de9d95a4905",
+      "stationId": "amph-083",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1057168067",
+      "sourcePage": "https://www.gbif.org/occurrence/1057168067",
+      "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · NHMUK · 1946.9.6.86 / GBIF · https://data.nhm.ac.uk/media/638264f0-ac65-4d9b-bf7e-f0fa3cb0d22a · размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/a17d8fd67922f325-kz7.webp",
+      "sha256": "f3560ca79d1c8163af83b58750eec98d47bd2469703b8437bc20ab9a0987c4e8",
+      "stationId": "amph-093",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056594680",
+      "sourcePage": "https://www.gbif.org/occurrence/1056594680",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1946.9.6.8-10 / GBIF · https://data.nhm.ac.uk/media/616173fc-2a9d-458e-a170-7d1ee660eaa1 · кадрировано; размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/5a9b55b1536371bc-kz7.webp",
+      "sha256": "a570678486d1973f953b059eeb45e374cdcfbb56fd48a24af735ed3093217ddb",
+      "stationId": "amph-093",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056594680",
+      "sourcePage": "https://www.gbif.org/occurrence/1056594680",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1946.9.6.8-10 / GBIF · https://data.nhm.ac.uk/media/f8a34b7f-ee83-4db4-96a2-609672a6dbb2 · кадрировано; размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/kuz-095a.webp",
+      "sha256": "8a020ffe41360728ad2a4573f1497c20b8b71487bccedc9b9502eb8789d44c37",
+      "stationId": "amph-095",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://data.nhm.ac.uk/media/027a3b91-fa09-4ca9-8b6b-7759355f1119",
+      "sourcePage": "https://www.gbif.org/occurrence/1057322694",
+      "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · 1946.9.6.70-71; кадрирование/уменьшение, WebP, без дорисовки"
+    },
+    {
+      "file": "amphibians/kuz-095b.webp",
+      "sha256": "9ec14aa9ddb7ad37bc634f11270fc9f479cc1a131a0fb120d4674766595359ff",
+      "stationId": "amph-095",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://data.nhm.ac.uk/media/f0f5a502-b9fc-46c5-8d97-0c68b08a2238",
+      "sourcePage": "https://www.gbif.org/occurrence/1057322694",
+      "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · 1946.9.6.70-71; кадрирование/уменьшение, WebP, без дорисовки"
+    },
+    {
+      "file": "amphibians/kuz-095c.webp",
+      "sha256": "0bdf97d15b227ad5595e679dd0f4847a04cff164dae855cd4016ee911ba69447",
+      "stationId": "amph-095",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://data.nhm.ac.uk/media/67fb60fc-4295-4f54-8489-7cbd0f5b8b27",
+      "sourcePage": "https://www.gbif.org/occurrence/1057322694",
+      "credit": "Benjamin Drew · The Trustees of the Natural History Museum, London · 1946.9.6.70-71; кадрирование/уменьшение, WebP, без дорисовки"
+    },
+    {
+      "file": "amphibians/17575afde20c5b29-kz6.webp",
+      "sha256": "e9eccfee257299f82e6e4c67e96375821c6366bac3249302b8e890c773189f03",
+      "stationId": "amph-086",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056377916",
+      "sourcePage": "https://www.gbif.org/occurrence/1056377916",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1885.1.29.10 / GBIF · https://data.nhm.ac.uk/media/ebb7d7a3-1e03-4e98-8f48-b21456ca683a · кадрировано; размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "amphibians/dddc2452d35682fe-kz6.webp",
+      "sha256": "fa73be42c4a41a6d17a71271a3c2cbba04835d89989c326a6d9262bd7fabec7e",
+      "stationId": "amph-086",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/1056377916",
+      "sourcePage": "https://www.gbif.org/occurrence/1056377916",
+      "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1885.1.29.10 / GBIF · https://data.nhm.ac.uk/media/7297a16b-b46f-47cb-a48c-5d397d074ace · кадрировано; размер уменьшен; перекодировано в WebP"
+    },
+    {
+      "file": "skulls/kuz-40a.webp",
+      "sha256": "c86887f9d7c69a5da333c03389cdc846170ca08ccad192eda1c65af5f68bcbc2",
+      "stationId": "skull-kuz-40",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Porte_musc_Profil_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Porte_musc_Profil_2.jpg",
+      "credit": "Didier Descouens, Muséum de Toulouse, образец из Сибири; изменён размер, WebP"
+    },
+    {
+      "file": "skulls/kuz-40b.webp",
+      "sha256": "06c5228e50ea3c9b438ec0442632abe6a4089d3ad6324cce7e5449c4a3872f92",
+      "stationId": "skull-kuz-40",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Porte_musc_global.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Porte_musc_global.jpg",
+      "credit": "Didier Descouens, Muséum de Toulouse, образец из Сибири; изменён размер, WebP"
+    },
+    {
+      "file": "skulls/v211-boar-side.webp",
+      "sha256": "524ef74bca656113047fa466889a4e3519f63508d94d3acff24c21d62c71f96b",
+      "stationId": "skull-40-v211",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sus_scrofa_02_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_02_MWNH_404d.jpg",
+      "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0"
+    },
+    {
+      "file": "skulls/v211-boar-upper.webp",
+      "sha256": "011544087dbb980b69eacd12e2d63c4cf739565277f5d950f644c00e7476e21d",
+      "stationId": "skull-40-v211",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sus_scrofa_03_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_03_MWNH_404d.jpg",
+      "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0"
+    },
+    {
+      "file": "skulls/v211-boar-lower.webp",
+      "sha256": "094c41fabb505aaddff5a94eb0dd5aa7d82a35b4e393c3ffc074a5a1eda9d164",
+      "stationId": "skull-40-v211",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sus_scrofa_04_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_04_MWNH_404d.jpg",
+      "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0"
+    },
+    {
+      "file": "skulls/v211-boar-front.webp",
+      "sha256": "0ae20b0464a0a09fc9342155fda744cf6a65aa5e845c3f2a1e897ac8f566c059",
+      "stationId": "skull-40-v211",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sus_scrofa_01_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg",
+      "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; кадрирование без изменения анатомии; CC BY-SA 3.0"
+    }
+  ],
+  "newQuestions": 15,
+  "strictCoverageIncrement": 0,
+  "regionalReferencesChanged": [],
+  "archivedStations": []
+}

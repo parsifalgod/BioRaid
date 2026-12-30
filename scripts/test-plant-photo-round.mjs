@@ -12,6 +12,7 @@ const creditStart=h.indexOf('function photoKind158('),creditEnd=h.indexOf('funct
 const credit=vm.runInNewContext(h.slice(creditStart,creditEnd)+'\nphotoCredit31',{safe:x=>x,srcLink:(url,label)=>'<a href="'+url+'">'+label+'</a>'});
 const c=credit({author:'Author',license:'CC-BY',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',url:'https://example.test/answer-name'});
 assert(c.includes('Author')&&c.includes('creativecommons.org')&&!c.includes('answer-name'));
+const p={author:'Author',license:'CC-BY',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',adaptation:'DIAGNOSTIC_MORPHOLOGY_ANSWER'};const blind=credit(p,true);assert(blind.includes('Author')&&blind.includes('creativecommons.org')&&!blind.includes('DIAGNOSTIC_MORPHOLOGY_ANSWER'));assert(credit(p,false).includes('DIAGNOSTIC_MORPHOLOGY_ANSWER'));assert(h.includes('photo28(q,exam)'));
 assert(h.includes('!exam&&!q.photo&&!isPlantCabinet88(q)&&q.sources?.length'));
 assert(h.includes('const cabinetSources=(q.photo||isPlantCabinet88(q))?'));
 console.log('PASS: all microscopy originals and diagnostic literature only after explicit review; license/credit retained.');

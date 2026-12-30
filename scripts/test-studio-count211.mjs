@@ -1,0 +1,4 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8'),i=h.indexOf('function bxHome('),j=h.indexOf('\nfunction ',i+20),fn=vm.runInNewContext(h.slice(i,j)+'\nbxHome',{chapters:[{list:Array.from({length:17},(_,i)=>({key:'p'+i}))}],green:0,school:{done:['p0']},chapterDone:()=>1,bx:{done:{},bosses:[]},chemistry:[],bosses:[],basePending:()=>false,balance:()=>({atp:0}),unlocked:()=>[],studioBanner:()=>'',bxLink:(p,t)=>t,leafGlyph:()=>'',pixel:()=>''});
+assert(fn().includes('1 / 17 уроков'));assert(h.includes("bxLink('catalog?recent=48','Последние 48 заданий')"));assert(h.includes("tasks22.filter(q=>q.qualityEvidence&&!q.legacyAmbiguous132).length"));
+console.log('PASS current camp total, access to the latest 48 tasks, active verified count only.');

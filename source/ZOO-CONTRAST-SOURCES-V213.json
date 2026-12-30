@@ -1,0 +1,689 @@
+{
+  "oldPairHashes": {
+    "bird-contrast-perdix-alectoris": "ae5fa47ad9efbf7abcd4fab8afafe55af79bdbea2e5f1068dc642a3f58848165",
+    "bird-contrast-picus": "9b32d04dfdae192c90050d2622960948e75aa9713c70ff04c16d416d1820c5a3",
+    "bird-contrast-pyrrhocorax": "546ab36c9ccea5e6cd46820a76a570064d29d1cff9018987704248b6e24573dc",
+    "bird-contrast-chlidonias": "42400f9030cc10832f41e35f2dc21a96ae5e9a0c5f0037cea413f6a636bce9eb",
+    "bird-contrast-strix": "ef5ad913b07615c9ae48c375480ebac50c1e99d1c43f75447e0ecb8ef6e5b009",
+    "bird-contrast-mergus": "7034db95408165476125ffa3cef6dbbc81c11a9bdfa32fa4bd3d6f5ac7dd8723",
+    "bird-contrast-aythya-scaup": "d697bb82b5badbb2f467a1ed5239df1f0cedf30659fc6f8fa73ad4408309c139",
+    "bird-contrast-aythya-redheads": "322738ae6b0444bfe66e45902379881cdf1184bb8dd8e4974eed1e32cd6cddb1",
+    "bird-contrast-podiceps-small": "7f90fcd78f78601fd311253f4ebdd2e6de0db5299ef5fc34be11713c4548c207",
+    "bird-contrast-somateria": "9a5191f5ade7b1d2b45b0d582f76ec2336812243fef61c3555de24d19e918e29",
+    "bird-contrast-lanius-grey": "540ce1637065ccbbd5c9fd9a38134385192366a28b486cc938d8f862a8ea23d3",
+    "bird-contrast-turdus-winter": "58f40624b3b08f60c3911761efd353e8d5d2ef76db4d68c4a1a169e1255e8cdf",
+    "bird-contrast-charadrius": "a5f9f0d706d3c2aba14cdde71783688bbb382994fdd0124770df50d53294cb4f",
+    "bird-contrast-certhia": "aae78ea7b081c7996f7d275f30bcf5d0560f693c52a39e7476dcba9375d15366",
+    "skull-contrast-01": "68c4cdb35286bcaa9f9bf517de041983c5f838903c7aea3e853713eb3fdfe2bf",
+    "skull-contrast-02": "dc62c7eec87c29dc7ca99c0f73dff8a6cff926e0344453fffe26990ab1845c08",
+    "skull-contrast-03": "aaf39dfa0db946472d7a81b7ac988223f6bb59b522b019bca28b5ba548d01c19",
+    "skull-contrast-04": "8148d71a8e1cb9a939cbec0fe1d71d9d38c55cd149a70aaf4b272a31675b2181",
+    "skull-contrast-05": "e60f2ed07f11e8b9a19763df2612dbfdba9b607b53d329a5743ac6789ab312b3",
+    "skull-contrast-06": "4eea537ce512b0b86dca34664bcdda953247b62c8d27d42225b3ee29ced26ad7",
+    "skull-contrast-07": "97185fa5f171844a15d16117e07cc105a9ec85a41d23df62c72488818e98e3be",
+    "skull-contrast-08": "7c4e405e98dc08d76714419ad98098c1eaed2af5507ff6aec132a9040a4d15a2",
+    "skull-contrast-09": "45e454912524b3f29cfee8e5a5c751e3c3c942c96fcf3b9bb24ca643ef38ce48",
+    "skull-contrast-10": "dca98dc2ff679188c8af295b782a39d496c391dee3413b4252b9a0ee7aba44bb",
+    "skull-contrast-11": "2e444e689560a464f08ae5c98a764606e6b9bcd2717d002d62cdb98999df690d",
+    "skull-contrast-12": "244aa497be59151c70c6f267bd06e38440499d170636d0379cf3913dd266eec1",
+    "bird-contrast-wave27-01": "65e9fe0e8d290587dde9b22ee7db637d7a87f028463516c6b1260b19c363414c",
+    "bird-contrast-wave27-02": "435220e61eb68352f02bab3f8436d0272aac469b6abb5264edcab4ab5c4eae81",
+    "bird-contrast-wave27-03": "3672e88ec58515034daec841e30594da5c46892c68ff5fe5410c16947ed0679a",
+    "bird-contrast-wave27-04": "9f7963fb8e20f905c31026d6a43c215efc9afb85e68e44255821d6a547dccdf9",
+    "bird-contrast-wave27-05": "10681f5b957f3d1d1f6b1cded6185218b17e731103a941499216a1f5c6d69f86",
+    "bird-contrast-wave27-06": "64ad76c0507b2127994555667d6b836a6bbddef35dc5b3a8c27118708b89bc32",
+    "bird-contrast-wave27-07": "418fed7237fbf6e6a68c68572310364b058878bd826a89cb34a1c02c19501637",
+    "bird-contrast-wave27-08": "2bd1042254867fbc200b079ab4f8872aae6d4cc689084f5cd910563b65f406d1",
+    "skull-contrast-wave27-09": "374bb41b85a28942bdbf9259d603dca5835508894ce7f44b9bc8cb256df13a94",
+    "skull-contrast-wave27-10": "c1318cf4dc6e4eae158be11ae312a842bd30bd59846468857b0955218fb0572e",
+    "skull-contrast-wave27-11": "80c105ecd63087a65cd8b91284f1c5fea36b64e6905688919c122fd4c15b5f15",
+    "skull-contrast-wave27-12": "7288c2541356fa0ee88cda803c4b878ae001ba819d04b20432549afcf6da8551",
+    "skull-contrast-wave31-01": "e56a0ec95d658bb1b6f89a76c09b7c0df3109c1504ba23ae4b2be3e975f3549f",
+    "skull-contrast-wave31-02": "89c5ee25bf7bfc8d0dc8d0bb1a392ee5a0a883bfcb93520b4b41534651b435f6",
+    "skull-contrast-wave31-03": "4372cece85c65c82ad8573135edb3ae0c83a3cebf6ac81180ab66fd88c86a208",
+    "bird-contrast-wave32-01": "600f36877abfaede06df71f76ab05d622a3a05c8883bf18bd493aa0056cd438d",
+    "bird-contrast-wave32-02": "e80bfa61ec5a660f301a30c7f7b90d648f11fbda613a8e48a5eb0e57109d1c08",
+    "bird-contrast-wave32-03": "4b01cd2d288906fe8952b6f43d145e8e897a3a20e977de222e1ce0d00947fa3a",
+    "skull-contrast-wave42-01": "1662c78d9c5194eee354536b02ddc17d1d599d1a20652681e0e8c6536215d30b",
+    "skull-contrast-wave42-02": "18c609be240639e6601e57473b85f0a4e645ed09b43ac8d30934145c0a5f9a55",
+    "skull-contrast-wave42-03": "b5f2fbc8deb98a9e1c7d7d78420f52645dbb70bc05ae936740fdaa54de68bdc1",
+    "bird-contrast-wave172-eophona": "955a2042956952704fc7a4aa3b0a73a3e794a1ac668ccf3b57c20a16f0ade1eb",
+    "amph-contrast-v212-01": "17469aebe27e1f4a59c4d5eb6a55d801fad439f00ebaeae44f36738fdee03f46",
+    "amph-contrast-v212-02": "d75425c526b5bcf79cbc6ac2d117a91f31c360b8e4ac3a73a2a1c24c597a2256",
+    "amph-contrast-v212-03": "8db1123e90f6eb7719f318284ed4ba637e7eba31f510ceab7e5d42f15079b6d9",
+    "amph-contrast-v212-04": "2f16f8c3e368c7d96b6949f3a7cf685d77044ea6e43b7c3af0c28acfa917ae52",
+    "skull-contrast-v212-01": "a29dec60aeda5c23c0eb549ecb39c1e9d084bfc8af33822801e7fca5234109a0"
+  },
+  "pairs": [
+    {
+      "id": "bird-contrast-v213-01",
+      "group": "bird",
+      "stationIds": [
+        "zoo-b815",
+        "zoo-b858"
+      ],
+      "photos": [
+        "birds/zoo-b815-a.webp",
+        "birds/zoo-b858-b.webp"
+      ],
+      "photoSets": [
+        [
+          "birds/zoo-b815-a.webp",
+          "birds/zoo-b815-b.webp"
+        ],
+        [
+          "birds/zoo-b858-b.webp",
+          "birds/zoo-b858-a.webp"
+        ]
+      ],
+      "title": "Птицы · Маленькие певчие птицы: надхвостье и кроющие",
+      "prompt": "Осмотри две подлинные коллекционные тушки с тонкими клювами. У A второй ракурс — вид сверху, у B второй — вид снизу. Не путай светлые отметины сложенного крыла и оперение возле основания хвоста; сравнивай именно соответствующие участки.",
+      "questions": [
+        {
+          "label": "Где отчётливо виден яркий жёлтый участок надхвостья, непосредственно перед основанием хвоста?",
+          "options": [
+            "На втором ракурсе B, а на A полоска есть только на брюхе.",
+            "На втором ракурсе A; у B соответствующий участок не представлен столь же удачным дорсальным видом.",
+            "Оба экземпляра имеют одинаково яркое жёлтое надхвостье на обеих фотографиях.",
+            "Жёлтые отметины имеются только на концах рулевых перьев B."
+          ],
+          "answer": 1,
+          "explanation": "У A на дорсальном ракурсе отчётливое жёлтое поле в области надхвостья, между тёмной мантией и хвостом. B снят преимущественно снизу и сбоку, поэтому отсутствующий или слабо видимый признак нельзя объявлять доказанно отсутствующим."
+        },
+        {
+          "label": "Проверь сложенное крыло обеих тушек. Что можно заключить по светлым поперечным участкам кроющих?",
+          "options": [
+            "Только B имеет светлые отметины на крыле, A совершенно однотонен.",
+            "Только A имеет светлое оперение на крыле; B полностью тёмный.",
+            "На обоих заметны светлые участки сложенного крыла; одна эта особенность не отличает виды.",
+            "Это обязательно повреждённые или вырванные первостепенные маховые."
+          ],
+          "answer": 2,
+          "explanation": "На боковом A хорошо виден жёлтый контраст кроющих, на B имеются светлые пятна концов кроющих. Это сходство, а не однозначное различие. Изношенность и положение перьев снижают точность счёта полос."
+        },
+        {
+          "label": "Какой следующий шаг лучше проверит развилку старого ключа и близкие современные виды?",
+          "options": [
+            "Снять B строго сверху с надхвостьем и теменем, проверить кроющие; получить стандартизированные промеры клюва и цевки, затем сравнить с близкими видами.",
+            "Принять всякую птицу со светлой полосой крыла за один вид.",
+            "Измерить полную длину птиц в пикселях без учёта масштаба и укладки.",
+            "Исключить яркое надхвостье у B потому, что его не видно на брюшном снимке."
+          ],
+          "answer": 0,
+          "explanation": "Кузнецов разделяет эти два исторических вида по окраске надхвостья после оценки размеров клюва, цевки и маховых; современный комплекс содержит дополнительные близкие виды. Сравнение силуэта не заменяет нужный ракурс."
+        }
+      ],
+      "comparison": "A — Phylloscopus proregulus, RMNH.AVES.137943; B — Phylloscopus inornatus, RMNH.AVES.137945. На A видно яркое жёлтое надхвостье; у B подходящего сравнимого дорсального ракурса нет, хотя бок и сложенное крыло читаются хорошо. Обе птицы имеют характерный тонкий клюв и светлые отметины крыла. Сравнение направляет к нужным ветвям определителя.",
+      "limits": "Каталожные названия проверены, но род Phylloscopus не гарантирует строгого видового определения. В современном понимании есть близкие виды P. humei, P. chloronotus и P. yunnanensis. Рисунок темени обеих тушек не показан одинаково ясно; не вычисляем пол/возраст/крыловую формулу по этим фото.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 2, с. 216",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — актуальная систематика",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433914191"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433912018"
+        },
+        {
+          "title": "BTO — Yellow-browed Warbler, описание оперения",
+          "url": "https://www.bto.org/learn/about-birds/birdfacts/yellow-browed-warbler"
+        },
+        {
+          "title": "OSME Sandgrouse 2014: сравнительная диагностика комплекса корольковых пеночек",
+          "url": "https://osme.org/wp-content/uploads/2019/10/E-Gol_Sandgrouse_36-2-2014.pdf"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "bird-contrast-v213-02",
+      "group": "bird",
+      "stationIds": [
+        "zoo-b857",
+        "zoo-b851"
+      ],
+      "photos": [
+        "birds/zoo-b857-a.webp",
+        "birds/zoo-b851-a.webp"
+      ],
+      "photoSets": [
+        [
+          "birds/zoo-b857-a.webp",
+          "birds/zoo-b857-b.webp"
+        ],
+        [
+          "birds/zoo-b851-a.webp",
+          "birds/zoo-b851-b.webp"
+        ]
+      ],
+      "title": "Птицы · Рыжий низ и поперечная перевязь",
+      "prompt": "Сравни две близкие по общему облику настоящие музейные тушки. У каждой есть нижнебоковой и верхнебоковой ракурсы. Сначала оцени рисунок передней поверхности тела, затем верх: не делай диагноз по красноватому цвету клюва.",
+      "questions": [
+        {
+          "label": "Как различается протяжённость серого поля между горлом и брюхом?",
+          "options": [
+            "У обоих однотонно чёрное горло и грудь.",
+            "Только B имеет яркую сплошную серую грудную перевязь.",
+            "У B белая кольцевая полоса вокруг шеи, у A она отсутствует.",
+            "У A рыжее горло отделено от рыжего низа заметной серой поперечной зоной, у B сходного контрастного разделения нет."
+          ],
+          "answer": 3,
+          "explanation": "На A читается резкий переход ржавого горла к серому поперечному полю груди, затем к ржавому брюху. B имеет менее контрастный переход от светлого горла к тёпло-рыжеватому низу."
+        },
+        {
+          "label": "Что ещё заметно на верхнебоковых ракурсах?",
+          "options": [
+            "На спине A темнее выраженные продольные пестрины, а у B рисунок более размытый и буроватый.",
+            "На A и B одинаковое чисто белое поле на всём крыле.",
+            "У B весь верх насыщенно голубой, а у A белый.",
+            "У обеих птиц кроющие ярко-жёлтые, без продольного рисунка."
+          ],
+          "answer": 0,
+          "explanation": "У A темноватые продольные центры перьев спины лучше контрастируют с рыжевато-бурыми краями. B заметно слабее испещрён на имеющемся старом препарате; оцениваем относительный рисунок, а не точные оттенки."
+        },
+        {
+          "label": "Как применить историческую развилку с максимальной надёжностью?",
+          "options": [
+            "Считать рыжий цвет клюва самостоятельным доказательством вида, даже после длительного хранения.",
+            "Измерить только размер головы в пикселях, не проверяя ракурс.",
+            "Сопоставить рисунок надхвостья на строго дорсальном снимке, чёткость спинных пестрин и стандартизированные размеры клюва/цевки; по текущим ракурсам признавать границы определения.",
+            "Длина выступающей из хвоста деревянной палочки соответствует длине средней пары рулевых."
+          ],
+          "answer": 2,
+          "explanation": "Ключ на с.235 использует цвет надхвостья, рисунок спины и размеры клюва/цевки. Надхвостье плохо видно за сложенным крылом и положением тушки. У B светлый стержень — часть музейной подготовки, не перо."
+        }
+      ],
+      "comparison": "A — Emberiza caesia, Naturalis RMNH.AVES.148965; B — Emberiza buchanani, Naturalis RMNH.AVES.148897. A демонстрирует характерное сочетание ржавого горла, серой перевязи и рыжего низа; B даёт образец более равномерного тёплого низа. Оба имеют конический клюв. Это полезно для определения в сравнительной паре, но не заменяет промеры.",
+      "limits": "Оперение старых тушек меняется, в том числе окраска неоперённых частей. Пол, возраст и оттенок головы влияют на применимость признаков; у B точный вид не засчитывается слепо. Сравнение не повышает прежний строгий учёт, не изменяет ключи ни одной станции.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 2, с. 235",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — актуальная систематика",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433938446"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433938115"
+        },
+        {
+          "title": "Naturalis Birds of Europe — Emberiza caesia",
+          "url": "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131056"
+        },
+        {
+          "title": "Acopian Center, сведения об Emberiza buchanani",
+          "url": "https://www.acopiancenter.am/boa.asp?id=322"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "bird-contrast-v213-03",
+      "group": "bird",
+      "stationIds": [
+        "zoo-b376",
+        "zoo-b728"
+      ],
+      "photos": [
+        "birds/zoo-b376-a.webp",
+        "birds/zoo-b728-b.webp"
+      ],
+      "photoSets": [
+        [
+          "birds/zoo-b376-a.webp",
+          "birds/zoo-b376-b.webp"
+        ],
+        [
+          "birds/zoo-b728-b.webp",
+          "birds/zoo-b728-c.webp"
+        ]
+      ],
+      "title": "Птицы · Рыжее горло или рыжая пестрина низа",
+      "prompt": "Осмотри два коллекционных препарата. Первый ракурс каждого показывает брюхо, второй — верх. У B оба выбранных кадра относятся к одной и той же музейной тушке самца, не к другой особи. Сравни распределение цвета, а не просто его наличие.",
+      "questions": [
+        {
+          "label": "Как распределены рыжие участки передней поверхности тела?",
+          "options": [
+            "A имеет сравнительно сплошное рыжеватое горло и светлое брюхо; у B рыжевато-бурые отдельные пятна заходят на грудь и боковые части брюшка.",
+            "A полностью покрыт равномерными поперечными полосами, B весь одноцветно чёрный.",
+            "B имеет сплошное чистое рыжее горло, A только пятна на брюхе.",
+            "Рисунок передней поверхности обеих тушек одинаков."
+          ],
+          "answer": 0,
+          "explanation": "На A рыжая область сосредоточена в передней части, ниже неё сохраняется преимущественно светлое брюхо. B имеет тёмные штрихи на светлом горле, пёструю грудь и отдельные рыжие пятна низа."
+        },
+        {
+          "label": "Кузнецов использовал ширину рыжих каёмок второстепенных маховых и верхних кроющих. Что следует проверить для этой пары?",
+          "options": [
+            "Цвет клюва на брюшном ракурсе вместо оперения крыла.",
+            "Открытое крыло при стандартизированном освещении, отдельно края второстепенных маховых и верхние кроющие.",
+            "Ниже хвоста только наличие музейной бирки.",
+            "Предположить, что рыжеватый низ автоматически доказывает широкие рыжие каёмки любого пера."
+          ],
+          "answer": 1,
+          "explanation": "На втором ракурсе B местами видны более тёплые каёмки, но крыло обоих сложено. Изолированная демонстрация нужных групп перьев проверила бы развилку гораздо надёжнее. Низ тела сам по себе не доказывает состояние крыла."
+        },
+        {
+          "label": "Какой вывод корректен с учётом старой и современной систематики?",
+          "options": [
+            "Две эти окраски доказывают, что у всех дроздов возрастные и сезонные различия отсутствуют.",
+            "Современные виды не имеют ничего общего с историческим определителем.",
+            "Отличаются наблюдаемые рисунки оперения; для строгого современного вида нужно учитывать возраст, группы близких форм, географию и дополнительные особенности крыльев.",
+            "Две птицы обязательно одного возраста, потому что препарат одинакового размера на экране."
+          ],
+          "answer": 2,
+          "explanation": "Исторические трактовки темнозобых дроздов широки, а современная систематика отдельно рассматривает близкие комплексы и вариабельность оперения. Каталожная идентификация не заменяет диагностику незнакомой тушки."
+        }
+      ],
+      "comparison": "A — Turdus ruficollis, RMNH.AVES.25790; B — Turdus naumanni, RMNH.AVES.146447. На A передняя поверхность подчёркнута цельным рыжим полем, B отличается распределённой рыжеватой пестриной. В историческом ключе с.207 названия и ветви дополнительно разделяются широкими рыжими краями второстепенных маховых и верхних кроющих. Оба образца одного рода.",
+      "limits": "На этих кадрах не оцениваем точную ширину каёмок, размеры крыла, пол и возраст A. Исторический T. ruficollis/темнозобый концепт шире ряда современных видовых трактовок. T. naumanni близок к T. eunomus; не начисляем дополнительный strict-вид.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 2, с. 207",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — актуальная систематика",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2434114683"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433933519"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "bird-contrast-v213-04",
+      "group": "bird",
+      "stationIds": [
+        "zoo-b702",
+        "zoo-b703"
+      ],
+      "photos": [
+        "birds/zoo-b702-a.webp",
+        "birds/zoo-b703-b.webp"
+      ],
+      "photoSets": [
+        [
+          "birds/zoo-b702-a.webp",
+          "birds/zoo-b702-b.webp"
+        ],
+        [
+          "birds/zoo-b703-b.webp",
+          "birds/zoo-b703-a.webp"
+        ]
+      ],
+      "title": "Птицы · Пестрины спины и зоба",
+      "prompt": "Обе коллекционные тушки похожи небольшим тонким клювом и буроватым оперением. Для каждой первый выбранный ракурс показывает спину/сложенное крыло, второй — нижнюю поверхность. Выбирай по рисунку конкретных участков, а не по общему цвету.",
+      "questions": [
+        {
+          "label": "У какой тушки на дорсальном ракурсе заметнее тёмные продольные центры перьев спины?",
+          "options": [
+            "Только B",
+            "У A и B одинаковые резко выраженные контрастные пятна.",
+            "Только A",
+            "На обеих фотографиях спина отсутствует."
+          ],
+          "answer": 2,
+          "explanation": "На A тёмные участки на перьях спины образуют заметную продольную пестрину, B значительно более однотонно буроватый на данном ракурсе."
+        },
+        {
+          "label": "Переключи обе фотографии на нижнюю сторону. Где заметнее продолговатые штрихи в области зоба/горла?",
+          "options": [
+            "Они лучше видны на B; у A низ относительно однотонный, без такой выраженной группы штрихов.",
+            "У A и B одинаковая сетка чёрных поперечных полос на всём брюхе.",
+            "У A есть исключительно крупные красные пятна, у B исключительно белые.",
+            "У B нет оперения на груди."
+          ],
+          "answer": 0,
+          "explanation": "На B на горле и в верхней области груди различимы продолговатые тёмные штрихи (некоторые выцвели), у A эта область более светлая и однородная. Сочетание с пестриной спины помогает выбрать ветвь."
+        },
+        {
+          "label": "Какой метод отличения устойчивее, если обе неизвестные тушки старые и выцветшие?",
+          "options": [
+            "Выбрать вид только по общему оливковому оттенку.",
+            "Считать выступающий за хвост деревянный стержень на A центральным рулевым пером, чтобы вычислить длину.",
+            "Определить крыловую формулу по длине закрытого хвоста.",
+            "Совместить пестрину верха и штрихи зоба, отдельно проверить длину крыла/хвоста, рисунок подхвостья; при невидимости признаков остановиться на роде."
+          ],
+          "answer": 3,
+          "explanation": "Исторический ключ различает пёстрых и однотонных сверху сверчков, затем использует рисунок зоба. Размеры и подхвостье служат дополнительной проверкой близких видов; палочка на A не часть тела."
+        }
+      ],
+      "comparison": "A — Locustella naevia, Naturalis RMNH.AVES.259404.a; B — Locustella fluviatilis, Naturalis RMNH.AVES.138988. А демонстрирует выраженные пестрины спины и более однородный низ, B — сравнительно однотонный верх и тёмные штрихи в области зоба. Это два самостоятельных признака из ключа, оба связаны с актуальными фотографиями.",
+      "limits": "Растрёпанность перьев, пол и возраст могут менять контраст пестрин. Родовой диагноз честнее строгого вида по этим тушкам: для отличения Locustella lanceolata и других форм важны промеры, рисунок рулевых и подхвостья. Не меняем исторические видовые ключи.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 2, с. 221",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — актуальная систематика",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/3352985344"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433917612"
+        }
+      ],
+      "priority": false
+    },
+    {
+      "id": "bird-contrast-v213-05",
+      "group": "bird",
+      "stationIds": [
+        "zoo-b870",
+        "zoo-b871"
+      ],
+      "photos": [
+        "birds/zoo-b870-a.webp",
+        "birds/zoo-b871-a.webp"
+      ],
+      "photoSets": [
+        [
+          "birds/zoo-b870-a.webp",
+          "birds/zoo-b870-b.webp"
+        ],
+        [
+          "birds/zoo-b871-a.webp",
+          "birds/zoo-b871-b.webp"
+        ]
+      ],
+      "title": "Птицы · Одинаковое горло, различная мантия",
+      "prompt": "Две музейные тушки имеют чёрно-белый рисунок. Сравни их снизу, затем сверху или сбоку. Не считай цвет на одном участке достаточным: исторический определитель использует также морфологические признаки пера.",
+      "questions": [
+        {
+          "label": "Что сходно у A и B на первых, нижних ракурсах?",
+          "options": [
+            "У обеих весь низ рыжеватый и в круглых крапинах.",
+            "У обеих чёрное горло сочетается с более светлой нижней частью тела.",
+            "Только A имеет чёрное тело, B полностью белый.",
+            "На обеих фотографиях не различима голова."
+          ],
+          "answer": 1,
+          "explanation": "На обеих тушках тёмная область горла резко граничит со светлым низом. Это полезный общий признак нарядов, но сам по себе он плохо разделяет пару."
+        },
+        {
+          "label": "При втором ракурсе где видны светлое темя и светлая центральная область спины среди тёмных боковых полей?",
+          "options": [
+            "На A; у B темя и спина полностью чёрные.",
+            "У обеих всё темя и вся спина одинаково белые.",
+            "На обеих отсутствует оперение спины.",
+            "На B; у A голова и верх значительно темнее."
+          ],
+          "answer": 3,
+          "explanation": "На B дорсальная проекция показывает широкое светлое поле темени и центра верха, тёмные боковые участки и сложенные крылья. У A в боковом ракурсе верх и голова тёмные."
+        },
+        {
+          "label": "Какой дополнительный снимок непосредственно проверит развилку Кузнецова между этими двумя видами?",
+          "options": [
+            "Раскрытое крыло с различимым шестым маховым в нумерации определителя, чтобы сравнить сужение его наружного опахала, и расправленный хвост.",
+            "Только чёрное горло ещё раз.",
+            "Цвет музейного глазного протеза или наполнителя.",
+            "Полную длину тушки в пикселях без шкалы."
+          ],
+          "answer": 0,
+          "explanation": "На с.198–199 и рис.114 ключ различает характер сужения наружного опахала шестого махового. В сложенном крыле не видно всех границ перьев. Расправленный хвост дополнительно раскроет отношение чёрных и белых участков рулевых."
+        }
+      ],
+      "comparison": "A — Oenanthe picata, RMNH.AVES.145653; B — Oenanthe finschii, RMNH.AVES.145616. В этой паре чёрное горло объединяет два сходных наряда, тогда как светлые темя и мантия B отделяют его от тёмного верха A. Старое имя Oenanthe finschi соответствует ныне используемому O. finschii. Окраска полезна вместе с проверяемой формой пера.",
+      "limits": "Нарядные формы O. picata и O. finschii могут быть сходны с другими каменками. Маски закрывают каталожные этикетки; хвосты и маховые не открыты полностью. Светлое место в области глаза A относится к препарату, не к исходной окраске глаз. Родовой ответ сохраняется, strict-охват не меняется.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1974, ч. 2, с. 198–199",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — актуальная систематика",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433930232"
+        },
+        {
+          "title": "Музейная карточка препарата",
+          "url": "https://www.gbif.org/occurrence/2433930570"
+        },
+        {
+          "title": "Сравнительное описание Oenanthe picata в региональной авифауне Казахстана",
+          "url": "https://birds.kz/en/species/520"
+        },
+        {
+          "title": "Сравнительное описание Oenanthe finschii в региональной авифауне Казахстана",
+          "url": "https://birds.kz/en/species/521"
+        }
+      ],
+      "priority": false
+    }
+  ],
+  "assets": [
+    {
+      "file": "birds/zoo-b815-a.webp",
+      "sha256": "0d0e8d67dd320d4ff65e3e71695b6b05c4a0adc68a3330b36e5eeb56aa1ff346",
+      "stationId": "zoo-b815",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433914191",
+      "sourcePage": "https://www.gbif.org/occurrence/2433914191",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.137943); кадрирование и маскировка этикеток за пределами препарата, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b815-b.webp",
+      "sha256": "625640fff51f44a25c6402aee06aa702154d53b2f5849cbdabe79c0d594bf7bf",
+      "stationId": "zoo-b815",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433914191",
+      "sourcePage": "https://www.gbif.org/occurrence/2433914191",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.137943); кадрирование и маскировка этикеток за пределами препарата, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b858-b.webp",
+      "sha256": "c031ce37e0da5f6e00e40cab1b04f83a5470a1860b55bb2b57e1ff7f1bc2d3c2",
+      "stationId": "zoo-b858",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433912018",
+      "sourcePage": "https://www.gbif.org/occurrence/2433912018",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.137945); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b858-a.webp",
+      "sha256": "d26e865c59d8c43627476dd21540f2309836e112eeb9b3944aa75628873719e0",
+      "stationId": "zoo-b858",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433912018",
+      "sourcePage": "https://www.gbif.org/occurrence/2433912018",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.137945); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b857-a.webp",
+      "sha256": "25cd99cba7e82cfb93cf476fd57e1dabc3103c94ca9f545950807e3a345d3071",
+      "stationId": "zoo-b857",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433938446",
+      "sourcePage": "https://www.gbif.org/occurrence/2433938446",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.148965); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b857-b.webp",
+      "sha256": "e290928aa9365c813096bc1de76476bc5c5133600e2be6ad2567714aa95f1e36",
+      "stationId": "zoo-b857",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433938446",
+      "sourcePage": "https://www.gbif.org/occurrence/2433938446",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.148965); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b851-a.webp",
+      "sha256": "206e584839145dff97a6f74d92b4317c1b4b8c9623d1d04b09618b63339b719b",
+      "stationId": "zoo-b851",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433938115",
+      "sourcePage": "https://www.gbif.org/occurrence/2433938115",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.148897); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b851-b.webp",
+      "sha256": "df9cdb27c68e9312145c2e5653f82aae586861af2e5a0c2194e4e2db3a8d743d",
+      "stationId": "zoo-b851",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433938115",
+      "sourcePage": "https://www.gbif.org/occurrence/2433938115",
+      "credit": "Naturalis Biodiversity Center, коллекция RMNH (RMNH.AVES.148897); кадрирование/маскировка этикеток за пределами птицы, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b376-a.webp",
+      "sha256": "84234ced1ae390035f15c9ec35f1f9b519b8585c254724d1981c7d1a47152ae3",
+      "stationId": "zoo-b376",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2434114683",
+      "sourcePage": "https://www.gbif.org/occurrence/2434114683",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.25790; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены"
+    },
+    {
+      "file": "birds/zoo-b376-b.webp",
+      "sha256": "3d08322b7fbab171ab4c7aa5e8b0d0b2773acc2a53dbbea4d938a98585185dd7",
+      "stationId": "zoo-b376",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2434114683",
+      "sourcePage": "https://www.gbif.org/occurrence/2434114683",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.25790; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены"
+    },
+    {
+      "file": "birds/zoo-b728-b.webp",
+      "sha256": "900e2f233b8634a0d1b5b823d29510bb04c9e88399f861795e3cb4070eb73b89",
+      "stationId": "zoo-b728",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433933519",
+      "sourcePage": "https://www.gbif.org/occurrence/2433933519",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.146447; кадрирование/маскировка этикеток, WebP"
+    },
+    {
+      "file": "birds/zoo-b728-c.webp",
+      "sha256": "a743741289c37f1fc6b5eec69339a2c277eb265258d8aa7e5e386595a201d51e",
+      "stationId": "zoo-b728",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433933519",
+      "sourcePage": "https://www.gbif.org/occurrence/2433933519",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.146447; кадрирование/маскировка этикеток, WebP"
+    },
+    {
+      "file": "birds/zoo-b702-a.webp",
+      "sha256": "0dbce78c366981da42313b9de77e6764ca8544cc38212f6088589db9ac3efa6a",
+      "stationId": "zoo-b702",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/3352985344",
+      "sourcePage": "https://www.gbif.org/occurrence/3352985344",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.259404.a; кадрирование/маскировка этикеток, WebP"
+    },
+    {
+      "file": "birds/zoo-b702-b.webp",
+      "sha256": "12c66b1df3de6bf672ca4fad299e29810aa7cfe2eee85900ad96afc8fcfbacb4",
+      "stationId": "zoo-b702",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/3352985344",
+      "sourcePage": "https://www.gbif.org/occurrence/3352985344",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.259404.a; кадрирование/маскировка этикеток, WebP"
+    },
+    {
+      "file": "birds/zoo-b703-b.webp",
+      "sha256": "45e1a7a80799f829740b69a171916e81633c62e27b390e884c6553219993c8ac",
+      "stationId": "zoo-b703",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433917612",
+      "sourcePage": "https://www.gbif.org/occurrence/2433917612",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.138988; кадрирование/маскировка этикеток, WebP"
+    },
+    {
+      "file": "birds/zoo-b703-a.webp",
+      "sha256": "5ce4c5dc076694803c34076fd2f02e9e08dc55a1cf81abaa44c89c9310019452",
+      "stationId": "zoo-b703",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433917612",
+      "sourcePage": "https://www.gbif.org/occurrence/2433917612",
+      "credit": "Naturalis Biodiversity Center; RMNH.AVES.138988; кадрирование/маскировка этикеток, WebP"
+    },
+    {
+      "file": "birds/zoo-b870-a.webp",
+      "sha256": "4e58ff6a8fd9020dd6bcf206d350cf4093e8ef781c4f877b6fb44eeaabcead02",
+      "stationId": "zoo-b870",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433930232",
+      "sourcePage": "https://www.gbif.org/occurrence/2433930232",
+      "credit": "Naturalis Biodiversity Center, RMNH.AVES.145653; коллекция музея; кадрирование и при необходимости маскировка этикеток вне объекта, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b870-b.webp",
+      "sha256": "1c6c698c6560b984ce8c819df2ffe767aa65e995803caf196d4e03ac2011e3a8",
+      "stationId": "zoo-b870",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433930232",
+      "sourcePage": "https://www.gbif.org/occurrence/2433930232",
+      "credit": "Naturalis Biodiversity Center, RMNH.AVES.145653; коллекция музея; кадрирование и при необходимости маскировка этикеток вне объекта, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b871-a.webp",
+      "sha256": "f6d7a4bd21c91332e3114e194697a28fc6bebdd462a75e3b77ed52dfbf8fc4e3",
+      "stationId": "zoo-b871",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433930570",
+      "sourcePage": "https://www.gbif.org/occurrence/2433930570",
+      "credit": "Naturalis Biodiversity Center, RMNH.AVES.145616; коллекция музея; кадрирование и при необходимости маскировка этикеток вне объекта, цвет не изменён; WebP"
+    },
+    {
+      "file": "birds/zoo-b871-b.webp",
+      "sha256": "9c754f9dc1feb67bd42621a84ada47430fb1acb596df7db33d8822994606736f",
+      "stationId": "zoo-b871",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalUrl": "https://www.gbif.org/occurrence/2433930570",
+      "sourcePage": "https://www.gbif.org/occurrence/2433930570",
+      "credit": "Naturalis Biodiversity Center, RMNH.AVES.145616; коллекция музея; кадрирование и при необходимости маскировка этикеток вне объекта, цвет не изменён; WebP"
+    }
+  ],
+  "newQuestions": 15,
+  "strictCoverageIncrement": 0,
+  "regionalReferencesChanged": [],
+  "archivedStations": []
+}

@@ -161,7 +161,7 @@ contrast=json.loads((root/'source/zoo-contrasts.json').read_text())
 zoo_by_id={q['id']:q for q in zoo}
 assert len({q['id'] for q in contrast})==len(contrast)
 for q in contrast:
-    assert re.fullmatch(r'[a-z0-9-]{4,80}',q['id']) and q['group'] in ('bird','skull')
+    assert re.fullmatch(r'[a-z0-9-]{4,80}',q['id']) and q['group'] in ('bird','skull','amphibian')
     assert len(q['stationIds'])==len(q['photos'])==len(q['photoSets'])==2 and len(set(q['stationIds']))==2 and len(set(q['photos']))==2
     for station,img,views in zip(q['stationIds'],q['photos'],q['photoSets']):
         x=zoo_by_id[station];assert x['group']==q['group'] and (not x.get('retired') or (q.get('historicalPhotoReference') is True and x.get('legacyRoundSafe') is True)) and 1<=len(views)<=4 and img==views[0] and len(set(views))==len(views)

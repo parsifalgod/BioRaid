@@ -1,0 +1,10 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8'),i=h.indexOf('function zoomIntrinsic213('),j=h.indexOf('function openZoom31(',i);const f=vm.runInNewContext(h.slice(i,j)+'\nzoomIntrinsic213');
+const src={matches:()=>true},svg={matches:()=>false},img=(w,h,aw,ah)=>({naturalWidth:w,naturalHeight:h,getAttribute:k=>k==='width'?aw:ah});
+assert.deepEqual(JSON.parse(JSON.stringify(f(src,img(0,0,'4230','6072'),{width:0,height:0}))),{native:4230,aspect:4230/6072});
+assert.equal(f(src,img(900,600,'4230','6072'),{width:0,height:0}).native,900);
+assert.equal(f(svg,img(0,0,'4230','6072'),{width:300,height:200}).native,Infinity);
+assert.equal(f(svg,img(0,0,'4230','6072'),{width:300,height:200}).aspect,1.5);
+assert.equal(f(src,img(0,0,undefined,undefined),{width:0,height:0}).aspect,1);
+assert(h.includes('const intrinsic=zoomIntrinsic213(source,visual,rect);zoomNative31=intrinsic.native;zoomAspect31=intrinsic.aspect;'));
+console.log('PASS intrinsic dimensions used when a real photo has not loaded or is hidden; loaded true size wins; diagram zoom unchanged.');

@@ -189,7 +189,7 @@ function goHome(){restoreContrastHome();restoreCollectionHome();historyHash33(nu
 function exportJournal(){if(journalAccessLocked())return false;const b=new Blob([JSON.stringify({format:'bioraid-zoology-v1',history:state.history},null,2)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='ZooPracticum-journal.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)}
 // Contrastive recognition is independent of ordinary specimens/rounds/history.
 const contrastPairs=arr(globalThis.ZOO_CONTRASTS).filter(p=>{
- if(!p||typeof p.id!=='string'||!/^[a-zA-Z0-9._-]{1,90}$/.test(p.id)||p.retired||!['bird','skull'].includes(p.group)||typeof p.title!=='string'||typeof p.prompt!=='string'||arr(p.stationIds).length!==2||p.stationIds[0]===p.stationIds[1]||arr(p.photos).length!==2||arr(p.questions).length<2||p.questions.length>3)return false;
+ if(!p||typeof p.id!=='string'||!/^[a-zA-Z0-9._-]{1,90}$/.test(p.id)||p.retired||!['bird','skull','amphibian'].includes(p.group)||typeof p.title!=='string'||typeof p.prompt!=='string'||arr(p.stationIds).length!==2||p.stationIds[0]===p.stationIds[1]||arr(p.photos).length!==2||arr(p.questions).length<2||p.questions.length>3)return false;
  const sets=contrastPhotoSets(p);
  return sets.length===2&&sets.every((files,i)=>files.length>=1&&files.length<=4&&new Set(files).size===files.length&&files.every(file=>{
   const q=byId.get(p.stationIds[i]),im=q?.images.find(x=>x.file===file);
@@ -304,7 +304,7 @@ function renderContrastList(){
  const latest=new Map();for(const a of contrastHistory())if(!latest.has(a.taskId))latest.set(a.taskId,a);
  const wrong=new Set(summarize().wrong.map(a=>a.taskId));
  const priority=p=>p.priority||p.stationIds.some(id=>wrong.has(id))?0:!latest.has(p.id)?1:latest.get(p.id).score!==latest.get(p.id).total?2:3;
- const groups=['bird','skull'].map(group=>{const rows=contrastPairs.filter(p=>p.group===group).sort((a,b)=>priority(a)-priority(b));return rows.length?'<h3>'+esc(groupInfo[group].name)+'</h3><div class="contrastGrid">'+rows.map(p=>{const a=latest.get(p.id);return '<button class="btn contrastTile" type="button" data-contrast-pair="'+esc(p.id)+'"><span><strong>'+esc(p.title)+'</strong><small>'+p.questions.length+' вопроса · '+(p.priority||p.stationIds.some(id=>wrong.has(id))?'рекомендуем по ошибкам':a?'последняя проверка '+a.score+'/'+a.total:'новая пара')+'</small></span><span aria-hidden="true">→</span></button>'}).join('')+'</div>':''}).join('');
+ const groups=Object.keys(groupInfo).map(group=>{const rows=contrastPairs.filter(p=>p.group===group).sort((a,b)=>priority(a)-priority(b));return rows.length?'<h3>'+esc(groupInfo[group].name)+'</h3><div class="contrastGrid">'+rows.map(p=>{const a=latest.get(p.id);return '<button class="btn contrastTile" type="button" data-contrast-pair="'+esc(p.id)+'"><span><strong>'+esc(p.title)+'</strong><small>'+p.questions.length+' вопроса · '+(p.priority||p.stationIds.some(id=>wrong.has(id))?'рекомендуем по ошибкам':a?'последняя проверка '+a.score+'/'+a.total:'новая пара')+'</small></span><span aria-hidden="true">→</span></button>'}).join('')+'</div>':''}).join('');
  $('contrastBody').innerHTML='<div class="eyebrow">СРАВНИТЕЛЬНАЯ МОРФОЛОГИЯ</div><h2 tabindex="-1">Сравни похожие образцы</h2><p class="muted">Два настоящих препарата. Выбери наблюдаемые различия и оцени, когда точный диагноз невозможен. '+contrastPairs.length+' пар · отдельный журнал, обычный раунд сохраняется.</p>'+groups;
 }
 function contrastCredits(p){

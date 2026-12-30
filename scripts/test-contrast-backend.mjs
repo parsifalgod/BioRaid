@@ -11,9 +11,9 @@ async function req(path,{id='user-A',body,orig=origin}={}){
 }
 const pairs=JSON.parse(readFileSync(new URL('../source/zoo-contrasts.json',import.meta.url),'utf8'));
 const zoo=JSON.parse(readFileSync(new URL('../source/zoo-specimens.json',import.meta.url),'utf8'));
-assert.equal(pairs.length,48);assert.equal(pairs.reduce((n,q)=>n+q.questions.length,0),138);
-assert.deepEqual(pairs.filter(q=>q.historicalPhotoReference).map(q=>q.id),['skull-contrast-wave27-10']);
-assert.equal(pairs.filter(q=>q.group==='bird').length,26);assert.equal(pairs.filter(q=>q.group==='skull').length,22);
+assert.equal(pairs.length,58);assert.equal(pairs.reduce((n,q)=>n+q.questions.length,0),168);
+assert.deepEqual(pairs.filter(q=>q.historicalPhotoReference).map(q=>q.id),["skull-contrast-wave27-09", "skull-contrast-wave27-10", "skull-contrast-wave31-03"]);
+assert.equal(pairs.filter(q=>q.group==='bird').length,31);assert.equal(pairs.filter(q=>q.group==='skull').length,23);assert.equal(pairs.filter(q=>q.group==='amphibian').length,4);
 for(const q of pairs){
  assert.equal(q.stationIds.length,2);assert.equal(q.photos.length,2);assert.equal(q.photoSets.length,2);
  for(let i=0;i<2;i++){const s=zoo.find(x=>x.id===q.stationIds[i]);assert(s&&(!s.retired||(q.historicalPhotoReference===true&&s.legacyRoundSafe===true))&&s.group===q.group);assert.equal(q.photos[i],q.photoSets[i][0]);assert(q.photoSets[i].every(f=>s.images.some(x=>x.file===f)));}
@@ -43,4 +43,11 @@ assert.equal((await req('/api/zoo-contrast',{id:'user-B'})).body.history.length,
 assert.equal((await req('/api/attempts?mode=contrast')).body.total,2);
 const mcpBody={jsonrpc:'2.0',id:1,method:'tools/call',params:{name:'bioraid_attempts',arguments:{mode:'contrast'}}};
 const mcp=(await req('/mcp',{body:mcpBody})).body;assert.equal(JSON.parse(mcp.result.content[0].text).total,2);
-console.log('PASS 48 validated contrast pairs/138 questions, server grade and exact idempotency/rejection, scope/origin isolation, separate mastery/ordinary history, MCP filter.');
+// Amphibian contrast is graded server-side and must not credit the original stations.
+const amph=pairs.find(x=>x.group==='amphibian'),amphAns=amph.questions.map(f=>f.answer),amphEvent={id:'contrast-amph-0001',at:now+2,taskId:amph.id,answers:amphAns,scope:'user-A'};
+const amphFirst=await req('/api/zoo-contrast',{body:amphEvent});assert.equal(amphFirst.status,200);assert.equal(amphFirst.body.attempt.score,3);assert.equal(amphFirst.body.attempt.total,3);
+assert.deepEqual((await req('/api/zoo-contrast',{body:amphEvent})).body,amphFirst.body);
+assert.equal((await req('/api/zoo-contrast',{body:{...amphEvent,answers:[0,0,9]}})).status,400);
+const amphProgress=(await req('/api/progress')).body;assert.equal(amphProgress.contrast.total,58);assert.equal(amphProgress.contrast.attempts,3);assert.equal(amphProgress.contrast.mastered,1);assert.equal(amphProgress.zoology.attempts,0);
+assert.equal((await req('/api/zoo-progress')).body.history.length,0);assert.equal((await req('/api/attempts?mode=contrast')).body.total,3);
+console.log('PASS 58 validated contrast pairs/168 questions, amphibian server grade, exact idempotency/rejection, scope/origin isolation, separate mastery/ordinary history, MCP filter.');
