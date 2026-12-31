@@ -1,0 +1,393 @@
+{
+  "priorLedger": {
+    "stationId": "skull-kuz-91",
+    "historicalName": "Nesokia indica",
+    "modernName": "Nesokia indica",
+    "page": 108,
+    "status": "genus-only",
+    "reviewNote": "Род Nesokia; качественные отдельные зубные дуги, вид требует сравнения."
+  },
+  "ledger": {
+    "stationId": "skull-kuz-91-v242",
+    "historicalName": "Nesokia indica",
+    "modernName": "Nesokia indica",
+    "page": 108,
+    "status": "verified-species",
+    "reviewNote": "Определение до вида в заданном контексте: естественная фауна Пакистана, окрестности Читрала. Это пять реальных снимков одного взрослого музейного экземпляра USNM 354362 и два увеличенных фрагмента тех же фотографий. Сопоставь обе верхние и обе нижние дуги: по три настоящих моляра в каждом ряду, внутри каждой коронки — поперечные эмалевые пластинки. На основании между резцами и молярами короткие резцовые отверстия занимают явно меньше половины диастемы; задний край костного нёба находится на уровне M3. Короткий массивный рострум и широко разнесённые скуловые дуги подтверждают комплекс Nesokia. В сравнении с Bandicota это характерное сочетание ламинарных высоких коронок, коротких отверстий и относительно короткого нёба; у обычных Rattus коронки имеют иной бугорчатый рельеф. В мире есть также Nesokia bunnii: общие для рода черты по одним фото его не исключают. Этот редкий полуводный вид известен из болот Южного Ирака и смежного юго-запада Ирана, но не из Пакистана. В подтверждённой местной фауне найденный комплекс позволяет установить N. indica, а не только род. При неизвестном месте происхождения такой видовой ответ не гарантирован. Музейный экземпляр — голотип описанного в 1973 г. подвида N. indica chitralensis, ныне включаемого в N. indica; подвид по фото не определяем. Кузнецов на с. 108 указывает в фауне СССР только один вид рода Nesokia — пластинчатозубую крысу, распространённую в Средней Азии. Формула взрослого 1.0.0.3 / 1.0.0.3, всего 16 зубов. В каждом квадранте один резец, клыков и премоляров нет, три нормально развитых моляра.",
+    "priorStationId": "skull-kuz-91",
+    "nativeScope": "Pakistan · Chitral; genus morphology + natural distribution; not global species diagnosis"
+  },
+  "archivedAssetHashes": {
+    "skulls/kuz-91a.webp": "29f8b1c72fb04aa9a9f4279333aa024f9dd17e64817b35a1a37cd77d006e6cf8",
+    "skulls/kuz-91b.webp": "984195e4226ecaab37f086cbd90c51d9e777dc45a3fc4369908680f707dd4bad",
+    "skulls/kuz-91c.webp": "74e207ab466bb47767f328dd571dc02176ead2edb6d3b5ca42dfc6ec96f953b9",
+    "skulls/kuz-91d.webp": "cb28624f24532f98c7d45f0aa4023ca3f2b8a363d24fec1d398fd2938b163e84",
+    "skulls/kuz-91e.webp": "0cf04c8f4eaf6a56e2aae4fc4e67804027fdd2507dc5b102eae7c3704e8ee7fd"
+  },
+  "assets": [
+    {
+      "file": "skulls/v242-nesokia-upper.webp",
+      "detailOf": "skulls/kuz-91b.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1321697987",
+      "originalMediaUrl": "https://collections.nmnh.si.edu/media/?i=16927339&h=2000",
+      "originalMediaLicense": "CC0",
+      "sourceFrameSha256": "984195e4226ecaab37f086cbd90c51d9e777dc45a3fc4369908680f707dd4bad",
+      "sourceFrameSize": [
+        1900,
+        1266
+      ],
+      "cropSource": [
+        110,
+        380,
+        1160,
+        880
+      ],
+      "size": [
+        1050,
+        500
+      ],
+      "sha256": "5f80d7b1cc6f6fe9840eda77f7861b7b6581e67e462b37cec3aa07b87d114a32",
+      "bytes": 430116,
+      "catalog": "USNM 354362",
+      "note": "Вырезка из уже опубликованной музейной фото-конверсии, без генерации, увеличения разрешения или новой съёмки."
+    },
+    {
+      "file": "skulls/v242-nesokia-lower.webp",
+      "detailOf": "skulls/kuz-91c.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1321697987",
+      "originalMediaUrl": "https://collections.nmnh.si.edu/media/?i=16927341&h=2000",
+      "originalMediaLicense": "CC0",
+      "sourceFrameSha256": "74e207ab466bb47767f328dd571dc02176ead2edb6d3b5ca42dfc6ec96f953b9",
+      "sourceFrameSize": [
+        1900,
+        1266
+      ],
+      "cropSource": [
+        200,
+        350,
+        1120,
+        920
+      ],
+      "size": [
+        920,
+        570
+      ],
+      "sha256": "9cbc8e134ef9aadb6ebd2c5dccd89c50d075cbdcf312b0ec1ca5375d817e055f",
+      "bytes": 477926,
+      "catalog": "USNM 354362",
+      "note": "Вырезка из уже опубликованной музейной фото-конверсии, без генерации, увеличения разрешения или новой съёмки."
+    }
+  ],
+  "contrastFlags": [
+    {
+      "old": {
+        "id": "skull-contrast-05",
+        "group": "skull",
+        "stationIds": [
+          "skull-kuz-90",
+          "skull-kuz-91"
+        ],
+        "photos": [
+          "skulls/kuz-90a.webp",
+          "skulls/kuz-91a.webp"
+        ],
+        "photoSets": [
+          [
+            "skulls/kuz-90a.webp",
+            "skulls/kuz-90b.webp",
+            "skulls/kuz-90c.webp"
+          ],
+          [
+            "skulls/kuz-91a.webp",
+            "skulls/kuz-91b.webp",
+            "skulls/kuz-91c.webp"
+          ]
+        ],
+        "title": "Два грызуна — не только резцы",
+        "prompt": "Сравните область слуховых пузырей, щёчные коронки и заднюю часть нижней челюсти. Какие признаки дают наиболее уверенное различение?",
+        "questions": [
+          {
+            "label": "Где сильнее увеличены слуховые пузыри относительно черепа?",
+            "options": [
+              "B",
+              "A",
+              "Одинаково",
+              "Ни на одном"
+            ],
+            "answer": 1,
+            "explanation": "На нёбном и боковом ракурсах A округлые буллы особенно объёмны."
+          },
+          {
+            "label": "Как сопоставить группы в данной паре?",
+            "options": [
+              "A — Muridae, B — Dipodidae",
+              "Оба Muridae",
+              "Оба Castoridae",
+              "A — Dipodidae (тушканчиковые), B — Muridae"
+            ],
+            "answer": 3,
+            "explanation": "Тушканчиковый тип A имеет крупные буллы, окно ветви челюсти и дополнительный верхний P."
+          },
+          {
+            "label": "Доказывает ли большая слуховая булла ночной образ жизни точно для конкретной особи?",
+            "options": [
+              "Да, без исключений",
+              "Только если зубы белые",
+              "Нет; это морфологическая адаптация, а поведение требует других данных",
+              "Только если это самец"
+            ],
+            "answer": 2,
+            "explanation": "По форме можно обсуждать слуховую специализацию, но нельзя восстановить индивидуальное поведение."
+          }
+        ],
+        "comparison": "A — Orientallactaga sibirica (старое Allactaga sibirica), Dipodidae; B — Nesokia indica, Muridae. Нормы 18 и 16; для A семейное определение и раскрываемая формула достаточны. Крупные буллы и отверстия поддерживают тушканчиковый тип, а коронки B имеют рельеф приспособленный к перетиранию.\nA1/A2 и B1/B2: В A задненижняя область черепа несёт особенно крупные округлые слуховые пузыри. В B они относительно менее выражены.\nA3/B3: На задней ветви нижней челюсти A хорошо видно крупное окно; в B такого крупного окна нет.\nA2/B2: В A верхний ряд включает малую дополнительную переднюю коронку и три моляра; у B три крупные ламинарные щёчные коронки.",
+        "limits": "Не считать буллы доказательством какого-либо одного режима питания; относительные размеры требуют масштаба. Не определять вид A только по числу P.",
+        "sources": [
+          {
+            "title": "Первичное сравнительное исследование краниологии allactagine jerboas",
+            "url": "https://www.zoores.ac.cn/en/article/doi/10.24272/j.issn.2095-8137.2020.302"
+          },
+          {
+            "title": "Монография млекопитающих Turkey/Cyprus: Nesokia",
+            "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=139"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://www.gbif.org/occurrence/1319287169"
+          },
+          {
+            "title": "Музейный фотоисточник B",
+            "url": "https://www.gbif.org/occurrence/1321697987"
+          }
+        ]
+      },
+      "new": {
+        "id": "skull-contrast-05",
+        "group": "skull",
+        "stationIds": [
+          "skull-kuz-90",
+          "skull-kuz-91"
+        ],
+        "photos": [
+          "skulls/kuz-90a.webp",
+          "skulls/kuz-91a.webp"
+        ],
+        "photoSets": [
+          [
+            "skulls/kuz-90a.webp",
+            "skulls/kuz-90b.webp",
+            "skulls/kuz-90c.webp"
+          ],
+          [
+            "skulls/kuz-91a.webp",
+            "skulls/kuz-91b.webp",
+            "skulls/kuz-91c.webp"
+          ]
+        ],
+        "title": "Два грызуна — не только резцы",
+        "prompt": "Сравните область слуховых пузырей, щёчные коронки и заднюю часть нижней челюсти. Какие признаки дают наиболее уверенное различение?",
+        "questions": [
+          {
+            "label": "Где сильнее увеличены слуховые пузыри относительно черепа?",
+            "options": [
+              "B",
+              "A",
+              "Одинаково",
+              "Ни на одном"
+            ],
+            "answer": 1,
+            "explanation": "На нёбном и боковом ракурсах A округлые буллы особенно объёмны."
+          },
+          {
+            "label": "Как сопоставить группы в данной паре?",
+            "options": [
+              "A — Muridae, B — Dipodidae",
+              "Оба Muridae",
+              "Оба Castoridae",
+              "A — Dipodidae (тушканчиковые), B — Muridae"
+            ],
+            "answer": 3,
+            "explanation": "Тушканчиковый тип A имеет крупные буллы, окно ветви челюсти и дополнительный верхний P."
+          },
+          {
+            "label": "Доказывает ли большая слуховая булла ночной образ жизни точно для конкретной особи?",
+            "options": [
+              "Да, без исключений",
+              "Только если зубы белые",
+              "Нет; это морфологическая адаптация, а поведение требует других данных",
+              "Только если это самец"
+            ],
+            "answer": 2,
+            "explanation": "По форме можно обсуждать слуховую специализацию, но нельзя восстановить индивидуальное поведение."
+          }
+        ],
+        "comparison": "A — Orientallactaga sibirica (старое Allactaga sibirica), Dipodidae; B — Nesokia indica, Muridae. Нормы 18 и 16; для A семейное определение и раскрываемая формула достаточны. Крупные буллы и отверстия поддерживают тушканчиковый тип, а коронки B имеют рельеф приспособленный к перетиранию.\nA1/A2 и B1/B2: В A задненижняя область черепа несёт особенно крупные округлые слуховые пузыри. В B они относительно менее выражены.\nA3/B3: На задней ветви нижней челюсти A хорошо видно крупное окно; в B такого крупного окна нет.\nA2/B2: В A верхний ряд включает малую дополнительную переднюю коронку и три моляра; у B три крупные ламинарные щёчные коронки.",
+        "limits": "Не считать буллы доказательством какого-либо одного режима питания; относительные размеры требуют масштаба. Не определять вид A только по числу P.",
+        "sources": [
+          {
+            "title": "Первичное сравнительное исследование краниологии allactagine jerboas",
+            "url": "https://www.zoores.ac.cn/en/article/doi/10.24272/j.issn.2095-8137.2020.302"
+          },
+          {
+            "title": "Монография млекопитающих Turkey/Cyprus: Nesokia",
+            "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=139"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://www.gbif.org/occurrence/1319287169"
+          },
+          {
+            "title": "Музейный фотоисточник B",
+            "url": "https://www.gbif.org/occurrence/1321697987"
+          }
+        ],
+        "historicalPhotoReference": true
+      }
+    }
+  ],
+  "strictCoverageIncrement": 1,
+  "newIndependentPhotoCount": 0,
+  "oldSnapshot": {
+    "id": "skull-kuz-91",
+    "group": "skull",
+    "name": "Незокия",
+    "latin": "Nesokia indica",
+    "acceptedNames": [
+      "незокия",
+      "пластинчатозубая крыса",
+      "крыса пластинчатозубая",
+      "Nesokia",
+      "Nesokia indica",
+      "мышиные",
+      "Muridae"
+    ],
+    "formula": {
+      "upper": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "lower": [
+        1,
+        0,
+        0,
+        3
+      ]
+    },
+    "diet": "Растительноядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/kuz-91a.webp",
+        "view": "Череп сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927340&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "skulls/kuz-91b.webp",
+        "view": "Верхняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927339&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "skulls/kuz-91c.webp",
+        "view": "Нижняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927341&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "skulls/kuz-91d.webp",
+        "view": "Нижняя челюсть сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927342&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "skulls/kuz-91e.webp",
+        "view": "Череп сверху; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927338&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "traits": [
+      {
+        "label": "Взрослые щёчные зубы имеют уплощённые пластинчатые гребни",
+        "correct": true,
+        "explanation": "Именно эта специализация отличает незокию от типичных бугорчатых моляров многих крыс."
+      },
+      {
+        "label": "В типичной зубной формуле есть премоляры",
+        "correct": false,
+        "explanation": "У незокии три моляра и один резец на сторону, всего 16."
+      },
+      {
+        "label": "Крупные резцы и мощный череп согласуются с подземным рытьём и поеданием растительных кормов",
+        "correct": true,
+        "explanation": "Резцы участвуют в обработке корней и рыхлении грунта."
+      }
+    ],
+    "features": [],
+    "explanation": "Smithsonian USNM 354362, взрослый самец, Читрал, Пакистан. На верхней и нижней зубных дугах хорошо виден пластинчатый рисунок высоких коронок. Полная нормальная формула 16. Череп крупнее многих мышей, лицевой отдел массивный; по зубной морфологии полезно сравнить с крысой и слепышом. Незокия преимущественно поедает корни, клубни и другие части растений, часто на орошаемых участках. Выраженная специализация ряда полезна для рода, но строгий вид по фото не заявляется.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 108",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Mammals of Turkey and Cyprus 2009: высококоронковые ламинарные моляры Nesokia",
+        "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=139"
+      },
+      {
+        "title": "Amr et al. Nesokia indica: морфология и биология",
+        "url": "https://zenodo.org/records/5991872"
+      },
+      {
+        "title": "Источник фотографии: Череп сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Верхняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Нижняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Нижняя челюсть сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Череп сверху; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Nesokia indica",
+    "kuznetsovPack": true
+  },
+  "sourceVoucher": "USNM 354362; 1964-08-18, Chitral, Pakistan; historical subspecies holotype Nesokia indica chitralensis, not species type",
+  "scope": "Место происхождения: Читрал, Пакистан. Определи в пределах естественной местной фауны Пакистана; мировой диагноз без места происхождения здесь не требуется."
+}

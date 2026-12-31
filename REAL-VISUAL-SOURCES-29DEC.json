@@ -13584,5 +13584,781 @@
         ]
       }
     ]
+  },
+  {
+    "taskId": "realphoto242-phf1-rootcap",
+    "photo": {
+      "id": "h4276",
+      "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+      "kind": "experimental-panel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.14577",
+      "width": 1280,
+      "height": 3942,
+      "composite": true,
+      "panels": [
+        {
+          "label": "I · GFP и отклики",
+          "x": 0.0,
+          "y": 0.0121765601217656,
+          "w": 1.0,
+          "h": 0.1567732115677321
+        },
+        {
+          "label": "II · Области корня",
+          "x": 0.0,
+          "y": 0.1811263318112633,
+          "w": 1.0,
+          "h": 0.24733637747336376
+        },
+        {
+          "label": "III · Свободный Pi",
+          "x": 0.1953125,
+          "y": 0.4406392694063927,
+          "w": 0.609375,
+          "h": 0.271689497716895
+        },
+        {
+          "label": "IV · Экспрессия",
+          "x": 0.0,
+          "y": 0.7245053272450532,
+          "w": 1.0,
+          "h": 0.2754946727549467
+        }
+      ],
+      "alt": "Оригинальные панели Kanno et al.: изображения GFP трансгенных линий, столбчатые диаграммы, короткая регистрация фосфатной метки вдоль корня, свободный фосфат, уровни экспрессии генов.",
+      "adaptation": "Четыре исходных научных изображения с сохранёнными осями и легендами, Fig.3 обрезан до A–C. Без перекрашивания; добавлены номера панелей и русские заголовки."
+    },
+    "path": "source/histo/h4276.jpg",
+    "sha256": "d1b106894bf91ed51ac813270a766627c62ce25b363996f90972612263684c00",
+    "originals": [
+      {
+        "name": "14577elife-14577-fig3-v1.jpg",
+        "url": "https://iiif.elifesciences.org/lax/14577%2Felife-14577-fig3-v1.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.14577",
+        "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "363af61cba8e385d96d723d27f07afa96383207bf6d5cb21e5a83c19aeff0eed",
+        "bytes": 257897,
+        "width": 1940,
+        "height": 1550,
+        "crop": [
+          0,
+          0,
+          1940,
+          936
+        ]
+      },
+      {
+        "name": "fig2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/14577%2Felife-14577-fig2-v1.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.14577",
+        "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "cdbdda62ddfe44d13771ffa3f60762f53906c9cb53264aaa1b0769e13930cc38",
+        "bytes": 277183,
+        "width": 1890,
+        "height": 1440,
+        "crop": [
+          0,
+          0,
+          1890,
+          1440
+        ]
+      },
+      {
+        "name": "14577elife-14577-fig3-figsupp1-v1.jpg",
+        "url": "https://iiif.elifesciences.org/lax/14577%2Felife-14577-fig3-figsupp1-v1.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.14577",
+        "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "2daf45bfd8109ac78e871336b21666fb723143e6401f2013c63dfb5235699606",
+        "bytes": 61622,
+        "width": 945,
+        "height": 1298,
+        "crop": [
+          0,
+          0,
+          945,
+          1298
+        ]
+      },
+      {
+        "name": "14577elife-14577-fig3-figsupp3-v1.jpg",
+        "url": "https://iiif.elifesciences.org/lax/14577%2Felife-14577-fig3-figsupp3-v1.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.14577",
+        "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "a1aade7494219c44798349ee3727163c7f85428a826f473922c65aea0be688c8",
+        "bytes": 219436,
+        "width": 1890,
+        "height": 1603,
+        "crop": [
+          0,
+          0,
+          1890,
+          1603
+        ]
+      }
+    ],
+    "dataOriginals": [
+      {
+        "name": "elife-14577-fig3-data1-v1.xlsx",
+        "url": "https://cdn.elifesciences.org/articles/14577/elife-14577-fig3-data1-v1.xlsx",
+        "source": "https://doi.org/10.7554/eLife.14577",
+        "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "40b378f6adca77ddeb25e64df86c138886e2c672edd7915cdffc8a1b4161741c",
+        "bytes": 56918
+      },
+      {
+        "name": "elife-14577-fig3-figsupp1-data1-v1.xlsx",
+        "url": "https://cdn.elifesciences.org/articles/14577/elife-14577-fig3-figsupp1-data1-v1.xlsx",
+        "source": "https://doi.org/10.7554/eLife.14577",
+        "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "a6e591cb593b6892c32825997a6a95f3df582c4916f10fa514b3976e93899682",
+        "bytes": 40741
+      },
+      {
+        "name": "elife-14577-fig3-figsupp3-data1-v1.xlsx",
+        "url": "https://cdn.elifesciences.org/articles/14577/elife-14577-fig3-figsupp3-data1-v1.xlsx",
+        "source": "https://doi.org/10.7554/eLife.14577",
+        "author": "Satomi Kanno, Jean-François Arrighi et al. (2016)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "d80528f8a1a1b3c6d1c9c518cfdd41592ac4449412c4612b495c541d838162f7",
+        "bytes": 25797
+      }
+    ],
+    "cropCoordinates": [
+      [
+        0,
+        0,
+        1940,
+        936
+      ],
+      [
+        0,
+        0,
+        1890,
+        1440
+      ],
+      [
+        0,
+        0,
+        945,
+        1298
+      ],
+      [
+        0,
+        0,
+        1890,
+        1603
+      ]
+    ],
+    "dataConvention": "Таблица составлена из всех опубликованных числовых строк Fig3B/C (число значений B: 20/20/20/20/19, C: 24/24/24/24/23). Подпись Fig3B одновременно сообщает о 10 индивидуальных растениях; не делаем предположений о том, как соотносятся эти наборы. Для упражнения используются средние полного XLSX, не восстановленные на глаз высоты графика. В XLSX supp1 три опыта с пулами, подпись единицы mg/g расходится с µg/g на графике: применяем только отношения внутри каждой ткани. В XLSX supp3 средние технических повторов, а не независимые особи. Никаких процедур обращения с радионуклидами не требуется. Fig2D приблизительное визуальное считывание в 0,2/1,6 мм; в проверке используется большой запас до порогов."
+  },
+  {
+    "taskId": "realcarbon242-ppp-cycling",
+    "photo": {
+      "id": "h4277",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "WenChao Gao и соавт. (2019), PLOS Biology",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pbio.3000425",
+      "alt": "Подлинные опубликованные графики содержания метаболитов, изотопной оценки потоков и активности фермента, структурная модель димера TPI и экспериментальные иммуноблоты.",
+      "adaptation": "I = Fig.3D, II = Fig.3E, III = Fig.4G, IV = Fig.6 (структурная МОДЕЛЬ A/B и первичные блоты C–E), V = Fig.5A. Извлечены соответствующие панели с сохранением осей, групп, легенд и условий; без синтетической микрофотографии.",
+      "width": 1500,
+      "height": 5378,
+      "panels": [
+        {
+          "label": "I · Метаболиты KD",
+          "x": 0.15,
+          "y": 0.010784678319077723,
+          "w": 0.7,
+          "h": 0.20193380438824843
+        },
+        {
+          "label": "II · Трассер ¹³C",
+          "x": 0.13333333333333333,
+          "y": 0.22499070286351805,
+          "w": 0.7333333333333333,
+          "h": 0.13239122350316102
+        },
+        {
+          "label": "III · Активность TPI",
+          "x": 0.15,
+          "y": 0.36965414652287093,
+          "w": 0.7,
+          "h": 0.11732986240238007
+        },
+        {
+          "label": "IV · Димер TPI",
+          "x": 0.0,
+          "y": 0.4992562290814429,
+          "w": 1.0,
+          "h": 0.20769802900706583
+        },
+        {
+          "label": "V · Поток ПФП",
+          "x": 0.27,
+          "y": 0.7192264782447007,
+          "w": 0.46,
+          "h": 0.2792859799181852
+        }
+      ]
+    },
+    "path": "source/histo/h4277.jpg",
+    "sha256": "6ced60c8b7b3b4816dfa807492cc669fcffe52d2aeef54c60c8ef7872210cb1b",
+    "originals": [
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g003",
+        "source": "https://doi.org/10.1371/journal.pbio.3000425",
+        "author": "WenChao Gao и соавт. (2019), PLOS Biology",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2133,
+        "height": 2240,
+        "sha256": "13232a55864a3c328337d5a5d373d6d6ada163c8377f3bd081d2cf8be0b3ae3f"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g004",
+        "source": "https://doi.org/10.1371/journal.pbio.3000425",
+        "author": "WenChao Gao и соавт. (2019), PLOS Biology",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2204,
+        "height": 841,
+        "sha256": "90dcb3b31214a7124446e8f912919962899a58a79bc12efdd73bba8786694ff6"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g006",
+        "source": "https://doi.org/10.1371/journal.pbio.3000425",
+        "author": "WenChao Gao и соавт. (2019), PLOS Biology",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2144,
+        "height": 1597,
+        "sha256": "a06403db81ffd9097dd3581c96fa2dc5193ad75e3e9fc38710a2a8bd5fbc9c5f"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g005",
+        "source": "https://doi.org/10.1371/journal.pbio.3000425",
+        "author": "WenChao Gao и соавт. (2019), PLOS Biology",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2202,
+        "height": 1600,
+        "sha256": "8309779880fb1db08c3e5bcd34fdcf75a6cb8c6e1fe0da2bd03b88f4b538a373"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3000425.s009&type=supplementary",
+        "source": "https://doi.org/10.1371/journal.pbio.3000425",
+        "license": "CC BY 4.0",
+        "sha256": "af8063fc93fdca3952a8a916462552d1f4b303d59d6e3bfdd9b677afe3df2a51",
+        "sheets": [
+          "Fig 3D",
+          "Fig 3E"
+        ]
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3000425&type=manuscript",
+        "source": "https://doi.org/10.1371/journal.pbio.3000425",
+        "license": "CC BY 4.0",
+        "sha256": "c99738a2fc647edc5c794424bb2149e708c53606543afa8a305e251fa669bfd4"
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "I",
+        "originalUrl": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g003",
+        "box": [
+          620,
+          410,
+          1490,
+          1310
+        ],
+        "placement": [
+          225,
+          58,
+          1050,
+          1086
+        ]
+      },
+      {
+        "panel": "II",
+        "originalUrl": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g003",
+        "box": [
+          1500,
+          0,
+          2133,
+          410
+        ],
+        "placement": [
+          200,
+          1210,
+          1100,
+          712
+        ]
+      },
+      {
+        "panel": "III",
+        "originalUrl": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g004",
+        "box": [
+          1570,
+          460,
+          2204,
+          841
+        ],
+        "placement": [
+          225,
+          1988,
+          1050,
+          631
+        ]
+      },
+      {
+        "panel": "IV",
+        "originalUrl": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g006",
+        "box": [
+          0,
+          0,
+          2144,
+          1597
+        ],
+        "placement": [
+          0,
+          2685,
+          1500,
+          1117
+        ]
+      },
+      {
+        "panel": "V",
+        "originalUrl": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3000425.g005",
+        "box": [
+          0,
+          0,
+          680,
+          1480
+        ],
+        "placement": [
+          405,
+          3868,
+          690,
+          1502
+        ]
+      }
+    ],
+    "dataConvention": "Exact source workbook rows; published Fig3E means differ from text and sums are not exactly 100. Calculations use explicitly authored normalized two-input hypothetical model, no invented author reconciliation."
+  },
+  {
+    "taskId": "realgen243-crossover-interference",
+    "photo": {
+      "id": "h4279",
+      "author": "Piotr A. Ziolkowski et al. (2015)",
+      "kind": "experimental-panel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.03708",
+      "width": 1280,
+      "height": 4177,
+      "composite": true,
+      "panels": [
+        {
+          "label": "I · Цитометрия",
+          "x": 0.109375,
+          "y": 0.011491501077328227,
+          "w": 0.78125,
+          "h": 0.33445056260474026
+        },
+        {
+          "label": "II · Хромосомы",
+          "x": 0.0625,
+          "y": 0.3574335647593967,
+          "w": 0.875,
+          "h": 0.25401005506344265
+        },
+        {
+          "label": "III · Хиазмы",
+          "x": 0.0,
+          "y": 0.6229351209001676,
+          "w": 1.0,
+          "h": 0.13646157529327269
+        },
+        {
+          "label": "IV · Семена",
+          "x": 0.33203125,
+          "y": 0.7708881972707685,
+          "w": 0.3359375,
+          "h": 0.2291118027292315
+        }
+      ],
+      "alt": "Реальная проточная цитометрия восьми классов пыльцы арабидопсиса, исходные схемы хромосом Col/Ct, флуоресцентные препараты мейоза и микрофото семян.",
+      "adaptation": "Цитометрия и Fig.7 целиком. Из Fig.8 объединены четыре исходные схемы хромосом без графиков с результатами. Fig.2A обрезана до флуоресцентных микрофотографий. Без перекраски; добавлены русские заголовки."
+    },
+    "path": "source/histo/h4279.jpg",
+    "sha256": "d5a1e9fbb2a48d1862e45b8661d7482bd75776cb486de0f3e9a2f7c3ea46aa12",
+    "originals": [
+      {
+        "name": "elife-03708-fig5-figsupp1-v2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/03708%2Felife-03708-fig5-figsupp1-v2.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.03708",
+        "author": "Piotr A. Ziolkowski et al. (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "86ea7bee6359dfad64e1a381590d3a9075482460c6afc42f4dfa0b29b9471a53",
+        "bytes": 437019,
+        "width": 2739,
+        "height": 3826,
+        "crops": [
+          [
+            0,
+            0,
+            2739,
+            3826
+          ]
+        ]
+      },
+      {
+        "name": "elife-03708-fig8-v2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/03708%2Felife-03708-fig8-v2.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.03708",
+        "author": "Piotr A. Ziolkowski et al. (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "da1916b797d715954fdc483d5a62d5cc5d1e51e892f95a6cec5518c08ead469f",
+        "bytes": 762823,
+        "width": 3692,
+        "height": 4782,
+        "crops": [
+          [
+            0,
+            0,
+            760,
+            720
+          ],
+          [
+            0,
+            920,
+            760,
+            1640
+          ],
+          [
+            0,
+            1840,
+            760,
+            2560
+          ],
+          [
+            0,
+            2790,
+            760,
+            3510
+          ]
+        ]
+      },
+      {
+        "name": "elife-03708-fig7-v2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/03708%2Felife-03708-fig7-v2.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.03708",
+        "author": "Piotr A. Ziolkowski et al. (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "05dc9513de89abcc73f319bc16170ce7130218fe976fcbfd83782c2ec9279c6a",
+        "bytes": 207184,
+        "width": 3153,
+        "height": 1403,
+        "crops": [
+          [
+            0,
+            0,
+            3153,
+            1403
+          ]
+        ]
+      },
+      {
+        "name": "elife-03708-fig2-v2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/03708%2Felife-03708-fig2-v2.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.03708",
+        "author": "Piotr A. Ziolkowski et al. (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "7e29b8e43d62675ad312677405c0d7f6ec7662cca9b69256fa9637a9c04b17ac",
+        "bytes": 936881,
+        "width": 3154,
+        "height": 3475,
+        "crops": [
+          [
+            100,
+            100,
+            900,
+            1880
+          ]
+        ]
+      }
+    ],
+    "dataOriginals": [
+      {
+        "name": "elife-03708-fig8-data1-v2.docx",
+        "url": "https://cdn.elifesciences.org/articles/03708/elife-03708-fig8-data1-v2.docx",
+        "source": "https://doi.org/10.7554/eLife.03708",
+        "author": "Piotr A. Ziolkowski et al. (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "4eb1fcbaa3883a454ac88ecf3d27c3d394344dbb260e0b56a272400e3a3923a4",
+        "bytes": 197807
+      },
+      {
+        "name": "elife-03708-fig8-data2-v2.docx",
+        "url": "https://cdn.elifesciences.org/articles/03708/elife-03708-fig8-data2-v2.docx",
+        "source": "https://doi.org/10.7554/eLife.03708",
+        "author": "Piotr A. Ziolkowski et al. (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "5b526fac8edd2dc281c3adb711a37d64948a02ca20f02887c131c7ce42319dac",
+        "bytes": 162754
+      },
+      {
+        "name": "elife-03708-fig7-data1-v2.docx",
+        "url": "https://cdn.elifesciences.org/articles/03708/elife-03708-fig7-data1-v2.docx",
+        "source": "https://doi.org/10.7554/eLife.03708",
+        "author": "Piotr A. Ziolkowski et al. (2015)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "fee960dc535ffae635ae60268b29218ff6048c3e6a1c58eb673b4ecc3cb8eefd",
+        "bytes": 52475
+      }
+    ],
+    "cropCoordinates": [
+      [
+        [
+          0,
+          0,
+          2739,
+          3826
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          760,
+          720
+        ],
+        [
+          0,
+          920,
+          760,
+          1640
+        ],
+        [
+          0,
+          1840,
+          760,
+          2560
+        ],
+        [
+          0,
+          2790,
+          760,
+          3510
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          3153,
+          1403
+        ]
+      ],
+      [
+        [
+          100,
+          100,
+          900,
+          1880
+        ]
+      ]
+    ],
+    "dataConvention": "Fig.8 source data 1: суммарные числа пыльцы по каждому набору повторов; не средние индивидуальных процентов. Заголовок ссылки в статье называет их seed count data, но сам DOCX прямо описывает 8 классов pollen, как методы и Fig.5 supplement 1; поэтому используем пыльцу. Fig.8 source data 2 используется только для сверки рассчитанных r₁,r₂ и C. Порог учебной модели не статистический. III: Fig.7, другой набор растений и репортёр 420; IV: Fig.2A, флуоресцентные семена самоопылённой линии 420/++; оба отличны от I3bc. Из восьми классов нельзя исчерпывающе определить все физические обмены. Классы и обозначения сохранены, величины M и разность эффектов рассчитаны для этой задачи."
+  },
+  {
+    "taskId": "mol-rpl22b-splice-real243",
+    "photo": {
+      "id": "h4278",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "T. Kawashima, S. Douglass, J. Gabunilas, M. Pellegrini, G. F. Chanfreau (2014)",
+      "url": "https://doi.org/10.1371/journal.pgen.1004249",
+      "alt": "Подлинные количественные графики RT-PCR изоформ TAN1 и GCR1; гели RT-PCR и Northern-блоты вариантов RPL22B.",
+      "adaptation": "Панели S4 и S6 и рисунок 6 целиком; из рис. 5 выделены панели A–B. Добавлены только русские заголовки и JPEG; исходные данные, оси, подписи, изображения полос сохранены. Реестр DOI подтверждает CC BY 4.0.",
+      "width": 3100,
+      "height": 2630,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.004839,
+          "y": 0.022814,
+          "w": 0.486452,
+          "h": 0.44981
+        },
+        {
+          "label": "II",
+          "x": 0.508065,
+          "y": 0.022814,
+          "w": 0.486452,
+          "h": 0.453232
+        },
+        {
+          "label": "III",
+          "x": 0.004839,
+          "y": 0.506844,
+          "w": 0.437742,
+          "h": 0.475285
+        },
+        {
+          "label": "IV",
+          "x": 0.508065,
+          "y": 0.506844,
+          "w": 0.467742,
+          "h": 0.418251
+        }
+      ]
+    },
+    "sha256": "b0996f91d4b487f5ed8672fa3a33470c3ca6a963396864d658f897aec7fc1399",
+    "path": "source/histo/h4278.jpg",
+    "originals": [
+      {
+        "kind": "supp",
+        "figure": 4,
+        "file": "supp4.tif",
+        "url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1004249.s004&type=supplementary",
+        "doi": "https://doi.org/10.1371/journal.pgen.1004249.s004",
+        "license": "CC BY 4.0",
+        "sha256": "7b34f06c6ff0bc70156538236b35c3ad815afe5f9404e196cf74130f0c145600"
+      },
+      {
+        "kind": "supp",
+        "figure": 6,
+        "file": "supp6.tif",
+        "url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1004249.s006&type=supplementary",
+        "doi": "https://doi.org/10.1371/journal.pgen.1004249.s006",
+        "license": "CC BY 4.0",
+        "sha256": "daee72a90e26c14f5492d7babd8d91fb30df15252ab9fa1ec9549e21a095a79b"
+      },
+      {
+        "kind": "fig",
+        "figure": 5,
+        "file": "fig5.png",
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1004249.g005",
+        "doi": "https://doi.org/10.1371/journal.pgen.1004249.g005",
+        "license": "CC BY 4.0",
+        "sha256": "81e4039f61d98abc7d995ad517e594b6106452692d71fc341854bc38aab45424"
+      },
+      {
+        "kind": "fig",
+        "figure": 6,
+        "file": "fig6.png",
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1004249.g006",
+        "doi": "https://doi.org/10.1371/journal.pgen.1004249.g006",
+        "license": "CC BY 4.0",
+        "sha256": "b57af153bf4d03d390374183d6b36262a2f9f9a2d2060d5745177d22ac002a1d"
+      }
+    ],
+    "sourceData": [
+      {
+        "kind": "manuscript",
+        "url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1004249&type=manuscript",
+        "sha256": "5af5f556eea9dfea85e2a3b487442110dc50b37304464d162e7ec448eed28caf"
+      },
+      {
+        "kind": "licenseRegistry",
+        "url": "https://api.crossref.org/works/10.1371/journal.pgen.1004249",
+        "sha256": "e50577220c2a5272e175300169125f6c1ed1e9068274dc3bdad4c4489a01ea27"
+      }
+    ],
+    "panels": [
+      {
+        "kind": "supp",
+        "figure": 4,
+        "crop": [
+          0,
+          0,
+          1508,
+          1183
+        ],
+        "place": [
+          15,
+          60,
+          1508,
+          1183
+        ]
+      },
+      {
+        "kind": "supp",
+        "figure": 6,
+        "crop": [
+          0,
+          0,
+          1508,
+          1192
+        ],
+        "place": [
+          1575,
+          60,
+          1508,
+          1192
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 5,
+        "crop": [
+          0,
+          0,
+          1379,
+          1270
+        ],
+        "place": [
+          15,
+          1333,
+          1357,
+          1250
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 6,
+        "crop": [
+          0,
+          0,
+          1450,
+          1100
+        ],
+        "place": [
+          1575,
+          1333,
+          1450,
+          1100
+        ]
+      }
+    ]
   }
 ]

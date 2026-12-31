@@ -134,6 +134,12 @@ const wetAlternateCounts=(await(await request('/api/progress')).json()).zoology;
 for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(wetAlternateCounts[k],countsBefore[k],k);
 assert.deepEqual(wetAlternateCounts.sections,countsBefore.sections);
 assert.equal(wetAlternateCounts.attempts,countsBefore.attempts+11);
+const beforeKey=(await(await request('/api/progress')).json()).zoology;
+const keyRound241='qa-zoology-key-241',keyFields241=[['01','А','Artiodactyla','Растительноядный'],['02','Б','Lagomorpha','Растительноядный'],['03','В','Rodentia','Растительноядный'],['04','Г','Chiroptera','Плотоядный'],['05','Д','Carnivora','Плотоядный']];
+for(const [n,letter,order,diet] of keyFields241){const e={...entries238[0],id:'qa-key-round-241-'+n,taskId:'regional-key-'+n+'-241',roundId:keyRound241,score:400,total:400,manualMax236:999,manualEligible236:true,answers:{letter241:letter,class241:'Mammalia',order241:order,diet241:diet}};assert.equal((await request('/api/zoo-progress',{body:e})).status,200);assert.equal((await request('/api/zoo-progress',{body:e})).status,200)}
+const keyHistory=(await(await request('/api/zoo-progress')).json()).history.filter(x=>x.roundId===keyRound241);assert.equal(keyHistory.length,5);assert.equal(keyHistory.reduce((n,x)=>n+x.score,0),20);assert(keyHistory.every(x=>x.total===4&&x.score===4&&x.manualMax236===0&&x.results.length===4));
+assert.equal((await(await request('/api/zoo-progress',{id:'qa-other'})).json()).history.filter(x=>x.roundId===keyRound241).length,0);
+const afterKey=(await(await request('/api/progress')).json()).zoology;for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(afterKey[k],beforeKey[k],k);assert.deepEqual(afterKey.sections,beforeKey.sections);assert.equal(afterKey.attempts,beforeKey.attempts+5);
 assert.match(await(await request('/')).text(),/href="\/zoology"/);
 assert.match(await(await request('/game')).text(),/href="\/zoology"/);
 assert.match(await(await request('/zoology')).text(),/zoo-ui\.js/);

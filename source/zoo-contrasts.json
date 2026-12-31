@@ -1524,7 +1524,8 @@
         "title": "Музейный фотоисточник B",
         "url": "https://www.gbif.org/occurrence/1321697987"
       }
-    ]
+    ],
+    "historicalPhotoReference": true
   },
   {
     "id": "skull-contrast-06",

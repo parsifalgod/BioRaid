@@ -54872,7 +54872,10 @@
     ],
     "identificationRank": "genus",
     "referenceSpecies": "Nesokia indica",
-    "kuznetsovPack": true
+    "kuznetsovPack": true,
+    "retired": true,
+    "supersededBy": "skull-kuz-91-v242",
+    "legacyRoundSafe": true
   },
   {
     "id": "zoo-b520",
@@ -102580,5 +102583,243 @@
     },
     "regionalPrompt237": "Основной препарат А (изображения 1 и 2) из Зевенара, восток Нидерландов. Определи его среди естественной местной фауны, используя современную систематику AMNH. Б — другой музейный образец из Испании, сильно выцветший; по нему одному вид не устанавливай. Не вычисляй пол, точный возраст или генетические особенности по фотографиям.",
     "regionalTrophicPrompt237": "Рассмотри обычное питание взрослого представителя этого вида (не более раннюю стадию развития) в короткой наземной пастбищной цепи: от живого продуцента не более трёх передач энергии. Укажи все подходящие порядки; детритные/более длинные цепи в этом бланке не оцениваются."
+  },
+  {
+    "id": "skull-kuz-91-v242",
+    "group": "skull",
+    "name": "Пластинчатозубая крыса (индийская незокия)",
+    "latin": "Nesokia indica",
+    "acceptedNames": [
+      "Nesokia indica",
+      "индийская незокия",
+      "пластинчатозубая крыса",
+      "крыса пластинчатозубая",
+      "индийская пластинчатозубая крыса",
+      "короткохвостая незокия",
+      "короткохвостая пластинчатозубая крыса",
+      "индийская земляная крыса",
+      "Arvicola indica",
+      "Nesokia indica chitralensis"
+    ],
+    "formula": {
+      "upper": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "lower": [
+        1,
+        0,
+        0,
+        3
+      ]
+    },
+    "diet": "Растительноядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/kuz-91a.webp",
+        "view": "Читрал, Пакистан · Череп сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927340&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-91b.webp",
+        "view": "Читрал, Пакистан · Верхняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927339&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-91c.webp",
+        "view": "Читрал, Пакистан · Нижняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927341&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-91d.webp",
+        "view": "Читрал, Пакистан · Нижняя челюсть сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927342&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-91e.webp",
+        "view": "Читрал, Пакистан · Череп сверху; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927338&h=2000",
+        "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 354362; изменён размер, WebP",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v242-nesokia-upper.webp",
+        "view": "Читрал, Пакистан · увеличенный фрагмент нёба и верхних зубов",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927339&h=2000",
+        "credit": "Katie Sayers / Smithsonian NMNH, USNM 354362; CC0; выделен фрагмент существующего музейного кадра, WebP lossless, без изменения анатомии.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true,
+        "sha256": "5f80d7b1cc6f6fe9840eda77f7861b7b6581e67e462b37cec3aa07b87d114a32",
+        "detailOf": "skulls/kuz-91b.webp",
+        "sourceFrameSha256": "984195e4226ecaab37f086cbd90c51d9e777dc45a3fc4369908680f707dd4bad",
+        "cropSource": [
+          110,
+          380,
+          1160,
+          880
+        ]
+      },
+      {
+        "file": "skulls/v242-nesokia-lower.webp",
+        "view": "Читрал, Пакистан · увеличенный фрагмент обеих нижних зубных дуг",
+        "url": "https://www.gbif.org/occurrence/1321697987",
+        "originalUrl": "https://collections.nmnh.si.edu/media/?i=16927341&h=2000",
+        "credit": "Katie Sayers / Smithsonian NMNH, USNM 354362; CC0; выделен фрагмент существующего музейного кадра, WebP lossless, без изменения анатомии.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "specimen": true,
+        "sha256": "9cbc8e134ef9aadb6ebd2c5dccd89c50d075cbdcf312b0ec1ca5375d817e055f",
+        "detailOf": "skulls/kuz-91c.webp",
+        "sourceFrameSha256": "74e207ab466bb47767f328dd571dc02176ead2edb6d3b5ca42dfc6ec96f953b9",
+        "cropSource": [
+          200,
+          350,
+          1120,
+          920
+        ]
+      }
+    ],
+    "traits": [
+      {
+        "label": "Уплощённые коронки трёх моляров на каждой стороне несут поперечные пластинки",
+        "correct": true,
+        "explanation": "Верхние и нижние дуги показаны отдельно; одна коронка может нести несколько складок."
+      },
+      {
+        "label": "Резцовые отверстия коротки относительно диастемы; твёрдое нёбо заканчивается примерно у M3",
+        "correct": true,
+        "explanation": "Характерная комбинация рода Nesokia, не видовой признак вне заданного региона."
+      },
+      {
+        "label": "По одной и той же ламинарной структуре зубов можно исключить любого N. bunnii без учёта места",
+        "correct": false,
+        "explanation": "У обоих видов рода есть общие краниодентальные признаки. Для данной задачи учтено подтверждённое место происхождения."
+      },
+      {
+        "label": "На каждую половину челюсти приходится дополнительный премоляр",
+        "correct": false,
+        "explanation": "На фото три моляра, премоляра нет."
+      }
+    ],
+    "features": [],
+    "explanation": "Определение до вида в заданном контексте: естественная фауна Пакистана, окрестности Читрала. Это пять реальных снимков одного взрослого музейного экземпляра USNM 354362 и два увеличенных фрагмента тех же фотографий. Сопоставь обе верхние и обе нижние дуги: по три настоящих моляра в каждом ряду, внутри каждой коронки — поперечные эмалевые пластинки. На основании между резцами и молярами короткие резцовые отверстия занимают явно меньше половины диастемы; задний край костного нёба находится на уровне M3. Короткий массивный рострум и широко разнесённые скуловые дуги подтверждают комплекс Nesokia. В сравнении с Bandicota это характерное сочетание ламинарных высоких коронок, коротких отверстий и относительно короткого нёба; у обычных Rattus коронки имеют иной бугорчатый рельеф. В мире есть также Nesokia bunnii: общие для рода черты по одним фото его не исключают. Этот редкий полуводный вид известен из болот Южного Ирака и смежного юго-запада Ирана, но не из Пакистана. В подтверждённой местной фауне найденный комплекс позволяет установить N. indica, а не только род. При неизвестном месте происхождения такой видовой ответ не гарантирован. Музейный экземпляр — голотип описанного в 1973 г. подвида N. indica chitralensis, ныне включаемого в N. indica; подвид по фото не определяем. Кузнецов на с. 108 указывает в фауне СССР только один вид рода Nesokia — пластинчатозубую крысу, распространённую в Средней Азии. Формула взрослого 1.0.0.3 / 1.0.0.3, всего 16 зубов. В каждом квадранте один резец, клыков и премоляров нет, три нормально развитых моляра.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 108",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Mammals of Turkey and Cyprus 2009: высококоронковые ламинарные моляры Nesokia",
+        "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=139"
+      },
+      {
+        "title": "Amr et al. Nesokia indica: морфология и биология",
+        "url": "https://zenodo.org/records/5991872"
+      },
+      {
+        "title": "Источник фотографии: Череп сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Верхняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Нижняя зубная дуга; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Нижняя челюсть сбоку; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "Источник фотографии: Череп сверху; масштаб",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      },
+      {
+        "title": "MDD · принятый вид Nesokia indica, исторический тип chitralensis",
+        "url": "https://www.mammaldiversity.org/taxon/1003578/"
+      },
+      {
+        "title": "MDD · состав современной фауны Пакистана",
+        "url": "https://www.mammaldiversity.org/country/PK/"
+      },
+      {
+        "title": "MDD · второй вид Nesokia bunnii",
+        "url": "https://www.mammaldiversity.org/taxon/1003577/"
+      },
+      {
+        "title": "Smithsonian · каталог типов млекопитающих, №642, с.79 (USNM 354362)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo53265/pdf/GOVPUB-SI-PURL-gpo53265.pdf#page=87"
+      },
+      {
+        "title": "Schlitter & Setzer 1973 · оригинальное описание исторической формы, с.171",
+        "url": "https://www.biodiversitylibrary.org/page/34560321"
+      },
+      {
+        "title": "Kryštufek et al. 2017 · сравнение черепов Nesokia и Bandicota, неотип второго вида",
+        "url": "https://doi.org/10.11646/zootaxa.4216.2.3"
+      },
+      {
+        "title": "Kryštufek & Vohralík 2009 · Mammals of Turkey and Cyprus, с.130, пропорции черепа",
+        "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=140"
+      },
+      {
+        "title": "Al-Sheikhly et al. 2021 · подтверждённые места N. bunnii в Ираке и Иране",
+        "url": "https://doi.org/10.26842/binhm.7.2021.16.4.0635"
+      },
+      {
+        "title": "Первый подтверждённый экземпляр N. bunnii в Иране",
+        "url": "https://doi.org/10.1515/mammalia-2021-0165"
+      },
+      {
+        "title": "Smithsonian original specimen record · USNM 354362",
+        "url": "https://www.gbif.org/occurrence/1321697987"
+      }
+    ],
+    "identificationRank": "species",
+    "referenceSpecies": "Nesokia indica",
+    "kuznetsovPack": true,
+    "revisionOf": "skull-kuz-91",
+    "showPhotoContext": true,
+    "studyOnly": false,
+    "referenceAfterIdentity": false,
+    "identificationScope": "Место происхождения: Читрал, Пакистан. Определи в пределах естественной местной фауны Пакистана; мировой диагноз без места происхождения здесь не требуется.",
+    "dietExplanation": "Преимущественно растительный корм — корни, клубни, сочные подземные органы и культурные растения; возможные случайные другие корма не меняют преобладающего типа питания. По зубам судим о приспособлении к обработке волокнистых кормов, а не о содержимом желудка этого экземпляра."
   }
 ]
