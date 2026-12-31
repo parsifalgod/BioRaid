@@ -29,7 +29,7 @@ const qA='regional-skull-a-235',qB='regional-skull-b-235',bird='regional-specime
 assert.deepEqual(plain(tools.cabinetQueue238(qA)),[qA,bird,amph]);
 for(const skull of[qA,qB])for(const birdId of[bird,id])assert.deepEqual(plain(tools.cabinetQueue238(skull,birdId,amph)),[skull,birdId,amph]);
 assert(!tools.isCabinetQueue238([qA,bird,id]));assert(!tools.isCabinetQueue238([qA,amph,id]));
-let history=[{taskId:qA,at:100},{taskId:bird,at:100}];assert.deepEqual(plain(tools.chooseCabinet239(history)),[qB,id,amph]);history.push({taskId:qB,at:200},{taskId:id,at:200},{taskId:id,at:10});assert.deepEqual(plain(tools.chooseCabinet239(history)),[qA,bird,amph]);
+let history=[{taskId:qA,at:100},{taskId:bird,at:100},{taskId:'regional-natterjack-240',at:100}];assert.deepEqual(plain(tools.chooseCabinet239(history)),[qB,id,amph]);history.push({taskId:qB,at:200},{taskId:id,at:200},{taskId:id,at:10});assert.deepEqual(plain(tools.chooseCabinet239(history)),[qA,bird,amph]);
 const session={group,mode:'exam',minutes:45,queue:[qA,id,amph],index:1,deadline:Date.now()+2500000,drafts:{[id]:full},attempts:{},finished:false};
 assert.deepEqual(plain(tools.sanitizedLocal({session,history:[],pending:[]}).session.queue),session.queue);
 const mk=(taskId,roundId,at,score,total,manualMax236)=>({id:taskId+roundId,taskId,roundId,at,mode:'exam',score,total,manualMax236,manualEligible236:true,answers:{}});

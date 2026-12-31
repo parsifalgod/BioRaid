@@ -13251,5 +13251,338 @@
       }
     ],
     "dataConvention": "Fig9 measured branch flows and diameters; Fig4/6 separate vessel; all pressure assumptions and ideal tube models authored. No actual case-specific pressure reported or derived."
+  },
+  {
+    "taskId": "human-region241-conditioned-blink",
+    "photo": {
+      "id": "h4274",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Yasushi Kishimoto и соавт. (2015), PLOS ONE",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0129828",
+      "alt": "Подлинные ЭМГ и видеозаписи исследовательского эксперимента: I до/после обучения, II динамика частоты и ЭМГ, III положение века в пробе без второго стимула, IV сравнение ЭМГ и видеотрекинга, V запись закрытого века.",
+      "adaptation": "I: неизменённая часть Fig.2A (без отдельной сетки B). II: Fig.3. III: Fig.4 с исходным фото и графиками. IV: Fig.6 полностью. V: Fig.7B, отдельная реальная запись. Изменены только размер и внешние заголовки панелей; данные, подписи и оси сохранены.",
+      "width": 1500,
+      "height": 4482,
+      "panels": [
+        {
+          "label": "I · ЭМГ до/после",
+          "x": 0.2,
+          "y": 0.012940651494868362,
+          "w": 0.6,
+          "h": 0.2175368139223561
+        },
+        {
+          "label": "II · Дни обучения",
+          "x": 0.0,
+          "y": 0.24520303435966087,
+          "w": 1.0,
+          "h": 0.2648371262829094
+        },
+        {
+          "label": "III · Запись века",
+          "x": 0.0,
+          "y": 0.5247657295850067,
+          "w": 1.0,
+          "h": 0.17759928603302097
+        },
+        {
+          "label": "IV · Два считывания",
+          "x": 0.0,
+          "y": 0.717090584560464,
+          "w": 1.0,
+          "h": 0.12293618920124945
+        },
+        {
+          "label": "V · Закрытый глаз",
+          "x": 0.0,
+          "y": 0.8547523427041499,
+          "w": 1.0,
+          "h": 0.143462739848282
+        }
+      ]
+    },
+    "path": "source/histo/h4274.jpg",
+    "sha256": "c27945657d456a2625496ae3a6687bd752644c8313083c6401bb7b81f4bb8e63",
+    "originals": [
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g002",
+        "source": "https://doi.org/10.1371/journal.pone.0129828",
+        "author": "Yasushi Kishimoto и соавт. (2015), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2096,
+        "height": 888,
+        "sha256": "c5d77843729f2f198fb61e6b963d640e99285693b264f3f0fb0f0dff2e0e2e41",
+        "figure": 2
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g003",
+        "source": "https://doi.org/10.1371/journal.pone.0129828",
+        "author": "Yasushi Kishimoto и соавт. (2015), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1695,
+        "height": 1341,
+        "sha256": "6afd4466435adc327b981aed6dd669c43e57baf3fb8e616efe930015413d84f7",
+        "figure": 3
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g004",
+        "source": "https://doi.org/10.1371/journal.pone.0129828",
+        "author": "Yasushi Kishimoto и соавт. (2015), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2023,
+        "height": 1073,
+        "sha256": "2647df7256e1448da6090ccb97c062cf0fe1430abbfaadeec42f176d6ac537bb",
+        "figure": 4
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g006",
+        "source": "https://doi.org/10.1371/journal.pone.0129828",
+        "author": "Yasushi Kishimoto и соавт. (2015), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1603,
+        "height": 589,
+        "sha256": "d3afc7271bc027f85251aab104c55e52309dda2a3f026fbf687c4e572e4c2c76",
+        "figure": 6
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g007",
+        "source": "https://doi.org/10.1371/journal.pone.0129828",
+        "author": "Yasushi Kishimoto и соавт. (2015), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1506,
+        "height": 1291,
+        "sha256": "c05da93ff2d9b81dc15c0d76a4a07295c4ba000c87b2195312a63c2876bbe9ee",
+        "figure": 7
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0129828&type=manuscript",
+        "source": "https://doi.org/10.1371/journal.pone.0129828",
+        "license": "CC BY 4.0",
+        "sha256": "eea1ddd19a11fb7b8c72fd9cc3e0e81d6cf249ed94206d5266d953c47bc27f58",
+        "sections": "Methods/Results, Fig.2–7"
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "I",
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g002",
+        "box": [
+          0,
+          0,
+          820,
+          888
+        ],
+        "placement": [
+          300,
+          58,
+          900,
+          975
+        ]
+      },
+      {
+        "panel": "II",
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g003",
+        "box": [
+          0,
+          0,
+          1695,
+          1341
+        ],
+        "placement": [
+          0,
+          1099,
+          1500,
+          1187
+        ]
+      },
+      {
+        "panel": "III",
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g004",
+        "box": [
+          0,
+          0,
+          2023,
+          1073
+        ],
+        "placement": [
+          0,
+          2352,
+          1500,
+          796
+        ]
+      },
+      {
+        "panel": "IV",
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g006",
+        "box": [
+          0,
+          0,
+          1603,
+          589
+        ],
+        "placement": [
+          0,
+          3214,
+          1500,
+          551
+        ]
+      },
+      {
+        "panel": "V",
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0129828.g007",
+        "box": [
+          0,
+          645,
+          1506,
+          1291
+        ],
+        "placement": [
+          0,
+          3831,
+          1500,
+          643
+        ]
+      }
+    ],
+    "dataConvention": "Published actual EMG and video observations; Fig4 threshold crossing and Fig6 late peak time estimates digitized from axes (approximate). Exact reported 350/100 ms, 60.5/30.6%, p values; no clinical implications or outcome reproduction."
+  },
+  {
+    "taskId": "inv-cubomedusa-cpg-real241",
+    "photo": {
+      "id": "h4275",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Anna Lisa Stöckl, Ronald Petie, Dan-Eric Nilsson (2011)",
+      "url": "https://doi.org/10.1371/journal.pone.0027201",
+      "alt": "Подлинный снимок кубомедузы и лабораторной установки, оригинальные гистограммы интервалов между пульсациями и графики сравнений моделей.",
+      "adaptation": "Выделены панели 1A–B; рисунки 3 и 7 показаны целиком. Пропорциональное уменьшение и JPEG, добавлены только русские заголовки. Все шкалы, статистические обозначения, цвет и легенды исходных графиков сохранены. Статья разрешает CC BY, реестр лицензии DOI указывает CC BY 4.0.",
+      "width": 2610,
+      "height": 2100,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.005747,
+          "y": 0.024762,
+          "w": 0.630268,
+          "h": 0.402857
+        },
+        {
+          "label": "II",
+          "x": 0.005747,
+          "y": 0.457143,
+          "w": 0.630268,
+          "h": 0.530476
+        },
+        {
+          "label": "III",
+          "x": 0.64751,
+          "y": 0.024762,
+          "w": 0.340996,
+          "h": 0.854286
+        }
+      ]
+    },
+    "sha256": "a986a96c38d7c050a7e770f14af35e0cf57d61f7967bc4f776a3fa42771b0c3f",
+    "path": "source/histo/h4275.jpg",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0027201.g001",
+        "doi": "https://doi.org/10.1371/journal.pone.0027201.g001",
+        "license": "CC BY 4.0",
+        "sha256": "68055845241430ce0bccd74164a13bd89fbc1842b1bf8e8f6d2e10d01f7c444f"
+      },
+      {
+        "figure": 3,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0027201.g003",
+        "doi": "https://doi.org/10.1371/journal.pone.0027201.g003",
+        "license": "CC BY 4.0",
+        "sha256": "30aa2a4bb47f5fd5b79cb7d585c8d23e6e82f4339f6bf8442ad2fb0357a5e014"
+      },
+      {
+        "figure": 7,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0027201.g007",
+        "doi": "https://doi.org/10.1371/journal.pone.0027201.g007",
+        "license": "CC BY 4.0",
+        "sha256": "980100de52722b9c581187120a10cba6de171f228dcdc842e8dd55ea21e7b36c"
+      }
+    ],
+    "sourceData": [
+      {
+        "kind": "table",
+        "doi": "https://doi.org/10.1371/journal.pone.0027201.t001",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0027201.t001",
+        "sha256": "feaff2f4b7f2b510663e449e7f19a67aa4632b8d55e599a04099c49223c79a67"
+      },
+      {
+        "kind": "manuscript",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0027201&type=manuscript",
+        "sha256": "c5ddec585765e4a6205845ad71e232ff3afcbd39314db812ec32214028908fdc"
+      },
+      {
+        "kind": "licenseRegistry",
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0027201",
+        "sha256": "837e644779a8f6e98e7f743bea88c5b5927a6f04fc7e0ffde9174994a0f9c915"
+      }
+    ],
+    "panels": [
+      {
+        "figure": 1,
+        "crop": [
+          0,
+          0,
+          2015,
+          1036
+        ],
+        "place": [
+          15,
+          52,
+          1645,
+          846
+        ]
+      },
+      {
+        "figure": 3,
+        "crop": [
+          0,
+          0,
+          2051,
+          1389
+        ],
+        "place": [
+          15,
+          960,
+          1645,
+          1114
+        ]
+      },
+      {
+        "figure": 7,
+        "crop": [
+          0,
+          0,
+          890,
+          1794
+        ],
+        "place": [
+          1690,
+          52,
+          890,
+          1794
+        ]
+      }
+    ]
   }
 ]

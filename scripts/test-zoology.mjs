@@ -21,7 +21,7 @@ for(const q of zoo){
  for(const field of ['traits','features'])for(const x of q[field]??[])assert.ok(typeof x.label==='string'&&typeof x.correct==='boolean'&&x.explanation,q.id);
 }
 for(const group of groups)assert.ok(catalogue.filter(q=>q.group===group).length>=6,`not enough ${group}`);
-assert.deepEqual(worksheets.map(q=>q.id).sort(),['regional-amph-237','regional-hoopoe-239','regional-specimen-236']);
+assert.deepEqual(worksheets.map(q=>q.id).sort(),['regional-amph-237','regional-hoopoe-239','regional-natterjack-240','regional-specimen-236']);
 const worksheet=worksheets.find(q=>q.id==='regional-specimen-236');assert.equal(worksheet.id,'regional-specimen-236');assert.equal(worksheet.regionalSpecimen236,true);assert.equal(worksheet.group,'bird');assert.equal(worksheet.retired,undefined);
 const template=catalogue.find(q=>q.id==='zoo-b17-v233');assert.ok(template&&!template.retired);assert.equal(worksheet.latin,template.latin);assert.deepEqual(worksheet.images.slice(0,3),template.images);assert.equal(worksheet.images.length,5);assert(!worksheet.kuznetsovPack);assert(!worksheet.revisionOf);
 const wetWorksheet=worksheets.find(q=>q.id==='regional-amph-237');assert(wetWorksheet.regionalWet237&&wetWorksheet.regionalSpecimen236&&wetWorksheet.group==='amphibian');
@@ -30,6 +30,10 @@ assert.equal(wetWorksheet.latin,wetTemplate.latin);assert.deepEqual(wetWorksheet
 const hoopoe=worksheets.find(q=>q.id==='regional-hoopoe-239');assert(hoopoe.regionalHoopoe239&&hoopoe.regionalSpecimen236&&hoopoe.group==='bird');
 const hoopoeTemplate=catalogue.find(q=>q.id==='zoo-b120');assert(hoopoeTemplate&&!hoopoeTemplate.retired&&!hoopoeTemplate.speciesUncertain);
 assert.equal(hoopoe.latin,hoopoeTemplate.latin);assert.deepEqual(hoopoe.images.slice(0,1),hoopoeTemplate.images);assert.equal(hoopoe.images.length,5);assert(!hoopoe.identificationRank&&!hoopoe.kuznetsovPack&&!hoopoe.revisionOf);
+const natterjack=worksheets.find(q=>q.id==='regional-natterjack-240');assert(natterjack.regionalWet240&&natterjack.regionalSpecimen236&&natterjack.group==='amphibian');
+const natterTemplate=catalogue.find(q=>q.id==='amph-014');assert(natterTemplate&&!natterTemplate.retired&&natterTemplate.identificationRank==='species');
+assert.equal(natterjack.latin,natterTemplate.latin);assert.equal(natterjack.images.length,3);assert(natterjack.images.every(a=>a.specimen===true));assert(!natterjack.identificationRank&&!natterjack.wetSpecimenOnly&&!natterjack.kuznetsovPack&&!natterjack.revisionOf);
+assert.equal(natterjack.images.filter(a=>a.url==='https://www.gbif.org/occurrence/4508896353').length,2);assert.equal(natterjack.images[2].url,'https://www.gbif.org/occurrence/858407165');assert(natterTemplate.images.some(a=>a.specimen===false)); // field picture excluded from the wet training sheet
 const request=async(path,{id='qa-user',body,originHeader=origin}={})=>{
  const headers={};if(id)headers['oai-authenticated-user-id']=id;
  if(body){headers.Origin=originHeader;headers['Content-Type']='application/json'}
@@ -113,6 +117,23 @@ const alternateCounts=(await(await request('/api/progress')).json()).zoology;
 for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(alternateCounts[k],countsBefore[k],k);
 assert.deepEqual(alternateCounts.sections,countsBefore.sections);
 assert.equal(alternateCounts.attempts,countsBefore.attempts+8);
+const wetAlternateRound='qa-regional-cabinet-240';
+const natterWritten={class236:'Amphibia',order236:'Anura',family236:'Bufonidae',genus236:'Epidalea',species236:'Bufo calamita',role236:'Консумент',orders236:'II III','fact236-0':'Мелкий временный водоём быстро прогревается'};
+const entries240=[
+ {...entries239[0],id:'qa-cabinet-skull-240',roundId:wetAlternateRound},
+ {...entries239[1],id:'qa-cabinet-bird-240',roundId:wetAlternateRound},
+ {...entries239[2],id:'qa-cabinet-wet-240',taskId:natterjack.id,roundId:wetAlternateRound,answers:natterWritten}
+];
+for(const e of entries240){assert.equal((await request('/api/zoo-progress',{body:e})).status,200);assert.equal((await request('/api/zoo-progress',{body:e})).status,200)}
+const wetAltHistory=(await(await request('/api/zoo-progress')).json()).history,wetAlt=wetAltHistory.filter(x=>x.roundId===wetAlternateRound);
+assert.equal(wetAlt.length,3);assert.equal(wetAlt.reduce((n,x)=>n+x.score,0),28);assert.equal(wetAlt.reduce((n,x)=>n+x.total,0),28);assert.equal(wetAlt.reduce((n,x)=>n+(x.manualMax236||0),0),12);
+assert(wetAlt.some(x=>x.taskId===natterjack.id&&x.answers['fact236-0']===natterWritten['fact236-0']));
+assert.equal(wetAltHistory.filter(x=>x.roundId===sharedRound).length,3);assert.equal(wetAltHistory.filter(x=>x.roundId===alternateRound).length,3);assert(wetAltHistory.some(x=>x.roundId===alternateRound&&x.taskId===wetWorksheet.id));
+assert.equal((await(await request('/api/zoo-progress',{id:'qa-other'})).json()).history.filter(x=>x.roundId===wetAlternateRound).length,0);
+const wetAlternateCounts=(await(await request('/api/progress')).json()).zoology;
+for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(wetAlternateCounts[k],countsBefore[k],k);
+assert.deepEqual(wetAlternateCounts.sections,countsBefore.sections);
+assert.equal(wetAlternateCounts.attempts,countsBefore.attempts+11);
 assert.match(await(await request('/')).text(),/href="\/zoology"/);
 assert.match(await(await request('/game')).text(),/href="\/zoology"/);
 assert.match(await(await request('/zoology')).text(),/zoo-ui\.js/);
