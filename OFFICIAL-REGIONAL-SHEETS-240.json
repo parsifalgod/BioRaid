@@ -207,8 +207,20 @@
         "part": 2,
         "type": "tf5",
         "scoring": {
-          "mode": "compare-only",
-          "guide": "Проверяем каждое из пяти суждений, без автоматического перевода частичных ответов в баллы до подтверждения методики ЦПМК данного сезона."
+          "mode": "by-correct-count",
+          "pointsByCorrectCount": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "guide": "За 5 верных отдельно отмеченных суждений — 3 балла, за 4 — 2, за 3 — 1, за 0–2 — 0. Пропуск, ошибка и две отметки В и Н в одной позиции не являются верным ответом. Правило подтверждено разбором жюри регионального этапа 2023/24, опубликованным ИРО Самарской области (1:03:30–1:04:00, 1:06:04–1:06:42).",
+          "sourceUrl": "https://rutube.ru/video/ccfb7bea24d9d210346b142245504e4d/",
+          "sourcePage": "https://iro63.ru/detskaya-odarennost/olimpiady/vserossiyskaya-olimpiada-shkolnikov-2023-2024-gg/",
+          "timecode": "1:03:30–1:04:00; 1:06:04–1:06:42",
+          "region": "Самарская область"
         },
         "perQuestion": [
           {
@@ -655,7 +667,24 @@
       }
     ],
     "durationMinutes": 180,
-    "durationSource": "https://vso.edsoo.ru/public.php/dav/files/gifJkD3tr45pxbX"
+    "durationSource": "https://vso.edsoo.ru/public.php/dav/files/gifJkD3tr45pxbX",
+    "scoringRevision254": {
+      "id": "samara-iro-regional-2023-24-v1",
+      "previousRule": {
+        "mode": "compare-only",
+        "guide": "Проверяем каждое из пяти суждений, без автоматического перевода частичных ответов в баллы до подтверждения методики ЦПМК данного сезона."
+      },
+      "sourcePage": "https://iro63.ru/detskaya-odarennost/olimpiady/vserossiyskaya-olimpiada-shkolnikov-2023-2024-gg/",
+      "sourceVideo": "https://rutube.ru/video/ccfb7bea24d9d210346b142245504e4d/",
+      "timestamps": "1:03:30–1:04:00; 1:06:04–1:06:42",
+      "sourceVideoClipSha256": "12ddc638c683f757661db6dafecb549cd0afaa83f7cc2f0f0eacb3aa5cb3e492",
+      "sourceVideoClipRange": "1:01:00–1:05:00 WAV 16000Hz mono PCM",
+      "sourceSlideFrameSha256": "2f1da895feb75027cadac70d967a8288b8c594daca1681e97038f40f2eb190c4",
+      "sourceSlideTimestamp": "1:03:49",
+      "sourceMarkingClipSha256": "c8758dfaeb22347066eb96e477a33d6fd82308e753891f0a181d8fecf2251a83",
+      "sourceMarkingClipRange": "1:05:00–1:13:00 WAV 16000Hz mono PCM",
+      "region": "Самарская область"
+    }
   },
   {
     "season": "2022/23",

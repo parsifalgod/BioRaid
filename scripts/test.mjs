@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import site from '../worker/index.js';
 import {mockDB} from './mock-db.mjs';
 import {mockZooBucket} from './mock-r2.mjs';
@@ -107,11 +108,23 @@ assert.equal(jpg.headers.get('Content-Type'),'image/jpeg');
 assert.deepEqual([...new Uint8Array(await jpg.arrayBuffer()).slice(0,3)],[255,216,255]);
 const offline=await site.fetch(new Request(origin+'/download-migration',{headers:{'oai-authenticated-user-id':'user-A'}}),{DB,BUCKET});
 assert.equal(offline.status,200);assert.match(offline.headers.get('Content-Disposition'),/attachment; filename=BioRaid-3.1-offline[.]html/);
-const offlinePhotos=Object.fromEntries(readdirSync(new URL('../source/histo/',import.meta.url)).filter(f=>f.endsWith('.jpg')).sort().map(f=>[f.slice(0,-4),readFileSync(new URL('../source/histo/'+f,import.meta.url)).toString('base64')]));
-const expectedOffline=readFileSync(new URL('../offline.html',import.meta.url),'utf8').replace('<script>\n',()=>Object.entries(offlinePhotos).map(([id,data])=>'<script type="application/octet-stream" id="br-photo-'+id+'">'+data+'</script>\n').join('')+'<script>\n');
-assert.equal(await offline.text(),expectedOffline,'standalone HTML reconstructed byte-exactly with photographs');
+// Verify the same exact byte sequence without materializing the large offline document twice.
+const expectedTemplate=readFileSync(new URL('../offline.html',import.meta.url),'utf8'),offlineSlot=expectedTemplate.indexOf('<script>\n');
+assert(offlineSlot>=0);
+const expectedHash=createHash('sha256');let expectedBytes=0;
+function expectedChunk(chunk){expectedHash.update(chunk);expectedBytes+=Buffer.byteLength(chunk,'utf8')}
+expectedChunk(expectedTemplate.slice(0,offlineSlot));
+for(const f of readdirSync(new URL('../source/histo/',import.meta.url)).filter(f=>f.endsWith('.jpg')).sort()){
+ const id=f.slice(0,-4),data=readFileSync(new URL('../source/histo/'+f,import.meta.url)).toString('base64');
+ expectedChunk('<script type="application/octet-stream" id="br-photo-'+id+'">'+data+'</script>\n');
+}
+expectedChunk(expectedTemplate.slice(offlineSlot));
+const actualHash=createHash('sha256');let actualBytes=0;
+for await(const chunk of offline.body){actualHash.update(chunk);actualBytes+=chunk.byteLength}
+assert.equal(actualBytes,expectedBytes,'standalone HTML reconstructed byte length with photographs');
+assert.equal(actualHash.digest('hex'),expectedHash.digest('hex'),'standalone HTML reconstructed byte-exact SHA256 with photographs');
 const offlineHome=await site.fetch(new Request(origin+'/',{headers:{'oai-authenticated-user-id':'user-A'}}),{DB,BUCKET});
-const offlineHomeText=await offlineHome.text(),offlineMB=Math.ceil(Buffer.byteLength(expectedOffline,'utf8')/1000000);
+const offlineHomeText=await offlineHome.text(),offlineMB=Math.ceil(expectedBytes/1000000);
 assert.match(offlineHomeText,/href="\/download-migration" download="BioRaid-3.1-offline.html"/);assert(offlineHomeText.includes('≈'+offlineMB+' МБ'));assert(offlineHomeText.includes('Зоопрактикум и облачный журнал доступны в онлайн-версии.'));
 const offlineDashboard=await site.fetch(new Request(origin+'/progress',{headers:{'oai-authenticated-user-id':'user-A'}}),{DB,BUCKET});assert((await offlineDashboard.text()).includes('≈'+offlineMB+' МБ'));
 console.log('PASS: histology branch, authenticated image routing, offline photo assets.');

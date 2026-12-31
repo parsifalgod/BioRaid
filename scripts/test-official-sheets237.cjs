@@ -9,7 +9,7 @@ for(const p of data){
  const full={};for(const sec of p.sections)for(const q of sec.perQuestion)full[sec.part+':'+q.n]=fields(sec,q).answer;
  const scored=score(p,full),empty=score(p,{}),malformed=score(p,Object.fromEntries(Object.keys(full).map(k=>[k,['garbage','ВН','',0,null,{},'javascript:']])));
  const is24=p.season==='2024/25',final=p.stage==='final';
- const expectedMax=final?(is24?217:211):(is24?201:165),expectedAuto=final?(is24?133:68):(is24?201:90);
+ const expectedMax=final?(is24?217:211):(is24?201:165),expectedAuto=final?(is24?133:68):(is24?201:165);
  // If newer regional methodology becomes available, exact official totals may differ.
  const autoExpected=!final&&p.sections[1].scoring.mode==='per-choice'?expectedMax:expectedAuto;
  eq(scored.max,expectedMax);eq(scored.confirmedPoints,autoExpected);eq(scored.confirmedMax,autoExpected);

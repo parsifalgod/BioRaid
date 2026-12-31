@@ -16853,5 +16853,348 @@
         ]
       }
     }
+  },
+  {
+    "taskId": "anregion254-petiole",
+    "photo": {
+      "id": "h4295",
+      "kind": "experimental-panel",
+      "composite": true,
+      "width": 1540,
+      "height": 1405,
+      "panels": [
+        {
+          "label": "I · Обзор",
+          "x": 0.003247,
+          "y": 0.002847,
+          "w": 0.493506,
+          "h": 0.549466
+        },
+        {
+          "label": "II · Обзор",
+          "x": 0.503247,
+          "y": 0.002847,
+          "w": 0.493506,
+          "h": 0.549466
+        },
+        {
+          "label": "III · Поле",
+          "x": 0.003247,
+          "y": 0.558007,
+          "w": 0.493506,
+          "h": 0.439146
+        },
+        {
+          "label": "IV · Поле",
+          "x": 0.503247,
+          "y": 0.558007,
+          "w": 0.493506,
+          "h": 0.439146
+        }
+      ],
+      "author": "Violeta Slavkovska, Bojan Zlatković, Mirjana Marčetić, Nada Kovačević, Milica Drobac (2022)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.2298/BOTSERB2202269S",
+      "alt": "Четыре подлинных поперечных микросреза двух органов одного вида: два обзорных и два детальных поля. Масштабные линейки 500 и 100 мкм.",
+      "adaptation": "Подлинные Fig.4D, 2C, 4E/F публикации, извлечённые из издательского PDF. Прямоугольное выделение целых панелей и новое размещение, добавлены I–IV; исходные буквы, маркировки, цвет, масштабы и ткани сохранены. Не один препарат."
+    },
+    "path": "source/histo/h4295.jpg",
+    "sha256": "b4f865305d0a588bdeca1b380ed838d20d8535ccc78c537a629800b206c6687e",
+    "size": 808843,
+    "sourceScope": "Author-designed regional-style practice, not official problem/score. Same species independent stem/petiole views.",
+    "originals": [
+      {
+        "raw": "pimpraw-001.jpg",
+        "sha256": "65b566d6a4642cb455d4dfe388c348196dd30f94dcee3ba81609782a33f38c5a",
+        "url": "https://botanicaserbica.bio.bg.ac.rs/arhiva/pdf/2022_46_2_847_full.pdf",
+        "source": "https://botanicaserbica.bio.bg.ac.rs/arhiva/pdf/2022_46_2_847_full.pdf",
+        "author": "Violeta Slavkovska, Bojan Zlatković, Mirjana Marčetić, Nada Kovačević, Milica Drobac (2022)",
+        "license": "CC BY 4.0",
+        "figure": "Fig 2 embedded JPEG page5; panel C"
+      },
+      {
+        "raw": "pimpraw-003.jpg",
+        "sha256": "fd6d099b42ca00feb7b87e5f4b2fea1402ae074f531301ec273e7306b063460c",
+        "url": "https://botanicaserbica.bio.bg.ac.rs/arhiva/pdf/2022_46_2_847_full.pdf",
+        "source": "https://botanicaserbica.bio.bg.ac.rs/arhiva/pdf/2022_46_2_847_full.pdf",
+        "author": "Violeta Slavkovska, Bojan Zlatković, Mirjana Marčetić, Nada Kovačević, Milica Drobac (2022)",
+        "license": "CC BY 4.0",
+        "figure": "Fig4 embedded JPEG page8; panels D–F"
+      }
+    ],
+    "sourceDocument": {
+      "url": "https://botanicaserbica.bio.bg.ac.rs/arhiva/pdf/2022_46_2_847_full.pdf",
+      "sha256": "91713030c621fb0e12ef247ac773f9897b67c5f94c4da81f22ee8fa043f3d5ea"
+    },
+    "licenseEvidence": {
+      "url": "https://api.crossref.org/works/10.2298/BOTSERB2202269S",
+      "sha256": "af7724f50940e1f25357a861fd4166cc28c47275bbede1225a1b695c5bc38c9f",
+      "license": "CC BY 4.0"
+    },
+    "sourcePanels": [
+      {
+        "label": "I · Обзор",
+        "original": "pimpraw-003.jpg",
+        "figure": "Fig4D",
+        "crop": [
+          1200,
+          0,
+          2079,
+          656
+        ],
+        "output": [
+          9,
+          129,
+          752,
+          561
+        ]
+      },
+      {
+        "label": "II · Обзор",
+        "original": "pimpraw-001.jpg",
+        "figure": "Fig2C",
+        "crop": [
+          0,
+          1049,
+          856,
+          1815
+        ],
+        "output": [
+          779,
+          73,
+          752,
+          673
+        ]
+      },
+      {
+        "label": "III · Поле",
+        "original": "pimpraw-003.jpg",
+        "figure": "Fig4E",
+        "crop": [
+          1048,
+          665,
+          2079,
+          1435
+        ],
+        "output": [
+          9,
+          831,
+          752,
+          562
+        ]
+      },
+      {
+        "label": "IV · Поле",
+        "original": "pimpraw-003.jpg",
+        "figure": "Fig4F",
+        "crop": [
+          1048,
+          1463,
+          2079,
+          2231
+        ],
+        "output": [
+          779,
+          832,
+          752,
+          560
+        ]
+      }
+    ],
+    "regionalSource": [
+      {
+        "url": "https://zsfond.ru/wp-content/uploads/2023/02/10_pt-23_var.1_botanika.pdf",
+        "sha256": "a61ef1cc21267f7e41ac98703be7c8c8ff3991e7f7efd90ac7acc71128659d3f"
+      },
+      {
+        "url": "https://zsfond.ru/wp-content/uploads/2023/02/10_pt-23_var.1_botanika_kriterii.pdf",
+        "sha256": "d44809628fd86440b81756acf492ccff8fa6d7b330a57c3bb67ce7db6a20413b"
+      }
+    ]
+  },
+  {
+    "taskId": "anregion255-microstrobilus",
+    "photo": {
+      "id": "h4296",
+      "kind": "experimental-panel",
+      "composite": true,
+      "width": 1440,
+      "height": 1760,
+      "panels": [
+        {
+          "label": "I · Побег",
+          "x": 0.016667,
+          "y": 0.028409,
+          "w": 0.461806,
+          "h": 0.377841
+        },
+        {
+          "label": "II · Срез",
+          "x": 0.5,
+          "y": 0.028409,
+          "w": 0.479167,
+          "h": 0.857386
+        },
+        {
+          "label": "III · Деталь среза",
+          "x": 0.016667,
+          "y": 0.434659,
+          "w": 0.461806,
+          "h": 0.309659
+        },
+        {
+          "label": "IV · Крупный план",
+          "x": 0.016667,
+          "y": 0.767045,
+          "w": 0.350694,
+          "h": 0.211932
+        }
+      ],
+      "author": "Nefronus (I), Tgru001 (II/III), Jon Houseman / Jon Houseman & Matthew Ford (IV)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Pinus_male_cone_40x_mag.jpg",
+      "alt": "Четыре истинных поля: побег сосны, протяжённый продольный микросрез, увеличенная область того же среза и отдельный микроснимок двух микроскопических объектов.",
+      "adaptation": "I — кадрированный оригинал Nefronus CC0; II — полный снимок Tgru001 CC BY 4.0; III — прямоугольный фрагмент II; IV — независимый оригинал Jon Houseman CC BY-SA 4.0, без его отдельной подписанной версии. Масштабирование без искажений, добавлены I–IV. Никакой генерации или перерисовки биологической структуры; компоновка распространяется CC BY-SA 4.0."
+    },
+    "path": "source/histo/h4296.jpg",
+    "sha256": "59b47b74363b16d20810d18c5edb62338b100866b8a886254beb5df41846f02b",
+    "size": 841803,
+    "sourceScope": "Author supplementary microstrobilus station inspired by 2023/24 grade10 regional cabinet final 2-point item; not official full station. Three source images, four panels, III is same micrograph as II. No original official image reproduced.",
+    "originals": [
+      {
+        "raw": "orig1.jpg",
+        "sha256": "8f72db298c348bbf9cfc4bf0b3d0fad5b8fc3dd932ca71760b76ab737718762c",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Pinus_sylvestris_pollen_cone.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Pinus_sylvestris_pollen_cone.jpg",
+        "author": "Nefronus",
+        "license": "CC0 1.0",
+        "figure": "I external photograph P. sylvestris",
+        "metadataSha256": "fd7ddcb99dc0f39dc6f2a73d866e115ce57aa47b16a95fcd3d2aaccbe5156e5d"
+      },
+      {
+        "raw": "orig0.jpg",
+        "sha256": "00de286ad1f8a14c80b5eaca70b5ee7d65d0c656c9628f1bb9f9ece4e613d9f2",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Pinus_male_cone_40x_mag.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Pinus_male_cone_40x_mag.jpg",
+        "author": "Tgru001",
+        "license": "CC BY 4.0",
+        "figure": "II longitudinal full specimen; III same crop",
+        "metadataSha256": "90a57f82022d3f2a1fcb0b3b13a910efe7ab8f1ae016776af0f23f2c62b144b1"
+      },
+      {
+        "raw": "orig3.jpg",
+        "sha256": "5d64425541b6bdd58c31df2be927ccfbb089a10fdc39da4546fb457281a86b6a",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Pinus_pollen_2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Pinus_pollen_2.jpg",
+        "author": "Jon Houseman (source Jon Houseman and Matthew Ford)",
+        "license": "CC BY-SA 4.0",
+        "figure": "IV unlabeled micrograph",
+        "metadataSha256": "7bcd59786c6cdbafb2b8fc7f459b7f324ccc59b7d4c4cd84e85c7ad37ee4b43c"
+      }
+    ],
+    "referenceOnly": {
+      "raw": "orig4.jpg",
+      "sha256": "a6e09b8415d9fc36524fbe6f584351e7763eb9c83f15678b30c2e0d5f8d5a627",
+      "source": "https://commons.wikimedia.org/wiki/File:Pinus_pollen_2_L.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Pinus_pollen_2_L.jpg",
+      "author": "Jon Houseman",
+      "license": "CC BY-SA 4.0",
+      "metadataSha256": "2012bfffeacb60e93e466c8e2197cd3eab5e13b9b8ec015aa61467f7043bed0a",
+      "role": "Labeled sibling, not used in collage."
+    },
+    "sourcePanels": [
+      {
+        "raw": "orig1.jpg",
+        "sourceDimensions": [
+          3024,
+          4032
+        ],
+        "sourceCrop": [
+          0,
+          815,
+          2670,
+          3485
+        ],
+        "dest": [
+          24,
+          50,
+          665,
+          665
+        ],
+        "label": "I · Побег"
+      },
+      {
+        "raw": "orig0.jpg",
+        "sourceDimensions": [
+          3168,
+          6928
+        ],
+        "sourceCrop": [
+          0,
+          0,
+          3168,
+          6928
+        ],
+        "dest": [
+          720,
+          50,
+          690,
+          1509
+        ],
+        "label": "II · Срез"
+      },
+      {
+        "raw": "orig0.jpg",
+        "sourceDimensions": [
+          3168,
+          6928
+        ],
+        "sourceCrop": [
+          1420,
+          1300,
+          3140,
+          2710
+        ],
+        "dest": [
+          24,
+          765,
+          665,
+          545
+        ],
+        "label": "III · Деталь среза"
+      },
+      {
+        "raw": "orig3.jpg",
+        "sourceDimensions": [
+          2080,
+          1536
+        ],
+        "sourceCrop": [
+          0,
+          0,
+          2080,
+          1536
+        ],
+        "dest": [
+          24,
+          1350,
+          505,
+          373
+        ],
+        "label": "IV · Крупный план"
+      }
+    ],
+    "regionalSource": [
+      {
+        "url": "https://zsfond.ru/wp-content/uploads/2024/01/zadaniya-prakticheskogo-tura-10-klass.pdf",
+        "sha256": "3dfdbb7c4bf9e20144ad3e6fa88697441ccf4df0978f86aa5f437e04f3e032ff"
+      },
+      {
+        "url": "https://zsfond.ru/wp-content/uploads/2024/01/kriterii-oczenivaniya-zadanij-prakticheskogo-tura-9-11-klass.pdf",
+        "sha256": "94386f12032188be35b0641f193444a9fc4c3402d5e0cb2f85925b20f1c27704"
+      }
+    ]
   }
 ]

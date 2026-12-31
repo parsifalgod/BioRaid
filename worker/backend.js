@@ -64,6 +64,7 @@ async function requestJson(req,max=MAX_PACKET_BYTES){
 }
 const taskIndex41=new Map(TASKS.map(q=>[q.id,q]));
 function mainTaskInfo41(id){const q=taskIndex41.get(id);if(q&&!q.archived)return {archived:false,retryId:q.id};let at=q;const seen=new Set();while(at?.archived){if(seen.has(at.id)){at=null;break}seen.add(at.id);const next=taskIndex41.get(at.correctedVersion135);if(!next||next.track!==at.track||(next.revisionOf!==at.id&&next.qualityRevisionOf!==at.id)){at=null;break}at=next}return {archived:true,historyAvailable:!!q,...(at&&!at.archived?{retryId:at.id}:{})}};
+const zooRetryInfo=taskId=>{const q=ZOO_SPECIMENS.find(x=>x.id===taskId);if(q&&!q.retired)return {zooRetired:false,zooRetryId:q.id};let next=q;const seen=new Set();while(next?.retired){if(seen.has(next.id)){next=null;break}seen.add(next.id);const successor=ZOO_SPECIMENS.find(x=>x.id===next.supersededBy);if(!successor||successor.group!==next.group||successor.revisionOf!==next.id){next=null;break}next=successor}return {zooRetired:true,...(next&&!next.retired?{zooRetryId:next.id}:{})}};
 function archiveLearning41(mode,id){return mode==='practice'||mode==='exam'?mainTaskInfo41(id).archived:mode==='zoology'?!!ZOO_SPECIMENS.find(q=>q.id===id)?.retired:false}
 function snapshotMetrics(s){
  const done=s?.practicum?.done||{}, attempts=s?.practicum?.attempts||{},journal=s?.practicum?.journal28||{};
@@ -115,7 +116,6 @@ async function learningAnalytics(db,id){
  const byDay=await db.prepare("SELECT date(at/1000,'unixepoch','+4 hours') AS day,COUNT(*) AS attempts,SUM(correct) AS correct FROM attempts WHERE user_id=? AND at>=? AND mode<>'mechanism' GROUP BY day ORDER BY day").bind(id,cutoff).all();
  const dayMap=new Map((byDay.results||[]).map(x=>[x.day,x]));
  const days=Array.from({length:7},(_,i)=>{const day=new Date(cutoff+i*86400000+offset).toISOString().slice(0,10);return dayMap.get(day)||{day,attempts:0,correct:0}});
- const zooRetryInfo=taskId=>{const q=ZOO_SPECIMENS.find(x=>x.id===taskId);if(q&&!q.retired)return {zooRetired:false,zooRetryId:q.id};let next=q;const seen=new Set();while(next?.retired){if(seen.has(next.id)){next=null;break}seen.add(next.id);const successor=ZOO_SPECIMENS.find(x=>x.id===next.supersededBy);if(!successor||successor.group!==next.group||successor.revisionOf!==next.id){next=null;break}next=successor}return {zooRetired:true,...(next&&!next.retired?{zooRetryId:next.id}:{})}};
  const wrong=rows.filter(x=>!x.correct),wrongRow=({mode,taskId,topic,title,at,attemptId,projectionLabel})=>({mode,taskId,topic,title,at,...(mode==='zoology'?{attemptId,...zooRetryInfo(taskId)}:mode==='practice'||mode==='exam'?{...mainTaskInfo41(taskId)}:{}),...(projectionLabel?{projectionLabel}:{})});
  return {...totals,practiceParts:parts,topics:[...byTopic.values()].sort((a,b)=>b.unresolved-a.unresolved||b.distinct-a.distinct),latestWrong:wrong.slice(0,100).map(wrongRow),latestActiveWrong:wrong.filter(x=>!archiveLearning41(x.mode,x.taskId)).slice(0,100).map(wrongRow),latestArchivedWrong:wrong.filter(x=>archiveLearning41(x.mode,x.taskId)).slice(0,100).map(wrongRow),days,timezone:'Europe/Samara'};
 }
@@ -152,7 +152,14 @@ async function attempts(db,id,params={}){
  const {sql,values}=attemptFilters(id,params);
  const total=await db.prepare('SELECT COUNT(*) AS n FROM attempts WHERE '+sql).bind(...values).first();
  const rows=await db.prepare('SELECT detail FROM attempts WHERE '+sql+' ORDER BY at DESC,event_id DESC LIMIT ? OFFSET ?').bind(...values,limit,offset).all();
- return {total:total.n,offset,limit,nextOffset:offset+(rows.results?.length||0)<total.n?offset+(rows.results?.length||0):null,attempts:(rows.results||[]).map(r=>parseObject(r.detail)).filter(Boolean)};
+ const attempts=(rows.results||[]).map(r=>parseObject(r.detail)).filter(Boolean);
+ // Derive view metadata from today's bank, never alter the stored historical attempt.
+ const taskVersions=Object.fromEntries(attempts.flatMap(x=>{
+  if(x.mode==='practice'||x.mode==='exam')return [[x.id,mainTaskInfo41(x.taskId)]];
+  if(x.mode==='zoology'){const z=zooRetryInfo(x.taskId);return [[x.id,{archived:z.zooRetired,historyAvailable:ZOO_SPECIMENS.some(q=>q.id===x.taskId),...(z.zooRetryId?{retryId:z.zooRetryId}:{})}]]}
+  return [];
+ }));
+ return {total:total.n,offset,limit,nextOffset:offset+(rows.results?.length||0)<total.n?offset+(rows.results?.length||0):null,attempts,taskVersions};
 }
 const csvCell=v=>{
  let t=v==null?'':typeof v==='string'?v:typeof v==='object'?JSON.stringify(v):String(v);

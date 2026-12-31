@@ -4,7 +4,7 @@ const src=html.split('// BEGIN OFFICIAL SHEET 236\n')[1].split('\n// END OFFICIA
 const {data:allData,fields,score}=new Function(src+';return {data:officialSheets236,fields:officialSheet236Fields,score:officialSheet236Score};')();
 const data=allData.filter(p=>!['2019/20','2020/21'].includes(p.season)&&!(p.stage==='final'&&p.season==='2021/22'));
 let checks=0;function eq(a,b){assert.deepEqual(a,b);checks++;}
-const exp={'regional:2021/22':[173.5,173.5],'regional:2022/23':[180,180],'regional:2023/24':[121.5,61.5],'regional:2024/25':[201,201],'regional:2025/26':[165,90],'final:2022/23':[237,167.5],'final:2023/24':[226.5,208.5],'final:2024/25':[217,133],'final:2025/26':[211,68]};
+const exp={'regional:2021/22':[173.5,173.5],'regional:2022/23':[180,180],'regional:2023/24':[121.5,121.5],'regional:2024/25':[201,201],'regional:2025/26':[165,165],'final:2022/23':[237,167.5],'final:2023/24':[226.5,208.5],'final:2024/25':[217,133],'final:2025/26':[211,68]};
 eq(data.length,9);
 for(const p of data){
  const full={};for(const sec of p.sections)for(const q of sec.perQuestion){const f=fields(sec,q);full[sec.part+':'+q.n]=f.answer.map((v,i)=>v==='?'?f.options[i][0]:v);}

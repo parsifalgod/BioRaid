@@ -448,8 +448,13 @@
           }
         ],
         "scoring": {
-          "mode": "compare-only",
-          "guide": "Проверяем каждое из пяти суждений; до сверки шкалы жюри не переводим частичную правильность в баллы. Пустая ячейка не считается ответом «Н»."
+          "mode": "per-choice",
+          "pointsPerChoice": 0.5,
+          "guide": "0,5 балла за каждый верный отдельно отмеченный ответ В или Н. Ошибка, пропуск или одновременно две отметки в одной позиции — 0. Максимум за задание — 2,5. Правило подтверждено разбором жюри регионального этапа 2025/26, опубликованным ИРО Самарской области (00:49–01:40).",
+          "sourceUrl": "https://cloud.mail.ru/public/QtfD/sSCCcyqi3",
+          "sourcePage": "https://iro63.ru/detskaya-odarennost/olimpiady/vserossiyskaya-olimpiada-shkolnikov-2025-2026-gg/",
+          "timecode": "00:49–01:40",
+          "region": "Самарская область"
         }
       },
       {
@@ -769,7 +774,20 @@
       }
     ],
     "durationMinutes": 180,
-    "durationSource": "https://vso.edsoo.ru/public.php/dav/files/q8pdzFDBSZor7Tf/?accept=zip"
+    "durationSource": "https://vso.edsoo.ru/public.php/dav/files/q8pdzFDBSZor7Tf/?accept=zip",
+    "scoringRevision254": {
+      "id": "samara-iro-regional-2025-26-v1",
+      "previousRule": {
+        "mode": "compare-only",
+        "guide": "Проверяем каждое из пяти суждений; до сверки шкалы жюри не переводим частичную правильность в баллы. Пустая ячейка не считается ответом «Н»."
+      },
+      "sourcePage": "https://iro63.ru/detskaya-odarennost/olimpiady/vserossiyskaya-olimpiada-shkolnikov-2025-2026-gg/",
+      "sourceVideo": "https://cloud.mail.ru/public/QtfD/sSCCcyqi3",
+      "timestamps": "00:52–01:31; 03:21–03:40",
+      "sourceVideoSha256": "b33d2e4906be23f8203899de4b12161092768bb010bd165260e2980f6f2f3cbc",
+      "sourceVideoBytes": 215523364,
+      "region": "Самарская область"
+    }
   },
   {
     "season": "2024/25",
