@@ -15647,5 +15647,880 @@
         ]
       }
     ]
+  },
+  {
+    "taskId": "realzoo248-squirrel-morphospace",
+    "photo": {
+      "id": "h4289",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "D. M. Poorboy, J. J.-M. Calède, A. S. Chavez (2023)",
+      "url": "https://doi.org/10.1371/journal.pone.0284094",
+      "alt": "Подлинные фотографии трёх черепов и нижних челюстей из Burke Museum, опубликованные схематические ориентиры, распределения направленных вероятностей перекрытия формы, графики относительной оценки укуса и формы.",
+      "adaptation": "Из DOCX S2 извлечено исходное вложенное JPEG без изменения; рисунки 7, 6, 2 и 4 целиком. Добавлены только русские заголовки и JPEG, пропорциональное уменьшение; все научные изображения, оси, подписи и масштабы сохранены. Реестр DOI подтверждает CC BY 4.0.",
+      "width": 3000,
+      "height": 2240,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.004667,
+          "y": 0.023214,
+          "w": 0.363333,
+          "h": 0.495089
+        },
+        {
+          "label": "II",
+          "x": 0.004667,
+          "y": 0.545536,
+          "w": 0.376667,
+          "h": 0.431696
+        },
+        {
+          "label": "III",
+          "x": 0.39,
+          "y": 0.023214,
+          "w": 0.6,
+          "h": 0.601339
+        },
+        {
+          "label": "IV",
+          "x": 0.39,
+          "y": 0.648214,
+          "w": 0.3,
+          "h": 0.341518
+        },
+        {
+          "label": "V",
+          "x": 0.696667,
+          "y": 0.648214,
+          "w": 0.296667,
+          "h": 0.2375
+        }
+      ]
+    },
+    "sha256": "0c6d934673682e6b983d1531213581edd3590480877b95c5f7132f73098dc3de",
+    "path": "source/histo/h4289.jpg",
+    "originals": [
+      {
+        "kind": "supp",
+        "figure": 2,
+        "file": "supp2.dat",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0284094.s002&type=supplementary",
+        "doi": "https://doi.org/10.1371/journal.pone.0284094.s002",
+        "license": "CC BY 4.0",
+        "sha256": "625eb1d4114b92d4f93e3e457753f82e43058d001ecb67d43555928f36825a5b",
+        "extractedFile": "supp2-image1.jpeg",
+        "extractedImageSha256": "ad567fa60428f1b71bbdd034329872e01300788c971a6f3c37e6c3b99f926550"
+      },
+      {
+        "kind": "fig",
+        "figure": 7,
+        "file": "fig7.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0284094.g007",
+        "doi": "https://doi.org/10.1371/journal.pone.0284094.g007",
+        "license": "CC BY 4.0",
+        "sha256": "2aa486e8783859af4564b081656394f46fbb8024e00789695c29f109c2edec55"
+      },
+      {
+        "kind": "fig",
+        "figure": 6,
+        "file": "fig6.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0284094.g006",
+        "doi": "https://doi.org/10.1371/journal.pone.0284094.g006",
+        "license": "CC BY 4.0",
+        "sha256": "0f83dd8cfc9e415a5e17d4deff6063c0984fbe4e7bcb1e24dfef7a19603995ad"
+      },
+      {
+        "kind": "fig",
+        "figure": 2,
+        "file": "fig2.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0284094.g002",
+        "doi": "https://doi.org/10.1371/journal.pone.0284094.g002",
+        "license": "CC BY 4.0",
+        "sha256": "eec9b8ff31d70c8796a9bc22bb5c48eadb5f4b62b627923e9e50e3b80f194549"
+      },
+      {
+        "kind": "fig",
+        "figure": 4,
+        "file": "fig4.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0284094.g004",
+        "doi": "https://doi.org/10.1371/journal.pone.0284094.g004",
+        "license": "CC BY 4.0",
+        "sha256": "add7dec401c9e7a7ce4fb7d620ae9569b311c80397edd736c85cd4243ae1b9a3"
+      }
+    ],
+    "sourceData": [
+      {
+        "kind": "manuscript",
+        "file": "paper.xml",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0284094&type=manuscript",
+        "sha256": "35c790f24231b58b22332c611d017bd894dd8dc4228b0aa5e136387d45de6588"
+      },
+      {
+        "kind": "licenseRegistry",
+        "file": "crossref.json",
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0284094",
+        "sha256": "580ad5302d3c860dd47c30cb963b7aa1ffe584ef345b2ffc0af12dfd4a7c2ef0"
+      },
+      {
+        "kind": "overlapOrientation",
+        "file": "supp1.dat",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0284094.s001&type=supplementary",
+        "sha256": "7dbdfa305bfaa91942c1687c21977a259862bbfc0ce89932aee34bdc5596f50d"
+      },
+      {
+        "kind": "specimenTable",
+        "file": "supp3.dat",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0284094.s003&type=supplementary",
+        "sha256": "816122bfb75e33fb414e975cbcc811e4a4f3325d7125cbd50d143a714800ba86"
+      },
+      {
+        "kind": "landmarkTable",
+        "file": "supp4.dat",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0284094.s004&type=supplementary",
+        "sha256": "e229582137b5f1f51b3290d072cb598f114b6a494f2ba9cffce1467b938fe109"
+      }
+    ],
+    "panels": [
+      {
+        "kind": "supp",
+        "figure": 2,
+        "crop": [
+          0,
+          0,
+          1141,
+          1161
+        ],
+        "place": [
+          14,
+          52,
+          1090,
+          1109
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 7,
+        "crop": [
+          0,
+          0,
+          1500,
+          1284
+        ],
+        "place": [
+          14,
+          1222,
+          1130,
+          967
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 6,
+        "crop": [
+          0,
+          0,
+          2100,
+          1571
+        ],
+        "place": [
+          1170,
+          52,
+          1800,
+          1347
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 2,
+        "crop": [
+          0,
+          0,
+          1500,
+          1275
+        ],
+        "place": [
+          1170,
+          1452,
+          900,
+          765
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 4,
+        "crop": [
+          0,
+          0,
+          2100,
+          1255
+        ],
+        "place": [
+          2090,
+          1452,
+          890,
+          532
+        ]
+      }
+    ]
+  },
+  {
+    "taskId": "realcarbon248-glyoxalase",
+    "photo": {
+      "id": "h4290",
+      "author": "Nuno F. Lages et al. (2012)",
+      "kind": "experimental-panel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0032749",
+      "width": 1280,
+      "height": 2398,
+      "composite": true,
+      "panels": [
+        {
+          "label": "I · Образование",
+          "x": 0,
+          "y": 0.019182652210175146,
+          "w": 1,
+          "h": 0.48206839032527105
+        },
+        {
+          "label": "II · Сравнение",
+          "x": 0,
+          "y": 0.5204336947456214,
+          "w": 1,
+          "h": 0.47956630525437866
+        }
+      ],
+      "alt": "Подлинные опубликованные кинетические кривые образований S-лактоилглутатиона, контрольный опыт с двумя ферментами и предсказанные моделью скорости.",
+      "adaptation": "Исходные Fig.3 и Fig.6 целиком; без перерисовки и перекраски. Добавлены русские заголовки панелей; схема Fig.2 скрыта, чтобы не раскрывать ответ."
+    },
+    "path": "source/histo/h4290.jpg",
+    "sha256": "09af175d321c8a1bfec18c23e7cd6b5caf917c1015099b845b0f3fa34588ee0a",
+    "originals": [
+      {
+        "name": "fig3.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0032749.g003",
+        "source": "https://doi.org/10.1371/journal.pone.0032749",
+        "author": "Nuno F. Lages et al. (2012)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "c6cfe5b471d897b7e2fce328c39024eac5d7248f43ca681222c2687d61b120f7",
+        "bytes": 149477,
+        "width": 1937,
+        "height": 1749,
+        "crops": [
+          [
+            0,
+            0,
+            1937,
+            1749
+          ]
+        ]
+      },
+      {
+        "name": "fig6.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0032749.g006",
+        "source": "https://doi.org/10.1371/journal.pone.0032749",
+        "author": "Nuno F. Lages et al. (2012)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "08b29dc83a61530334eb09187a22fffd42891f6c3cb31eb1f7cb9ed795e7a994",
+        "bytes": 206026,
+        "width": 1926,
+        "height": 1731,
+        "crops": [
+          [
+            0,
+            0,
+            1926,
+            1731
+          ]
+        ]
+      }
+    ],
+    "dataOriginals": [
+      {
+        "name": "dataset-s1.txt",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0032749.s001&type=supplementary",
+        "source": "https://doi.org/10.1371/journal.pone.0032749",
+        "author": "Nuno F. Lages et al. (2012)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "e836b248954c40fd2e0b65e58c8e2ac9c514f17296c4363c0859d7fcb94df444",
+        "bytes": 111290
+      }
+    ],
+    "cropCoordinates": [
+      [
+        [
+          0,
+          0,
+          1937,
+          1749
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          1926,
+          1731
+        ]
+      ]
+    ],
+    "dataConvention": "Dataset S1 содержит четыре ряда образования и четыре ряда гидролиза; здесь указанные точные исходные строки A–D и 6-я серия F. Fig.6A не входит в S1: вершины считываются приближённо (±10 мкМ); не оцифрованы вымышленные точные числа. Чёрная кривая средняя четырёх повторов, серая ±SEM. Fig.6B/C скорости моделей. Подпись Fig.6A и Fig.4 различаются в номинале GLOII в 10 раз; в упражнении не используются концентрации ферментов. Номинальный запас GSH и экспериментальный максимум SLG не точно согласуются, авторы признают разницу амплитуд. DHAP→MGO и метка углерода — другой источник; не считались экспериментом Lages. Схема свободного HTA стехиометрическая, а не выбор верной кинетической гипотезы."
+  },
+  {
+    "taskId": "annewb20-real159-quality249",
+    "photo": {
+      "id": "h4291",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Carlos E. Rodriguez, Claudia A. Bustamante, Claudio O. Budde, Gabriela L. Müller, María F. Drincovich, María V. Lara (2019), Frontiers in Plant Science",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2019.00715",
+      "alt": "Подлинные снимки молодых плодов персика и их разрезов в трёх стадиях; конфокальные микрофотографии двух тканей стенки плода, световые микрофотографии границы тканей и опубликованные распределения толщины клеточной стенки.",
+      "adaptation": "I: Fig.1A. II: Fig.8A,B. III: Fig.8C, те же стадии слева направо. IV: Fig.9 полностью. Кадрированы отдельные исходные панели, масштабированы и добавлены внешние обозначения/краткий перевод легенды; исходные клетки, масштабные линии, красители, подписи и графики не изменены.",
+      "width": 1320,
+      "height": 2900,
+      "panels": [
+        {
+          "label": "I · Развитие плода",
+          "x": 0.011363636363636364,
+          "y": 0.004137931034482759,
+          "w": 0.6060606060606061,
+          "h": 0.3086206896551724
+        },
+        {
+          "label": "II · Конфокал",
+          "x": 0.011363636363636364,
+          "y": 0.31724137931034485,
+          "w": 0.9772727272727273,
+          "h": 0.3158620689655172
+        },
+        {
+          "label": "III · Граница тканей",
+          "x": 0.011363636363636364,
+          "y": 0.6413793103448275,
+          "w": 0.9772727272727273,
+          "h": 0.15241379310344827
+        },
+        {
+          "label": "IV · Толщина стенок",
+          "x": 0.011363636363636364,
+          "y": 0.8020689655172414,
+          "w": 0.9772727272727273,
+          "h": 0.1910344827586207
+        }
+      ]
+    },
+    "path": "source/histo/h4291.jpg",
+    "sha256": "abef05831e4e5d27dec46cf16a22c57acd4cf9528de7c8b28980fc0737a6f240",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://www.frontiersin.org/files/Articles/451139/fpls-10-00715-HTML/image_m/fpls-10-00715-g001.jpg",
+        "source": "https://doi.org/10.3389/fpls.2019.00715",
+        "author": "Carlos E. Rodriguez, Claudia A. Bustamante, Claudio O. Budde, Gabriela L. Müller, María F. Drincovich, María V. Lara (2019), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 750,
+        "height": 1795,
+        "sha256": "6fcb823d7f1e0620fe301e4489fc9f9d13cc79d820742812006b6d1a4945e3b4"
+      },
+      {
+        "figure": 8,
+        "url": "https://www.frontiersin.org/files/Articles/451139/fpls-10-00715-HTML/image_m/fpls-10-00715-g008.jpg",
+        "source": "https://doi.org/10.3389/fpls.2019.00715",
+        "author": "Carlos E. Rodriguez, Claudia A. Bustamante, Claudio O. Budde, Gabriela L. Müller, María F. Drincovich, María V. Lara (2019), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2062,
+        "height": 2043,
+        "sha256": "9fa141b31acd24b46e9acae462a75fffca459ce2e2b08e0bc9386d7391283d66"
+      },
+      {
+        "figure": 9,
+        "url": "https://www.frontiersin.org/files/Articles/451139/fpls-10-00715-HTML/image_m/fpls-10-00715-g009.jpg",
+        "source": "https://doi.org/10.3389/fpls.2019.00715",
+        "author": "Carlos E. Rodriguez, Claudia A. Bustamante, Claudio O. Budde, Gabriela L. Müller, María F. Drincovich, María V. Lara (2019), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1950,
+        "height": 777,
+        "sha256": "0288116cc862d63c83efa41ba41900196c1f96ad7823afad03bca6cdd846f136"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.00715/full",
+        "source": "https://doi.org/10.3389/fpls.2019.00715",
+        "license": "CC BY 4.0",
+        "sha256": "78445e587c4ef92e6a43fd030e132cbba8fc485e81c25250336509c64aff6fc9",
+        "sections": "Fig1A,8A–C,9 and microscopy methods."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.3389/fpls.2019.00715",
+        "source": "https://doi.org/10.3389/fpls.2019.00715",
+        "license": "CC BY 4.0",
+        "sha256": "f39ede896e82964d3df6a563abedbed5ac35b421c89b83fa1871809e313696f2",
+        "sections": "Publisher-deposited exact CC BY4.0 license."
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "I",
+        "figure": 1,
+        "originalUrl": "https://www.frontiersin.org/files/Articles/451139/fpls-10-00715-HTML/image_m/fpls-10-00715-g001.jpg",
+        "box": [
+          0,
+          0,
+          750,
+          802
+        ],
+        "placement": [
+          15,
+          52,
+          800,
+          855
+        ],
+        "label": "I · Развитие плода"
+      },
+      {
+        "panel": "II",
+        "figure": 8,
+        "originalUrl": "https://www.frontiersin.org/files/Articles/451139/fpls-10-00715-HTML/image_m/fpls-10-00715-g008.jpg",
+        "box": [
+          0,
+          0,
+          2062,
+          1400
+        ],
+        "placement": [
+          15,
+          960,
+          1290,
+          876
+        ],
+        "label": "II · Конфокал"
+      },
+      {
+        "panel": "III",
+        "figure": 8,
+        "originalUrl": "https://www.frontiersin.org/files/Articles/451139/fpls-10-00715-HTML/image_m/fpls-10-00715-g008.jpg",
+        "box": [
+          0,
+          1400,
+          2062,
+          2043
+        ],
+        "placement": [
+          15,
+          1900,
+          1290,
+          402
+        ],
+        "label": "III · Граница тканей"
+      },
+      {
+        "panel": "IV",
+        "figure": 9,
+        "originalUrl": "https://www.frontiersin.org/files/Articles/451139/fpls-10-00715-HTML/image_m/fpls-10-00715-g009.jpg",
+        "box": [
+          0,
+          0,
+          1950,
+          777
+        ],
+        "placement": [
+          15,
+          2366,
+          1290,
+          514
+        ],
+        "label": "IV · Толщина стенок"
+      }
+    ],
+    "dataConvention": "Стадии 9/29/53 дней после цветения, отдельные ткани и срезы, наблюдения и измерения из источника. Графический размер одного профиля и медианы приблизительны; исходные реальные шкалы 1 см / 25 мкм и графики сохранены; не выдуманные данные."
+  },
+  {
+    "taskId": "final98dna01-real249",
+    "photo": {
+      "id": "h4292",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "P. Y. Sandoval, P.-H. Lee, X. Meng, G. M. Kapler (2015)",
+      "url": "https://doi.org/10.1371/journal.pgen.1005405",
+      "alt": "Подлинные флуоресцентные фотографии меченых ДНК-волокон, двумерные гели репликационных интермедиатов рДНК, графики содержания ДНК и белковые иммуноблоты.",
+      "adaptation": "Выделены верхние панели 3A–C, рис. 5–7 показаны целиком. Добавлены только русские заголовки; пропорциональное уменьшение и JPEG, все исходные сигналы, подписи, масштабы и авторские схемы сохранены. Реестр DOI подтверждает CC BY 4.0.",
+      "width": 2940,
+      "height": 3060,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.004762,
+          "y": 0.016993,
+          "w": 0.486395,
+          "h": 0.39183
+        },
+        {
+          "label": "II",
+          "x": 0.503401,
+          "y": 0.016993,
+          "w": 0.486395,
+          "h": 0.389542
+        },
+        {
+          "label": "III",
+          "x": 0.004762,
+          "y": 0.438562,
+          "w": 0.486395,
+          "h": 0.556863
+        },
+        {
+          "label": "IV",
+          "x": 0.503401,
+          "y": 0.438562,
+          "w": 0.486395,
+          "h": 0.461765
+        }
+      ]
+    },
+    "sha256": "61400e56253126030fb5ecb1deeba2ed0a2a35ffbeb9cb44049aee25602595cc",
+    "path": "source/histo/h4292.jpg",
+    "originals": [
+      {
+        "figure": 3,
+        "file": "fig3.png",
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1005405.g003",
+        "doi": "https://doi.org/10.1371/journal.pgen.1005405.g003",
+        "license": "CC BY 4.0",
+        "sha256": "329d150a93f115c90f7ed2280100101fe60bac8e5bbd5a2e26b5affcd4480bd8"
+      },
+      {
+        "figure": 5,
+        "file": "fig5.png",
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1005405.g005",
+        "doi": "https://doi.org/10.1371/journal.pgen.1005405.g005",
+        "license": "CC BY 4.0",
+        "sha256": "471d96c71741826ae184644d714f0ad27a4546cac5e974a3fe3b218c4efaed12"
+      },
+      {
+        "figure": 6,
+        "file": "fig6.png",
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1005405.g006",
+        "doi": "https://doi.org/10.1371/journal.pgen.1005405.g006",
+        "license": "CC BY 4.0",
+        "sha256": "7b5abc74e8ad852509dce48808d8d47c1259e98d612ad73b8fa621f091df64fc"
+      },
+      {
+        "figure": 7,
+        "file": "fig7.png",
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1005405.g007",
+        "doi": "https://doi.org/10.1371/journal.pgen.1005405.g007",
+        "license": "CC BY 4.0",
+        "sha256": "2a274ccd7d4229a03da4c4c8ad4c2f3a92ab7af3b8467b3814db9fe4947a57a4"
+      }
+    ],
+    "sourceData": [
+      {
+        "kind": "manuscript",
+        "file": "paper.xml",
+        "url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1005405&type=manuscript",
+        "sha256": "19224675f556c2a9464a64a087776933e7cf736d2aae2fac71f9f6bb866b8f34"
+      },
+      {
+        "kind": "licenseRegistry",
+        "file": "crossref.json",
+        "url": "https://api.crossref.org/works/10.1371/journal.pgen.1005405",
+        "sha256": "881eb8ab60674bd40c98c31427e2433c2f465adda5bab03712ea8dc6606d0c13"
+      }
+    ],
+    "panels": [
+      {
+        "figure": 3,
+        "crop": [
+          0,
+          0,
+          1730,
+          1450
+        ],
+        "place": [
+          14,
+          52,
+          1430,
+          1199
+        ]
+      },
+      {
+        "figure": 5,
+        "crop": [
+          0,
+          0,
+          2054,
+          1712
+        ],
+        "place": [
+          1480,
+          52,
+          1430,
+          1192
+        ]
+      },
+      {
+        "figure": 6,
+        "crop": [
+          0,
+          0,
+          2014,
+          2400
+        ],
+        "place": [
+          14,
+          1342,
+          1430,
+          1704
+        ]
+      },
+      {
+        "figure": 7,
+        "crop": [
+          0,
+          0,
+          2074,
+          2050
+        ],
+        "place": [
+          1480,
+          1342,
+          1430,
+          1413
+        ]
+      }
+    ],
+    "previousTaskSHA256s": {
+      "dnadeep01": "8ab45d0ed1e966c57a7c018b3116eae242e5fb3e9d6e30975e0279604342b5bf",
+      "final98dna01": "05f85e7cab047787869276e416eebe3f940d1103c8487cc8becd7e66615e5a76"
+    },
+    "historicalProjections": [
+      {
+        "id": "dnadeep01",
+        "index": 0,
+        "part": 4,
+        "referenceIndices": []
+      },
+      {
+        "id": "final98dna01",
+        "index": 0,
+        "part": 3,
+        "referenceIndices": []
+      }
+    ]
+  },
+  {
+    "taskId": "ancontrast20-03-quality250",
+    "photo": {
+      "id": "h4293",
+      "kind": "experimental-panel",
+      "composite": true,
+      "compositeSourceIds": [
+        "h301",
+        "h302",
+        "h303"
+      ],
+      "author": "David Kradolfer, Lars Hennig, Claudia Köhler (2013), PLOS Genetics; Yaohua Zhang, Xin Li, Suxin Yang, Xianzhong Feng (2017), Frontiers in Plant Science",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpls.2017.00139",
+      "alt": "Подлинные продольные микроскопические изображения семян Arabidopsis: ранняя стадия независимой серии, четыре сопоставимые стадии и генетические варианты другой работы. Видимый край некоторых препаратов обрезан полем.",
+      "adaptation": "A: Kradolfer et al. Fig.1D left, 6 DAP; B,C,D,E: Zhang et al. Fig.5F,G,I,J (парафиновые срезы около 10 DAP). Отдельные прямоугольные кадры пропорционально масштабированы, добавлены внешние обозначения и перевод; исходные клетки, буквы и реальные белые масштабные черты B–E сохранены. Групповая шкала Fig.1D находится на другом кадре, у A не дорисована.",
+      "width": 1320,
+      "height": 2130,
+      "panels": [
+        {
+          "label": "A · Ранний срез",
+          "x": 0.011363636363636364,
+          "y": 0.004694835680751174,
+          "w": 0.4696969696969697,
+          "h": 0.5201877934272301
+        },
+        {
+          "label": "B · Срез 10 DAP",
+          "x": 0.5075757575757576,
+          "y": 0.004694835680751174,
+          "w": 0.4810606060606061,
+          "h": 0.3126760563380282
+        },
+        {
+          "label": "C · Срез 10 DAP",
+          "x": 0.5075757575757576,
+          "y": 0.3267605633802817,
+          "w": 0.4810606060606061,
+          "h": 0.3126760563380282
+        },
+        {
+          "label": "D · Комплементация",
+          "x": 0.011363636363636364,
+          "y": 0.6610328638497652,
+          "w": 0.4810606060606061,
+          "h": 0.3117370892018779
+        },
+        {
+          "label": "E · Комплементация",
+          "x": 0.5075757575757576,
+          "y": 0.6610328638497652,
+          "w": 0.4810606060606061,
+          "h": 0.3103286384976526
+        }
+      ]
+    },
+    "path": "source/histo/h4293.jpg",
+    "sha256": "e7c7ad0d0cb359a4ffa60d71e6654a11c4eb7dcc3888afa7f39dd22bba849c3a",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1003163.g001",
+        "source": "https://doi.org/10.1371/journal.pgen.1003163",
+        "author": "David Kradolfer, Lars Hennig, Claudia Köhler (2013), PLOS Genetics",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 3054,
+        "height": 3606,
+        "sha256": "7cc88a4356724f0aea534929a54ae259917f4e84a4a56009120280db0a47d8f1"
+      },
+      {
+        "figure": 5,
+        "url": "https://www.frontiersin.org/files/Articles/236150/xml-images/fpls-08-00139-g005.webp",
+        "source": "https://doi.org/10.3389/fpls.2017.00139",
+        "author": "Yaohua Zhang, Xin Li, Suxin Yang, Xianzhong Feng (2017), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2000,
+        "height": 1444,
+        "sha256": "d83081120eb559ba1a7c1f537a2bfe0048c293caeedee6055ed594fca7149363"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1003163&type=manuscript",
+        "source": "https://doi.org/10.1371/journal.pgen.1003163",
+        "license": "CC BY 4.0",
+        "sha256": "4184f357f16f5547c106b0996353643615b75ef0187b1f300d39a7807d51ad36",
+        "sections": "Fig1D, group scale and 6 DAP."
+      },
+      {
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.00139/full",
+        "source": "https://doi.org/10.3389/fpls.2017.00139",
+        "license": "CC BY 4.0",
+        "sha256": "33a7a4d366fffd9a320982b2f93d78347a2627541c12ea87d1d4dbe394856592",
+        "sections": "Fig5F,G,I,J, paraffin ~10 DAP, 100/50µm; publisher HTML explicitly CC BY4.0."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1371/journal.pgen.1003163",
+        "source": "https://doi.org/10.1371/journal.pgen.1003163",
+        "license": "CC BY 4.0",
+        "sha256": "221030822e9179b385c573dced8cb5447a5da2d373e20bf25a34e3562708a4e3",
+        "sections": "Publisher CC BY4.0 record."
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "A",
+        "label": "A · Ранний срез",
+        "originalUrl": "https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1003163.g001",
+        "box": [
+          1788,
+          2520,
+          2415,
+          3598
+        ],
+        "placement": [
+          15,
+          52,
+          620,
+          1066
+        ],
+        "file": "seed-A-f1.png"
+      },
+      {
+        "panel": "B",
+        "label": "B · Срез 10 DAP",
+        "originalUrl": "https://www.frontiersin.org/files/Articles/236150/xml-images/fpls-08-00139-g005.webp",
+        "box": [
+          0,
+          445,
+          397,
+          835
+        ],
+        "placement": [
+          670,
+          52,
+          635,
+          624
+        ],
+        "file": "seed-B-f5.jpg"
+      },
+      {
+        "panel": "C",
+        "label": "C · Срез 10 DAP",
+        "originalUrl": "https://www.frontiersin.org/files/Articles/236150/xml-images/fpls-08-00139-g005.webp",
+        "box": [
+          400,
+          445,
+          797,
+          835
+        ],
+        "placement": [
+          670,
+          738,
+          635,
+          624
+        ],
+        "file": "seed-B-f5.jpg"
+      },
+      {
+        "panel": "D",
+        "label": "D · Комплементация",
+        "originalUrl": "https://www.frontiersin.org/files/Articles/236150/xml-images/fpls-08-00139-g005.webp",
+        "box": [
+          1200,
+          445,
+          1598,
+          835
+        ],
+        "placement": [
+          15,
+          1450,
+          635,
+          622
+        ],
+        "file": "seed-B-f5.jpg"
+      },
+      {
+        "panel": "E",
+        "label": "E · Комплементация",
+        "originalUrl": "https://www.frontiersin.org/files/Articles/236150/xml-images/fpls-08-00139-g005.webp",
+        "box": [
+          1600,
+          445,
+          2000,
+          835
+        ],
+        "placement": [
+          670,
+          1450,
+          635,
+          619
+        ],
+        "file": "seed-B-f5.jpg"
+      }
+    ],
+    "dataConvention": "Точные исходные группы/сроки и масштабные полоски по публикациям. Приближённое измерение только проекции видимого профиля зародыша на срезе. Без реконструкции обрезанного контура, точной плоидности, абсолютного объёма или тканеспецифической причинности из кадра."
   }
 ]

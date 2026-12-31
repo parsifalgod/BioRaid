@@ -1,0 +1,283 @@
+{
+  "revision": {
+    "oldID": "zoo-b613",
+    "newID": "zoo-b613-v249"
+  },
+  "oldSnapshot": {
+    "id": "zoo-b613",
+    "group": "bird",
+    "name": "Перевозчик",
+    "latin": "Actitis hypoleucos",
+    "order": "Ржанкообразные — Charadriiformes",
+    "family": "Бекасовые — Scolopacidae",
+    "genus": "Перевозчики — Actitis",
+    "species": "Перевозчик — Actitis hypoleucos",
+    "images": [
+      {
+        "file": "birds/zoo-b613-a.webp",
+        "view": "Чучело с приподнятым крылом, сбоку",
+        "credit": "Natural History Museum Rotterdam; NMR998900000549; кадрирование/маскировка этикеток, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.gbif.org/occurrence/2570356387",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "correct": false,
+        "label": "Клюв длинный и выгнут вверх, как у шилоклювки",
+        "explanation": "Форма клюва иная."
+      },
+      {
+        "correct": false,
+        "label": "Ноги чрезвычайно длинные, как у ходулочника",
+        "explanation": "У перевозчика ноги относительно короткие."
+      },
+      {
+        "correct": true,
+        "label": "Бурый мелкопёстрый верх и более светлая нижняя сторона",
+        "explanation": "Окраска небольшого околоводного кулика."
+      },
+      {
+        "correct": true,
+        "label": "Клюв тонкий, прямой и умеренной длины",
+        "explanation": "Не столь длинный, как у крупных веретенников."
+      },
+      {
+        "correct": true,
+        "label": "Белая область на боку груди заходит вверх перед сгибом крыла",
+        "explanation": "Это полезное отличие перевозчика от других типичных небольших куликов."
+      }
+    ],
+    "features": [
+      {
+        "correct": false,
+        "label": "У всех куликов с бурым верхом вид определяется по этому цвету",
+        "explanation": "Нужны пропорции тела, рисунок груди или крыла."
+      },
+      {
+        "correct": true,
+        "label": "Для диагностики полезен белый клин в области переднего края сложенного крыла",
+        "explanation": "Рисунок характерен для перевозчиков."
+      },
+      {
+        "correct": false,
+        "label": "Строит плавучее гнездо из водорослей",
+        "explanation": "Обычно гнездится на земле у берега."
+      },
+      {
+        "correct": true,
+        "label": "Часто покачивает заднюю часть тела во время передвижения",
+        "explanation": "Полезный поведенческий признак живой птицы."
+      },
+      {
+        "correct": true,
+        "label": "Кормится у воды и на берегу, добывая беспозвоночных",
+        "explanation": "Использует и наземный корм."
+      }
+    ],
+    "explanation": "Перевозчика характеризуют мелкое тело, относительно короткие ноги, длинноватый хвост и светлый промежуток между бурой грудью и крылом. Для вида необходимо отличать от сходных куликов.",
+    "sources": [
+      {
+        "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 93",
+        "url": "https://djvu.online/file/Rpusx662FHi9B"
+      },
+      {
+        "title": "AviList v2026 — современная систематика птиц",
+        "url": "https://www.avilist.org/checklist/v2026/"
+      },
+      {
+        "title": "Музейный каталог NMR998900000549 (GBIF occurrence 2570356387)",
+        "url": "https://www.gbif.org/occurrence/2570356387"
+      }
+    ],
+    "rankAliases": {
+      "species": [
+        "Перевозчик — Actitis hypoleucus",
+        "Actitis hypoleucus",
+        "Actitis hypoleucos"
+      ]
+    },
+    "kuznetsovPack": true
+  },
+  "priorLedger": {
+    "stationId": "zoo-b613",
+    "historicalName": "Actitis hypoleucus",
+    "modernName": "Actitis hypoleucos",
+    "page": 93,
+    "speciesIdentification": "verified-species",
+    "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+  },
+  "strictCoverageIncrement": 0,
+  "assets": [
+    {
+      "file": "birds/v249-actitis-a.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1810025854",
+      "originalURL": "https://natron.vm.ntnu.no/DataDocumentation/Collection/Fugl__systematisk_samling/Norsk/4306_Strandsnipe.jpg",
+      "catalog": "BIRD-DRY-4306",
+      "country": "Norway",
+      "locality": "Orkdal (punkt midt i kommune)",
+      "eventDate": null,
+      "lifeStage": null,
+      "sex": "Indeterminate",
+      "preparations": "Montert",
+      "occurrenceRemarks": "NTNU/VM/12562/65/901/4306-GRAMS SAMLING",
+      "author": "NTNU University Museum / Per Gätzschmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalSha256": "c3a40880fce72ee6198c244168b4c0cd091d9e68d80c1f0167c7d03de809b767",
+      "sourceSize": [
+        6720,
+        4480
+      ],
+      "cropSource": [
+        930,
+        400,
+        4750,
+        3330
+      ],
+      "outputSize": [
+        1800,
+        1381
+      ],
+      "sha256": "873ef1637c58eb7f00c3dc77c7050789590b466e94902bc0ee5cb2f9ffe17d7c",
+      "bytes": 344920,
+      "specimenGroup": "A",
+      "encode": {
+        "format": "WebP",
+        "lossless": false,
+        "quality": 94,
+        "method": 6,
+        "dimensionsUnchanged": true,
+        "exactSourceCropComparedBeforeEncode": true,
+        "referenceLosslessSha256": "86b45491bd45632f7a410b830c39214a9518601ded1cc2379d899e1cc5072be0",
+        "referenceLosslessBytes": 1882502,
+        "luminanceSSIM": 0.991032,
+        "rgbChannelSSIM": [
+          0.986805,
+          0.989976,
+          0.984537
+        ],
+        "PSNRdB": 44.4481,
+        "methodNote": "SSIM Gaussian sigma1.5, C1/C2 0.01/0.03*255, trim6, standard arithmetic average. Compared decoded lossy to exact reference crop after declared LANCZOS resize, at same dimensions. JPEG source already photographic; derivative is lossy, not pixel identical."
+      }
+    },
+    {
+      "file": "birds/v249-actitis-a-detail.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1810025854",
+      "originalURL": "https://natron.vm.ntnu.no/DataDocumentation/Collection/Fugl__systematisk_samling/Norsk/4306_Strandsnipe.jpg",
+      "catalog": "BIRD-DRY-4306",
+      "country": "Norway",
+      "locality": "Orkdal (punkt midt i kommune)",
+      "eventDate": null,
+      "lifeStage": null,
+      "sex": "Indeterminate",
+      "preparations": "Montert",
+      "occurrenceRemarks": "NTNU/VM/12562/65/901/4306-GRAMS SAMLING",
+      "author": "NTNU University Museum / Per Gätzschmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalSha256": "c3a40880fce72ee6198c244168b4c0cd091d9e68d80c1f0167c7d03de809b767",
+      "sourceSize": [
+        6720,
+        4480
+      ],
+      "cropSource": [
+        2690,
+        1180,
+        4120,
+        2420
+      ],
+      "outputSize": [
+        1430,
+        1240
+      ],
+      "sha256": "df6235529088747ce139dca0b07e328219e4d4ec52b2cb2e05484699a543487e",
+      "bytes": 483020,
+      "specimenGroup": "A",
+      "detailOf": "birds/v249-actitis-a.webp",
+      "encode": {
+        "format": "WebP",
+        "lossless": false,
+        "quality": 94,
+        "method": 6,
+        "dimensionsUnchanged": true,
+        "exactSourceCropComparedBeforeEncode": true,
+        "referenceLosslessSha256": "85a8402c9fb9e45ba9ac737371a0cd7e29db3a617883e410d870b81a3d49f95e",
+        "referenceLosslessBytes": 1761978,
+        "luminanceSSIM": 0.990887,
+        "rgbChannelSSIM": [
+          0.987202,
+          0.989853,
+          0.984095
+        ],
+        "PSNRdB": 42.9518,
+        "methodNote": "SSIM Gaussian sigma1.5, C1/C2 0.01/0.03*255, trim6, standard arithmetic average. Compared decoded lossy to exact reference crop after declared LANCZOS resize, at same dimensions. JPEG source already photographic; derivative is lossy, not pixel identical."
+      }
+    },
+    {
+      "file": "birds/v249-actitis-b.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1810018904",
+      "originalURL": "https://natron.vm.ntnu.no/DataDocumentation/Collection/Fugl__systematisk_samling/Norsk/3747_Strandsnipe.jpg",
+      "catalog": "BIRD-DRY-3747",
+      "country": "Norway",
+      "locality": "Bratsberg",
+      "eventDate": "1900-07-08",
+      "lifeStage": null,
+      "sex": null,
+      "preparations": "Montert",
+      "occurrenceRemarks": "NTNU/VM/12157/65/496/3747-[Locality: bratsberg]1 hann, 3 dununger",
+      "author": "NTNU University Museum / Per Gätzschmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalSha256": "cd388cb56c51c5fa92eb9a10dfc5309b94ce203c62c4c2f2843aee0dc9554112",
+      "sourceSize": [
+        6720,
+        4480
+      ],
+      "cropSource": [
+        1250,
+        330,
+        5200,
+        3660
+      ],
+      "outputSize": [
+        1800,
+        1517
+      ],
+      "sha256": "a0543d3df58fca1484f92b96201bea6ec0a21b2b17e51faf841d81167b23f5ef",
+      "bytes": 498312,
+      "specimenGroup": "B",
+      "encode": {
+        "format": "WebP",
+        "lossless": false,
+        "quality": 94,
+        "method": 6,
+        "dimensionsUnchanged": true,
+        "exactSourceCropComparedBeforeEncode": true,
+        "referenceLosslessSha256": "e5d2ac8c83e75fdfd096b0cdf43b01f8e0bfa09329b9a276ce53e43d3471511f",
+        "referenceLosslessBytes": 2572738,
+        "luminanceSSIM": 0.989684,
+        "rgbChannelSSIM": [
+          0.982839,
+          0.98775,
+          0.975802
+        ],
+        "PSNRdB": 43.6405,
+        "methodNote": "SSIM Gaussian sigma1.5, C1/C2 0.01/0.03*255, trim6, standard arithmetic average. Compared decoded lossy to exact reference crop after declared LANCZOS resize, at same dimensions. JPEG source already photographic; derivative is lossy, not pixel identical."
+      }
+    }
+  ],
+  "archivedAssets": {
+    "birds/zoo-b613-a.webp": "6ea7260702219f0b9fabb922c6469ee8b5acff7a7c4f0be8314917522c40bdd6"
+  },
+  "newUniquePhotographs": 2,
+  "newDerivatives": 1,
+  "scopeLimit": "Natural regular Norwegian fauna, main Orkdal municipality. Exact age/sex/date unknown. Other museum composition 3747, no proof family relation. No worldwide exclusion of A.macularius.",
+  "releaseCompression": {
+    "originalLosslessTotalBytes": 6217218,
+    "compressedTotalBytes": 1326252,
+    "scope": "Only the new v249 derivatives; same exact source crops, resize and output dimensions, lower WebP transport size. Lossy, not pixel identical; source links and original hashes unchanged. No old history, rubric or catalogue count change."
+  }
+}
