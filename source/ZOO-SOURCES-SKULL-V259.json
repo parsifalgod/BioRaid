@@ -1,0 +1,314 @@
+{
+  "stationId": "skull-01",
+  "sameStationKey": true,
+  "strictCoverageIncrement": 0,
+  "newMuseumVouchers": 0,
+  "newIndependentPhotos": 1,
+  "newDerivatives": 1,
+  "priorSnapshot": {
+    "id": "skull-01",
+    "group": "skull",
+    "name": "Горностай",
+    "latin": "Mustela erminea",
+    "acceptedNames": [
+      "горностай",
+      "куньи",
+      "куница горностай",
+      "Mustela erminea",
+      "Mustela",
+      "род Mustela",
+      "ласки"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "lower": [
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    "diet": "Хищное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные"
+    ],
+    "images": [
+      {
+        "file": "skulls/s01a.webp",
+        "view": "Сбоку (другой экземпляр)",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.8778.a_lat_-_Mustela_erminea_Linnaeus_-_skull.jpeg",
+        "credit": "Naturalis Biodiversity Center / Wikimedia Commons; перекодировано в WebP для тренажёра",
+        "license": "CC0; обрезаны этикетки, мерная шкала отсутствует",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "skulls/s01b.webp",
+        "view": "Спереди (другой экземпляр)",
+        "url": "https://commons.wikimedia.org/wiki/File:Mustela_erminea_01_MWNH_382e.jpg",
+        "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+        "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "traits": [
+      {
+        "label": "Выражены клыки",
+        "correct": true,
+        "explanation": "Они удерживают добычу."
+      },
+      {
+        "label": "Длинная диастема с отсутствующими клыками",
+        "correct": false,
+        "explanation": "Диастема грызунов здесь отсутствует."
+      },
+      {
+        "label": "Редукция задних жевательных зубов",
+        "correct": true,
+        "explanation": "Режущая функция преобладает."
+      }
+    ],
+    "features": [],
+    "explanation": "У горностая 34 постоянных зуба. Небольшой вытянутый череп, низкая мозговая коробка, выраженные клыки, режущие щёчные зубы. Как у других мелких куньих, верхний M1 невелик, а нижний M2 редуцирован. Основу питания составляют мелкие позвоночные. Без масштаба и сравнительной коллекции точное различение мелких видов Mustela по этим ракурсам затруднено; семейство «куньи» здесь засчитывается.\nНа фотографиях два разных музейных экземпляра. Уточнить вид помогают морфометрия, размеры и внешние признаки; род Mustela принимается.",
+    "sources": [
+      {
+        "title": "Animal Diversity Web: описание вида",
+        "url": "https://animaldiversity.org/accounts/Mustela_erminea/"
+      },
+      {
+        "title": "Skulls of Alaskan Mammals, University of Arizona",
+        "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Skulls%20of%20Alaskan%20Mammals%20Teacher%20Guide.pdf"
+      },
+      {
+        "title": "Источник фотографий: Сбоку (другой экземпляр)",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.8778.a_lat_-_Mustela_erminea_Linnaeus_-_skull.jpeg"
+      },
+      {
+        "title": "Источник фотографий: Спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Mustela_erminea_01_MWNH_382e.jpg"
+      },
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 151 (исторический таксон)",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Проверка нормативной зубной формулы / морфологии",
+        "url": "https://newsreleasearchive.adfg.alaska.gov/static/education/educators/curricula/pdfs/skulls.pdf#page=54"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Mustela erminea"
+  },
+  "updatedStation": {
+    "id": "skull-01",
+    "group": "skull",
+    "name": "Горностай",
+    "latin": "Mustela erminea",
+    "acceptedNames": [
+      "горностай",
+      "куньи",
+      "куница горностай",
+      "Mustela erminea",
+      "Mustela",
+      "род Mustela",
+      "ласки"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "lower": [
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    "diet": "Хищное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные"
+    ],
+    "images": [
+      {
+        "file": "skulls/s01a.webp",
+        "view": "А · сбоку, без масштаба",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.8778.a_lat_-_Mustela_erminea_Linnaeus_-_skull.jpeg",
+        "credit": "Naturalis Biodiversity Center / Wikimedia Commons; перекодировано в WebP для тренажёра",
+        "license": "CC0; обрезаны этикетки, мерная шкала отсутствует",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "skulls/s01b.webp",
+        "view": "Б · спереди, отдельный музейный экземпляр",
+        "url": "https://commons.wikimedia.org/wiki/File:Mustela_erminea_01_MWNH_382e.jpg",
+        "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+        "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "skulls/v259-stoat-palate.webp",
+        "url": "https://www.gbif.org/occurrence/2432524184",
+        "originalUrl": "https://medialib.naturalis.nl/file/id/ZMA.MAM.8778.a_pal/format/large",
+        "credit": "Naturalis Biodiversity Center / ZMA.MAM.8778.a; автор изображения отдельно не назван в GBIF; кадрирование этикеток и фона, масштаб сохранён; CC0",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceSha256": "7d79ef9dde6b99c431b7c2201f1e7b153611a7a8e720edac09625554b923dba9",
+        "view": "А · основание черепа и отделённая нижняя челюсть, масштаб",
+        "specimen": true
+      }
+    ],
+    "traits": [
+      {
+        "label": "Выражены клыки",
+        "correct": true,
+        "explanation": "Они удерживают добычу."
+      },
+      {
+        "label": "Длинная диастема с отсутствующими клыками",
+        "correct": false,
+        "explanation": "Диастема грызунов здесь отсутствует."
+      },
+      {
+        "label": "Редукция задних жевательных зубов",
+        "correct": true,
+        "explanation": "Режущая функция преобладает."
+      }
+    ],
+    "features": [],
+    "explanation": "Два старых музейных препарата остаются в задании. А — Naturalis ZMA.MAM.8778.a, самец из Баккума (Waterleidingduinen, Нидерланды), 15.06.1965; первый снимок — боковой, третий — основание черепа и отделённая нижняя челюсть, теперь с исходной миллиметровой шкалой. Б — независимый экземпляр MWNH 382e из Museum Wiesbaden, фронтальный ракурс без масштаба. Не объединяй их размеры и детали как одну особь. На новом ракурсе А видны резцы спереди, крупные клыки, режущий верхний P4 и отдельный более мелкий верхний M1 за ним; на нижней зубной дуге позади большого M1 различима маленькая коронка M2. В заднем отделе черепа имеются повреждения, часть коронок перекрывается; не выдаём изображение за подтверждённый индивидуальный подсчёт всех зубов. Типичная формула взрослых горностаев: I3/3 C1/1 P3/3 M1/2 = 34. Такая формула встречается у нескольких видов мелких ласок; у других куньих число премоляров и моляров может отличаться. Она не доказывает конкретный вид или единую формулу всего семейства. Сохраняется прежний ключ рода Mustela (также прежний допустимый ответ «куньи»); для надёжного разделения горностая, ласки и близких видов нужны дополнительные диагностические измерения и сравнительный материал, даже при известном масштабе одного экземпляра. Выраженные клыки и режущая пара верхнего P4 и нижнего M1 согласуются с хищным питанием, прежде всего мелкими позвоночными. Каталожное видовое имя не является самостоятельным доказательством диагноза по фото.",
+    "sources": [
+      {
+        "title": "Animal Diversity Web: описание вида",
+        "url": "https://animaldiversity.org/accounts/Mustela_erminea/"
+      },
+      {
+        "title": "Skulls of Alaskan Mammals, University of Arizona",
+        "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Skulls%20of%20Alaskan%20Mammals%20Teacher%20Guide.pdf"
+      },
+      {
+        "title": "Источник фотографий: Сбоку (другой экземпляр)",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.8778.a_lat_-_Mustela_erminea_Linnaeus_-_skull.jpeg"
+      },
+      {
+        "title": "Источник фотографий: Спереди",
+        "url": "https://commons.wikimedia.org/wiki/File:Mustela_erminea_01_MWNH_382e.jpg"
+      },
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 151 (исторический таксон)",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Проверка нормативной зубной формулы / морфологии",
+        "url": "https://newsreleasearchive.adfg.alaska.gov/static/education/educators/curricula/pdfs/skulls.pdf#page=54"
+      },
+      {
+        "title": "Naturalis ZMA.MAM.8778.a, GBIF: точный музейный ваучер, оба ракурса CC0",
+        "url": "https://www.gbif.org/occurrence/2432524184"
+      },
+      {
+        "title": "Naturalis: новый нёбный ракурс и отделённая нижняя челюсть, исходное фото CC0",
+        "url": "https://medialib.naturalis.nl/file/id/ZMA.MAM.8778.a_pal/format/large"
+      },
+      {
+        "title": "MITECO, национальный атлас млекопитающих Испании: Mustela erminea, формула 34",
+        "url": "https://portal-miteco-stage.adobecqms.net/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/ieet_mami_mustela_erminea_tcm30-99834.pdf#page=1"
+      },
+      {
+        "title": "Сравнительное первичное исследование Mustela: нижний M2 у M. erminea и M. nivalis; вариация в роде",
+        "url": "https://doi.org/10.1002/ece3.9944"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Mustela erminea",
+    "formulaContext": "А: боковой и нёбный ракурсы одного препарата. Б: отдельный музейный экземпляр. На снимках есть повреждения и не все границы коронок читаются одинаково хорошо. Укажи типичную полную формулу взрослых представителей распознанной группы, а не только число видимых зубов."
+  },
+  "gradingInvariant": {
+    "id": "skull-01",
+    "name": "Горностай",
+    "latin": "Mustela erminea",
+    "group": "skull",
+    "acceptedNames": [
+      "горностай",
+      "куньи",
+      "куница горностай",
+      "Mustela erminea",
+      "Mustela",
+      "род Mustela",
+      "ласки"
+    ],
+    "formula": {
+      "upper": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "lower": [
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    "formulaAlternatives": null,
+    "diet": "Хищное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные"
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Mustela erminea",
+    "studyOnly": null,
+    "referenceAfterIdentity": null,
+    "retired": null,
+    "revisionOf": null
+  },
+  "unchangedOldImageHashes": {
+    "skulls/s01a.webp": "99c231bc0829771df962df401c1d8a7911394e3d511c7338c463d9b398f93104",
+    "skulls/s01b.webp": "78184b85af98cb9955a50ae3669d72ed43de74bcf6ebd9cb8b52659c8e13a2c9"
+  },
+  "asset": {
+    "file": "skulls/v259-stoat-palate.webp",
+    "sha256": "a298624be23361cb5053cb657f401319adb211888fd0b613b24f2f6f1989576a",
+    "bytes": 329032,
+    "originalUrl": "https://medialib.naturalis.nl/file/id/ZMA.MAM.8778.a_pal/format/large",
+    "sourceSha256": "7d79ef9dde6b99c431b7c2201f1e7b153611a7a8e720edac09625554b923dba9",
+    "sourceDimensions": [
+      1536,
+      1920
+    ],
+    "crop": [
+      0,
+      620,
+      1030,
+      923
+    ],
+    "size": [
+      1030,
+      303
+    ],
+    "encoding": "lossless WebP, exact original crop RGB, no resizing or anatomy modifications",
+    "credit": "Naturalis Biodiversity Center / ZMA.MAM.8778.a; автор изображения отдельно не назван в GBIF; кадрирование этикеток и фона, масштаб сохранён; CC0",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://www.gbif.org/occurrence/2432524184",
+    "sameVoucher": "ZMA.MAM.8778.a (old first photo s01a); second old image MWNH382e independent",
+    "recordSHA256": "eea74ca8c4f0b460bb71373e2e10d94e7a72810779caefd3a8260706d83405b2"
+  },
+  "audit": "Same existing ZMA.MAM.8778.a voucher, one new distinct palatal image; B remains independent MWNH382e. No new taxonomy, score, station, or coverage. Norm 34 not count of preserved crowns."
+}
