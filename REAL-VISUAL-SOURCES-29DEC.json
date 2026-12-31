@@ -14888,5 +14888,764 @@
       }
     ],
     "dataConvention": "Реальные микро-КТ и СЭМ опубликованного исследования; размеры из текста источника, отдельное измерение Б по оригинальному масштабному отрезку (приближённое). Расчёт площади — только явно заданная авторская модель. Ключ — авторский ограниченный тремя образцами; исходные названия в обратной связи; не официальные задачи или баллы."
+  },
+  {
+    "taskId": "realplant247-xylem-resistance",
+    "photo": {
+      "id": "h4286",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Valérie Lefebvre et al. (2011), PLOS ONE",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0016645",
+      "alt": "Подлинные панели исследования Arabidopsis: концентрация абсцизовой кислоты, фенотипы и тепловые изображения генотипов, обезвоживание отделённых розеток, гидравлические параметры корней, микрофотографии поперечных срезов гипокотиля.",
+      "adaptation": "I Fig.1; II Fig.2; III Fig.3; IV Fig.4A,B раздельно в один ряд; V Fig.4C с исходной легендой; VI Fig.7A (поперечные срезы гипокотилей). Кадрированы отдельные панели, изменены компоновка, размер и внешние заголовки; наблюдения, подписи, шкалы и исходные цвета сохранены. Fig.6 не использована из-за расхождения подписей колонок внутри изображения с описанием.",
+      "width": 1240,
+      "height": 3690,
+      "panels": [
+        {
+          "label": "I · АБК",
+          "x": 0.012096774193548387,
+          "y": 0.0027100271002710027,
+          "w": 0.4717741935483871,
+          "h": 0.1772357723577236
+        },
+        {
+          "label": "II · Ген ost1",
+          "x": 0.012096774193548387,
+          "y": 0.1856368563685637,
+          "w": 0.47580645161290325,
+          "h": 0.37642276422764226
+        },
+        {
+          "label": "III · Ген aba3",
+          "x": 0.5080645161290323,
+          "y": 0.1856368563685637,
+          "w": 0.4798387096774194,
+          "h": 0.4170731707317073
+        },
+        {
+          "label": "IV · Корень",
+          "x": 0.012096774193548387,
+          "y": 0.613279132791328,
+          "w": 0.9758064516129032,
+          "h": 0.13008130081300814
+        },
+        {
+          "label": "V · Lpr медианы",
+          "x": 0.0967741935483871,
+          "y": 0.7474254742547426,
+          "w": 0.8064516129032258,
+          "h": 0.24525745257452575
+        },
+        {
+          "label": "VI · Срезы",
+          "x": 0.5,
+          "y": 0.0027100271002710027,
+          "w": 0.4879032258064516,
+          "h": 0.07371273712737128
+        }
+      ]
+    },
+    "path": "source/histo/h4286.jpg",
+    "sha256": "8a27ff43618c8012ce53acc428a43bd1f6ae32042fa70980b745c91d4cfef8ff",
+    "originals": [
+      {
+        "figure": 1,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g001",
+        "source": "https://doi.org/10.1371/journal.pone.0016645",
+        "author": "Valérie Lefebvre et al. (2011), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 900,
+        "height": 941,
+        "sha256": "78c84aedd49f12430069b8cc64a90fd2080913336b96837bc0e8325553ccd3b0"
+      },
+      {
+        "figure": 2,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g002",
+        "source": "https://doi.org/10.1371/journal.pone.0016645",
+        "author": "Valérie Lefebvre et al. (2011), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 945,
+        "height": 2157,
+        "sha256": "14ef89887c4551f0770c388be1f0023c4f60b55819613e038f89a8571793099d"
+      },
+      {
+        "figure": 3,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g003",
+        "source": "https://doi.org/10.1371/journal.pone.0016645",
+        "author": "Valérie Lefebvre et al. (2011), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 985,
+        "height": 2479,
+        "sha256": "5ef7ec393e17bb2278477dbae16b7176410ae2b24f4c2839b055a2b447747767"
+      },
+      {
+        "figure": 4,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g004",
+        "source": "https://doi.org/10.1371/journal.pone.0016645",
+        "author": "Valérie Lefebvre et al. (2011), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 970,
+        "height": 2232,
+        "sha256": "624534de50b46eea1c67303c9657009e2e2744239b3cdedcb03b4609e93610b5"
+      },
+      {
+        "figure": 7,
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g007",
+        "source": "https://doi.org/10.1371/journal.pone.0016645",
+        "author": "Valérie Lefebvre et al. (2011), PLOS ONE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1892,
+        "height": 1543,
+        "sha256": "345e1a5b1c2b935b9d5defc3b44c2e2606c43a42009fd85717cfb229729b5bfd"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0016645&type=manuscript",
+        "source": "https://doi.org/10.1371/journal.pone.0016645",
+        "license": "CC BY 4.0",
+        "sha256": "2f67751054f895b5c59840cbcb30161aa72bb891de40aeebe00b0d772b258b6c",
+        "sections": "Table1, Fig1–4,7 and Methods."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0016645",
+        "source": "https://doi.org/10.1371/journal.pone.0016645",
+        "license": "CC BY 4.0",
+        "sha256": "6bbabc543c5363e731dd923551e75a1195cc8e8a6eeadd503aa341a23d9f12ea",
+        "sections": "Publisher-deposited license URL CC BY4.0."
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "figure": 1,
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g001",
+        "box": [
+          0,
+          0,
+          900,
+          941
+        ],
+        "placement": [
+          15,
+          52,
+          585,
+          612
+        ]
+      },
+      {
+        "figure": 7,
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g007",
+        "box": [
+          0,
+          0,
+          1892,
+          718
+        ],
+        "placement": [
+          620,
+          52,
+          605,
+          230
+        ]
+      },
+      {
+        "figure": 2,
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g002",
+        "box": [
+          0,
+          0,
+          945,
+          2157
+        ],
+        "placement": [
+          15,
+          727,
+          590,
+          1347
+        ]
+      },
+      {
+        "figure": 3,
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g003",
+        "box": [
+          0,
+          0,
+          985,
+          2479
+        ],
+        "placement": [
+          630,
+          727,
+          595,
+          1497
+        ]
+      },
+      {
+        "figure": 4,
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g004",
+        "box": [
+          0,
+          0,
+          970,
+          720
+        ],
+        "placement": [
+          15,
+          2305,
+          590,
+          438
+        ]
+      },
+      {
+        "figure": 4,
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g004",
+        "box": [
+          0,
+          720,
+          970,
+          1395
+        ],
+        "placement": [
+          630,
+          2305,
+          595,
+          414
+        ]
+      },
+      {
+        "figure": 4,
+        "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0016645.g004",
+        "box": [
+          0,
+          1395,
+          970,
+          2232
+        ],
+        "placement": [
+          120,
+          2800,
+          1000,
+          863
+        ]
+      }
+    ],
+    "dataConvention": "Published graph readouts approximate, independent pixel audit: Fig4C y0≈1963, y250≈1515.5, red WT1752.0, esk1-1 1932.5, esk1-5 1936.0; Lpr medians 117.877,17.039,15.084. Table1 exact max radii 10.16,7.00,6.81 μm. Source data plotted, no invented raw sample values. Fig2C and Fig3C descriptive normalized phenotype index difference, no statistical comparison. Explicit model minimum residual, not measured radial resistance."
+  },
+  {
+    "taskId": "realeco247-galapagos-cascade",
+    "photo": {
+      "id": "h4287",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "J. D. Witman, F. Smith, M. Novak (2017)",
+      "url": "https://doi.org/10.1371/journal.pone.0175705",
+      "alt": "Подлинные подводные фотографии ежей, выеденного субстрата, рыбы-спинорога рядом с клетками; исходные графики выживания, численности, выедания и таблица коэффициентов.",
+      "adaptation": "Рисунки 1–4 и таблица 1 целиком; из рис. 5 выделена панель A. Пропорциональное уменьшение и JPEG, добавлены только русские заголовки. Исходные данные, оси, подписи и фотографии сохранены. Реестр DOI подтверждает CC BY 4.0.",
+      "width": 2960,
+      "height": 2520,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.004054,
+          "y": 0.019048,
+          "w": 0.337838,
+          "h": 0.420238
+        },
+        {
+          "label": "II",
+          "x": 0.351351,
+          "y": 0.019048,
+          "w": 0.35473,
+          "h": 0.330952
+        },
+        {
+          "label": "III",
+          "x": 0.351351,
+          "y": 0.372222,
+          "w": 0.335473,
+          "h": 0.269841
+        },
+        {
+          "label": "IV",
+          "x": 0.716216,
+          "y": 0.019048,
+          "w": 0.273649,
+          "h": 0.796032
+        },
+        {
+          "label": "V",
+          "x": 0.004054,
+          "y": 0.459524,
+          "w": 0.337838,
+          "h": 0.274206
+        },
+        {
+          "label": "VI",
+          "x": 0.004054,
+          "y": 0.761111,
+          "w": 0.702703,
+          "h": 0.223016
+        }
+      ]
+    },
+    "sha256": "1d0236f9ae45fc3b24f108dfffba6f06deeac7c8854fefcaaadbf0a0871b7304",
+    "path": "source/histo/h4287.jpg",
+    "originals": [
+      {
+        "kind": "fig",
+        "figure": 1,
+        "file": "fig1.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0175705.g001",
+        "doi": "https://doi.org/10.1371/journal.pone.0175705.g001",
+        "license": "CC BY 4.0",
+        "sha256": "4ef6ed57b028f1344490791f3cc4ed683a5e43b6107810941c798ebb51996d8f"
+      },
+      {
+        "kind": "fig",
+        "figure": 2,
+        "file": "fig2.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0175705.g002",
+        "doi": "https://doi.org/10.1371/journal.pone.0175705.g002",
+        "license": "CC BY 4.0",
+        "sha256": "fcd76c02ea2b167e79e3fa1d0ba27a91efad5b5916f0c64e97a945d04add8f74"
+      },
+      {
+        "kind": "fig",
+        "figure": 3,
+        "file": "fig3.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0175705.g003",
+        "doi": "https://doi.org/10.1371/journal.pone.0175705.g003",
+        "license": "CC BY 4.0",
+        "sha256": "ad06a22ea0b850fa4b2e97a723df7e1daeb90d4f82f66c08bc527f392e520e6f"
+      },
+      {
+        "kind": "fig",
+        "figure": 4,
+        "file": "fig4.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0175705.g004",
+        "doi": "https://doi.org/10.1371/journal.pone.0175705.g004",
+        "license": "CC BY 4.0",
+        "sha256": "47ffb02ac62271c7b485ab9e5d478acd445fab988304239535a6b691b34c73ec"
+      },
+      {
+        "kind": "fig",
+        "figure": 5,
+        "file": "fig5.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0175705.g005",
+        "doi": "https://doi.org/10.1371/journal.pone.0175705.g005",
+        "license": "CC BY 4.0",
+        "sha256": "dd68799aacaa8e5f86e3287520395eedef4afd59b451a2420686b1859625c04e"
+      },
+      {
+        "kind": "table",
+        "figure": 1,
+        "file": "table1.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0175705.t001",
+        "doi": "https://doi.org/10.1371/journal.pone.0175705.t001",
+        "license": "CC BY 4.0",
+        "sha256": "7ab54e748b28d0c31c96268406673492ffcf6d3b1bfcebb8dc17d3c2fb752005"
+      }
+    ],
+    "sourceData": [
+      {
+        "kind": "manuscript",
+        "file": "paper.xml",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0175705&type=manuscript",
+        "sha256": "acc3942b1eda18cae4fd75764d45ac614c54815c2988f2002a7bde06a20a88c2"
+      },
+      {
+        "kind": "licenseRegistry",
+        "file": "crossref.json",
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0175705",
+        "sha256": "4033731bff03b51d298ecf084d969dbb165dd3b2f7989acbc74bf8cfcdfae620"
+      },
+      {
+        "kind": "validatedGrazingData",
+        "file": "grazing.csv",
+        "url": "https://datadocs.bco-dmo.org/file/yppz4RVUNQKDW1/urchin_grazing.csv",
+        "doi": "https://doi.org/10.26008/1912/bco-dmo.635717.1",
+        "license": "CC BY 4.0",
+        "author": "J. D. Witman, F. Smith, version 1 (2016-01-19)",
+        "sha256": "67fc18b313836b58ea042b077e059b2c0b950618c05c58cc7120c91b6b433227"
+      },
+      {
+        "kind": "observationTimes",
+        "file": "table2.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0175705.t002",
+        "sha256": "242ed985962d107ef7486d125797dfa65e8b1af62dedcc4a6df55ec7c7ad77fb"
+      }
+    ],
+    "panels": [
+      {
+        "kind": "fig",
+        "figure": 1,
+        "crop": [
+          0,
+          0,
+          1050,
+          1112
+        ],
+        "place": [
+          12,
+          48,
+          1000,
+          1059
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 2,
+        "crop": [
+          0,
+          0,
+          1608,
+          1277
+        ],
+        "place": [
+          1040,
+          48,
+          1050,
+          834
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 3,
+        "crop": [
+          0,
+          0,
+          993,
+          680
+        ],
+        "place": [
+          1040,
+          938,
+          993,
+          680
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 4,
+        "crop": [
+          0,
+          0,
+          872,
+          2160
+        ],
+        "place": [
+          2120,
+          48,
+          810,
+          2006
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 5,
+        "crop": [
+          0,
+          0,
+          1649,
+          1140
+        ],
+        "place": [
+          12,
+          1158,
+          1000,
+          691
+        ]
+      },
+      {
+        "kind": "table",
+        "figure": 1,
+        "crop": [
+          0,
+          0,
+          2250,
+          608
+        ],
+        "place": [
+          12,
+          1918,
+          2080,
+          562
+        ]
+      }
+    ]
+  },
+  {
+    "taskId": "invnew13-real248",
+    "previousTaskId": "invnew13",
+    "previousTaskSHA256": "1aad723efe18cb512415f64535b5546c426d38c893156bd834b00cc72ba149d3",
+    "photo": {
+      "id": "h4288",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "E. Maldonado, E. Rangel-Huerta, R. González-Gómez, G. Fajardo-Alvarado, P. S. Morillo-Velarde (2019), рис. 3; M. Y. Hu, P.-H. Sung, Y.-J. Guh, J.-R. Lee, P.-P. Hwang, D. Weihrauch, Y.-C. Tseng (2017), рис. 1B,C, 2C, 6A,B",
+      "url": "https://doi.org/10.1242/bio.046086",
+      "alt": "Подлинные микроснимки эмбриона осьминога, графики измерений на взрослом животном и изолированной жабре, иммунофлуоресцентные срезы жабры с контролями.",
+      "adaptation": "Эмбриональные кадры A–J из оригинального рис. 3; подписи фаз в правом поле удалены кадрированием, все исходные метки, стрелки и шкалы сохранены. Из другой статьи только собственные графики 1B,C и 2C, срезы 6A,B с контролями; не включён рис. 1A, адаптированный авторами после Potts (1965), и необсуждаемый в задаче Western blot 6C. Фото и графики не перерисованы; компоновка и JPEG без увеличения. Два разных вида и исследования; оба VoR CC BY4.0.",
+      "width": 2050,
+      "height": 1510,
+      "panels": [
+        {
+          "label": "I A–B",
+          "x": 0.004878,
+          "y": 0.02649,
+          "w": 0.354634,
+          "h": 0.198675
+        },
+        {
+          "label": "I C–D",
+          "x": 0.004878,
+          "y": 0.227815,
+          "w": 0.289268,
+          "h": 0.184768
+        },
+        {
+          "label": "I E–F",
+          "x": 0.004878,
+          "y": 0.415232,
+          "w": 0.290244,
+          "h": 0.181457
+        },
+        {
+          "label": "I G–H",
+          "x": 0.004878,
+          "y": 0.599338,
+          "w": 0.289756,
+          "h": 0.184768
+        },
+        {
+          "label": "I I–J",
+          "x": 0.004878,
+          "y": 0.786755,
+          "w": 0.290732,
+          "h": 0.188079
+        },
+        {
+          "label": "II B–C",
+          "x": 0.366829,
+          "y": 0.02649,
+          "w": 0.307317,
+          "h": 0.502649
+        },
+        {
+          "label": "III C",
+          "x": 0.366829,
+          "y": 0.568212,
+          "w": 0.307317,
+          "h": 0.282119
+        },
+        {
+          "label": "IV A–B",
+          "x": 0.681951,
+          "y": 0.02649,
+          "w": 0.312195,
+          "h": 0.522517
+        }
+      ]
+    },
+    "sha256": "b9a8aeb59a3ac0df5e7eb42dfc2e2dfab57f430b4257f3beeb59e4f6a523bef9",
+    "path": "source/histo/h4288.jpg",
+    "originals": [
+      {
+        "file": "bios3.jpg",
+        "figure": 3,
+        "doi": "https://doi.org/10.1242/bio.046086",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6899024.1/biolopen-8-046086-g3.jpg",
+        "license": "CC BY 4.0",
+        "sha256": "836d29f026caf1848c1472e769585812a97e2a5a60fa011b1315e39b0f484fd7",
+        "size": [
+          727,
+          1420
+        ]
+      },
+      {
+        "file": "adult01.jpg",
+        "figure": 1,
+        "doi": "https://doi.org/10.3389/fphys.2017.00162",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5357659.1/fphys-08-00162-g0001.jpg",
+        "license": "CC BY 4.0",
+        "sha256": "8adcaaf7f543be04593792a06052986f39299466aba9c6cb6f099654e73d665f",
+        "size": [
+          630,
+          1249
+        ]
+      },
+      {
+        "file": "adult02.jpg",
+        "figure": 2,
+        "doi": "https://doi.org/10.3389/fphys.2017.00162",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5357659.1/fphys-08-00162-g0002.jpg",
+        "license": "CC BY 4.0",
+        "sha256": "0155415a68f92bf5c8ff46d29eec24c14ba8383856f46cc18151417c39d00134",
+        "size": [
+          630,
+          1187
+        ]
+      },
+      {
+        "file": "adult06.jpg",
+        "figure": 6,
+        "doi": "https://doi.org/10.3389/fphys.2017.00162",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5357659.1/fphys-08-00162-g0006.jpg",
+        "license": "CC BY 4.0",
+        "sha256": "0c4384e92460fa47c1268a2912e3b1437ae003a59cf13e4fc73302ad796abaf3",
+        "size": [
+          640,
+          1136
+        ]
+      }
+    ],
+    "sourceData": [
+      {
+        "file": "biopmc2.xml",
+        "kind": "VoR JATS XML, text and article rights",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6899024.1/PMC6899024.1.xml",
+        "sha256": "3c7cf7a453269ccf46a389c12cabaa86d9a26a27c8fdb416bc7459ae88aafe3d"
+      },
+      {
+        "file": "adult.xml",
+        "kind": "VoR JATS XML, text and article rights",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5357659.1/PMC5357659.1.xml",
+        "sha256": "6e0d7c8c5d5405e7b7d02e8afddef22c0f016bad14cecc0ef10741876972d8e6"
+      }
+    ],
+    "panels": [
+      {
+        "original": "bios3.jpg",
+        "crop": [
+          0,
+          0,
+          727,
+          300
+        ],
+        "place": [
+          10,
+          40,
+          727,
+          300
+        ]
+      },
+      {
+        "original": "bios3.jpg",
+        "crop": [
+          0,
+          301,
+          593,
+          580
+        ],
+        "place": [
+          10,
+          344,
+          593,
+          279
+        ]
+      },
+      {
+        "original": "bios3.jpg",
+        "crop": [
+          0,
+          581,
+          595,
+          855
+        ],
+        "place": [
+          10,
+          627,
+          595,
+          274
+        ]
+      },
+      {
+        "original": "bios3.jpg",
+        "crop": [
+          0,
+          856,
+          594,
+          1135
+        ],
+        "place": [
+          10,
+          905,
+          594,
+          279
+        ]
+      },
+      {
+        "original": "bios3.jpg",
+        "crop": [
+          0,
+          1136,
+          596,
+          1420
+        ],
+        "place": [
+          10,
+          1188,
+          596,
+          284
+        ]
+      },
+      {
+        "original": "adult01.jpg",
+        "crop": [
+          0,
+          490,
+          630,
+          1249
+        ],
+        "place": [
+          752,
+          40,
+          630,
+          759
+        ]
+      },
+      {
+        "original": "adult02.jpg",
+        "crop": [
+          0,
+          761,
+          630,
+          1187
+        ],
+        "place": [
+          752,
+          858,
+          630,
+          426
+        ]
+      },
+      {
+        "original": "adult06.jpg",
+        "crop": [
+          0,
+          0,
+          640,
+          789
+        ],
+        "place": [
+          1398,
+          40,
+          640,
+          789
+        ]
+      }
+    ]
   }
 ]

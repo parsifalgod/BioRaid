@@ -1,7 +1,7 @@
 import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
 const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8'),clip=(a,b)=>{const i=h.indexOf(a),j=h.indexOf(b,i+a.length);assert(i>=0&&j>i);return h.slice(i,j)};
 const data=JSON.parse(clip('const data22=',';\n').slice('const data22='.length)),q=data.tasks.find(t=>t.id==='qualitycarbon27-01');assert(q?.drawAll&&q.networks);
-const fn=[clip('const valences=','function standard(id)'),clip('function hydrogens(','function formula('),clip('const blankGraph=','let edit;'),clip('const graphNow=','function chemSay('),clip('function remember(){','function boardControls31('),clip('function changed(){','function chemAct('),clip('function setupBoard(){','// Контракты с однократным расчётом.'),clip('function draftChange22(){','function nextRaid31('),clip('const net22=','function afterFlow22('),clip('function openSketch22(','function moduleArt3(')].join('\n');
+const fn=[clip('const valences=','function standard(id)'),clip('function hydrogens(','function formula('),clip('const blankGraph=','let edit;'),clip('const graphNow=','function chemSay('),clip('function remember(){','function boardControls31('),clip('function changed(){','function chemAct('),clip('function setupBoard(){','// Контракты с однократным расчётом.'),clip('function knownCheckedChem247(','function nextRaid31('),clip('const net22=','function afterFlow22('),clip('function openSketch22(','function moduleArt3(')].join('\n');
 const graph=(a=[],e=[])=>({a,e}),atom=(t,x,y)=>({t,x,y});
 function fixture({exam=true,mode='draw',g=graph(),saved=true,saveOK=true,previous=false,thumbInvoker=false,thumbAfter=true}={}){
  const n={kind:'mol',id:1,mode,name:'legacy',g:structuredClone(g)},work22={fields:{},units:{},net:{nodes:[n],edges:[],next:2},checked:true,...(previous?{lastSubmission:'old-signature'}:{})},e={ids:[q.id],saved:saved?{[q.id]:true}:{},drafts:{[q.id]:work22}},out={dataset:{previous:'0'}},summaries=[{textContent:'Разбор'}];
@@ -12,7 +12,7 @@ function fixture({exam=true,mode='draw',g=graph(),saved=true,saveOK=true,previou
  const ctx=vm.createContext({edit:null,flowUI:{selected:1,tool:'select',undo:[]},case22:q,work22,examMode22:exam,
   document:{activeElement:{closest:s=>s==='.zThumb'&&thumbInvoker?{}:null}},$:k=>nodes[k],$$:()=>summaries,
   button22:()=>'',bxBtn:()=>'',boardControls31:()=>'',safe:String,setupBoard(){calls.setup++},paintBoard(){calls.paint++},chemSay:(msg='')=>messages.push(msg),save(){calls.save++;return saveOK},notify:m=>notices.push(m),
-  exam28:()=>e,updateExamNav116:(arg,id)=>{assert.equal(arg,e);assert.equal(id,q.id);calls.nav++},showFeedback28:(task,prior)=>{assert.equal(task,q);assert.equal(prior,true);calls.feedback++;out.dataset.previous='1'},flowPanel(){calls.panel++},chemAct:k=>{throw Error('unexpected command '+k)},
+  signature28:(q,w)=>JSON.stringify([w.fields,w.units,q.networks?w.net:null]),studioState:{done:{[q.id]:true}},exam28:()=>e,updateExamNav116:(arg,id)=>{assert.equal(arg,e);assert.equal(id,q.id);calls.nav++},showFeedback28:(task,prior)=>{assert.equal(task,q);assert.equal(prior,true);calls.feedback++;out.dataset.previous='1'},flowPanel(){calls.panel++},chemAct:k=>{throw Error('unexpected command '+k)},
   DOMPoint:class{constructor(x,y){this.x=x;this.y=y}matrixTransform(){return this}}
  });
  // Actual editor pointer handlers and change pathways; only DOM rendering/storage are mocked.

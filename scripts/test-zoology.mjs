@@ -21,7 +21,7 @@ for(const q of zoo){
  for(const field of ['traits','features'])for(const x of q[field]??[])assert.ok(typeof x.label==='string'&&typeof x.correct==='boolean'&&x.explanation,q.id);
 }
 for(const group of groups)assert.ok(catalogue.filter(q=>q.group===group).length>=6,`not enough ${group}`);
-assert.deepEqual(worksheets.map(q=>q.id).sort(),['regional-amph-237','regional-hoopoe-239','regional-natterjack-240','regional-specimen-236']);
+assert.deepEqual(worksheets.map(q=>q.id).sort(),['regional-amph-237','regional-hoopoe-239','regional-natterjack-240','regional-photo-247','regional-specimen-236']);
 const worksheet=worksheets.find(q=>q.id==='regional-specimen-236');assert.equal(worksheet.id,'regional-specimen-236');assert.equal(worksheet.regionalSpecimen236,true);assert.equal(worksheet.group,'bird');assert.equal(worksheet.retired,undefined);
 const template=catalogue.find(q=>q.id==='zoo-b17-v233');assert.ok(template&&!template.retired);assert.equal(worksheet.latin,template.latin);assert.deepEqual(worksheet.images.slice(0,3),template.images);assert.equal(worksheet.images.length,5);assert(!worksheet.kuznetsovPack);assert(!worksheet.revisionOf);
 const wetWorksheet=worksheets.find(q=>q.id==='regional-amph-237');assert(wetWorksheet.regionalWet237&&wetWorksheet.regionalSpecimen236&&wetWorksheet.group==='amphibian');
@@ -34,6 +34,7 @@ const natterjack=worksheets.find(q=>q.id==='regional-natterjack-240');assert(nat
 const natterTemplate=catalogue.find(q=>q.id==='amph-014');assert(natterTemplate&&!natterTemplate.retired&&natterTemplate.identificationRank==='species');
 assert.equal(natterjack.latin,natterTemplate.latin);assert.equal(natterjack.images.length,3);assert(natterjack.images.every(a=>a.specimen===true));assert(!natterjack.identificationRank&&!natterjack.wetSpecimenOnly&&!natterjack.kuznetsovPack&&!natterjack.revisionOf);
 assert.equal(natterjack.images.filter(a=>a.url==='https://www.gbif.org/occurrence/4508896353').length,2);assert.equal(natterjack.images[2].url,'https://www.gbif.org/occurrence/858407165');assert(natterTemplate.images.some(a=>a.specimen===false)); // field picture excluded from the wet training sheet
+const photo=worksheets.find(q=>q.id==='regional-photo-247'),photoTemplate=catalogue.find(q=>q.id==='zoo-b118-v2');assert(photo.regionalPhoto247&&photo.regionalSpecimen236&&photo.group==='bird');assert(photoTemplate.speciesUncertain&&!photoTemplate.retired);assert.deepEqual(photo.images,photoTemplate.images);assert(!photo.kuznetsovPack&&!photo.revisionOf);
 const request=async(path,{id='qa-user',body,originHeader=origin}={})=>{
  const headers={};if(id)headers['oai-authenticated-user-id']=id;
  if(body){headers.Origin=originHeader;headers['Content-Type']='application/json'}

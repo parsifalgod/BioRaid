@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8'),clip=(a,b)=>{const i=h.indexOf(a),j=h.indexOf(b,i+a.length);assert(i>=0&&j>i);return h.slice(i,j)};
+const api=vm.runInNewContext([clip('const data22=',';\n')+';',clip('const range=n=>',';')+';',clip('function numeric(s){',"document.addEventListener('submit',e=>"),clip('const valences=','function standard(id)'),clip('function matrix(g){','let edit;'),clip('const molCache22=','function realText22(s){'),clip('const nodeTag22=','function rememberFlow22('),clip('function graph26(','const signature28='),'({data22,parseMol22,flowFormula,checkFlow22,isomorphic,matchMol22,nodeRule22,graph26})'].join('\n'));
+const {data22,parseMol22,flowFormula,checkFlow22,isomorphic,matchMol22,nodeRule22,graph26}=api;
+const by=new Map(data22.tasks.map(t=>[t.id,t])),graph=id=>structuredClone(parseMol22(data22.molecules[id].smiles[0]));
+const ref=r=>typeof r==='string'?r:r.ref,str=v=>Array.isArray(v)?v[0]:v||'';
+// Reversed atom and edge arrays plus arbitrary rotated coordinates. Rendering positions and order never affect acceptance.
+function rotated(g){let n=g.a.length;return {a:g.a.slice().reverse().map((a,i)=>({...a,x:200+60*Math.cos(i),y:150+60*Math.sin(i)})),e:g.e.slice().reverse().map(([a,b,k])=>[n-1-b,n-1-a,k])}}
+function compact(g){const remove=new Set();for(const [i,a] of g.a.entries())if(a.t==='P'){const oxygen=g.e.filter(([u,v])=>u===i||v===i).map(([u,v,k])=>[u===i?v:u,k]).filter(([j])=>g.a[j].t==='O'&&g.e.filter(([u,v])=>u===j||v===j).length===1);assert.deepEqual(oxygen.map(x=>x[1]).sort(),[1,1,2]);for(const [j] of oxygen)remove.add(j)}const mapping=new Map();let a=[];for(const [i,t] of g.a.entries())if(!remove.has(i)){mapping.set(i,a.length);a.push({...t,t:t.t==='P'?'PO₃':t.t})}return {a,e:g.e.filter(([u,v])=>!remove.has(u)&&!remove.has(v)).map(([u,v,k])=>[mapping.get(u),mapping.get(v),k])}}
+function network(q){const s=q.networks[0],nodes=Object.entries(s.nodes).map(([id,r])=>({id,kind:'mol',mode:'draw',g:rotated(graph(ref(r))),name:''})),edges=[];s.steps.forEach((v,i)=>{const id='R'+i;nodes.push({id,kind:'rx',left:str(v.left),right:str(v.right)});for(const [a,n] of Object.entries(v.in))edges.push({a,b:id,n:String(n)});for(const [b,n] of Object.entries(v.out))edges.push({a:id,b,n:String(n)})});return {nodes:nodes.reverse(),edges:edges.reverse()}}
+for(const id of ['glycolysis','ppp','tca','ed']){
+ const q=by.get(id),f=network(q);assert(checkFlow22(q,f).ok,id);
+ const compactNet=structuredClone(f);for(const n of compactNet.nodes.filter(n=>n.kind==='mol'&&n.g.a.some(a=>a.t==='P'))) {const raw=flowFormula(n.g);n.g=rotated(compact(n.g));assert.equal(flowFormula(n.g),raw);}
+ assert(checkFlow22(q,compactNet).ok,id+' compact phosphate form and rotated order');
+ let bad=structuredClone(f);bad.edges[0].n=String(Number(bad.edges[0].n)+1);let grade=checkFlow22(q,bad);assert(!grade.ok&&grade.score===5);assert(graph26(q,bad,grade).some(x=>x.includes('неверный коэффициент')));
+ bad=structuredClone(f);const e=bad.edges[0];[e.a,e.b]=[e.b,e.a];grade=checkFlow22(q,bad);assert(!grade.ok&&grade.score===4);assert(graph26(q,bad,grade).some(x=>/лишняя стрелка|Нет стрелки/.test(x)));
+ bad=structuredClone(f);bad.nodes.find(n=>n.kind==='rx').left='IMPOSSIBLE';grade=checkFlow22(q,bad);assert(!grade.ok&&grade.score===6);assert(graph26(q,bad,grade).some(x=>x.includes('кофакторов')));
+}
+const ed=by.get('ed'),correct=network(ed),bad=structuredClone(correct),g=bad.nodes.find(n=>n.id==='g');g.g=rotated(graph('br_dhap'));
+assert.equal(flowFormula(graph('gap')),flowFormula(graph('br_dhap')));assert(!isomorphic(graph('gap'),graph('br_dhap')));const wrong=checkFlow22(ed,bad);assert(!wrong.ok&&wrong.score===2);assert(graph26(ed,bad,wrong).some(x=>x.includes('состав и суммарный заряд')));
+const gly=by.get('glycolysis'),a=network(gly),wrongPG=structuredClone(a);wrongPG.nodes.find(n=>n.id==='p').g=rotated(graph('br_pg2'));assert.equal(flowFormula(graph('pg')),flowFormula(graph('br_pg2')));assert(!checkFlow22(gly,wrongPG).ok);
+const ala=by.get('skeleton'),f=network(ala),neutral=f.nodes[0].g;f.nodes[0].g=rotated(parseMol22(data22.molecules.ala.smiles[1]));assert(checkFlow22(ala,f).ok);f.nodes[0].g=rotated(parseMol22('NCCC(=O)O'));assert.equal(flowFormula(f.nodes[0].g),flowFormula(neutral));assert(!checkFlow22(ala,f).ok);assert(graph26(ala,f,checkFlow22(ala,f)).some(x=>x.includes('положение групп')));
+console.log('PASS glycolysis, PPP, TCA, ED exact graph grading with rotation, arbitrary atom/edge/node order, compressed vs expanded phosphates; wrong isomers, coefficient, direction, reagent feedback and charged alanine.');

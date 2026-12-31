@@ -1,0 +1,93 @@
+{
+  "worksheetId": "regional-photo-247",
+  "ordinaryStationId": "zoo-b118-v2",
+  "existingAsset": {
+    "file": "birds/v66-b118-v66.webp",
+    "view": "Чучело — боковой вид",
+    "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.gbif.org/occurrence/858407505"
+  },
+  "assetSha256": "235863ed7ac487638c8ef5d4a30667cee0aef18822af85c1cae3b98479cdad14",
+  "originalSource": "MCNB MZB 87-0255, GBIF 858407505, N891750 exact per-media CC BY 4.0",
+  "officialDocuments": [
+    {
+      "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/tasks-biol-10-prak-reg-21-22.pdf",
+      "pages": "7–8",
+      "sha256": "2d9e9cc2aec00b3225acdbea0b9f53ed0f455dfa6012b41cd00b228ed9a32a4f"
+    },
+    {
+      "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/ans-biol-10-prak-reg-21-22.pdf",
+      "pages": "4–6",
+      "sha256": "f194e0cfdaacd2ac7d6316513d5b227954501e0f7abd77db0b6c2049cb51cbd7"
+    }
+  ],
+  "newPhotographs": 0,
+  "newAssets": 0,
+  "newCatalogueSpecies": 0,
+  "strictCoverageIncrement": 0,
+  "adaptation": "2021/22 per-object 16-point shape; former 2 points for species replaced by 1+1 visible beak and rank limit, genus prerequisite for written assessment; model diet with exact disclosed partial rule",
+  "references": [
+    {
+      "title": "GBIF: музейный экземпляр, идентификация и лицензия",
+      "url": "https://www.gbif.org/occurrence/858407505"
+    },
+    {
+      "title": "Оригинальная фотография экземпляра",
+      "url": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N891750/full/max/0/default.jpg"
+    },
+    {
+      "title": "IOC World Bird List: систематика",
+      "url": "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/"
+    },
+    {
+      "title": "ВсОШ РЭ 2021/22, 10 кл. · бланк фотообъектов",
+      "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/tasks-biol-10-prak-reg-21-22.pdf#page=7"
+    },
+    {
+      "title": "ВсОШ РЭ 2021/22 · критерии 16 баллов, два допустимых вида",
+      "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/ans-biol-10-prak-reg-21-22.pdf#page=4"
+    },
+    {
+      "title": "Naturalis · окраска и морфологическая вариабельность Cuculus canorus",
+      "url": "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&epi=207&id=130717"
+    },
+    {
+      "title": "Pyle & Nestler 1998 · трудности точного определения Cuculus по фотографиям",
+      "url": "https://www.birdpop.org/docs/pubs/Pyle_and_Nestler_1998_First_Record_of_a_Cuculus_Cuckoo_on_Midway.pdf"
+    },
+    {
+      "title": "HKBWS · сравнение с близкими видами, роль голоса/промеров",
+      "url": "https://avifauna.hkbws.org.hk/species/0040/006000"
+    },
+    {
+      "title": "Ishizawa & Chiba · анализ содержимого желудков кукушек Японии, 1966",
+      "url": "https://www.jstage.jst.go.jp/article/jyio1952/4/5/4_5_302/_article/-char/en"
+    },
+    {
+      "title": "Molecular and crowd-sourced diet study · caterpillar prey and feeding adaptations",
+      "url": "https://doi.org/10.1111/jav.02474"
+    },
+    {
+      "title": "Cuckoos, cowbirds and hosts · адаптации паразитизма, ограничения мимикрии",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2442387/"
+    },
+    {
+      "title": "Полевое видеонаблюдение откладывания яиц, 455 гнёзд",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7340520/"
+    },
+    {
+      "title": "Экспериментальная работа: выращивание кукушки в полостных гнёздах",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6234889/"
+    },
+    {
+      "title": "Naturalis · C. canorus: морфология, биология, зимовки",
+      "url": "https://bris.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=112395"
+    },
+    {
+      "title": "New Zealand Birds Online · C. optatus: окраска, голос, зимовки",
+      "url": "https://www.nzbirdsonline.org.nz/species/oriental-cuckoo"
+    }
+  ]
+}

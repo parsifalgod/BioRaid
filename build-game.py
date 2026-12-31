@@ -97,6 +97,9 @@ def offline_notice(content,label):
 home,home_js=split_html_script(offline_notice((root/'home.html').read_text().replace('%TASK_COUNT%',str(len(tasks))),'Скачать HTML для офлайна'),'home.js')
 dashboard,dashboard_js=split_html_script(offline_notice((root/'dashboard.html').read_text(),'Скачать игру (HTML)'),'dashboard.js')
 for name,content in [('GAME',s),('GAME_JS',game_js),('BRIDGE',(root/'bridge.js').read_text()),('HOME',home),('HOME_JS',home_js),('DASHBOARD',dashboard),('DASHBOARD_JS',dashboard_js)]:parts.append('const '+name+'='+json.dumps(content,ensure_ascii=False)+';')
+# This validator represents exact generated JS, not user data. Keep it weak
+# because transport compression may change representation bytes.
+parts.append('const GAME_JS_ETAG='+json.dumps('W/"'+hashlib.sha256(game_js.encode('utf-8')).hexdigest()+'"')+';')
 # The hosted and offline games are almost identical. Store only a small, byte-verified
 # offline delta so the picture collection has room in the Worker deployment.
 hosted_inline=s.replace('<script src="/bridge.js" defer></script>','<script>'+game_js+'</script>')

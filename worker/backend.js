@@ -210,7 +210,7 @@ async function zooSubmit(db,id,b){
  }
  if(!q||!['practice','exam'].includes(b.mode)||typeof b.id!=='string'||!/^[a-zA-Z0-9-]{10,80}$/.test(b.id)||!Number.isFinite(b.at)||b.at<1577836800000||b.at>Date.now()+86400000||!Number.isInteger(q.regionalSheet?2*b.score:b.score)||!Number.isInteger(q.regionalSpecimen236?2*b.total:b.total)||b.total<1||b.total>100||b.score<0||b.score>b.total||!Array.isArray(b.results)||(!q.regionalSheet&&b.results.length!==b.total)||b.results.some(x=>!x||typeof x.correct!=='boolean')||(!q.regionalSheet&&b.results.filter(x=>x.correct).length!==b.score)||!b.answers||typeof b.answers!=='object'||bytes(b)>50000)return json({error:'Некорректная попытка зоопрактикума'},400);
  const parts=b.results.map((r,i)=>({part:String(r.label??r.part??`Часть ${i+1}`).slice(0,200),answer:r.answer??r.given??'',key:r.expected??r.key??'',correct:r.correct,explanation:String(r.explanation??'').slice(0,2000)}));
- const detail={id:b.id,at:b.at,mode:'zoology',taskId:q.id,topic:q.regionalKey241?'Зоопрактикум · РЭ 2020/21 · определительная таблица':q.regionalSpecimen236?'Зоопрактикум · РЭ · письменная станция (авто)':('Зоопрактикум · '+ZOO_GROUPS[q.group]),title:q.name+' · '+ZOO_GROUPS[q.group],correct:b.score===b.total,partsTotal:b.total,partsCorrect:b.score,answer:parts.map(({part,answer,correct})=>({part,answer,correct})).concat(q.regionalSpecimen236?Array.from({length:6},(_,i)=>({part:'Письменный факт '+(i+1)+' · ручная рубрика',answer:b.answers['fact236-'+i],correct:null})):[]),expected:parts.map(({part,key})=>({part,key})),errors:parts.filter(r=>!r.correct).map(r=>r.part+': '+r.explanation),explanation:q.explanation,zoo:{...b,title:q.name}};
+ const detail={id:b.id,at:b.at,mode:'zoology',taskId:q.id,topic:q.regionalPhoto247?'Зоопрактикум · РЭ 2021/22 · предел определения (авто)':q.regionalKey241?'Зоопрактикум · РЭ 2020/21 · определительная таблица':q.regionalSpecimen236?'Зоопрактикум · РЭ · письменная станция (авто)':('Зоопрактикум · '+ZOO_GROUPS[q.group]),title:q.name+' · '+ZOO_GROUPS[q.group],correct:b.score===b.total,partsTotal:b.total,partsCorrect:b.score,answer:parts.map(({part,answer,correct})=>({part,answer,correct})).concat(q.regionalSpecimen236?Array.from({length:6},(_,i)=>({part:'Письменный факт '+(i+1)+' · ручная рубрика',answer:b.answers['fact236-'+i],correct:null})):[]),expected:parts.map(({part,key})=>({part,key})),errors:parts.filter(r=>!r.correct).map(r=>r.part+': '+r.explanation),explanation:q.explanation,zoo:{...b,title:q.name}};
  const result=await db.prepare('INSERT OR IGNORE INTO attempts(user_id,event_id,at,mode,task_id,topic,correct,detail) VALUES(?,?,?,?,?,?,?,?)').bind(id,b.id,b.at,'zoology',q.id,detail.topic,detail.correct?1:0,JSON.stringify(detail)).run();
  if(!result.meta?.changes){const prev=await db.prepare('SELECT detail FROM attempts WHERE user_id=? AND event_id=?').bind(id,b.id).first();if(parseObject(prev?.detail)?.zoo?.taskId!==q.id)return json({error:'Конфликт идентификатора попытки'},409)}
  return json({ok:true,id:b.id});
@@ -350,7 +350,13 @@ export default {async fetch(req,env){
    if(path==='/home.js')return javascript(HOME_JS);
    if(path==='/dashboard.js')return javascript(DASHBOARD_JS);
    if(path==='/bridge.js')return javascript(BRIDGE);
-   if(path==='/game.js')return javascript(GAME_JS);
+   if(path==='/game.js'){
+    // This route is past the authenticated-user gate; the shared generated script
+    // contains no profile or save. Never cache personalized HTML or API responses.
+    const h={...headers,'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'private, no-cache','ETag':GAME_JS_ETAG,'Vary':'Accept-Encoding'};
+    const tags=(req.headers.get('if-none-match')||'').split(',').map(x=>x.trim());
+    return tags.includes(GAME_JS_ETAG)?new Response(null,{status:304,headers:h}):new Response(GAME_JS,{headers:h});
+   }
    const photo=path.match(/^\/histo\/(h\d{2,4})\.jpg$/);
    if(photo&&own(PHOTO_KEYS,photo[1])){const response=await refResponse(env.BUCKET,PHOTO_KEYS[photo[1]],PHOTO_ASSETS[photo[1]],'image/jpeg');if(response)return response;}
    if(path==='/api/bootstrap'){const p=await getProfile(env.DB,id);return json({profile:viewProfile(p),scope:id,snapshot:p?.snapshot?parseObject(p.snapshot):null})}
