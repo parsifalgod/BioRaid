@@ -882,13 +882,14 @@
         "containsAnswers": false,
         "sha256": "5b13633865317347cab42040ff7419da8a74df100acc9d04810a64f2f5347051",
         "variant": "Вариант № 1",
-        "maxScore": 174.5,
+        "maxScore": 173.5,
         "partMaxScores": [
-          50,
+          49,
           75,
           49.5
         ],
-        "note": "Теория: максимум 174,5 баллов (50 + 75 + 49,5 по трём частям)."
+        "note": "В исходном бланке 174,5; федеральный исправленный ключ подтверждает снятие I.1. Максимум 173,5 (49 + 75 + 49,5).",
+        "printedMaxScore": 174.5
       },
       {
         "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/tasks-biol-10-prak-reg-21-22.pdf",
@@ -925,13 +926,14 @@
         "containsAnswers": true,
         "sha256": "45c7391cd0df08145940a7293b45bbc5af3e953b84ad9a1e56e3d8d7b5210752",
         "variant": "Вариант № 1",
-        "maxScore": 174.5,
+        "maxScore": 173.5,
         "partMaxScores": [
-          50,
+          49,
           75,
           49.5
         ],
-        "note": "Теория: максимум 174,5 баллов (50 + 75 + 49,5 по трём частям)."
+        "note": "В исходном бланке 174,5; федеральный исправленный ключ подтверждает снятие I.1. Максимум 173,5 (49 + 75 + 49,5).",
+        "printedMaxScore": 174.5
       },
       {
         "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/ans-biol-10-prak-reg-21-22.pdf",
@@ -1060,13 +1062,15 @@
         "containsAnswers": false,
         "sha256": "d6c724a4fec45d15071e0fc22360e4694b0d59987f1afafc0d1da0acd9fe0c15",
         "variant": "Вариант № 1",
-        "maxScore": 165,
-        "partMaxScores": [
+        "note": "Напечатано 165 баллов. В I.21 все клетки закрашены, однозначный ключ не установлен. Подтверждённая сумма остальных позиций — до 164; общий официальный знаменатель не установлен.",
+        "printedMaxScore": 165,
+        "printedPartMaxScores": [
           40,
           75,
           50
         ],
-        "note": "Теория: максимум 165 баллов (40 + 75 + 50 по трём частям)."
+        "verifiedSubtotalMax": 164,
+        "denominatorUnconfirmed": true
       },
       {
         "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/tasks-biol-10-prak-reg-20-21.pdf",
@@ -1103,13 +1107,15 @@
         "containsAnswers": true,
         "sha256": "ebe72f7d16f2ca240b8dd51e74852e53b702b0a556b7e879c1ed3460ca65f246",
         "variant": "Вариант № 1",
-        "maxScore": 165,
-        "partMaxScores": [
+        "note": "Напечатано 165 баллов. В I.21 все клетки закрашены, однозначный ключ не установлен. Подтверждённая сумма остальных позиций — до 164; общий официальный знаменатель не установлен.",
+        "printedMaxScore": 165,
+        "printedPartMaxScores": [
           40,
           75,
           50
         ],
-        "note": "Теория: максимум 165 баллов (40 + 75 + 50 по трём частям)."
+        "verifiedSubtotalMax": 164,
+        "denominatorUnconfirmed": true
       },
       {
         "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/ans-biol-10-prak-reg-20-21.pdf",

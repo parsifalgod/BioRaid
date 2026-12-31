@@ -1,7 +1,8 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const html=fs.readFileSync(process.argv[2]||path.join(__dirname,'../source/base.html'),'utf8');
 const src=html.split('// BEGIN OFFICIAL SHEET 236\n')[1].split('\n// END OFFICIAL SHEET 236')[0];
-const {data,fields,score,numeric}=new Function(src+';return {data:officialSheets236,fields:officialSheet236Fields,score:officialSheet236Score,numeric:officialSheet237Numeric};')();
+const {data:allData,fields,score,numeric}=new Function(src+';return {data:officialSheets236,fields:officialSheet236Fields,score:officialSheet236Score,numeric:officialSheet237Numeric};')();
+const data=allData.filter(p=>['2024/25','2025/26'].includes(p.season));
 let checks=0;function eq(a,b){assert.deepEqual(a,b);checks++;}
 eq(data.length,4);
 for(const p of data){

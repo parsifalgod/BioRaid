@@ -1,0 +1,4330 @@
+[
+  {
+    "season": "2023/24",
+    "stage": "regional",
+    "grade": 10,
+    "variant": 1,
+    "sourceUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/reg/biol/ans-biol-10-teor-reg-23-24.pdf",
+    "sourceSha256": "6429e951f0c4fd59c29c53377f8bab7a88dd0b42d6c558d49aa85201df32bc52",
+    "taskUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/reg/biol/tasks-biol-10-teor-reg-23-24.pdf",
+    "sections": [
+      {
+        "part": 1,
+        "type": "single",
+        "pointsPerQuestion": 1,
+        "blank": 0,
+        "scoring": {
+          "mode": "exact",
+          "blank": 0,
+          "guide": "Единственный выбор: 1 балл за совпадение, иначе 0."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "а",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 2,
+            "answer": "г",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 3,
+            "answer": "б",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 4,
+            "answer": "г",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 5,
+            "answer": "а",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 6,
+            "answer": "в",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 7,
+            "answer": "а",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 8,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 9,
+            "answer": "а",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 10,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 11,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 12,
+            "answer": "г",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 13,
+            "answer": "б",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 14,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 15,
+            "answer": "г",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 16,
+            "answer": "а",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 17,
+            "answer": "а",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 18,
+            "answer": "а",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 19,
+            "answer": "г",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 20,
+            "answer": "а",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 21,
+            "answer": "б",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 22,
+            "answer": "в",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 23,
+            "answer": "б",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 24,
+            "answer": "а",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 25,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 26,
+            "answer": "г",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 27,
+            "answer": "г",
+            "max": 1,
+            "note": "Официальное исправление на стр. 1 документа ключа: для 10 класса засчитывать Г, независимо от исходной матрицы.",
+            "page": 9,
+            "revealNote": true
+          },
+          {
+            "n": 28,
+            "answer": "в",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 29,
+            "answer": "б",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 30,
+            "answer": "г",
+            "max": 1,
+            "page": 9
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "type": "tf5",
+        "scoring": {
+          "mode": "compare-only",
+          "guide": "Проверяем каждое из пяти суждений, без автоматического перевода частичных ответов в баллы до подтверждения методики ЦПМК данного сезона."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "ВННВН",
+            "max": 3,
+            "page": 10
+          },
+          {
+            "n": 2,
+            "answer": "НННВВ",
+            "max": 3,
+            "page": 10
+          },
+          {
+            "n": 3,
+            "answer": "НВВНН",
+            "max": 3,
+            "page": 11
+          },
+          {
+            "n": 4,
+            "answer": "НВНВВ",
+            "max": 3,
+            "page": 11
+          },
+          {
+            "n": 5,
+            "answer": "ВНВВН",
+            "max": 3,
+            "page": 12
+          },
+          {
+            "n": 6,
+            "answer": "НВВНН",
+            "max": 3,
+            "page": 12
+          },
+          {
+            "n": 7,
+            "answer": "ВВВНВ",
+            "max": 3,
+            "page": 13
+          },
+          {
+            "n": 8,
+            "answer": "ВННВВ",
+            "max": 3,
+            "page": 14
+          },
+          {
+            "n": 9,
+            "answer": "НННВВ",
+            "max": 3,
+            "page": 14
+          },
+          {
+            "n": 10,
+            "answer": "ВННВВ",
+            "max": 3,
+            "page": 14
+          },
+          {
+            "n": 11,
+            "answer": "НВВВН",
+            "max": 3,
+            "page": 14
+          },
+          {
+            "n": 12,
+            "answer": "ВВВНН",
+            "max": 3,
+            "page": 15
+          },
+          {
+            "n": 13,
+            "answer": "ВВВНВ",
+            "max": 3,
+            "page": 15
+          },
+          {
+            "n": 14,
+            "answer": "НВНВН",
+            "max": 3,
+            "page": 15
+          },
+          {
+            "n": 15,
+            "answer": "ВНВНН",
+            "max": 3,
+            "page": 15
+          },
+          {
+            "n": 16,
+            "answer": "ВННВН",
+            "max": 3,
+            "page": 15
+          },
+          {
+            "n": 17,
+            "answer": "ВВВВН",
+            "max": 3,
+            "page": 16
+          },
+          {
+            "n": 18,
+            "answer": "ВВВВВ",
+            "max": 3,
+            "page": 16
+          },
+          {
+            "n": 19,
+            "answer": "ВВННН",
+            "max": 3,
+            "page": 17
+          },
+          {
+            "n": 20,
+            "answer": "НВВВВ",
+            "max": 3,
+            "page": 18
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "type": "matching",
+        "scoring": {
+          "mode": "per-unit",
+          "blank": 0,
+          "guide": "0,5 балла за каждое верное соответствие согласно матрице официального ключа."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": [
+              "Ж",
+              "Б",
+              "Д",
+              "Г",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 2,
+            "answer": [
+              "Г",
+              "Б",
+              "В",
+              "Е",
+              "Д",
+              "Ж",
+              "А",
+              "А",
+              "Б",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж"
+            ],
+            "unitPoints": 0.5,
+            "max": 5,
+            "page": 19
+          },
+          {
+            "n": 3,
+            "answer": [
+              "Б",
+              "Г",
+              "Д",
+              "А",
+              "Е",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 3,
+            "page": 20
+          },
+          {
+            "n": 4,
+            "answer": [
+              "А",
+              "Г",
+              "В",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 2,
+            "page": 21
+          },
+          {
+            "n": 5,
+            "answer": [
+              "Г",
+              "В",
+              "Б",
+              "Д",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 22
+          },
+          {
+            "n": 6,
+            "answer": [
+              "З",
+              "Ж",
+              "К",
+              "В",
+              "Е",
+              "Б",
+              "Д",
+              "И"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З",
+              "И",
+              "К"
+            ],
+            "unitPoints": 0.5,
+            "max": 4,
+            "page": 22
+          },
+          {
+            "n": 7,
+            "answer": [
+              "А",
+              "Б",
+              "З",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 4,
+            "page": 23
+          },
+          {
+            "n": 8,
+            "answer": [
+              "Б",
+              "Е",
+              "А",
+              "Г",
+              "В",
+              "Д"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 3,
+            "page": 23
+          },
+          {
+            "n": 9,
+            "answer": [
+              "А",
+              "Г",
+              "Б",
+              "Г",
+              "В",
+              "Г"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 3,
+            "page": 24
+          },
+          {
+            "n": 10,
+            "answer": [
+              "В",
+              "В",
+              "А",
+              "Д",
+              "Г"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 24
+          }
+        ]
+      }
+    ],
+    "durationMinutes": 180,
+    "durationSource": "https://vso.edsoo.ru/public.php/dav/files/gifJkD3tr45pxbX"
+  },
+  {
+    "season": "2022/23",
+    "stage": "regional",
+    "grade": 10,
+    "variant": 1,
+    "sourceUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/reg/biol/ans-biol-10-11-teor-reg-22-23.pdf",
+    "sourceSha256": "45f31fb4312e928f96b8733cc153cb2d11d9e3ae4fd043a4ba701e00b443000c",
+    "taskUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/reg/biol/tasks-biol-10-11-teor-reg-22-23.pdf",
+    "sections": [
+      {
+        "part": 1,
+        "type": "single",
+        "pointsPerQuestion": 1,
+        "blank": 0,
+        "scoring": {
+          "mode": "exact",
+          "blank": 0,
+          "guide": "Единственный выбор: 1 балл за совпадение, иначе 0."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "б",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 2,
+            "answer": "г",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 3,
+            "answer": "в",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 4,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 5,
+            "answer": "в",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 6,
+            "answer": "в",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 7,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 8,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 9,
+            "answer": "в",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 10,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 11,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 12,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 13,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 14,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 15,
+            "answer": "г",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 16,
+            "answer": "г",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 17,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 18,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 19,
+            "answer": "в",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 20,
+            "answer": "а",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 21,
+            "answer": "б",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 22,
+            "answer": "а",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 23,
+            "answer": "г",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 24,
+            "answer": "г",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 25,
+            "answer": "в",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 26,
+            "answer": "г",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 27,
+            "answer": "в",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 28,
+            "answer": "б",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 29,
+            "answer": "в",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 30,
+            "answer": "а",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 31,
+            "answer": "а",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 32,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 33,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 34,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 35,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 36,
+            "answer": "г",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 37,
+            "answer": "в",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 38,
+            "answer": "в",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 39,
+            "answer": "а",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 40,
+            "answer": "а",
+            "max": 1,
+            "page": 10
+          },
+          {
+            "n": 41,
+            "answer": "а",
+            "max": 1,
+            "page": 10
+          },
+          {
+            "n": 42,
+            "answer": "в",
+            "max": 1,
+            "page": 10
+          },
+          {
+            "n": 43,
+            "answer": "б",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 44,
+            "answer": "б",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 45,
+            "answer": "в",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 46,
+            "answer": "г",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 47,
+            "answer": "б",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 48,
+            "answer": "а",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 49,
+            "answer": "г",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 50,
+            "answer": "а",
+            "max": 1,
+            "page": 13
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "type": "tf5",
+        "scoring": {
+          "mode": "per-choice",
+          "pointsPerChoice": 0.5,
+          "blank": 0,
+          "guide": "0,5 балла за каждый верный ответ В/Н, 0 за ошибку или пропуск. Полная строка — 2,5. Методика жюри ЦПМК, сезон 2022/23.",
+          "sourceUrl": "https://vso.edsoo.ru/public.php/dav/files/dtGEk5W3xgQxx6o/?accept=zip",
+          "guideTitle": "Рекомендации по оцениванию Био_РЭ-23 для ЖЮРИ_ТЕОРЕТИЧЕСКИЙ ТУР.pdf"
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "ВННВН",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 2,
+            "answer": "ННВНН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 3,
+            "answer": "ВВННВ",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 4,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 5,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 6,
+            "answer": "НВВВН",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 7,
+            "answer": "НВВВН",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 8,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 9,
+            "answer": "ВВННН",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 10,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 11,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 12,
+            "answer": "ВННВВ",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 13,
+            "answer": "ВВВВН",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 14,
+            "answer": "НВВНН",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 15,
+            "answer": "ВНВНН",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 16,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 17,
+            "answer": "ВННВН",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 18,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 19,
+            "answer": "НВНВН",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 20,
+            "answer": "ВВВВВ",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 21,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 22,
+            "answer": "ВВННН",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 23,
+            "answer": "ВВВНВ",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 24,
+            "answer": "НВВНВ",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 25,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 20
+          },
+          {
+            "n": 26,
+            "answer": "НВВВН",
+            "max": 2.5,
+            "page": 20
+          },
+          {
+            "n": 27,
+            "answer": "ВВНВН",
+            "max": 2.5,
+            "page": 21
+          },
+          {
+            "n": 28,
+            "answer": "НННВН",
+            "max": 2.5,
+            "page": 21
+          },
+          {
+            "n": 29,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 21
+          },
+          {
+            "n": 30,
+            "answer": "ННВНВ",
+            "max": 2.5,
+            "page": 21
+          },
+          {
+            "n": 31,
+            "answer": "ВВННН",
+            "max": 2.5,
+            "page": 22
+          },
+          {
+            "n": 32,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 22
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "type": "matching",
+        "scoring": {
+          "mode": "per-unit",
+          "blank": 0,
+          "guide": "0,5 балла за каждое верное соответствие согласно матрице официального ключа."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": [
+              "Г",
+              "А",
+              "В",
+              "Д",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 23
+          },
+          {
+            "n": 2,
+            "answer": [
+              "В",
+              "Д",
+              "Б",
+              "Г",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 23
+          },
+          {
+            "n": 3,
+            "answer": [
+              "В",
+              "Д",
+              "З",
+              "Г",
+              "А",
+              "Е",
+              "Ж",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 4,
+            "page": 24
+          },
+          {
+            "n": 4,
+            "answer": [
+              "В",
+              "В",
+              "Г",
+              "Б",
+              "А",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 3,
+            "page": 24
+          },
+          {
+            "n": 5,
+            "answer": [
+              "Е",
+              "А",
+              "Д",
+              "Г",
+              "Б",
+              "Б",
+              "В",
+              "Е"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 4,
+            "page": 24
+          },
+          {
+            "n": 6,
+            "answer": [
+              "В",
+              "А",
+              "В",
+              "Б",
+              "А",
+              "В",
+              "В",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 4,
+            "page": 25
+          },
+          {
+            "n": 7,
+            "answer": [
+              "Г",
+              "Д",
+              "А",
+              "Б",
+              "Г",
+              "Г",
+              "Г",
+              "Ж",
+              "Ж"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.5,
+            "page": 25
+          },
+          {
+            "n": 8,
+            "answer": [
+              "Б",
+              "А",
+              "А",
+              "А",
+              "В",
+              "А",
+              "А",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 4,
+            "page": 25
+          },
+          {
+            "n": 9,
+            "answer": [
+              "А",
+              "Е",
+              "Г",
+              "Д",
+              "Ж"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 26
+          },
+          {
+            "n": 10,
+            "answer": [
+              "Е",
+              "Е",
+              "А",
+              "Б",
+              "Б",
+              "Д",
+              "Е",
+              "Е"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж"
+            ],
+            "unitPoints": 0.5,
+            "max": 4,
+            "page": 26
+          },
+          {
+            "n": 11,
+            "answer": [
+              "В",
+              "Г",
+              "Е",
+              "А",
+              "А",
+              "Д",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.5,
+            "page": 26
+          },
+          {
+            "n": 12,
+            "answer": [
+              "В",
+              "А",
+              "Д",
+              "Г",
+              "Д",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 3,
+            "page": 27
+          },
+          {
+            "n": 13,
+            "answer": [
+              "А",
+              "Б",
+              "Б",
+              "А",
+              "Б",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б"
+            ],
+            "unitPoints": 0.5,
+            "max": 3,
+            "page": 28
+          },
+          {
+            "n": 14,
+            "answer": [
+              "А",
+              "Д",
+              "Б",
+              "Г",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 28
+          },
+          {
+            "n": 15,
+            "answer": [
+              "Б",
+              "В",
+              "А",
+              "Д",
+              "Г",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 3,
+            "page": 28
+          }
+        ]
+      }
+    ],
+    "durationMinutes": 180,
+    "durationSource": "https://vso.edsoo.ru/public.php/dav/files/rY6GH2H9nPQSaSa",
+    "sharedGrades": [
+      10,
+      11
+    ]
+  },
+  {
+    "season": "2021/22",
+    "stage": "regional",
+    "grade": 10,
+    "variant": 1,
+    "sharedGrades": [
+      10,
+      11
+    ],
+    "sourceUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/ans-biol-10-11-teor-reg-21-22.pdf",
+    "sourceSha256": "45c7391cd0df08145940a7293b45bbc5af3e953b84ad9a1e56e3d8d7b5210752",
+    "taskUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/tasks-biol-10-11-teor-reg-21-22.pdf",
+    "correctedSourceUrl": "https://vso.edsoo.ru/public.php/dav/files/nqwcH7nffrEKtJN",
+    "correctedSourceFile": "Биология-20220810T152339Z-001/Биология/Критерии и методика оценивания/критерии 1 тур/Ответы Био_РЭ-22_вар1_10-11кл.pdf",
+    "correctedSourceSha256": "8641fea51da06c30dbaa953435fe725440b8fa2bf6501bf6042f4fe4912b74a7",
+    "printedMaxScore": 174.5,
+    "verifiedMaxScore": 173.5,
+    "note": "В московском скане первоначально напечатано 174,5 и вписано снятие вопроса I.1. Федеральный исправленный ключ подтверждает итоговый максимум 173,5 и максимум части I 49.",
+    "sections": [
+      {
+        "part": 1,
+        "type": "single",
+        "pointsPerQuestion": 1,
+        "blank": 0,
+        "scoring": {
+          "mode": "exact",
+          "blank": 0,
+          "guide": "Единственный выбор: 1 балл за совпадение, иначе 0. Снятый вопрос не оценивается."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": null,
+            "max": 0,
+            "excluded": true,
+            "note": "Вопрос официально снят. Не участвует в результате. Максимум части I после исправления — 49.",
+            "page": 1
+          },
+          {
+            "n": 2,
+            "answer": "г",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 3,
+            "answer": "г",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 4,
+            "answer": "в",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 5,
+            "answer": "в",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 6,
+            "answer": "в",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 7,
+            "answer": "г",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 8,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 9,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 10,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 11,
+            "answer": "в",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 12,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 13,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 14,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 15,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 16,
+            "answer": "г",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 17,
+            "answer": "г",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 18,
+            "answer": "б",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 19,
+            "answer": "а",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 20,
+            "answer": "г",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 21,
+            "answer": "б",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 22,
+            "answer": "б",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 23,
+            "answer": "а",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 24,
+            "answer": "г",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 25,
+            "answer": "б",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 26,
+            "answer": "г",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 27,
+            "answer": "а",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 28,
+            "answer": "б",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 29,
+            "answer": "г",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 30,
+            "answer": "в",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 31,
+            "answer": "г",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 32,
+            "answer": "г",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 33,
+            "answer": "г",
+            "max": 1,
+            "page": 10
+          },
+          {
+            "n": 34,
+            "answer": "г",
+            "max": 1,
+            "page": 10
+          },
+          {
+            "n": 35,
+            "answer": "в",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 36,
+            "answer": "в",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 37,
+            "answer": "в",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 38,
+            "answer": "б",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 39,
+            "answer": "б",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 40,
+            "answer": "г",
+            "max": 1,
+            "page": 11
+          },
+          {
+            "n": 41,
+            "answer": "г",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 42,
+            "answer": "г",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 43,
+            "answer": "б",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 44,
+            "answer": "в",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 45,
+            "answer": "в",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 46,
+            "answer": "в",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 47,
+            "answer": "б",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 48,
+            "answer": "б",
+            "max": 1,
+            "page": 12
+          },
+          {
+            "n": 49,
+            "answer": "а",
+            "max": 1,
+            "page": 13
+          },
+          {
+            "n": 50,
+            "answer": "а",
+            "max": 1,
+            "page": 13
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "type": "tf5",
+        "scoring": {
+          "mode": "per-choice",
+          "pointsPerChoice": 0.5,
+          "blank": 0,
+          "guide": "0,5 балла за каждый верный ответ В/Н, 0 за ошибку или пропуск. Полная строка — 2,5. Методика жюри ЦПМК, сезон 2021/22.",
+          "sourceUrl": "https://vso.edsoo.ru/public.php/dav/files/nqwcH7nffrEKtJN",
+          "guideTitle": "Рекомендации по оцениванию Био_РЭ-22 для ЖЮРИ_ТЕОРЕТИЧЕСКИЙ ТУР.pdf"
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "ВНВВВ",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 2,
+            "answer": "НВНВН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 3,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 4,
+            "answer": "НВНВН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 5,
+            "answer": "НННВВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 6,
+            "answer": "ВНННВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 7,
+            "answer": "НВВНВ",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 8,
+            "answer": "ННВНН",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 9,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 10,
+            "answer": "НВННВ",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 11,
+            "answer": "ВННВВ",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 12,
+            "answer": "ННННВ",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 13,
+            "answer": "ННВВВ",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 14,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 15,
+            "answer": "ННВНВ",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 16,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 17
+          },
+          {
+            "n": 17,
+            "answer": "ВВННВ",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 18,
+            "answer": "НВВВН",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 19,
+            "answer": "ВВВВВ",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 20,
+            "answer": "ВНВНН",
+            "max": 2.5,
+            "page": 18
+          },
+          {
+            "n": 21,
+            "answer": "ВВВНВ",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 22,
+            "answer": "ВННВВ",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 23,
+            "answer": "ВВННВ",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 24,
+            "answer": "ВННВВ",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 25,
+            "answer": "ВВННВ",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 26,
+            "answer": "НВННН",
+            "max": 2.5,
+            "page": 19
+          },
+          {
+            "n": 27,
+            "answer": "ННВНВ",
+            "max": 2.5,
+            "page": 20
+          },
+          {
+            "n": 28,
+            "answer": "НВВНВ",
+            "max": 2.5,
+            "page": 20
+          },
+          {
+            "n": 29,
+            "answer": "ВВННВ",
+            "max": 2.5,
+            "page": 20
+          },
+          {
+            "n": 30,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 20
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "type": "matching",
+        "scoring": {
+          "mode": "per-unit",
+          "blank": 0,
+          "guide": "0,5 балла за каждое верное соответствие согласно матрице официального ключа."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": [
+              "А",
+              "А",
+              "В",
+              "А",
+              "Б",
+              "Б",
+              "А",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 21
+          },
+          {
+            "n": 2,
+            "answer": [
+              "В",
+              "Г",
+              "Б",
+              "Д",
+              "Е",
+              "Ж",
+              "А",
+              "З"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 21
+          },
+          {
+            "n": 3,
+            "answer": [
+              "Б",
+              "Б",
+              "В",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.0,
+            "page": 22
+          },
+          {
+            "n": 4,
+            "answer": [
+              "Д",
+              "Б",
+              "Г",
+              "А",
+              "Е",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.0,
+            "page": 22
+          },
+          {
+            "n": 5,
+            "answer": [
+              "Б",
+              "А",
+              "Г",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.0,
+            "note": "В первом предложении условия есть опечатка с диапазоном 1–6. Используй окончательную таблицу тканей 1–4 × рисунков А–Г и официальный бланк.",
+            "page": 23
+          },
+          {
+            "n": 6,
+            "answer": [
+              "Г",
+              "В",
+              "Б",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.0,
+            "page": 24
+          },
+          {
+            "n": 7,
+            "answer": [
+              "Б",
+              "В",
+              "А",
+              "Г",
+              "В",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.0,
+            "page": 25
+          },
+          {
+            "n": 8,
+            "answer": [
+              "Б",
+              "Д",
+              "А",
+              "В",
+              "Е",
+              "Г"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.0,
+            "page": 26
+          },
+          {
+            "n": 9,
+            "answer": [
+              "А",
+              "Б",
+              "Б",
+              "А",
+              "А",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.0,
+            "page": 26
+          },
+          {
+            "n": 10,
+            "answer": [
+              "Б",
+              "Б",
+              "А",
+              "А",
+              "Б",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.0,
+            "page": 27
+          },
+          {
+            "n": 11,
+            "answer": [
+              "А",
+              "Г",
+              "В",
+              "В",
+              "Б",
+              "Г",
+              "Г",
+              "В",
+              "А",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 5.0,
+            "page": 27
+          },
+          {
+            "n": 12,
+            "answer": [
+              "Г",
+              "В",
+              "Д",
+              "Г",
+              "Б",
+              "Е",
+              "А",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 28
+          },
+          {
+            "n": 13,
+            "answer": [
+              "Г",
+              "Б",
+              "А",
+              "Д",
+              "Е",
+              "Ж",
+              "Г",
+              "Д",
+              "Б",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж"
+            ],
+            "unitPoints": 0.5,
+            "max": 5.0,
+            "page": 28
+          },
+          {
+            "n": 14,
+            "answer": [
+              "Г",
+              "Б",
+              "Б",
+              "А",
+              "В",
+              "А",
+              "Г",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 29
+          },
+          {
+            "n": 15,
+            "answer": [
+              "Б",
+              "Г",
+              "В",
+              "Н",
+              "Н"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Н"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "note": "Н — отдельный допустимый ответ для отсутствующего этапа, а не незаполненная ячейка.",
+            "page": 29
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "season": "2020/21",
+    "stage": "regional",
+    "grade": 10,
+    "variant": 1,
+    "sharedGrades": [
+      10,
+      11
+    ],
+    "sourceUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/ans-biol-10-11-teor-reg-20-21.pdf",
+    "sourceSha256": "ebe72f7d16f2ca240b8dd51e74852e53b702b0a556b7e879c1ed3460ca65f246",
+    "taskUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/tasks-biol-10-11-teor-reg-20-21.pdf",
+    "sections": [
+      {
+        "part": 1,
+        "type": "single",
+        "pointsPerQuestion": 1,
+        "blank": 0,
+        "scoring": {
+          "mode": "exact",
+          "blank": 0,
+          "guide": "Единственный выбор: 1 балл за совпадение, иначе 0."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "в",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 2,
+            "answer": "б",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 3,
+            "answer": "в",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 4,
+            "answer": "г",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 5,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 6,
+            "answer": "а",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 7,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 8,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 9,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 10,
+            "answer": "г",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 11,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 12,
+            "answer": "в",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 13,
+            "answer": "г",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 14,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 15,
+            "answer": "б",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 16,
+            "answer": "в",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 17,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 18,
+            "answer": "г",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 19,
+            "answer": "б",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 20,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 21,
+            "answer": null,
+            "max": 0,
+            "excluded": true,
+            "note": "Все четыре ответа закрашены в официальной матрице; ключа нет. Позиция не оценивается автоматически; отдельное решение жюри об аннулировании не найдено.",
+            "page": 5
+          },
+          {
+            "n": 22,
+            "answer": "г",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 23,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 24,
+            "answer": "а",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 25,
+            "answer": "б",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 26,
+            "answer": "в",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 27,
+            "answer": "г",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 28,
+            "answer": "г",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 29,
+            "answer": "б",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 30,
+            "answer": "г",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 31,
+            "answer": "б",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 32,
+            "answer": "г",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 33,
+            "answer": "б",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 34,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 35,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 36,
+            "answer": "б",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 37,
+            "answer": "а",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 38,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 39,
+            "answer": "б",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 40,
+            "answer": "а",
+            "max": 1,
+            "page": 9
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "type": "tf5",
+        "scoring": {
+          "mode": "per-choice",
+          "pointsPerChoice": 0.5,
+          "blank": 0,
+          "guide": "0,5 балла за каждый верный ответ В/Н, 0 за ошибку или пропуск. Полная строка — 2,5. Методика жюри ЦПМК, сезон 2020/21.",
+          "sourceUrl": "https://iro63.ru/detskaya-odarennost/VSOSH_2020-2021/Kriterii/krit_bio_I_tur.pdf",
+          "guideTitle": "Рекомендации по оцениванию заданий теоретического тура РЭ по биологии 2020/21"
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 9
+          },
+          {
+            "n": 2,
+            "answer": "ВВНВВ",
+            "max": 2.5,
+            "page": 9
+          },
+          {
+            "n": 3,
+            "answer": "ВВВВН",
+            "max": 2.5,
+            "page": 10
+          },
+          {
+            "n": 4,
+            "answer": "ННВНН",
+            "max": 2.5,
+            "page": 10
+          },
+          {
+            "n": 5,
+            "answer": "ВВВВВ",
+            "max": 2.5,
+            "page": 10
+          },
+          {
+            "n": 6,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 7,
+            "answer": "ВВВНВ",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 8,
+            "answer": "НВВНВ",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 9,
+            "answer": "ННВВВ",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 10,
+            "answer": "НВВНН",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 11,
+            "answer": "НВВВН",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 12,
+            "answer": "ВВНВН",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 13,
+            "answer": "ВННВВ",
+            "max": 2.5,
+            "page": 12
+          },
+          {
+            "n": 14,
+            "answer": "НВННН",
+            "max": 2.5,
+            "page": 12
+          },
+          {
+            "n": 15,
+            "answer": "ВВВНН",
+            "max": 2.5,
+            "page": 12
+          },
+          {
+            "n": 16,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 17,
+            "answer": "НННВВ",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 18,
+            "answer": "НННВН",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 19,
+            "answer": "НННВВ",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 20,
+            "answer": "ВВННВ",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 21,
+            "answer": "НННВН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 22,
+            "answer": "ВННВН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 23,
+            "answer": "ВВНВН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 24,
+            "answer": "ННВНН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 25,
+            "answer": "ВВННН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 26,
+            "answer": "ВВВВВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 27,
+            "answer": "ВНВВВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 28,
+            "answer": "ВВВВН",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 29,
+            "answer": "ВНННВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 30,
+            "answer": "ВННВН",
+            "max": 2.5,
+            "page": 16
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "type": "matching",
+        "scoring": {
+          "mode": "per-unit",
+          "blank": 0,
+          "guide": "Задания 1–10: 0,5 за верное соответствие. Задания 11–12: 1 балл только за полностью верный набор к каждому номеру."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": [
+              "Б",
+              "Б",
+              "А",
+              "В",
+              "А",
+              "Г",
+              "Б",
+              "Д"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 17
+          },
+          {
+            "n": 2,
+            "answer": [
+              "А",
+              "Б",
+              "Г",
+              "Ж",
+              "В",
+              "Д",
+              "И",
+              "Е",
+              "З",
+              "К",
+              "Л"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З",
+              "И",
+              "К",
+              "Л"
+            ],
+            "unitPoints": 0.5,
+            "max": 5.5,
+            "page": 17
+          },
+          {
+            "n": 3,
+            "answer": [
+              "Д",
+              "З",
+              "Г",
+              "Ж",
+              "Б",
+              "А",
+              "Е",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 18
+          },
+          {
+            "n": 4,
+            "answer": [
+              "Г",
+              "Е",
+              "Б",
+              "А",
+              "В",
+              "Б",
+              "Е",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 19
+          },
+          {
+            "n": 5,
+            "answer": [
+              "Б",
+              "Г",
+              "Ж",
+              "В",
+              "З",
+              "И",
+              "Д"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З",
+              "И",
+              "К",
+              "Л"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.5,
+            "page": 19
+          },
+          {
+            "n": 6,
+            "answer": [
+              "Б",
+              "Б",
+              "Б",
+              "Б",
+              "В",
+              "А",
+              "А",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 20
+          },
+          {
+            "n": 7,
+            "answer": [
+              "А",
+              "А",
+              "Б",
+              "Б",
+              "Б",
+              "А",
+              "Б",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 20
+          },
+          {
+            "n": 8,
+            "answer": [
+              "В",
+              "А",
+              "Г",
+              "А",
+              "Б",
+              "Г",
+              "Б",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 21
+          },
+          {
+            "n": 9,
+            "answer": [
+              "А",
+              "Б",
+              "Е",
+              "Ж",
+              "К"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З",
+              "И",
+              "К"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 21
+          },
+          {
+            "n": 10,
+            "answer": [
+              "А",
+              "В",
+              "Б",
+              "А",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 22
+          },
+          {
+            "n": 11,
+            "answer": [
+              "АБ",
+              "АВ",
+              "В",
+              "АБВ",
+              "В",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 1,
+            "max": 6,
+            "multiple": true,
+            "note": "Выбери все подходящие варианты к каждому номеру; 1 балл только за полностью совпадающий набор.",
+            "page": 23
+          },
+          {
+            "n": 12,
+            "answer": [
+              "АБ",
+              "АВ",
+              "БВ",
+              "В",
+              "А",
+              "АБ"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 1,
+            "max": 6,
+            "multiple": true,
+            "note": "Выбери все подходящие варианты к каждому номеру; 1 балл только за полностью совпадающий набор.",
+            "page": 23
+          }
+        ]
+      }
+    ],
+    "printedMaxScore": 165,
+    "verifiedSubtotalMax": 164,
+    "denominatorUnconfirmed": true,
+    "note": "В исходной матрице все клетки I.21 закрашены при напечатанном максимуме 165. Бланк проверяет подтверждённые позиции на 164; общий официальный знаменатель не установлен."
+  },
+  {
+    "season": "2019/20",
+    "stage": "regional",
+    "grade": 10,
+    "variant": 1,
+    "sharedGrades": [
+      10,
+      11
+    ],
+    "sourceUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2019-20/region/biol/ans-biol-10-11-teor-reg-19-20.pdf",
+    "sourceSha256": "eb5410be1e417a22dc0ea598472715ef73dff37ae921d3cb19050c8b1dca8410",
+    "taskUrl": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2019-20/region/biol/tasks-biol-10-11-teor-reg-19-20.pdf",
+    "sections": [
+      {
+        "part": 1,
+        "type": "single",
+        "pointsPerQuestion": 1,
+        "blank": 0,
+        "scoring": {
+          "mode": "exact",
+          "blank": 0,
+          "guide": "Единственный выбор: 1 балл за совпадение, иначе 0."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "в",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 2,
+            "answer": "а",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 3,
+            "answer": "г",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 4,
+            "answer": "а",
+            "max": 1,
+            "page": 1
+          },
+          {
+            "n": 5,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 6,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 7,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 8,
+            "answer": "а",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 9,
+            "answer": "б",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 10,
+            "answer": "г",
+            "max": 1,
+            "page": 2
+          },
+          {
+            "n": 11,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 12,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 13,
+            "answer": "г",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 14,
+            "answer": "б",
+            "max": 1,
+            "page": 3
+          },
+          {
+            "n": 15,
+            "answer": "г",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 16,
+            "answer": "г",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 17,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 18,
+            "answer": "б",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 19,
+            "answer": "а",
+            "max": 1,
+            "page": 4
+          },
+          {
+            "n": 20,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 21,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 22,
+            "answer": "б",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 23,
+            "answer": "в",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 24,
+            "answer": "б",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 25,
+            "answer": "г",
+            "max": 1,
+            "page": 5
+          },
+          {
+            "n": 26,
+            "answer": "в",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 27,
+            "answer": "в",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 28,
+            "answer": "б",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 29,
+            "answer": "г",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 30,
+            "answer": "в",
+            "max": 1,
+            "page": 6
+          },
+          {
+            "n": 31,
+            "answer": "а",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 32,
+            "answer": "г",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 33,
+            "answer": "в",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 34,
+            "answer": "б",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 35,
+            "answer": "б",
+            "max": 1,
+            "page": 7
+          },
+          {
+            "n": 36,
+            "answer": "в",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 37,
+            "answer": "г",
+            "max": 1,
+            "page": 8
+          },
+          {
+            "n": 38,
+            "answer": "а",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 39,
+            "answer": "а",
+            "max": 1,
+            "page": 9
+          },
+          {
+            "n": 40,
+            "answer": "г",
+            "max": 1,
+            "page": 9
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "type": "tf5",
+        "scoring": {
+          "mode": "compare-only",
+          "guide": "Проверяем каждое из пяти суждений, без автоматического перевода частичных ответов в баллы до подтверждения методики ЦПМК данного сезона."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": "ВВНВН",
+            "max": 2.5,
+            "page": 10
+          },
+          {
+            "n": 2,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 10
+          },
+          {
+            "n": 3,
+            "answer": "ВВВВВ",
+            "max": 2.5,
+            "page": 10
+          },
+          {
+            "n": 4,
+            "answer": "ВВВНН",
+            "max": 2.5,
+            "page": 10
+          },
+          {
+            "n": 5,
+            "answer": "ВВНВВ",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 6,
+            "answer": "ВВВВН",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 7,
+            "answer": "НВВНВ",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 8,
+            "answer": "ВВНВН",
+            "max": 2.5,
+            "page": 11
+          },
+          {
+            "n": 9,
+            "answer": "ВННВН",
+            "max": 2.5,
+            "page": 12
+          },
+          {
+            "n": 10,
+            "answer": "ВННВН",
+            "max": 2.5,
+            "page": 12
+          },
+          {
+            "n": 11,
+            "answer": "НВНВВ",
+            "max": 2.5,
+            "page": 12
+          },
+          {
+            "n": 12,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 13,
+            "answer": "НВВВВ",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 14,
+            "answer": "ВНВНВ",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 15,
+            "answer": "ННННВ",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 16,
+            "answer": "НВННН",
+            "max": 2.5,
+            "page": 13
+          },
+          {
+            "n": 17,
+            "answer": "ВВВНН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 18,
+            "answer": "НВВНВ",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 19,
+            "answer": "ННВВН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 20,
+            "answer": "ВНВНН",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 21,
+            "answer": "ННВВВ",
+            "max": 2.5,
+            "page": 14
+          },
+          {
+            "n": 22,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 23,
+            "answer": "ВВВВВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 24,
+            "answer": "НВВНВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 25,
+            "answer": "ВВВНВ",
+            "max": 2.5,
+            "page": 15
+          },
+          {
+            "n": 26,
+            "answer": "ВНВВН",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 27,
+            "answer": "ВВВНВ",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 28,
+            "answer": "ВВВВН",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 29,
+            "answer": "ВВВВВ",
+            "max": 2.5,
+            "page": 16
+          },
+          {
+            "n": 30,
+            "answer": "ВНВВВ",
+            "max": 2.5,
+            "page": 17
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "type": "matching",
+        "scoring": {
+          "mode": "per-unit",
+          "blank": 0,
+          "guide": "0,5 балла за каждое верное соответствие согласно матрице официального ключа."
+        },
+        "perQuestion": [
+          {
+            "n": 1,
+            "answer": [
+              "В",
+              "Д",
+              "Г",
+              "А",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "note": "В матрице «версия от 29.01» максимум исправлен на 2,5; это соответствует исходному условию и пяти полям.",
+            "page": 18
+          },
+          {
+            "n": 2,
+            "answer": [
+              "Б",
+              "Ж",
+              "Г",
+              "Е",
+              "А",
+              "Е",
+              "З",
+              "Д",
+              "В"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.5,
+            "page": 18
+          },
+          {
+            "n": 3,
+            "answer": [
+              "Г",
+              "З",
+              "Б",
+              "Е",
+              "А",
+              "Ж",
+              "В",
+              "Д"
+            ],
+            "columnLabels": [
+              "1 — структура",
+              "1 — вид",
+              "2 — структура",
+              "2 — вид",
+              "3 — структура",
+              "3 — вид",
+              "4 — структура",
+              "4 — вид"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "optionsByColumn": [
+              [
+                "А",
+                "Б",
+                "В",
+                "Г"
+              ],
+              [
+                "Д",
+                "Е",
+                "Ж",
+                "З"
+              ],
+              [
+                "А",
+                "Б",
+                "В",
+                "Г"
+              ],
+              [
+                "Д",
+                "Е",
+                "Ж",
+                "З"
+              ],
+              [
+                "А",
+                "Б",
+                "В",
+                "Г"
+              ],
+              [
+                "Д",
+                "Е",
+                "Ж",
+                "З"
+              ],
+              [
+                "А",
+                "Б",
+                "В",
+                "Г"
+              ],
+              [
+                "Д",
+                "Е",
+                "Ж",
+                "З"
+              ]
+            ],
+            "note": "Для каждого рисунка отдельно укажи структуру (А–Г) и вид растения (Д–З); каждая клетка оценивается по 0,5 балла.",
+            "page": 19
+          },
+          {
+            "n": 4,
+            "answer": [
+              "А",
+              "Б",
+              "Б",
+              "А",
+              "А",
+              "В",
+              "В",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 19
+          },
+          {
+            "n": 5,
+            "answer": [
+              "В",
+              "Д",
+              "В",
+              "А",
+              "Б",
+              "Г"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.0,
+            "page": 20
+          },
+          {
+            "n": 6,
+            "answer": [
+              "Б",
+              "Б",
+              "Б",
+              "Б",
+              "В",
+              "Б",
+              "Б",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В"
+            ],
+            "unitPoints": 0.5,
+            "max": 4.0,
+            "page": 20
+          },
+          {
+            "n": 7,
+            "answer": [
+              "Е",
+              "Г",
+              "А",
+              "В",
+              "Д",
+              "Б"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е"
+            ],
+            "unitPoints": 0.5,
+            "max": 3.0,
+            "page": 21
+          },
+          {
+            "n": 8,
+            "answer": [
+              "Б",
+              "Д",
+              "А",
+              "В",
+              "Г"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 21
+          },
+          {
+            "n": 9,
+            "answer": [
+              "Ж",
+              "Д",
+              "З",
+              "Б",
+              "А"
+            ],
+            "columnLabels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "options": [
+              "А",
+              "Б",
+              "В",
+              "Г",
+              "Д",
+              "Е",
+              "Ж",
+              "З"
+            ],
+            "unitPoints": 0.5,
+            "max": 2.5,
+            "page": 21
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -12865,5 +12865,391 @@
     "dataOriginals": [],
     "cropCoordinates": "Fig. 8A и два фрагмента Fig. 1; координаты исходных кадров перечислены в originals.crops; сохранена шкала В. Б увеличен независимо.",
     "dataConvention": "Оригинальные учебные упражнения. Измерение из пикселей В — оценка ~31 мкм, не опубликованное численное значение. Отработаны разметка и доказательная интерпретация, не приготовление препарата."
+  },
+  {
+    "taskId": "human-region239-agglutination",
+    "photo": {
+      "id": "h4272",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "X,Y,R: Mahdee Samae, Surapong Chatpun, Somyot Chirasatitsin (2021); G: SpicyMilkBoy; S: Apers0n",
+      "license": "Пластина CC BY-SA 4.0; исходники CC BY 4.0, CC BY-SA 4.0, CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://doi.org/10.3390/mi12121533",
+      "alt": "Подлинные результаты серологических реакций: X и Y — каналы; G — шесть лунок гель-карты; S — три пятна на карточке; R — опубликованные графики интенсивности.",
+      "adaptation": "X/Y: из Fig. 4 сохраняются микрофото каналов и обозначения реагентов; исключены обзорные фото и названия групп (самостоятельное определение). G: обрезан фон и низ этикетки. S: оставлены только три реакции с подписями, без полей персональных данных и готового результата. R: Fig.5 полностью. Ни одна реакция не заменена или дорисована.",
+      "width": 1560,
+      "height": 3879,
+      "panels": [
+        {
+          "label": "X · Микрочип X",
+          "x": 0.0,
+          "y": 0.014952307295694767,
+          "w": 1.0,
+          "h": 0.1923176076308327
+        },
+        {
+          "label": "Y · Микрочип Y",
+          "x": 0.0,
+          "y": 0.2242846094354215,
+          "w": 1.0,
+          "h": 0.2034029389017788
+        },
+        {
+          "label": "G · Гель-карта",
+          "x": 0.0,
+          "y": 0.44470224284609433,
+          "w": 1.0,
+          "h": 0.22325341582882186
+        },
+        {
+          "label": "S · Карточка",
+          "x": 0.21153846153846154,
+          "y": 0.6849703531838103,
+          "w": 0.5769230769230769,
+          "h": 0.08223769012632122
+        },
+        {
+          "label": "R · Измерения X/Y",
+          "x": 0.0,
+          "y": 0.7842227378190255,
+          "w": 1.0,
+          "h": 0.2137148749677752
+        }
+      ]
+    },
+    "path": "source/histo/h4272.jpg",
+    "sha256": "085a9634111b6ffc5ed64a12b8b35e7b973dfe67273398d6c5679c05685d149a",
+    "originals": [
+      {
+        "url": "https://mdpi-res.com/micromachines/micromachines-12-01533/article_deploy/html/images/micromachines-12-01533-g004.png",
+        "source": "https://doi.org/10.3390/mi12121533",
+        "author": "Mahdee Samae, Surapong Chatpun, Somyot Chirasatitsin",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "fe49d2e3fc646633609edd1b544e74345b112e7437b38c668f615b1ffafb732b",
+        "width": 3217,
+        "height": 2478
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Blood_typing_by_gel_card_method_%28column_agglutination_or_MTS_gel%29_-_type_O_positive.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Blood_typing_by_gel_card_method_(column_agglutination_or_MTS_gel)_-_type_O_positive.jpg",
+        "author": "SpicyMilkBoy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "5dbe6fc89a7b941501b7cac24fc79433240ef9062ec62dc32c837f6696e70547",
+        "width": 2649,
+        "height": 2489
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bedside_card.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bedside_card.jpg",
+        "author": "Apers0n",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sha256": "fce1dba4dbab7b9b3b5d476c5e5cdc9927a62ad071cdd2b6be9517dbb14da639",
+        "width": 697,
+        "height": 601
+      },
+      {
+        "url": "https://mdpi-res.com/micromachines/micromachines-12-01533/article_deploy/html/images/micromachines-12-01533-g005.png",
+        "source": "https://doi.org/10.3390/mi12121533",
+        "author": "Mahdee Samae, Surapong Chatpun, Somyot Chirasatitsin",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "17d84639bf64662deebcde1510616078927d05f55d551a28e65d663912d008c9",
+        "width": 3133,
+        "height": 1665
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://mdpi-res.com/micromachines/micromachines-12-01533/article_deploy/micromachines-12-01533-v2.pdf",
+        "sha256": "6f3ceb572145df6b2ee0b1cf09c73e8cb2cc66f8052453e9ab0f40714ec2ae75",
+        "source": "https://doi.org/10.3390/mi12121533",
+        "license": "CC BY 4.0",
+        "section": "2.7 and 3.2"
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "X",
+        "originalUrl": "https://mdpi-res.com/micromachines/micromachines-12-01533/article_deploy/html/images/micromachines-12-01533-g004.png",
+        "box": [
+          955,
+          70,
+          3150,
+          1120
+        ],
+        "placement": [
+          0,
+          58,
+          1560,
+          746
+        ]
+      },
+      {
+        "panel": "Y",
+        "originalUrl": "https://mdpi-res.com/micromachines/micromachines-12-01533/article_deploy/html/images/micromachines-12-01533-g004.png",
+        "box": [
+          955,
+          1215,
+          3150,
+          2325
+        ],
+        "placement": [
+          0,
+          870,
+          1560,
+          789
+        ]
+      },
+      {
+        "panel": "G",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Blood_typing_by_gel_card_method_%28column_agglutination_or_MTS_gel%29_-_type_O_positive.jpg",
+        "box": [
+          130,
+          480,
+          2390,
+          1735
+        ],
+        "placement": [
+          0,
+          1725,
+          1560,
+          866
+        ]
+      },
+      {
+        "panel": "S",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bedside_card.jpg",
+        "box": [
+          43,
+          76,
+          613,
+          278
+        ],
+        "placement": [
+          330,
+          2657,
+          900,
+          319
+        ]
+      },
+      {
+        "panel": "R",
+        "originalUrl": "https://mdpi-res.com/micromachines/micromachines-12-01533/article_deploy/html/images/micromachines-12-01533-g005.png",
+        "box": [
+          0,
+          0,
+          3133,
+          1665
+        ],
+        "placement": [
+          0,
+          3042,
+          1560,
+          829
+        ]
+      }
+    ],
+    "dataConvention": "X/Y are original unlabeled chip micrographs with reagent labels kept; G/S authentic other examples. W model rows are not observed. Threshold and guard interval are authored and not clinical validation."
+  },
+  {
+    "taskId": "human-region240-retinal-flow",
+    "photo": {
+      "id": "h4273",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Aby Joseph, Andres Guevara-Torres, Jesse Schallek (2019), eLife",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.45077",
+      "alt": "Подлинные изображения сосудов сетчатки мыши: I — карта с артериолами и венулой, II — измеренные расходы A2/A3/A4, III — кривые скорости и расхода, IV — изображения клеток и измерение скоростей, V — графики радиального профиля скоростей.",
+      "adaptation": "Из Fig.9: I — карта с удалением соседней таблицы результатов только на белом поле и отрезанного обозначения C; II — первые три измеренных расхода, производные столбцы скрыты; III — исходные кривые C/D. IV: Fig.4 A–C. V: Fig.6 A/B без таблицы расчётных ответов. Все измерения, стрелки и видимые сосуды сохранены, добавлены только заголовки панелей.",
+      "width": 1560,
+      "height": 3780,
+      "panels": [
+        {
+          "label": "I · Карта сосудов",
+          "x": 0.0,
+          "y": 0.015343915343915344,
+          "w": 1.0,
+          "h": 0.22248677248677248
+        },
+        {
+          "label": "II · Расход ветвей",
+          "x": 0.11538461538461539,
+          "y": 0.2552910052910053,
+          "w": 0.7692307692307693,
+          "h": 0.13835978835978835
+        },
+        {
+          "label": "III · Потоки",
+          "x": 0.0,
+          "y": 0.4111111111111111,
+          "w": 1.0,
+          "h": 0.2328042328042328
+        },
+        {
+          "label": "IV · Съёмка клеток",
+          "x": 0.0,
+          "y": 0.6613756613756614,
+          "w": 1.0,
+          "h": 0.14761904761904762
+        },
+        {
+          "label": "V · Профиль скорости",
+          "x": 0.0,
+          "y": 0.8264550264550264,
+          "w": 1.0,
+          "h": 0.17142857142857143
+        }
+      ]
+    },
+    "path": "source/histo/h4273.jpg",
+    "sha256": "b039e41f6b0931063fbf221176fa7c036a43962a0177185091b30f1e9533f919",
+    "originals": [
+      {
+        "url": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig9-v1.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.45077",
+        "author": "Aby Joseph, Andres Guevara-Torres, Jesse Schallek (2019), eLife",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2073,
+        "height": 2269,
+        "sha256": "979256fb796bb6499edd59c4c8f1a954cf1a690f0869e3cb6813edb433970044"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig4-v1.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.45077",
+        "author": "Aby Joseph, Andres Guevara-Torres, Jesse Schallek (2019), eLife",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2054,
+        "height": 2121,
+        "sha256": "49c75ce8a22cbe5b96e109950399df1f971be956548728629a6bfa97da51d620"
+      },
+      {
+        "url": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig6-v1.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.45077",
+        "author": "Aby Joseph, Andres Guevara-Torres, Jesse Schallek (2019), eLife",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2046,
+        "height": 1250,
+        "sha256": "4d464988f27ed3d43e7358059592ec286f31a0070d321846ad2875a31dcbfe21"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://api.elifesciences.org/articles/45077",
+        "source": "https://doi.org/10.7554/eLife.45077",
+        "license": "CC BY 4.0",
+        "sha256": "f6360d445bd0828d18dedd1288a083b64af1cdcdf4215650ca7c43966d6541e6",
+        "sections": "Figure legends and article body"
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "I",
+        "originalUrl": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig9-v1.tif/full/full/0/default.jpg",
+        "box": [
+          0,
+          0,
+          2073,
+          1118
+        ],
+        "maskWithinCrop": [
+          [
+            1100,
+            705,
+            2072,
+            1117
+          ],
+          [
+            0,
+            1094,
+            95,
+            1117
+          ]
+        ],
+        "placement": [
+          0,
+          58,
+          1560,
+          841
+        ]
+      },
+      {
+        "panel": "II",
+        "originalUrl": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig9-v1.tif/full/full/0/default.jpg",
+        "box": [
+          1110,
+          793,
+          1700,
+          1050
+        ],
+        "maskWithinCrop": [],
+        "placement": [
+          180,
+          965,
+          1200,
+          523
+        ]
+      },
+      {
+        "panel": "III",
+        "originalUrl": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig9-v1.tif/full/full/0/default.jpg",
+        "box": [
+          0,
+          1100,
+          2073,
+          2269
+        ],
+        "maskWithinCrop": [],
+        "placement": [
+          0,
+          1554,
+          1560,
+          880
+        ]
+      },
+      {
+        "panel": "IV",
+        "originalUrl": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig4-v1.tif/full/full/0/default.jpg",
+        "box": [
+          0,
+          0,
+          2054,
+          735
+        ],
+        "maskWithinCrop": [],
+        "placement": [
+          0,
+          2500,
+          1560,
+          558
+        ]
+      },
+      {
+        "panel": "V",
+        "originalUrl": "https://iiif.elifesciences.org/lax/45077%2Felife-45077-fig6-v1.tif/full/full/0/default.jpg",
+        "box": [
+          0,
+          0,
+          2046,
+          850
+        ],
+        "maskWithinCrop": [],
+        "placement": [
+          0,
+          3124,
+          1560,
+          648
+        ]
+      }
+    ],
+    "dataConvention": "Fig9 measured branch flows and diameters; Fig4/6 separate vessel; all pressure assumptions and ideal tube models authored. No actual case-specific pressure reported or derived."
   }
 ]
