@@ -20214,7 +20214,10 @@
     ],
     "identificationRank": "genus",
     "referenceSpecies": "Hystrix indica",
-    "kuznetsovPack": true
+    "kuznetsovPack": true,
+    "retired": true,
+    "supersededBy": "skull-kuz-11-v246",
+    "legacyRoundSafe": true
   },
   {
     "id": "skull-kuz-12",
@@ -102821,5 +102824,198 @@
     "referenceAfterIdentity": false,
     "identificationScope": "Место происхождения: Читрал, Пакистан. Определи в пределах естественной местной фауны Пакистана; мировой диагноз без места происхождения здесь не требуется.",
     "dietExplanation": "Преимущественно растительный корм — корни, клубни, сочные подземные органы и культурные растения; возможные случайные другие корма не меняют преобладающего типа питания. По зубам судим о приспособлении к обработке волокнистых кормов, а не о содержимом желудка этого экземпляра."
+  },
+  {
+    "id": "skull-kuz-11-v246",
+    "group": "skull",
+    "name": "Индийский дикобраз",
+    "latin": "Hystrix indica",
+    "acceptedNames": [
+      "Hystrix indica",
+      "индийский дикобраз",
+      "белохвостый дикобраз",
+      "Hystrix leucura",
+      "Hystrix leucurus",
+      "Indian crested porcupine"
+    ],
+    "formula": {
+      "upper": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "lower": [
+        1,
+        0,
+        1,
+        3
+      ]
+    },
+    "diet": "Растительноядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/kuz-11a.webp",
+        "view": "Хузестан, Иран · Череп сбоку, масштаб",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lateral6337/",
+        "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 122384 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+        "license": "CC BY-NC-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-11b.webp",
+        "view": "Хузестан, Иран · Верхняя зубная дуга, масштаб",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/ventral6338/",
+        "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 122384 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+        "license": "CC BY-NC-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/kuz-11c.webp",
+        "view": "Хузестан, Иран · Нижняя зубная дуга, масштаб",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lower_dorsal6341/",
+        "credit": "Phil Myers, University of Michigan Museum of Zoology, экземпляр 122384 / Animal Diversity Web; перекодировано в WebP (некоммерческая учебная версия, CC BY-NC-SA 3.0)",
+        "license": "CC BY-NC-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "specimen": true
+      },
+      {
+        "file": "skulls/v246-porcupine-upper.webp",
+        "view": "Хузестан, Иран · отдельный снимок четырёх верхних щёчных зубов",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/utr6339/",
+        "originalUrl": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/utr6339/large.jpg",
+        "credit": "Phil Myers / University of Michigan Museum of Zoology / Animal Diversity Web, UMMZ 122384; кодирование WebP без изменения размеров, CC BY-NC-SA 3.0. Только некоммерческое использование, при распространении сохранять атрибуцию и ShareAlike.",
+        "license": "CC BY-NC-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "specimen": true,
+        "sha256": "16e9ba0f4fdaf69bbc107d9af0eb351538e465aaae87c11089b85f3633dd4cab",
+        "sourceSha256": "4d112da9abb81b8db4b320a85b35db9a49fb91a94637efd78999df7f375f6704"
+      },
+      {
+        "file": "skulls/v246-porcupine-lower-side.webp",
+        "view": "Хузестан, Иран · отдельный боковой снимок нижней челюсти",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lower_lateral6340/",
+        "originalUrl": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lower_lateral6340/large.jpg",
+        "credit": "Phil Myers / University of Michigan Museum of Zoology / Animal Diversity Web, UMMZ 122384; кодирование WebP без изменения размеров, CC BY-NC-SA 3.0. Только некоммерческое использование, при распространении сохранять атрибуцию и ShareAlike.",
+        "license": "CC BY-NC-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "specimen": true,
+        "sha256": "1c7763df41f9b3bd198103b9672aebb9d6acb2962ced275ea3fd227f9b221e93",
+        "sourceSha256": "f46a4c48ce26554d484820a22185632728cac94241e0464e026892b7cdf95eb7"
+      }
+    ],
+    "traits": [
+      {
+        "label": "У каждой половины ряда одна крупная резцовая позиция и четыре щёчных зуба",
+        "correct": true,
+        "explanation": "Отдельный крупный план верхнего ряда и обе нижние дуги подтверждают четыре самостоятельные коронки, а не число их складок."
+      },
+      {
+        "label": "Высоко выгнутая носолобная область и большое подглазничное отверстие впереди глазницы",
+        "correct": true,
+        "explanation": "Эта комбинация важна для определения регионального дикобраза."
+      },
+      {
+        "label": "Вторая пара верхних резцов как у зайцеобразных",
+        "correct": false,
+        "explanation": "Одна верхняя пара резцов."
+      },
+      {
+        "label": "Зубная формула сама по себе точно отделяет все современные виды Hystrix",
+        "correct": false,
+        "explanation": "У H. cristata и H. indica одинаковый основной норматив, поэтому нужен географический контекст или иные признаки."
+      }
+    ],
+    "features": [],
+    "explanation": "Определение до вида в заданном природно-географическом контексте — юго-запад Ирана, Хузестан. Пять настоящих ракурсов одного музейного экземпляра UMMZ 122384 (самец; зарегистрирован 03.10.1970, сборщик R. Redding, точка 20 км к юго-юго-востоку от Дезфуля). Возраст в каталоге не указан. Сначала установи группу по черепу: крупные долотовидные резцы и длинная диастема, высоко выгнутая носолобная область, большое подглазничное отверстие перед глазницей, через которое проходит часть жевательной мускулатуры. На нёбном ракурсе и снимке нижних челюстей по четыре щёчных зуба на каждой стороне. Новое фото верхнего ряда ясно отделяет четыре самостоятельные коронки с глубокими эмалевыми складками; складка одной коронки не является отдельным зубом. Нормативный взрослый ряд включает один премоляр и три моляра. В сравнении с бобрами и нутрией сочетание строения подглазничной области и очень высокого выпуклого черепа показывает дикобраза. В естественной современной фауне Ирана есть только один вид семейства Hystricidae — Hystrix indica. Это позволяет в данной задаче назвать вид, поскольку место происхождения известно. Другие виды Hystrix, например H. cristata из Африки и Италии, имеют сходные черепа и ту же зубную формулу; их глобально отличают сочетания промеров носовых и лобных костей и другие признаки, которых данный набор не гарантирует. Не считаем вид установленным по одной формуле или только по одному отверстию вне заданной фауны. Кузнецов (1975, с.76) называл этот исторический вид Hystrix leucura; MDD приводит исправленное написание H. leucurus в синонимах H. indica. Норматив взрослых: I1/C0/P1/M3 сверху и снизу, 2 × (5+5)=20. Пол и место происхождения взяты из музейной документации, а не определены по форме черепа.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 76 (исторический таксон)",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Первичное морфометрическое исследование Hystrix indica в Турции; зубная формула",
+        "url": "https://scialert.net/fulltext/?doi=pjbs.2008.315.317"
+      },
+      {
+        "title": "Mammal Diversity Database: синонимия Hystrix",
+        "url": "https://www.mammaldiversity.org/taxon/1001287/"
+      },
+      {
+        "title": "Источник фотографии: Череп сбоку, масштаб",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lateral6337/"
+      },
+      {
+        "title": "Источник фотографии: Верхняя зубная дуга, масштаб",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/ventral6338/"
+      },
+      {
+        "title": "Источник фотографии: Нижняя зубная дуга, масштаб",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lower_dorsal6341/"
+      },
+      {
+        "title": "Angelici et al. 2003: первичная географическая краниометрия 46 взрослых H. cristata",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1616504704700683"
+      },
+      {
+        "title": "UMMZ-Mammals · конкретный череп №122384, местность и дата сбора",
+        "url": "https://www.gbif.org/occurrence/1987280350"
+      },
+      {
+        "title": "ASM Mammal Diversity Database · вид, распространение и синонимы leucurus",
+        "url": "https://www.mammaldiversity.org/taxon/1001287/"
+      },
+      {
+        "title": "Mammal Diversity Database · актуальная естественная фауна Ирана",
+        "url": "https://www.mammaldiversity.org/country/IR/"
+      },
+      {
+        "title": "Первичный атлас/обзор грызунов Ирана, таблица видов (Mammalia 2022)",
+        "url": "https://doi.org/10.1515/mammalia-2021-0104"
+      },
+      {
+        "title": "Kryštufek & Vohralík · Mammals of Turkey and Cyprus, различия видов и формула 20",
+        "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=290"
+      },
+      {
+        "title": "Kryštufek & Vohralík · череп и зубы H. indica",
+        "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=292"
+      },
+      {
+        "title": "Растительноядный рацион дикобраза в юго-западном Иране",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478414/"
+      },
+      {
+        "title": "Неуниверсальность зубной формулы · сравнительная остеология H. cristata",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9818446/"
+      },
+      {
+        "title": "Отдельный музейный фоторакурс того же экземпляра · Хузестан, Иран · отдельный снимок четырёх верхних щёчных зубов",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/utr6339/"
+      },
+      {
+        "title": "Отдельный музейный фоторакурс того же экземпляра · Хузестан, Иран · отдельный боковой снимок нижней челюсти",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lower_lateral6340/"
+      }
+    ],
+    "identificationRank": "species",
+    "referenceSpecies": "Hystrix indica",
+    "kuznetsovPack": true,
+    "revisionOf": "skull-kuz-11",
+    "showPhotoContext": true,
+    "studyOnly": false,
+    "referenceAfterIdentity": false,
+    "identificationScope": "Место музейного сбора: 20 км к юго-юго-востоку от Дезфуля, Хузестан, Иран. Определи в пределах естественной современной фауны Ирана. Отличить все виды этого рода в мировой фауне по этим ракурсам нельзя.",
+    "dietExplanation": "Преимущественно растительноядное: корни, клубни, луковицы, плоды и другие части растений. Глубокие эмалевые складки обеспечивают перетирающую поверхность. Возможное грызение костей или случайные иные корма не меняют преобладающего класса; конкретное содержимое желудка по черепу не устанавливается."
   }
 ]

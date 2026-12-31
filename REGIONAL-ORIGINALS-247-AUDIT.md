@@ -1,0 +1,7 @@
+# Regional originals navigation — wave 247
+
+The existing archive already linked the organizer's practical conditions and criteria but the access button was below the first screen (y=1924 at 320px, y=1681 at 390px, y=929 desktop), and all cabinet links were nested in collapsed details. The existing regional hub now has a single above-the-fold original-practice link and the regional-practical archive filter shows cabinet page jumps directly. Key documents remain behind the explicit key disclosure; mixed condition/answer ZIP warnings and the 2022/23 hint warning remain.
+
+Verified all seven regional seasons, 14 original PDFs with exact recorded SHA-256, 21 condition anchors and 21 criteria anchors against source page headers. The two federal ZIP packages include both conditions and keys; no unsupported new point calculations or copied question prose. Conditions/key materials and archive data remain unchanged.
+
+Actual browser checks at 320×700, 390×844, 1366×768: original-practice links now y=485–529, 430–474, and 322–366. All 7/7 conditions have three visible direct cabinet jumps; criteria stay closed before explicit reveal. The two direct links to the original wood practice (anregion246-wood-key, h4284, eight digitally graded fields) open the existing case without imposing formal official score/timer. Existing two full plant cabinets still begin at 45:00 independently. Old full archive 14 cards, 13 sheets, filters and progress preserved; no external loads or cloud writes in tests. Legacy hub priority and boss archive tests pass.

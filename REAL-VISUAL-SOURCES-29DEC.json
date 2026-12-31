@@ -14360,5 +14360,533 @@
         ]
       }
     ]
+  },
+  {
+    "taskId": "realhisto246-podocyte-barrier",
+    "photo": {
+      "id": "h4282",
+      "author": "Angela Schulz et al. (2019)",
+      "kind": "experimental-panel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.7554/eLife.42068",
+      "width": 1280,
+      "height": 2695,
+      "composite": true,
+      "panels": [
+        {
+          "label": "I · ТЭМ",
+          "x": 0.0,
+          "y": 0.017810760667903526,
+          "w": 1.0,
+          "h": 0.1692022263450835
+        },
+        {
+          "label": "II · Конфокал",
+          "x": 0.0,
+          "y": 0.20482374768089054,
+          "w": 1.0,
+          "h": 0.18589981447124304
+        },
+        {
+          "label": "III · Метка",
+          "x": 0.1484375,
+          "y": 0.4085343228200371,
+          "w": 0.703125,
+          "h": 0.3380333951762523
+        },
+        {
+          "label": "IV · Срезы почки",
+          "x": 0.0,
+          "y": 0.764378478664193,
+          "w": 1.0,
+          "h": 0.23562152133580705
+        }
+      ],
+      "alt": "Подлинные электронные микрофотографии клубочкового фильтра, конфокальные срезы клубочков, флуоресцентные личинки данио и иммуноокрашенные клубочки человека.",
+      "adaptation": "Оригинальные панели Fig.8A–C,F–H, Fig.7G–K, Fig.5A–D,G–H обрезаны по полям; графики результатов не включены, шкалы и подписи сохранены."
+    },
+    "path": "source/histo/h4282.jpg",
+    "sha256": "28bb0b5e559087dc49da0f01fdaaf47bbfb64a559296691aa2583e20edc9e26f",
+    "originals": [
+      {
+        "name": "elife-42068-fig8-v2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/42068%2Felife-42068-fig8-v2.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.42068",
+        "author": "Angela Schulz et al. (2019)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "c62a9c2a35dd64629b18c1316c0ccd29af6b2211dbdbd822826cfa6ae239e7a1",
+        "bytes": 620932,
+        "width": 1967,
+        "height": 3073,
+        "crops": [
+          [
+            0,
+            0,
+            1967,
+            700
+          ],
+          [
+            0,
+            1510,
+            1967,
+            2280
+          ]
+        ]
+      },
+      {
+        "name": "elife-42068-fig7-v2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/42068%2Felife-42068-fig7-v2.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.42068",
+        "author": "Angela Schulz et al. (2019)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "d52d8ff67524c8caa7859dd1382deaf71b866f2f23585759d8ee9e0afc35817d",
+        "bytes": 332406,
+        "width": 2245,
+        "height": 2160,
+        "crops": [
+          [
+            1060,
+            0,
+            2245,
+            1200
+          ]
+        ]
+      },
+      {
+        "name": "elife-42068-fig5-v2.jpg",
+        "url": "https://iiif.elifesciences.org/lax/42068%2Felife-42068-fig5-v2.tif/full/full/0/default.jpg",
+        "source": "https://doi.org/10.7554/eLife.42068",
+        "author": "Angela Schulz et al. (2019)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "5f9315f21a808ea20cf2574fc4fe978ed3b8494ff792c218d1ec73e96c0cec95",
+        "bytes": 443614,
+        "width": 2268,
+        "height": 2480,
+        "crops": [
+          [
+            0,
+            0,
+            1930,
+            510
+          ],
+          [
+            0,
+            1310,
+            1090,
+            1770
+          ]
+        ]
+      }
+    ],
+    "dataOriginals": [
+      {
+        "name": "elife-42068-fig8-data1-v2.xlsx",
+        "url": "https://cdn.elifesciences.org/articles/42068/elife-42068-fig8-data1-v2.xlsx",
+        "source": "https://doi.org/10.7554/eLife.42068",
+        "author": "Angela Schulz et al. (2019)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "84a9c21119067243888acbebabfd9aa0569af33935e1c7d1752377d4821ecc74",
+        "bytes": 83364
+      },
+      {
+        "name": "elife-42068-fig7-data1-v2.xlsx",
+        "url": "https://cdn.elifesciences.org/articles/42068/elife-42068-fig7-data1-v2.xlsx",
+        "source": "https://doi.org/10.7554/eLife.42068",
+        "author": "Angela Schulz et al. (2019)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "4517ed7ecc330bea3c48aae627ffcb6355231d3edda5dd91a05016dec74e74a1",
+        "bytes": 18809
+      },
+      {
+        "name": "elife-42068-fig5-data1-v2.xlsx",
+        "url": "https://cdn.elifesciences.org/articles/42068/elife-42068-fig5-data1-v2.xlsx",
+        "source": "https://doi.org/10.7554/eLife.42068",
+        "author": "Angela Schulz et al. (2019)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "76f7283083ccc506bf50c974e66522de2c80b77eb24390e263dfd101ffafc747",
+        "bytes": 14307
+      }
+    ],
+    "cropCoordinates": [
+      [
+        [
+          0,
+          0,
+          1967,
+          700
+        ],
+        [
+          0,
+          1510,
+          1967,
+          2280
+        ]
+      ],
+      [
+        [
+          1060,
+          0,
+          2245,
+          1200
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          1930,
+          510
+        ],
+        [
+          0,
+          1310,
+          1090,
+          1770
+        ]
+      ]
+    ],
+    "dataConvention": "Fig.8D/E: одинаковый вес эмбрионов, у E среднее плотностей по измеренным участкам внутри эмбриона, не суммарная длина. Fig.8H+I лист соответствует панелям I/J графика; W,S и N,V,K взяты из разных наборов эмбрионов. Fig.7L класс D включает также особей без трансгена (расщепление в семье); нормировка на соответствующий контроль не устанавливает индивидуальный диагноз. Подпись статьи указывает отношение контроль/опыт, но исходный XLSX ясно обозначает Treated/Ctrl и подтверждает его исходными числами. Для CR в XLSX 371 тестовая особь, CR+ZF 111 (подпись статьи сообщает 126 для CR+ZF); использованы именно доступные Ct-строки с раздельными контролями, не предположение о недостающих животных. Fig.5C обозначена ++ на самой фотографии, текст подписи говорит +; точную категорию этой фотографии не оцениваем. Доля >50% утраты окрашивания TMEM63C из Fig.5F — по каждому пациенту. Нет клинической классификации, вывода о значимости из порога или практических процедур вмешательства."
+  },
+  {
+    "taskId": "realhuman246-ncx-k-switch",
+    "photo": {
+      "id": "h4283",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "W. Shoda, N. Nomura, F. Ando et al. (2020)",
+      "url": "https://doi.org/10.1371/journal.pone.0235360",
+      "alt": "Подлинные флуоресцентные микрофотографии, временные кривые Fluo-4 и иммуноблоты pNCC/tNCC с контролями воздействия на обменник NCX1 и кальциневрин.",
+      "adaptation": "Рисунки 2 и 3 и дополнительный рисунок S8 целиком; из рис. 4 взята только A (легенда временной кривой 4B противоречит её микрофотографиям и тексту). Пропорциональное уменьшение и JPEG, добавлены только русские заголовки. Все данные, оси, подписи и изображения полос в использованных панелях исходные. Реестр DOI подтверждает CC BY 4.0.",
+      "width": 2750,
+      "height": 2600,
+      "panels": [
+        {
+          "label": "I",
+          "x": 0.005455,
+          "y": 0.021923,
+          "w": 0.483636,
+          "h": 0.598077
+        },
+        {
+          "label": "II",
+          "x": 0.505455,
+          "y": 0.021923,
+          "w": 0.483636,
+          "h": 0.578462
+        },
+        {
+          "label": "III",
+          "x": 0.005455,
+          "y": 0.651923,
+          "w": 0.483636,
+          "h": 0.338846
+        },
+        {
+          "label": "IV",
+          "x": 0.505455,
+          "y": 0.651923,
+          "w": 0.483636,
+          "h": 0.274231
+        }
+      ]
+    },
+    "sha256": "cc76f0fe4256509e4c7a02951ac0ec4b66fea748ee314c6ccfd36eca7a392887",
+    "path": "source/histo/h4283.jpg",
+    "originals": [
+      {
+        "kind": "fig",
+        "figure": 2,
+        "file": "fig2.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0235360.g002",
+        "doi": "https://doi.org/10.1371/journal.pone.0235360.g002",
+        "license": "CC BY 4.0",
+        "sha256": "e095eafaa11e5fe9c10914463aa63c3d61ef94bb7ed847d3c28799dc49e393a0"
+      },
+      {
+        "kind": "fig",
+        "figure": 3,
+        "file": "fig3.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0235360.g003",
+        "doi": "https://doi.org/10.1371/journal.pone.0235360.g003",
+        "license": "CC BY 4.0",
+        "sha256": "bf1c21b6fcd01c12af8427df54868acffc33b1ac8bed6069c9f318cf6dffd7ba"
+      },
+      {
+        "kind": "supp",
+        "figure": 8,
+        "file": "supp8.dat",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0235360.s008&type=supplementary",
+        "doi": "https://doi.org/10.1371/journal.pone.0235360.s008",
+        "license": "CC BY 4.0",
+        "sha256": "a08d1922d3e2e60e16e991243a73c5ea048d60b966b79af7517a41cc4a2840e5"
+      },
+      {
+        "kind": "fig",
+        "figure": 4,
+        "file": "fig4.png",
+        "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0235360.g004",
+        "doi": "https://doi.org/10.1371/journal.pone.0235360.g004",
+        "license": "CC BY 4.0",
+        "sha256": "2b6d056366820b9e65ff15b049e120559377f1d6a94872035cd1f9dfca392ca8"
+      }
+    ],
+    "sourceData": [
+      {
+        "kind": "manuscript",
+        "file": "paper.xml",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0235360&type=manuscript",
+        "sha256": "6f505d58716d0023460512e5584c0ab46f3b02ed7faa7844da0373f4b2d3b1da"
+      },
+      {
+        "kind": "licenseRegistry",
+        "file": "crossref.json",
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0235360",
+        "sha256": "ddc79f2298f1cd88f4c919ccb9f4a8e357e8a64fb2151e4b4b001a6e99c5160c"
+      },
+      {
+        "kind": "authorsModelCheck",
+        "file": "supp13.dat",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0235360.s013&type=supplementary",
+        "sha256": "811710e217f5f7c83a07f9f87775ebdc58c4ec8fc0f579889d58663be042a446"
+      }
+    ],
+    "panels": [
+      {
+        "kind": "fig",
+        "figure": 2,
+        "crop": [
+          0,
+          0,
+          2000,
+          2339
+        ],
+        "place": [
+          15,
+          57,
+          1330,
+          1555
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 3,
+        "crop": [
+          0,
+          0,
+          2000,
+          2261
+        ],
+        "place": [
+          1390,
+          57,
+          1330,
+          1504
+        ]
+      },
+      {
+        "kind": "supp",
+        "figure": 8,
+        "crop": [
+          0,
+          0,
+          1939,
+          1284
+        ],
+        "place": [
+          15,
+          1695,
+          1330,
+          881
+        ]
+      },
+      {
+        "kind": "fig",
+        "figure": 4,
+        "crop": [
+          0,
+          0,
+          1510,
+          810
+        ],
+        "place": [
+          1390,
+          1695,
+          1330,
+          713
+        ]
+      }
+    ]
+  },
+  {
+    "taskId": "anregion246-wood-key",
+    "photo": {
+      "id": "h4284",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Tim Koddenberg (2025), European Journal of Wood and Wood Products",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1007/s00107-025-02329-6",
+      "alt": "Три поперечных изображения микрокомпьютерной томографии древесины A, Б, В; Г — исходная микрокомпьютерная томография и электронная микрофотография одинакового типа анатомической структуры.",
+      "adaptation": "А: Fig.4e. Б: Fig.10c. В: Fig.10d. Г: Fig.18e, сравнительные микро-КТ и СЭМ изображения. Кадрированы отдельные панели, изменены внешняя компоновка и размер; исходные служебные подписи, биологические детали и масштабные отрезки сохранены. А–В: масштаб 100 мкм, Г: 20 мкм. Изображения не дорисованы.",
+      "width": 1250,
+      "height": 1440,
+      "panels": [
+        {
+          "label": "А · Древесина",
+          "x": 0.008,
+          "y": 0.006944444444444444,
+          "w": 0.3144,
+          "h": 0.4444444444444444
+        },
+        {
+          "label": "Б · Древесина",
+          "x": 0.34,
+          "y": 0.006944444444444444,
+          "w": 0.3144,
+          "h": 0.5048611111111111
+        },
+        {
+          "label": "В · Древесина",
+          "x": 0.6728,
+          "y": 0.006944444444444444,
+          "w": 0.3144,
+          "h": 0.5020833333333333
+        },
+        {
+          "label": "Г · Два метода",
+          "x": 0.008,
+          "y": 0.5333333333333333,
+          "w": 0.984,
+          "h": 0.3111111111111111
+        }
+      ]
+    },
+    "path": "source/histo/h4284.jpg",
+    "sha256": "45ac54a6d40de8b512a766dccd8144c5c0e9e7829f3f90cf6fa7ee189c456059",
+    "originals": [
+      {
+        "figure": 4,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00107-025-02329-6/MediaObjects/107_2025_2329_Fig4_HTML.png",
+        "source": "https://doi.org/10.1007/s00107-025-02329-6",
+        "author": "Tim Koddenberg (2025), European Journal of Wood and Wood Products",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2031,
+        "height": 2007,
+        "sha256": "467728d20136a0e8e18c78968436457cf6cf129eec95654462377c465ee001f0"
+      },
+      {
+        "figure": 10,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00107-025-02329-6/MediaObjects/107_2025_2329_Fig10_HTML.png",
+        "source": "https://doi.org/10.1007/s00107-025-02329-6",
+        "author": "Tim Koddenberg (2025), European Journal of Wood and Wood Products",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2056,
+        "height": 2320,
+        "sha256": "b7bdae84bfe9b55a13072dcc4e7b6bbce9d6efe4f2ee2166f68ad02b7acf0218"
+      },
+      {
+        "figure": 18,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00107-025-02329-6/MediaObjects/107_2025_2329_Fig18_HTML.png",
+        "source": "https://doi.org/10.1007/s00107-025-02329-6",
+        "author": "Tim Koddenberg (2025), European Journal of Wood and Wood Products",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 969,
+        "height": 1718,
+        "sha256": "94901f096ae9c773e0bc4fd8258fa34e3a8e25607911e48073f6ea17f5f92b51"
+      }
+    ],
+    "dataOriginals": [
+      {
+        "url": "https://doi.org/10.1007/s00107-025-02329-6",
+        "source": "https://doi.org/10.1007/s00107-025-02329-6",
+        "license": "CC BY 4.0",
+        "sha256": "721edbf1ad7c0dd3cf8e16046aed15f340844758f01297ea07edcd038807a43f",
+        "sections": "Results 3.1.1, 4.1.1, 5; Fig4e,10c,d,18e."
+      }
+    ],
+    "cropCoordinates": [
+      {
+        "panel": "А",
+        "figure": 4,
+        "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00107-025-02329-6/MediaObjects/107_2025_2329_Fig4_HTML.png",
+        "box": [
+          695,
+          1014,
+          1340,
+          2005
+        ],
+        "placement": [
+          10,
+          46,
+          393,
+          604
+        ]
+      },
+      {
+        "panel": "Б",
+        "figure": 10,
+        "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00107-025-02329-6/MediaObjects/107_2025_2329_Fig10_HTML.png",
+        "box": [
+          1402,
+          0,
+          2056,
+          1150
+        ],
+        "placement": [
+          425,
+          46,
+          393,
+          691
+        ]
+      },
+      {
+        "panel": "В",
+        "figure": 10,
+        "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00107-025-02329-6/MediaObjects/107_2025_2329_Fig10_HTML.png",
+        "box": [
+          0,
+          1177,
+          654,
+          2320
+        ],
+        "placement": [
+          841,
+          46,
+          393,
+          687
+        ]
+      },
+      {
+        "panel": "Г",
+        "figure": 18,
+        "originalUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00107-025-02329-6/MediaObjects/107_2025_2329_Fig18_HTML.png",
+        "box": [
+          0,
+          1393,
+          969,
+          1718
+        ],
+        "placement": [
+          10,
+          804,
+          1230,
+          412
+        ]
+      }
+    ],
+    "dataConvention": "Реальные микро-КТ и СЭМ опубликованного исследования; размеры из текста источника, отдельное измерение Б по оригинальному масштабному отрезку (приближённое). Расчёт площади — только явно заданная авторская модель. Ключ — авторский ограниченный тремя образцами; исходные названия в обратной связи; не официальные задачи или баллы."
   }
 ]
