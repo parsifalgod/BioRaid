@@ -17196,5 +17196,878 @@
         "sha256": "94386f12032188be35b0641f193444a9fc4c3402d5e0cb2f85925b20f1c27704"
       }
     ]
+  },
+  {
+    "taskId": "invnewb19-real158-quality258",
+    "previousTaskId": "invnewb19-real158",
+    "previousTaskSHA256": "bc0dfaa038782c31e5118a2d9323f12af9ee17291aaf39bea770c4fc5facfa18",
+    "photo": {
+      "id": "h4298",
+      "kind": "experimental-panel",
+      "composite": true,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Nico Küntzel, Jason A. Dunlop, Gerhard Scholtz (2019), рис. 2, 4–6",
+      "url": "https://doi.org/10.26049/ASP77-2-2019-05",
+      "alt": "Подлинные фото разных пауков: внешний вид, СЭМ срезов лёгкого, гистологические поперечники листков и два варианта микрорельефа; исходные буквы и шкалы сохранены.",
+      "adaptation": "Фрагменты опубликованного PDF: собственные панели 2A–C, 4A,B,D, 5A,B, 6A,B (микрофотографии и фотография тела). Кадрированы по границам панелей и составлены в одну таблицу; оригинальные метки и шкалы сохранены, добавлены только номера групп. Рис. 1, адаптированный авторами из другой работы, не включён. СЭМ и срезы относятся к разным указанным видам, не к одной особи. Перерисовки и усиления контуров нет, JPEG с потерями.",
+      "width": 1584,
+      "height": 2250,
+      "panels": [
+        {
+          "label": "I A",
+          "x": 0.007576,
+          "y": 0.014667,
+          "w": 0.637626,
+          "h": 0.258222
+        },
+        {
+          "label": "I B",
+          "x": 0.652778,
+          "y": 0.014667,
+          "w": 0.337753,
+          "h": 0.178667
+        },
+        {
+          "label": "I C",
+          "x": 0.652778,
+          "y": 0.208889,
+          "w": 0.337753,
+          "h": 0.178667
+        },
+        {
+          "label": "II A",
+          "x": 0.007576,
+          "y": 0.402222,
+          "w": 0.325126,
+          "h": 0.172
+        },
+        {
+          "label": "II B",
+          "x": 0.337753,
+          "y": 0.402222,
+          "w": 0.325126,
+          "h": 0.172
+        },
+        {
+          "label": "II D",
+          "x": 0.667929,
+          "y": 0.402222,
+          "w": 0.325126,
+          "h": 0.170222
+        },
+        {
+          "label": "III A",
+          "x": 0.069444,
+          "y": 0.591111,
+          "w": 0.410354,
+          "h": 0.219111
+        },
+        {
+          "label": "III B",
+          "x": 0.520202,
+          "y": 0.591111,
+          "w": 0.410354,
+          "h": 0.219111
+        },
+        {
+          "label": "IV A",
+          "x": 0.069444,
+          "y": 0.826667,
+          "w": 0.325126,
+          "h": 0.168
+        },
+        {
+          "label": "IV B",
+          "x": 0.520202,
+          "y": 0.826667,
+          "w": 0.325126,
+          "h": 0.167556
+        }
+      ]
+    },
+    "sha256": "a3b94ddd544059611e9adc9adc08a730f400330179e0dde5688ce5fe5e1928a5",
+    "path": "source/histo/h4298.jpg",
+    "jpegQuality": 76,
+    "originals": [
+      {
+        "file": "publisher.pdf",
+        "doi": "https://doi.org/10.26049/ASP77-2-2019-05",
+        "url": "https://arthropod-systematics.arphahub.com/article/31986/download/pdf/793402",
+        "license": "CC BY 4.0",
+        "sha256": "526e221cecb86c065fc6dc9a29600f61bc283a2539c403b5a41732c579beaf4b",
+        "kind": "Version of record PDF, figures 2,4,5,6 own primary microscopy"
+      }
+    ],
+    "sourceData": [
+      {
+        "file": "paper.html",
+        "kind": "Publisher article page with explicit CC BY 4.0",
+        "url": "https://arthropod-systematics.arphahub.com/article/31986/",
+        "sha256": "7cdc735842b2f27bb72f62db58ec28a332a8866416cd9de66e355c1e4ddd75cd"
+      }
+    ],
+    "derivatives": [
+      {
+        "file": "figure2-render.png",
+        "figure": 2,
+        "pdfPage": 5,
+        "imageXref": 18,
+        "pdfClip": [
+          70.822662,
+          82.204956,
+          538.582642,
+          526.444946
+        ],
+        "renderScale": 2.779203133388689,
+        "size": [
+          1301,
+          1236
+        ],
+        "sha256": "4ceda38f75136205336048f8816787ccf0441a87bf4d0760ed422a04fc029204",
+        "description": "Publisher PDF clipped to original figure bounds, including original vector labels and scales; no enhancement, no added anatomical pixels."
+      },
+      {
+        "file": "figure4-render.png",
+        "figure": 4,
+        "pdfPage": 7,
+        "imageXref": 36,
+        "pdfClip": [
+          70.960632,
+          82.204956,
+          538.720581,
+          432.567169
+        ],
+        "renderScale": 2.779203314709362,
+        "size": [
+          1301,
+          975
+        ],
+        "sha256": "c5dbf3aeac1d98aca55ff2436f7f2974679c18087f7269e146fb628f60a005e2",
+        "description": "Publisher PDF clipped to original figure bounds, including original vector labels and scales; no enhancement, no added anatomical pixels."
+      },
+      {
+        "file": "figure5-render.png",
+        "figure": 5,
+        "pdfPage": 8,
+        "imageXref": 45,
+        "pdfClip": [
+          56.671173,
+          82.204941,
+          524.431152,
+          258.519897
+        ],
+        "renderScale": 2.9929879898032037,
+        "size": [
+          1401,
+          528
+        ],
+        "sha256": "ab04c4b1e9c7955109be4563de385611d38f2a8c7b94f260ce9c1954f4a2fc89",
+        "description": "Publisher PDF clipped to original figure bounds, including original vector labels and scales; no enhancement, no added anatomical pixels."
+      },
+      {
+        "file": "figure6-render.png",
+        "figure": 6,
+        "pdfPage": 8,
+        "imageXref": 47,
+        "pdfClip": [
+          56.649414,
+          304.535706,
+          524.409424,
+          474.519958
+        ],
+        "renderScale": 2.7792029520680397,
+        "size": [
+          1301,
+          473
+        ],
+        "sha256": "5b5ee97467c7f45bbebedbf621a20252034e7de462bac0edcf54881248b4d78d",
+        "description": "Publisher PDF clipped to original figure bounds, including original vector labels and scales; no enhancement, no added anatomical pixels."
+      }
+    ],
+    "panels": [
+      {
+        "figure": 2,
+        "sourceFile": "figure2-render.png",
+        "crop": [
+          0,
+          0,
+          1301,
+          749
+        ],
+        "place": [
+          12,
+          33,
+          1010,
+          581
+        ]
+      },
+      {
+        "figure": 2,
+        "sourceFile": "figure2-render.png",
+        "crop": [
+          0,
+          751,
+          645,
+          1236
+        ],
+        "place": [
+          1034,
+          33,
+          535,
+          402
+        ]
+      },
+      {
+        "figure": 2,
+        "sourceFile": "figure2-render.png",
+        "crop": [
+          655,
+          751,
+          1301,
+          1236
+        ],
+        "place": [
+          1034,
+          470,
+          535,
+          402
+        ]
+      },
+      {
+        "figure": 4,
+        "sourceFile": "figure4-render.png",
+        "crop": [
+          0,
+          0,
+          645,
+          485
+        ],
+        "place": [
+          12,
+          905,
+          515,
+          387
+        ]
+      },
+      {
+        "figure": 4,
+        "sourceFile": "figure4-render.png",
+        "crop": [
+          655,
+          0,
+          1301,
+          485
+        ],
+        "place": [
+          535,
+          905,
+          515,
+          387
+        ]
+      },
+      {
+        "figure": 4,
+        "sourceFile": "figure4-render.png",
+        "crop": [
+          655,
+          495,
+          1301,
+          975
+        ],
+        "place": [
+          1058,
+          905,
+          515,
+          383
+        ]
+      },
+      {
+        "figure": 5,
+        "sourceFile": "figure5-render.png",
+        "crop": [
+          0,
+          0,
+          696,
+          528
+        ],
+        "place": [
+          110,
+          1330,
+          650,
+          493
+        ]
+      },
+      {
+        "figure": 5,
+        "sourceFile": "figure5-render.png",
+        "crop": [
+          705,
+          0,
+          1401,
+          528
+        ],
+        "place": [
+          824,
+          1330,
+          650,
+          493
+        ]
+      },
+      {
+        "figure": 6,
+        "sourceFile": "figure6-render.png",
+        "crop": [
+          0,
+          0,
+          645,
+          473
+        ],
+        "place": [
+          110,
+          1860,
+          515,
+          378
+        ]
+      },
+      {
+        "figure": 6,
+        "sourceFile": "figure6-render.png",
+        "crop": [
+          655,
+          0,
+          1301,
+          473
+        ],
+        "place": [
+          824,
+          1860,
+          515,
+          377
+        ]
+      }
+    ]
+  },
+  {
+    "taskId": "human-region258-ecg-rr",
+    "photo": {
+      "id": "h4299",
+      "kind": "experimental-panel",
+      "composite": true,
+      "author": "Vollmer, Bläsing, Reiser, Nisser, Buder (2023), PhysioNet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.13026/wce5-fj54",
+      "alt": "Три подлинные записи ЭКГ одного обезличенного участника x001, одинаковая шкала времени и напряжения; отдельная таблица D вручную размеченных R–R-интервалов.",
+      "adaptation": "A–C: графики фактически зарегистрированного, синхронизированного авторами и пересчитанного в физические единицы канала FAROS/ECG (256 Гц) из x001.dat, без моделирования, сглаживания или ретуши. Синие линии — первый и тринадцатый аннотированные пики R. D: точные разности отсчётов 40 следующих вручную размеченных интервалов (x001.atr), в тех же фазах из x001.aux. Учебная компоновка и русские подписи добавлены.",
+      "width": 1440,
+      "height": 1534,
+      "panels": [
+        {
+          "label": "A · ЭКГ",
+          "x": 0,
+          "y": 0.0,
+          "w": 1,
+          "h": 0.2183833116036506
+        },
+        {
+          "label": "B · ЭКГ",
+          "x": 0,
+          "y": 0.22620599739243807,
+          "w": 1,
+          "h": 0.2183833116036506
+        },
+        {
+          "label": "C · ЭКГ",
+          "x": 0,
+          "y": 0.45241199478487615,
+          "w": 1,
+          "h": 0.2183833116036506
+        },
+        {
+          "label": "D · Таблица 40 RR",
+          "x": 0,
+          "y": 0.6786179921773142,
+          "w": 1,
+          "h": 0.3213820078226858
+        }
+      ]
+    },
+    "path": "source/histo/h4299.jpg",
+    "sha256": "2263f4d2febc293f0e925b4b3133053d4053a02e727331e7adc083f2e2431a76",
+    "originals": [
+      {
+        "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.hea",
+        "source": "https://doi.org/10.13026/wce5-fj54",
+        "author": "Vollmer, Bläsing, Reiser, Nisser, Buder (2023), PhysioNet",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "2f416e6e144996403dd303bb5e2f7852dd2bc72cd1b7dfa1c6fe58254ad62a44",
+        "kind": "source-data",
+        "size": 3167
+      },
+      {
+        "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.dat",
+        "source": "https://doi.org/10.13026/wce5-fj54",
+        "author": "Vollmer, Bläsing, Reiser, Nisser, Buder (2023), PhysioNet",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "d3ed9a0857d5e73bb9e15fc49f7ccc1f3b764e8a4bf6d6e5b2bf1d813c983d92",
+        "kind": "source-data",
+        "size": 52909568
+      },
+      {
+        "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.atr",
+        "source": "https://doi.org/10.13026/wce5-fj54",
+        "author": "Vollmer, Bläsing, Reiser, Nisser, Buder (2023), PhysioNet",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "faaf5721c4ffa3dd80964c4db289014ba32ebf1fcbfbab2600b8126e399aef49",
+        "kind": "source-data",
+        "size": 7918
+      },
+      {
+        "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.aux",
+        "source": "https://doi.org/10.13026/wce5-fj54",
+        "author": "Vollmer, Bläsing, Reiser, Nisser, Buder (2023), PhysioNet",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256": "82e183ddd5557c53b133951b44980a8610c7f73836a4a459997560b7b46b9e52",
+        "kind": "source-data",
+        "size": 174
+      }
+    ],
+    "dataSource": {
+      "record": "x001",
+      "channel": "FAROS/ECG",
+      "channelIndexZeroBased": 19,
+      "samplingHz": 256,
+      "gainAdcPerMicrovolt": 8.0126,
+      "baselineAdc": 5621,
+      "windows": {
+        "A": {
+          "phaseMarker": 9730,
+          "phaseLabel": "Покой стоя",
+          "beatIndices": [
+            171,
+            183,
+            223
+          ],
+          "rPeaks": [
+            25099,
+            25255,
+            25412,
+            25567,
+            25723,
+            25877,
+            26031,
+            26183,
+            26334,
+            26484,
+            26633,
+            26781,
+            26930,
+            27078,
+            27226,
+            27374,
+            27523,
+            27675,
+            27828,
+            27981,
+            28134,
+            28284,
+            28433,
+            28581,
+            28729,
+            28879,
+            29028,
+            29177,
+            29325,
+            29471,
+            29616,
+            29762,
+            29907,
+            30053,
+            30198,
+            30342,
+            30485,
+            30627,
+            30768,
+            30908,
+            31050,
+            31191,
+            31332,
+            31472,
+            31613,
+            31757,
+            31902,
+            32046,
+            32191,
+            32334,
+            32476,
+            32617,
+            32756
+          ],
+          "visualSamples": [
+            156,
+            157,
+            155,
+            156,
+            154,
+            154,
+            152,
+            151,
+            150,
+            149,
+            148,
+            149
+          ],
+          "tableSamples": [
+            148,
+            148,
+            148,
+            149,
+            152,
+            153,
+            153,
+            153,
+            150,
+            149,
+            148,
+            148,
+            150,
+            149,
+            149,
+            148,
+            146,
+            145,
+            146,
+            145,
+            146,
+            145,
+            144,
+            143,
+            142,
+            141,
+            140,
+            142,
+            141,
+            141,
+            140,
+            141,
+            144,
+            145,
+            144,
+            145,
+            143,
+            142,
+            141,
+            139
+          ],
+          "visualDuration": 7.15234375,
+          "visualRate": 100.66630256690333,
+          "tableRate": 105.45829042224511,
+          "tableMinMs": 542.96875,
+          "tableMaxMs": 597.65625,
+          "tableRangeMs": 54.6875
+        },
+        "B": {
+          "phaseMarker": 364598,
+          "phaseLabel": "Слуховой тест 2-back стоя",
+          "beatIndices": [
+            2501,
+            2513,
+            2553
+          ],
+          "rPeaks": [
+            380002,
+            380128,
+            380253,
+            380379,
+            380503,
+            380629,
+            380755,
+            380883,
+            381014,
+            381144,
+            381274,
+            381401,
+            381527,
+            381654,
+            381782,
+            381911,
+            382038,
+            382167,
+            382295,
+            382424,
+            382554,
+            382686,
+            382817,
+            382946,
+            383076,
+            383207,
+            383338,
+            383468,
+            383600,
+            383730,
+            383859,
+            383986,
+            384114,
+            384244,
+            384374,
+            384505,
+            384633,
+            384762,
+            384892,
+            385024,
+            385158,
+            385294,
+            385431,
+            385564,
+            385697,
+            385830,
+            385964,
+            386099,
+            386230,
+            386362,
+            386495,
+            386630,
+            386767
+          ],
+          "visualSamples": [
+            126,
+            125,
+            126,
+            124,
+            126,
+            126,
+            128,
+            131,
+            130,
+            130,
+            127,
+            126
+          ],
+          "tableSamples": [
+            127,
+            128,
+            129,
+            127,
+            129,
+            128,
+            129,
+            130,
+            132,
+            131,
+            129,
+            130,
+            131,
+            131,
+            130,
+            132,
+            130,
+            129,
+            127,
+            128,
+            130,
+            130,
+            131,
+            128,
+            129,
+            130,
+            132,
+            134,
+            136,
+            137,
+            133,
+            133,
+            133,
+            134,
+            135,
+            131,
+            132,
+            133,
+            135,
+            137
+          ],
+          "visualDuration": 5.95703125,
+          "visualRate": 120.8655737704918,
+          "tableRate": 117.25190839694656,
+          "tableMinMs": 496.09375,
+          "tableMaxMs": 535.15625,
+          "tableRangeMs": 39.0625
+        },
+        "C": {
+          "phaseMarker": 480719,
+          "phaseLabel": "Ходьба на дорожке с уклоном 15% при 1,2 м/с",
+          "beatIndices": [
+            3251,
+            3263,
+            3303
+          ],
+          "rPeaks": [
+            496202,
+            496324,
+            496445,
+            496566,
+            496688,
+            496809,
+            496928,
+            497048,
+            497170,
+            497291,
+            497411,
+            497530,
+            497650,
+            497771,
+            497891,
+            498011,
+            498130,
+            498249,
+            498367,
+            498488,
+            498607,
+            498726,
+            498845,
+            498963,
+            499083,
+            499201,
+            499319,
+            499438,
+            499559,
+            499679,
+            499798,
+            499916,
+            500036,
+            500155,
+            500273,
+            500391,
+            500510,
+            500630,
+            500749,
+            500866,
+            500985,
+            501104,
+            501224,
+            501343,
+            501461,
+            501579,
+            501699,
+            501817,
+            501935,
+            502053,
+            502171,
+            502289,
+            502407
+          ],
+          "visualSamples": [
+            122,
+            121,
+            121,
+            122,
+            121,
+            119,
+            120,
+            122,
+            121,
+            120,
+            119,
+            120
+          ],
+          "tableSamples": [
+            121,
+            120,
+            120,
+            119,
+            119,
+            118,
+            121,
+            119,
+            119,
+            119,
+            118,
+            120,
+            118,
+            118,
+            119,
+            121,
+            120,
+            119,
+            118,
+            120,
+            119,
+            118,
+            118,
+            119,
+            120,
+            119,
+            117,
+            119,
+            119,
+            120,
+            119,
+            118,
+            118,
+            120,
+            118,
+            118,
+            118,
+            118,
+            118,
+            118
+          ],
+          "visualDuration": 5.65625,
+          "visualRate": 127.29281767955801,
+          "tableRate": 129.15703174269498,
+          "tableMinMs": 457.03125,
+          "tableMaxMs": 472.65625,
+          "tableRangeMs": 15.625
+        }
+      },
+      "histogramBinsMs": [
+        440,
+        460,
+        480,
+        500,
+        520,
+        540,
+        560,
+        580,
+        600
+      ],
+      "histogramCounts": {
+        "A": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          13,
+          17,
+          10
+        ],
+        "B": [
+          0,
+          0,
+          3,
+          30,
+          7,
+          0,
+          0,
+          0
+        ],
+        "C": [
+          1,
+          39,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "paperCitation": "Bläsing et al. 2022, DOI 10.1371/journal.pone.0274994"
+    }
   }
 ]
