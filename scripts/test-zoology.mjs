@@ -21,9 +21,12 @@ for(const q of zoo){
  for(const field of ['traits','features'])for(const x of q[field]??[])assert.ok(typeof x.label==='string'&&typeof x.correct==='boolean'&&x.explanation,q.id);
 }
 for(const group of groups)assert.ok(catalogue.filter(q=>q.group===group).length>=6,`not enough ${group}`);
-assert.equal(worksheets.length,1);
-const [worksheet]=worksheets;assert.equal(worksheet.id,'regional-specimen-236');assert.equal(worksheet.regionalSpecimen236,true);assert.equal(worksheet.group,'bird');assert.equal(worksheet.retired,undefined);
+assert.deepEqual(worksheets.map(q=>q.id).sort(),['regional-amph-237','regional-specimen-236']);
+const worksheet=worksheets.find(q=>q.id==='regional-specimen-236');assert.equal(worksheet.id,'regional-specimen-236');assert.equal(worksheet.regionalSpecimen236,true);assert.equal(worksheet.group,'bird');assert.equal(worksheet.retired,undefined);
 const template=catalogue.find(q=>q.id==='zoo-b17-v233');assert.ok(template&&!template.retired);assert.equal(worksheet.latin,template.latin);assert.deepEqual(worksheet.images.slice(0,3),template.images);assert.equal(worksheet.images.length,5);assert(!worksheet.kuznetsovPack);assert(!worksheet.revisionOf);
+const wetWorksheet=worksheets.find(q=>q.id==='regional-amph-237');assert(wetWorksheet.regionalWet237&&wetWorksheet.regionalSpecimen236&&wetWorksheet.group==='amphibian');
+const wetTemplate=catalogue.find(q=>q.id==='amph-009');assert(wetTemplate&&!wetTemplate.retired&&wetTemplate.wetSpecimenOnly&&wetTemplate.identificationRank==='species');
+assert.equal(wetWorksheet.latin,wetTemplate.latin);assert.deepEqual(wetWorksheet.images.slice(0,3),wetTemplate.images);assert.equal(wetWorksheet.images.length,5);assert(wetWorksheet.images.every(a=>a.specimen===true));assert(!wetWorksheet.identificationRank&&!wetWorksheet.wetSpecimenOnly&&!wetWorksheet.kuznetsovPack);
 const request=async(path,{id='qa-user',body,originHeader=origin}={})=>{
  const headers={};if(id)headers['oai-authenticated-user-id']=id;
  if(body){headers.Origin=originHeader;headers['Content-Type']='application/json'}
@@ -63,6 +66,33 @@ assert.deepEqual(countsAfter.sections,countsBefore.sections);
 assert.equal(countsAfter.attempts,countsBefore.attempts+1);
 const writtenReport=(await(await request('/api/attempts?mode=zoology')).json()).attempts.find(a=>a.id===special.id);
 assert.ok(writtenReport&&writtenReport.answer.some(x=>x.answer===written['fact236-0']&&x.correct===null));
+const wetWritten={class236:'Amphibia',order236:'Urodela',family236:'Salamandridae',genus236:'Salamandra',species236:'Salamandra salamandra',role236:'Консумент',orders236:'2,3','fact236-0':'Паротидные железы служат химической защите'};
+const wetSpecial={...special,id:'zoo-regional-wet-v237',taskId:wetWorksheet.id,group:'amphibian',answers:wetWritten};
+assert.equal((await request('/api/zoo-progress',{body:wetSpecial})).status,200);
+assert.equal((await request('/api/zoo-progress',{body:wetSpecial})).status,200);
+const wetSaved=(await(await request('/api/zoo-progress?attempt_id='+wetSpecial.id)).json()).attempt;
+assert.equal(wetSaved.score,9.5);assert.equal(wetSaved.total,9.5);assert.equal(wetSaved.manualMax236,6);assert.equal(wetSaved.manualEligible236,true);assert.equal(wetSaved.answers['fact236-0'],wetWritten['fact236-0']);
+assert.equal((await request('/api/zoo-progress?attempt_id='+wetSpecial.id,{id:'qa-other'})).status,404);
+const wetCounts=(await(await request('/api/progress')).json()).zoology;
+for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(wetCounts[k],countsBefore[k],k);
+assert.deepEqual(wetCounts.sections,countsBefore.sections);
+assert.equal(wetCounts.attempts,countsBefore.attempts+2);
+const wetReport=(await(await request('/api/attempts?mode=zoology')).json()).attempts.find(a=>a.id===wetSpecial.id);
+assert.ok(wetReport&&wetReport.answer.some(x=>x.answer===wetWritten['fact236-0']&&x.correct===null));
+const sharedRound='qa-regional-cabinet-238';
+const entries238=[
+ {...special,id:'qa-cabinet-skull-238',taskId:'regional-skull-a-235',group:'skull',roundId:sharedRound,score:400,total:400,answers:{animal:'Rodentia',formula:[1,0,1,3,1,0,1,3],diet:'Травянистые растения'}},
+ {...special,id:'qa-cabinet-bird-238',roundId:sharedRound,score:400,total:400},
+ {...wetSpecial,id:'qa-cabinet-amph-238',roundId:sharedRound,score:400,total:400}
+];
+for(const e of entries238){assert.equal((await request('/api/zoo-progress',{body:e})).status,200);assert.equal((await request('/api/zoo-progress',{body:e})).status,200)}
+const combined=(await(await request('/api/zoo-progress')).json()).history.filter(x=>x.roundId===sharedRound);
+assert.equal(combined.length,3);assert.equal(combined.reduce((n,x)=>n+x.score,0),28);assert.equal(combined.reduce((n,x)=>n+x.total,0),28);assert.equal(combined.reduce((n,x)=>n+(x.manualMax236||0),0),12);
+assert.equal((await(await request('/api/zoo-progress',{id:'qa-other'})).json()).history.filter(x=>x.roundId===sharedRound).length,0);
+const combinedCounts=(await(await request('/api/progress')).json()).zoology;
+for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(combinedCounts[k],countsBefore[k],k);
+assert.deepEqual(combinedCounts.sections,countsBefore.sections);
+assert.equal(combinedCounts.attempts,countsBefore.attempts+5);
 assert.match(await(await request('/')).text(),/href="\/zoology"/);
 assert.match(await(await request('/game')).text(),/href="\/zoology"/);
 assert.match(await(await request('/zoology')).text(),/zoo-ui\.js/);
@@ -70,4 +100,4 @@ assert.equal((await request('/zoo-data.js')).status,200);
 for(const file of assets){let response=await request('/zoo-assets/'+file);assert.equal(response.status,200);assert.match(response.headers.get('content-type'),/^image\//);assert.ok((await response.arrayBuffer()).byteLength>2000)}
 assert.equal((await request('/zoo-assets/'+first.images[0].file,{id:null})).headers.get('Content-Type'),'text/html; charset=utf-8');
 const migrated=[...assets].find(f=>f.endsWith('.avif'));if(migrated){const alias=await request('/zoo-assets/'+migrated.replace(/\.avif$/,'.webp'));assert.equal(alias.status,200);assert.equal(alias.headers.get('Content-Type'),'image/avif')}
-console.log(`PASS:  ${catalogue.length} specimen records + ${worksheets.length} independent written worksheet, ${assets.size} photos, 3 groups, taxon/dental data, authenticated asset routes, validated idempotent submissions, independent account history and old snapshot intact.`);
+console.log(`PASS:  ${catalogue.length} specimen records + ${worksheets.length} independent written worksheets, ${assets.size} photos, 3 groups, taxon/dental data, authenticated asset routes, validated idempotent submissions, independent account history and old snapshot intact.`);

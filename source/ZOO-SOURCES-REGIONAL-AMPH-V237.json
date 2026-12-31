@@ -1,0 +1,63 @@
+{
+  "worksheetId": "regional-amph-237",
+  "ordinaryStationId": "amph-009",
+  "sourceCatalogue": "ZFMK-HERP-036842; Caldas de Monchique, between Alferce and Monchique; 1982-01-03",
+  "sourceGBIF": "https://www.gbif.org/occurrence/3770755595",
+  "primaryCatalogue": "https://id.zfmk.de/collection_ZFMK/224436587/1512111/843459",
+  "newDerivedDetails": [
+    {
+      "file": "amphibians/v237-fire-head.webp",
+      "view": "А · крупный план передней части тела и спины",
+      "credit": "Zoological Research Museum Alexander Koenig / LIB, ZFMK-HERP-036842; фрагмент той же музейной фотографии, без перерисовки и изменения цвета; WebP. CC BY-SA 4.0.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://www.gbif.org/occurrence/3770755595",
+      "originalUrl": "https://media.leibniz-lib.de/eaurls/image/f68404a9-243b-425b-ae96-a067ae68f1b6/full/huge/0/ZFMK36842a.jpg",
+      "sourceSha256": "4fdf5ae7375e78b539ed5aa14035ee28a4f4922ab2f6648e40f375a00ea2b434",
+      "sha256": "9b72ec89f9e2056fbec6f9056b24aa21b15cba5e430e772feb35adba6207128b",
+      "bytes": 83556,
+      "cropSource": [
+        0,
+        390,
+        880,
+        745
+      ],
+      "sourceSize": [
+        1600,
+        1200
+      ],
+      "specimen": true
+    },
+    {
+      "file": "amphibians/v237-fire-ventral.webp",
+      "view": "А · крупный план нижней поверхности и передних конечностей",
+      "credit": "Zoological Research Museum Alexander Koenig / LIB, ZFMK-HERP-036842; фрагмент той же музейной фотографии, без перерисовки и изменения цвета; WebP. CC BY-SA 4.0.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://www.gbif.org/occurrence/3770755595",
+      "originalUrl": "https://media.leibniz-lib.de/eaurls/image/d8715606-79e4-40e0-b5e8-02655857f797/full/huge/0/ZFMK36842b.jpg",
+      "sourceSha256": "e6eabdde70daca012508131beccbfb40a2addf25b0874d3e51ec627259085c91",
+      "sha256": "54820ef73544e811d6c70a6693124bb864174c0d4f9a43307753857dc747a1d3",
+      "bytes": 95814,
+      "cropSource": [
+        80,
+        320,
+        930,
+        900
+      ],
+      "sourceSize": [
+        1600,
+        1200
+      ],
+      "specimen": true
+    }
+  ],
+  "newUniquePhotographs": 0,
+  "reusedAssets": [
+    "amphibians/796e76f94c1c54.avif",
+    "amphibians/9fe67fe05123d7.webp",
+    "amphibians/5ddbbf9cff95ec.webp"
+  ],
+  "coverageIncrement": 0,
+  "sourceCaveat": "Record licence CC BY4; both exact media CC BY-SA4; cropped derivatives retain CC BY-SA4. GBIF occurrence has higher-rank/fuzzy flags; direct ZFMK entry documents ALK and catalog trinomial Salamandra salamandra crespoi, and female (sex/precise age/subspecies not inferred from photos). Accepted species and geographically bounded diagnosis corroborated by ICNF/AMNH."
+}
