@@ -21,7 +21,7 @@ for(const q of zoo){
  for(const field of ['traits','features'])for(const x of q[field]??[])assert.ok(typeof x.label==='string'&&typeof x.correct==='boolean'&&x.explanation,q.id);
 }
 for(const group of groups)assert.ok(catalogue.filter(q=>q.group===group).length>=6,`not enough ${group}`);
-assert.deepEqual(worksheets.map(q=>q.id).sort(),['regional-amph-237','regional-hoopoe-239','regional-natterjack-240','regional-photo-247','regional-specimen-236']);
+assert.deepEqual(worksheets.map(q=>q.id).sort(),['regional-amph-237','regional-hoopoe-239','regional-natterjack-240','regional-photo-247','regional-skull-257','regional-specimen-236']);
 const worksheet=worksheets.find(q=>q.id==='regional-specimen-236');assert.equal(worksheet.id,'regional-specimen-236');assert.equal(worksheet.regionalSpecimen236,true);assert.equal(worksheet.group,'bird');assert.equal(worksheet.retired,undefined);
 const template=catalogue.find(q=>q.id==='zoo-b17-v233');assert.ok(template&&!template.retired);assert.equal(worksheet.latin,template.latin);assert.deepEqual(worksheet.images.slice(0,3),template.images);assert.equal(worksheet.images.length,5);assert(!worksheet.kuznetsovPack);assert(!worksheet.revisionOf);
 const wetWorksheet=worksheets.find(q=>q.id==='regional-amph-237');assert(wetWorksheet.regionalWet237&&wetWorksheet.regionalSpecimen236&&wetWorksheet.group==='amphibian');
@@ -35,6 +35,7 @@ const natterTemplate=catalogue.find(q=>q.id==='amph-014');assert(natterTemplate&
 assert.equal(natterjack.latin,natterTemplate.latin);assert.equal(natterjack.images.length,3);assert(natterjack.images.every(a=>a.specimen===true));assert(!natterjack.identificationRank&&!natterjack.wetSpecimenOnly&&!natterjack.kuznetsovPack&&!natterjack.revisionOf);
 assert.equal(natterjack.images.filter(a=>a.url==='https://www.gbif.org/occurrence/4508896353').length,2);assert.equal(natterjack.images[2].url,'https://www.gbif.org/occurrence/858407165');assert(natterTemplate.images.some(a=>a.specimen===false)); // field picture excluded from the wet training sheet
 const photo=worksheets.find(q=>q.id==='regional-photo-247'),photoTemplate=catalogue.find(q=>q.id==='zoo-b118-v2');assert(photo.regionalPhoto247&&photo.regionalSpecimen236&&photo.group==='bird');assert(photoTemplate.speciesUncertain&&!photoTemplate.retired);assert.deepEqual(photo.images,photoTemplate.images);assert(!photo.kuznetsovPack&&!photo.revisionOf);
+const season=worksheets.find(q=>q.id==='regional-skull-257'),seasonTemplate=catalogue.find(q=>q.id==='skull-kuz-115');assert(season.regionalSeason257&&season.group==='skull'&&!season.kuznetsovPack&&!season.revisionOf);assert(!seasonTemplate.retired);assert.deepEqual(season.images,seasonTemplate.images);assert.deepEqual(season.formula,seasonTemplate.formula);
 const request=async(path,{id='qa-user',body,originHeader=origin}={})=>{
  const headers={};if(id)headers['oai-authenticated-user-id']=id;
  if(body){headers.Origin=originHeader;headers['Content-Type']='application/json'}
@@ -141,6 +142,13 @@ for(const [n,letter,order,diet] of keyFields241){const e={...entries238[0],id:'q
 const keyHistory=(await(await request('/api/zoo-progress')).json()).history.filter(x=>x.roundId===keyRound241);assert.equal(keyHistory.length,5);assert.equal(keyHistory.reduce((n,x)=>n+x.score,0),20);assert(keyHistory.every(x=>x.total===4&&x.score===4&&x.manualMax236===0&&x.results.length===4));
 assert.equal((await(await request('/api/zoo-progress',{id:'qa-other'})).json()).history.filter(x=>x.roundId===keyRound241).length,0);
 const afterKey=(await(await request('/api/progress')).json()).zoology;for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(afterKey[k],beforeKey[k],k);assert.deepEqual(afterKey.sections,beforeKey.sections);assert.equal(afterKey.attempts,beforeKey.attempts+5);
+const beforeSeason=(await(await request('/api/progress')).json()).zoology;
+const seasonAttempt={...entries238[0],id:'qa-regional-season-257',taskId:season.id,roundId:'season-independent',score:400,total:400,manualMax236:999,manualEligible236:true,answers:{animal:'Lagomorpha',formula:[2,0,3,3,1,0,2,3],formulaScope:'half',diet257:[2]}};
+assert.equal((await request('/api/zoo-progress',{body:seasonAttempt})).status,200);assert.equal((await request('/api/zoo-progress',{body:seasonAttempt})).status,200);
+const savedSeason=(await(await request('/api/zoo-progress?attempt_id='+seasonAttempt.id)).json()).attempt;
+assert.equal(savedSeason.score,16);assert.equal(savedSeason.total,18);assert.equal(savedSeason.manualMax236,0);assert.equal(savedSeason.manualEligible236,false);assert.equal(savedSeason.results.at(-1).points,2);assert.deepEqual(savedSeason.answers.diet257,[2]);
+assert.equal((await request('/api/zoo-progress?attempt_id='+seasonAttempt.id,{id:'qa-other'})).status,404);
+const afterSeason=(await(await request('/api/progress')).json()).zoology;for(const k of ['total','mastered','activeAttempts','archivedTotal','archivedMastered','archivedAttempts'])assert.equal(afterSeason[k],beforeSeason[k],k);assert.deepEqual(afterSeason.sections,beforeSeason.sections);assert.equal(afterSeason.attempts,beforeSeason.attempts+1);
 assert.match(await(await request('/')).text(),/href="\/zoology"/);
 assert.match(await(await request('/game')).text(),/href="\/zoology"/);
 assert.match(await(await request('/zoology')).text(),/zoo-ui\.js/);

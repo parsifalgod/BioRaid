@@ -1,0 +1,122 @@
+{
+  "worksheetId": "regional-skull-257",
+  "ordinaryStationId": "skull-kuz-115",
+  "originalSpecimen": "USNM 255006; Smithsonian NMNH Mammals, GBIF1320439847; Katie Sayers CC0 per media",
+  "existingAssets": [
+    {
+      "file": "skulls/kuz-115a.webp",
+      "sha256": "d92d191a1358449b294fa145ee29ffe4c03480a974ae28d891d1bf56c9d8449a",
+      "originalUrl": "https://collections.nmnh.si.edu/media/?i=16567864&h=2000",
+      "license": "CC0"
+    },
+    {
+      "file": "skulls/kuz-115b.webp",
+      "sha256": "fdcec4061917e04e883eaa423a460ad2ac9905fccc742c09ba23b92d4f9c339f",
+      "originalUrl": "https://collections.nmnh.si.edu/media/?i=16567863&h=2000",
+      "license": "CC0"
+    },
+    {
+      "file": "skulls/kuz-115c.webp",
+      "sha256": "949ee2cb423a503475abd32f91991b1e31339dbe78ca8fee0152b60a9e9548bf",
+      "originalUrl": "https://collections.nmnh.si.edu/media/?i=16567865&h=2000",
+      "license": "CC0"
+    },
+    {
+      "file": "skulls/kuz-115d.webp",
+      "sha256": "7dc057ea671aa4a96d75d15da84cf733ae567344db6a03b1d184fda640f4aba9",
+      "originalUrl": "https://collections.nmnh.si.edu/media/?i=16567866&h=2000",
+      "license": "CC0"
+    },
+    {
+      "file": "skulls/kuz-115e.webp",
+      "sha256": "e21968569ba163cc6cc8c3a0baf692a265e24e47aa2bc4f7f12794e35dc9c327",
+      "originalUrl": "https://collections.nmnh.si.edu/media/?i=16567862&h=2000",
+      "license": "CC0"
+    }
+  ],
+  "officialDocuments": [
+    {
+      "archive": "https://vso.edsoo.ru/public.php/dav/files/dtGEk5W3xgQxx6o/?accept=zip",
+      "path": "10_ПТ-23_вар.1_Зоология.pdf",
+      "page": 1,
+      "sha256": "edb81c1e03c8218bf3ff31aa09c2a07fb2d594334d01adb74601af35f7453e3b"
+    },
+    {
+      "archive": "https://vso.edsoo.ru/public.php/dav/files/dtGEk5W3xgQxx6o/?accept=zip",
+      "path": "10_ПТ-23_вар.1_Зоология_КРИТЕРИИ с уточнениями.pdf",
+      "page": 1,
+      "sha256": "9c029c884b6e8ac0530aa3c463f0a165bfb6fcbe5a92da1586e1a02b019b26df"
+    },
+    {
+      "archive": "https://vso.edsoo.ru/public.php/dav/files/PpS5PqCS6mSgZk2/?accept=zip",
+      "path": "10 класс комплект.pdf",
+      "section": "Зоология позвоночных · задание 1",
+      "sha256": "721a4fe1d1ffabb2551b4fea3bd18544ae6f59bd518822f3fd50d98562b48ade"
+    },
+    {
+      "archive": "https://vso.edsoo.ru/public.php/dav/files/PpS5PqCS6mSgZk2/?accept=zip",
+      "path": "Критерии оценивания заданий практического тура.pdf",
+      "section": "Зоология позвоночных · задание 1",
+      "sha256": "2869591ea033b48716dc6d787db7d8538b7df320a4c72bb625c06f7f9e255cc3"
+    }
+  ],
+  "newPhotographs": 0,
+  "newAssets": 0,
+  "newCatalogueSpecies": 0,
+  "strictCoverageIncrement": 0,
+  "adaptation": "One author skull worksheet, exact 18-point allocation: 4 order, 10 formula, 4 multi-select seasonal diet. One right diet=2; only both=4. Existing old modes and ordinary station preserved. No official original specimen or full 50-ball score.",
+  "references": [
+    {
+      "title": "Кузнецов Б.А., 1975, ч. 3, с. 69",
+      "url": "https://djvu.online/file/aZdkwwToJekqf"
+    },
+    {
+      "title": "ASM MDD: Lepus tolai и cinnamomeus",
+      "url": "https://www.mammaldiversity.org/taxon/1001107/"
+    },
+    {
+      "title": "Lagomorpha as a Model Morphological System, формула зайцевых",
+      "url": "https://doi.org/10.3389/fevo.2021.636402"
+    },
+    {
+      "title": "Источник фотографии: Череп сбоку; масштаб",
+      "url": "https://www.gbif.org/occurrence/1320439847"
+    },
+    {
+      "title": "Источник фотографии: Верхняя зубная дуга; масштаб",
+      "url": "https://www.gbif.org/occurrence/1320439847"
+    },
+    {
+      "title": "Источник фотографии: Нижняя зубная дуга; масштаб",
+      "url": "https://www.gbif.org/occurrence/1320439847"
+    },
+    {
+      "title": "Источник фотографии: Нижняя челюсть сбоку; масштаб",
+      "url": "https://www.gbif.org/occurrence/1320439847"
+    },
+    {
+      "title": "Источник фотографии: Череп сверху; масштаб",
+      "url": "https://www.gbif.org/occurrence/1320439847"
+    },
+    {
+      "title": "ВсОШ РЭ 2022/23, официальный архив (10_ПТ-23_вар.1_Зоология, с.1; критерии с уточнениями, с.1)",
+      "url": "https://vso.edsoo.ru/public.php/dav/files/dtGEk5W3xgQxx6o/?accept=zip"
+    },
+    {
+      "title": "ВсОШ РЭ 2023/24, официальный архив (10 класс комплект, кабинет позвоночных; критерии)",
+      "url": "https://vso.edsoo.ru/public.php/dav/files/PpS5PqCS6mSgZk2/?accept=zip"
+    },
+    {
+      "title": "Полевые наблюдения Lepus tolai, Южное Приаралье (сезонный рацион)",
+      "url": "https://7universum.com/en/nature/archive/item/13060"
+    },
+    {
+      "title": "Министерство экологии Узбекистана: рацион толая, сезонное кормление корой и побегами",
+      "url": "https://gov.uz/en/eco/news/view/83335"
+    },
+    {
+      "title": "Handbook of Mammals of the World: Lepus tolai, habitat and feeding",
+      "url": "https://zenodo.org/records/6632784"
+    }
+  ]
+}
