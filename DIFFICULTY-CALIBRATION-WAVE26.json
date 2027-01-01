@@ -1,0 +1,818 @@
+{
+  "audit": "matching-audit-wave26",
+  "scope": "26 previously uncalibrated non-evidence old actual future IV projections; two per 13 tracks, deterministic SHA random then risk+SHA. Targeted sample, not whole-bank estimate.",
+  "rubric": [
+    "evidence_inference",
+    "novel_transfer",
+    "multi_step_reasoning",
+    "distractor_quality",
+    "partial_scoring_fit",
+    "no_answer_leak"
+  ],
+  "reference": "Same six-dimension rubric, prepatch. Focus on projected matching fairness; notes differentiate supporting fields, not independent overall olympiad-level performance.",
+  "labels": [
+    {
+      "id": "anphoto08",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "ba88fea89a31705d886249068c02042df16ca7ea15dd52390f543f4fb4c04ddb",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 2,
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Real Tilia wood image with visible radial rays and vessel groups; matrix is role recall, not image-dependent; separate point/identification fields add practice value.",
+      "observedExamProjections": [
+        {
+          "id": "anphoto08",
+          "index": 2,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "anatlab08",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "071c2c5aa57a70517b0a32519ee6c9799f14ee72e9354ad57b8b260885ad3fcf",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Author model actual 5 arrows and radial pattern, independent spatial localisation; easy one-to-one names and obvious distractors.",
+      "observedExamProjections": [
+        {
+          "id": "anatlab08",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "carbnew17",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "1f85825026d42836cbb1bb3785ac4a7ca4f773417bdaf51d4443fa3fada178d7",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Structural formulas directly map to familiar ketone bodies, all four ordered and no distractor; useful chemistry recognition but IV routine. Connectivity only avoids stereo overclaim.",
+      "observedExamProjections": [
+        {
+          "id": "carbnew17",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "carbexp19",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "f352576371c452f36cddedc9b8a46ec73a1adcbb6039abd04c04f63b28b3ec3c",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Two rescue interventions separate completely inactive PAH and cofactor deficiency under stated idealisation; data given in labels, no independent plot.",
+      "observedExamProjections": [
+        {
+          "id": "carbexp19",
+          "index": 2,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "celnew12",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "61b976939ca64cf3201d817b6d7fd39080f02a1af1cb1b03ca1786da964830e6",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Model cell-cycle phase matching follows explicitly stated duration, arithmetic and label conservation on other fields; graph repeats timeline.",
+      "observedExamProjections": [
+        {
+          "id": "celnew12",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "celmore08",
+      "track": "cell",
+      "visual": false,
+      "record_sha256": "79bea892b8e20fe976670c887dc4b2b6c258914659d77d75dfebecef13e268f8",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 5,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Confirmed nonunique: both 300 mOsm impermeant and 150 mM NaCl leave V=1 and are isotonic. Forced one-to-one cannot distinguish equivalent rows.",
+      "observedExamProjections": [
+        {
+          "id": "celmore08",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": "nonunique; use separately versioned correction"
+    },
+    {
+      "id": "brxran3",
+      "track": "dna",
+      "visual": false,
+      "record_sha256": "873e59e3edeff992a019e27fb40bdd3fb6b57cc586445b61c263fb76f4cc1b4a",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Direct chemistry functional group comparisons and simple codon mutation; no independent visual.",
+      "observedExamProjections": [
+        {
+          "id": "brxran3",
+          "index": 4,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "dnadeep22",
+      "track": "dna",
+      "visual": false,
+      "record_sha256": "1c2a8d45d5422f41db1c28b1dccb5ce6c76ae8911aaa521f225180cd521a6a20",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Structural variant inference from library insert size and abnormal orientation, direction and depth caveats, technically correct compatible hypotheses.",
+      "observedExamProjections": [
+        {
+          "id": "dnadeep22",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "eco6new12",
+      "track": "eco",
+      "visual": false,
+      "record_sha256": "4071541ccd19d2a8ff0fdafee39f8c539607af2d761f5343eb27111711e0dd3b",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Payoffs require resource-minus-cost and sanctions cost split; clear explicit repeat options; synthetic text not independent experimental data.",
+      "observedExamProjections": [
+        {
+          "id": "eco6new12",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "eco3-24",
+      "track": "eco",
+      "visual": false,
+      "record_sha256": "e3a7cc0e991613b95ae407ba5cb7bc993377aed473616f3b9a6549daf97a9e9a",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Two direct readings and two identical simple averages; weak future IV despite correct arithmetic.",
+      "observedExamProjections": [
+        {
+          "id": "eco3-24",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "gen5new04",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "ffe35362b94f7c953d51e6af559bc510a2bb0d3688f29ec22e6d992a861f932b",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Confirmed nonunique: daughter with two A and descendant AAB both have genotype AAB and trisomy; analogous daughter B and clone B. Diagram reiterates data.",
+      "observedExamProjections": [
+        {
+          "id": "gen5new04",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": "nonunique; use separately versioned correction"
+    },
+    {
+      "id": "gen5new02",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "a64ecb52273e109b04a619257e4959f464d4ffa5ceb0b67b8abdd3943aaaf036",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Correct gamete-to-zygote copy transfer, one-to-many accepted; diagram repeats given gametes, six equally likely model explicitly distinguished.",
+      "observedExamProjections": [
+        {
+          "id": "gen5new02",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "histc20",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "02505ce1b2d643efdcdfd6531f0f39929722088e0c9850674e9d110b1673ffa2",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 2,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 4,
+      "label": "C",
+      "evidence": "Confirmed broad overlap: both Pacinian and Meissner afferents rapidly adapt to oscillatory touch, no frequency/threshold or spatial discriminator; photo named and not grading localization.",
+      "observedExamProjections": [
+        {
+          "id": "histc20",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": "nonunique; use separately versioned correction"
+    },
+    {
+      "id": "histc15",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "6c1575cb06a1c2661859f4659fcf6761e8f4e522c3815e25d039dff4f6087aa0",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Real elastic stain and distinct roles, no scale overclaim; IV can be solved from functional knowledge alone.",
+      "observedExamProjections": [
+        {
+          "id": "histc15",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "humore19",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "c5bee60524c3785ac24cc04beed59552c8b78dad38a16427cc1d5ddef68ce12b",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 2,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Independent model temporal ordering illustrated, but explicitly described; causal PHD-HIF-VHL-EPO pathway matched, no unique quantitative inference.",
+      "observedExamProjections": [
+        {
+          "id": "humore19",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "hunew09",
+      "track": "human",
+      "visual": false,
+      "record_sha256": "468fb642a8123d4897189d4075e98808dcf10da1f115ffa2e12bb31478f4dcc2",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Quantal and direct stimulation model independently separates 4 compatible hypotheses; non-exclusive explanations explicitly acknowledged.",
+      "observedExamProjections": [
+        {
+          "id": "hunew09",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "inv6new17",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "9d98db3f0a181b639ccdee34aa687ac55669b1acddfe9557d01f79ec7949d326",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 2,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Asynchronous flight mechanics, plot reflects stated rates; matching is functional terminology, arithmetic follows.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new17",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "inv01",
+      "track": "inv",
+      "visual": false,
+      "record_sha256": "9baea6c6b4a48233575eac4399f6bf7fa7569079c58aada6f24a90e1c8123224",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 5,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Description directly defines parenchyma, pseudocoel, coelom and haemocoel; matching one-step textbook recall.",
+      "observedExamProjections": [
+        {
+          "id": "inv01",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "mic3-08",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "282913cffb6de076c83cb370fc677f82e1e1c5e82fa5460f4124dac0ac302bfa",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Minima from carbon/nitrogen/phosphate already displayed, ordered choices; no independent novel inference.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-08",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "mic3-18",
+      "track": "micro",
+      "visual": false,
+      "record_sha256": "3e1e2aa3a983ac5221883bc5f8b7027588c833046ad5d21debb5b6f4ee735483",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 5,
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Stem gives capsid/envelope directly; basic viral component recall; no actual visual evidence.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-18",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "phnew16",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "e14d85aab8d87a4ba6b68fcb67d698197b9420d3413a1a5d3784539a392ad69e",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 2,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Two Δψ curves and fixed total pmf support counterion-induced partition; implicit same-other-conditions clarified; graph needed for number.",
+      "observedExamProjections": [
+        {
+          "id": "phnew16",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "ph3new05",
+      "track": "photo",
+      "visual": false,
+      "record_sha256": "f1c029bc02a09b1372647442d8c56adbb017088fa458af6de0e4e17af4e94f59",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Energy conservation and distinguish quantum vs energy yield, repeated value options correctly shared; direct author model, label dimensional clarification needed.",
+      "observedExamProjections": [
+        {
+          "id": "ph3new05",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "plmore24",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "05d1e69ab1cbbae2b2b0e83d5d905943f53cdc411d63bead09c77c34fdca10e0",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 2,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Confirmed nonunique: WT unacclimated and cbf acclimated both EL50=−5; \"остаётся\" unsupported without mutant preacclimation; actual paper not same values.",
+      "observedExamProjections": [
+        {
+          "id": "plmore24",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": "nonunique; use separately versioned correction"
+    },
+    {
+      "id": "plmore02",
+      "track": "plant",
+      "visual": false,
+      "record_sha256": "fd7c34a4f645a7a5987321cba90890c1d9a29fdd632bdc7df08e4a2bdcf85edd",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Correct gravitational potential and flow sign, equality condition; simple model use.",
+      "observedExamProjections": [
+        {
+          "id": "plmore02",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "vnew03",
+      "track": "zoo",
+      "visual": false,
+      "record_sha256": "4b9f580c565e18112d15b487ed76cdd3565fb0de62cb4a95793782eeecc36ca0",
+      "cohort": "old-future-PartIV",
+      "stratum": "random",
+      "riskPriority": 3,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Correct serial hydraulic loads and total hydraulic power; clarify no claim about metabolic energy, synthetic model not measurements.",
+      "observedExamProjections": [
+        {
+          "id": "vnew03",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": null
+    },
+    {
+      "id": "zoo6-10",
+      "track": "zoo",
+      "visual": false,
+      "record_sha256": "f10a51eccca1027cd08499e7dcafcfc0e36c683cf10906ae37691bba394ae6ef",
+      "cohort": "old-future-PartIV",
+      "stratum": "risk",
+      "riskPriority": 4,
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Confirmed nonunique: minimal daily urine A and daily water saving both 1 mL/day; labels mL and mL/day do not distinguish daily amounts in given context.",
+      "observedExamProjections": [
+        {
+          "id": "zoo6-10",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ],
+      "matchingKeyIssue": "nonunique; use separately versioned correction"
+    }
+  ],
+  "summary": {
+    "counts": {
+      "B": 15,
+      "C": 11
+    },
+    "mean": 7.538461538461538,
+    "matchRows": 131,
+    "visual": 14,
+    "confirmedNonunique": 5,
+    "genuinePhotos": 3,
+    "svg": 6,
+    "plots": 4
+  },
+  "sampling": {
+    "baseSha": "e27dbf10b0d5c14b55f5d27189e73555c43fe23578cef4ec83cca679279ea3eb",
+    "taskCount": 1713,
+    "eligible": {
+      "botany": 58,
+      "carbon": 18,
+      "cell": 39,
+      "dna": 27,
+      "eco": 29,
+      "gen": 26,
+      "histo": 25,
+      "human": 30,
+      "inv": 19,
+      "micro": 27,
+      "photo": 19,
+      "plant": 26,
+      "zoo": 50
+    },
+    "sample": {
+      "botany": 2,
+      "carbon": 2,
+      "cell": 2,
+      "dna": 2,
+      "eco": 2,
+      "gen": 2,
+      "histo": 2,
+      "human": 2,
+      "inv": 2,
+      "micro": 2,
+      "photo": 2,
+      "plant": 2,
+      "zoo": 2
+    }
+  }
+}

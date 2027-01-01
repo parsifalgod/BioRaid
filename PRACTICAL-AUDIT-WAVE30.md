@@ -1,0 +1,32 @@
+# Wave 30: 12 new-to-this-deep-review real microscopy fields
+
+Scope: 12 distinct active older microscopy photos not in prior wave20/21/22/28/29 snapshots or separate revisions. The available remaining point stations are limited; four histology and one plant station had point fields, others focus interpretation and stain source. Full original task, source attribution/license, dimensions and SHA-256 per actual JPEG in `snapshot.json`. All 12 actual images reviewed, full grids and magnified contours for point tasks, all four final corrected ROI overlays inspected. This is fairness/accuracy work, not new A-level task count.
+
+| Task / image | Observation |
+|---|---|
+| anatlab05 / h14 | Lower epidermal row clearly visible; old small rectangle extends into white background below leaf and excludes real cells of row. New local description and six contours before first uстьичный профиль; upper field unchanged because selected local palisade area broadly valid. Separate task botphoto05 shares same upper mask; it doesn't use defective lower field. Numeric 42/0.25=168. |
+| histnew01 / h34 | Low-mag colon, numerous straight intestinal crypts, no villi. Old central rectangle excludes unambiguous upper/lower internal glandular area; new continuous central field follows topography. No muscle or submucosa target. |
+| histnew02 / h35 | Normal duodenal mucosa, left upper rounded villus tip. Old mask primarily samples lamina propria although stem accepts whole tissue. New polygon follows internal villus head including upper/lower epithelial profiles, not adjacent head or free lumen. Prior overnight correction improved center, not entire prompt; deeper boundary review now done. |
+| histnew05 / h38 | Bronchiole surrounded by alveoli. Three existing tiny polygons in lumen miss clearly light internal points around convergence of folds. Expanded several central light branches around dark inner tissue projection, excluding dark cells and alveoli; peripheral ends purposely out of local target. Prior corrections did not cover all obvious central branches. |
+| histnew12 / h45 | Actual H&E human pancreas at 100× from original BCC description. Requested central interior of largest light islet, old broad polygon inside islet is acceptable; avoids neighbouring acinar tissue and major vessels. No claim insulin or glucagon cell subtype identifiable from H&E. Retain. |
+| histnew08 / h41 | Primary research figure 2h, ROI3 (Steiniger et al. PLoS ONE 2018): overlay all 24 registered sections, f and asterisk denote follicles and PALS; scale 100 µm. CD34 brown also stains certain fibroblasts, most red-pulp sinuses CD34-negative; CD271 blue includes other stromal fibroblasts/FDC/FRC, not only capillary sheaths. Clarify exact figure context and nonexclusive markers in safe same-key text; current match already names morphological endothelial profile/ sheath, not every positive signal. |
+| histnew13 / h46 | Source author explicitly reports red Cy3 insulin, green FITC glucagon, blue DAPI. Although visual green central core looks atypical for usual mouse islet organization, do not silently invert genuine author legend using stereotyped location. Stem already states legend and prohibits inferring cell identity from position, data calculation separately model 70/90=77.8%. Retain. |
+| histnew11 / h44 | Annotated pituitary with clear pars distalis, pars intermedia and pars nervosa labels; labels openly stated to be provided for functional matching, so not an accidental answer leak. Keys for hormone production/release, portal circulation and D2 tonic inhibition correct. |
+| histnew18 / h51 | Elastic cartilage author's identified section, strong extracellular fibrous network and lacunae; task explicitly notes lacunae alone do not prove subtype. Function of elastic fibers/collagen II in elastic cartilage correct; no chemical identity asserted from color alone. |
+| histnew19 / h52 | Annotated compact bone copy plus unmarked field. Labels are given as data for functional reasoning; osteonal structure and mineralization keys valid. Retain. |
+| histnew22 / h55 | Original physical pointer near central venous region, contextual organ stated; static field cannot measure blood flow, venous oxygen gradient interpreted physiologically. No accidental identification leak for functional fields; retain. |
+| histb11 / h88 | Source panels A/B/C/D confirmed original immunohistochemical p501s figure (C specifically high-grade PIN, existing label broad but correct). Technical-control and interpretation keys valid, none infer disease diagnosis from image. B calibration retained. |
+
+Primary sources:
+- [Steiniger et al. 2018, actual Fig 2h legend and Results](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191019) explicitly documents 24 overlays and nonexclusive expression; [Commons exact cropped panel](https://commons.wikimedia.org/wiki/File:Bazo_Fol%C3%ADculos_PB-PR.png).
+- [Original photographer's mouse islet legend](https://commons.wikimedia.org/wiki/File:Pancreatic_islet_of_normal_mouse.tif), CC0. 
+- [Original BCC H&E human pancreas 100×](https://commons.wikimedia.org/wiki/File:Encapsulated_Islet_of_Langerhans_(47725287851).jpg), CC0.
+- [Original IHC photo panel attribution](https://commons.wikimedia.org/wiki/File:Prostate_histology.jpg).
+- Additional unmodified source provenance in snapshot; no claim that every link was newly fetched.
+
+## Ready artifacts, no main writes
+
+- `versioned-tasks.json` four IDs (anatlab05, histnew01, histnew02, histnew05 → -roi30) with same images, unchanged nonpoint fields. No boss links, no duplicated calibration or qualityEvidence. `version-guards.json` exact full old records/hash and old changed field, image SHA; `archive.json` historical flags; mapping and exact 3 future projection retargets. Held exam descriptors/old scoring must remain unchanged.
+- `text-guards.json` two exact safe same-key clarifications only for h41 (stem/explanation). Existing answer indices and context of specific named profiles unchanged. Source DOI in explanation.
+- `point-tests.json`: 67 visually chosen coordinate checks verified via independent polygon/edge math and production mark26; 28 rescued test clicks, 9 accepted retained, 28 rejected both, 2 old accepted white-background probes (h14) now rejected. No claim about actual user attempts. 
+- `node practical-audit-wave30/test.mjs` confirms all 12 exact old/photo records vs current primary, all 67 coordinate checks, unaffected old scores, all projection references. No primary/live mutation.

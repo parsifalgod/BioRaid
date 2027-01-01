@@ -1,0 +1,212 @@
+[
+  {
+    "id": "h10",
+    "taskId": "anatlab01",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Monocot_Stem_Zea_%2835716063792%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monocot_Stem_Zea_(35716063792).jpg",
+    "originalSha256": "1c827ecdd528f7db6157847c7921e5d4b6d61e5c6afa8b48e9114a57145fcbed",
+    "metadataSha256": "8b1523147b100a4e85571176470446522b1c5827f5649193a803d024793ced49",
+    "assetSha256": "89ed0dbb5f83cf189592c378ebce3964c35513ac441ab2b4b271f3812860d560",
+    "originalSize": [
+      3264,
+      1840
+    ],
+    "assetSize": [
+      1280,
+      722
+    ],
+    "normalizedMAE": 1.7269287109375,
+    "pixelCorrelation": 0.9990955795349458,
+    "author": "Berkshire Community College Bioscience Image Library",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "h19",
+    "taskId": "anphoto04",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Rhizome_%28255_02%29_Male_fern_%28Dryopteris_filix-mas%29%3B_cross-section.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rhizome_(255_02)_Male_fern_(Dryopteris_filix-mas);_cross-section.jpg",
+    "originalSha256": "0f18b1aa9aa042a834c59f50a712a06f9266db47fe2e5c14263fb0e1a0a36fd8",
+    "metadataSha256": "79f649e973b2bc5b67a7f9dcdda8792d142601886c447011004f3e770f37445c",
+    "assetSha256": "9942a09eab5fc2d7ed004c48594096228b390088c820ae576dc02b8f0491019e",
+    "originalSize": [
+      3751,
+      2401
+    ],
+    "assetSize": [
+      1200,
+      768
+    ],
+    "normalizedMAE": 3.391626993815104,
+    "pixelCorrelation": 0.9969710883655319,
+    "author": "Doc. RNDr. Josef Reischig, CSc.",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "h21",
+    "taskId": "anphoto06",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Equisetum_aerial_stem.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Equisetum_aerial_stem.jpg",
+    "originalSha256": "5fc10dd99cb92d61861d4d42ab31cba4a7d6e38eed9dc87726522fbe06eb8b71",
+    "metadataSha256": "3f72d2c44fa319eb3e8ba43761548c70e9b3362ba598963ae79040beb36a2ff5",
+    "assetSha256": "e9265415d296ab6a7171eb96edbb8e7790c014561b139cf0f670ac40644131c0",
+    "originalSize": [
+      1326,
+      1245
+    ],
+    "assetSize": [
+      1200,
+      1127
+    ],
+    "normalizedMAE": 0.4677378336588542,
+    "pixelCorrelation": 0.9995124397091165,
+    "author": "Jon Houseman and Matthew Ford",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "h56",
+    "taskId": "anphoto201",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Selaginella_strobilus_LS.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Selaginella_strobilus_LS.jpg",
+    "originalSha256": "5b9b408fe3e9ceb910d3909fe0cd672d05e4ce287b7cd2047c63f64634b72424",
+    "metadataSha256": "01bdbd50908e833ed11b60afab4496ac7ea00c92e54b2df01d7a7d87ef28f387",
+    "assetSha256": "adb98f039ee3f72a2a15b30c9a2df766b985f96ecaa7bf1bb580436cf5e072d7",
+    "originalSize": [
+      738,
+      1510
+    ],
+    "assetSize": [
+      586,
+      1200
+    ],
+    "normalizedMAE": 2.059087117513021,
+    "pixelCorrelation": 0.9964263148335094,
+    "author": "Curtis Clark",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "h57",
+    "taskId": "anphoto202",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Lycopodium_strobilus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lycopodium_strobilus.jpg",
+    "originalSha256": "015baa90cdeeef2d29384acd78aa455c3105787499a5da27771db7716c1a5222",
+    "metadataSha256": "e9e675311307b0ac7c87fa0a42bb18d2bfe9cd8402c3271b831fa8b5bf71c173",
+    "assetSha256": "1872945b42698ce029d3ddc6f59f7a211f505192ae0efbee3e4a6dd90364b15f",
+    "originalSize": [
+      1024,
+      768
+    ],
+    "assetSize": [
+      1024,
+      768
+    ],
+    "normalizedMAE": 1.4900919596354167,
+    "pixelCorrelation": 0.9977121258277561,
+    "author": "sgharvey@ymail.com",
+    "license": "CC BY 2.0"
+  },
+  {
+    "id": "h58",
+    "taskId": "anphoto203",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cyrtomium_indusium_L.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyrtomium_indusium_L.jpg",
+    "originalSha256": "64a1e98a5ead4f223100292f5b58761dcb811676017b0d4638f518760b6df920",
+    "metadataSha256": "f8b2c89df49472804cbd84275a2a05190fccdffed311d5edfa36cbbb327cf859",
+    "assetSha256": "5a76fd3c5a02dde2c162b6657867da2360ec63f93c048b22600bcfe1defbff23",
+    "originalSize": [
+      1200,
+      886
+    ],
+    "assetSize": [
+      1200,
+      886
+    ],
+    "normalizedMAE": 0.8439788818359375,
+    "pixelCorrelation": 0.9998187579613104,
+    "author": "Jon Houseman and Matthew Ford",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "h66",
+    "taskId": "anphoto211",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Closed_Collateral_Vascular_Bundle_in_Monocot_Stem_%2835995829090%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Closed_Collateral_Vascular_Bundle_in_Monocot_Stem_(35995829090).jpg",
+    "originalSha256": "27d9f1f09cab554e785628563c0215bf71b2bbfbe26ac5ea5f62e59c410f113f",
+    "metadataSha256": "a3cb25c97313805a2d88066cd728465b6137d444056d7cc24a85f5e74e004780",
+    "assetSha256": "0d4f03f1dbdc88cae9ca4e2fa4d51094187a5e3e50b5b421aa9b456c4d0941ff",
+    "originalSize": [
+      3264,
+      1840
+    ],
+    "assetSize": [
+      1200,
+      676
+    ],
+    "normalizedMAE": 1.8393961588541667,
+    "pixelCorrelation": 0.9992308922485542,
+    "author": "Berkshire Community College Bioscience Image Library",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "h144",
+    "taskId": "anreal801",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Orchid_aerial_root_anatomy_showing_the_velamen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Orchid_aerial_root_anatomy_showing_the_velamen.jpg",
+    "originalSha256": "63b4bf96e994e492020b302945b155e1776ac76d05d055f20f5c5c890ddc0954",
+    "metadataSha256": "570532331dcbca434d59fd4599c53d057a45301d27e5afa1a3d37d79dbd0b89d",
+    "assetSha256": "98d4846bb2272e013fbe8f415123eb3ee0733ed54c0286442ef6252b8cda231f",
+    "originalSize": [
+      732,
+      675
+    ],
+    "assetSize": [
+      732,
+      675
+    ],
+    "normalizedMAE": 3.38043212890625,
+    "pixelCorrelation": 0.9963552828342038,
+    "author": "Oleroux1983",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "h151",
+    "taskId": "anreal808",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Leaf_%28255_21%29_Cross-section_through_a_leaf_of_Iris_plant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leaf_(255_21)_Cross-section_through_a_leaf_of_Iris_plant.jpg",
+    "originalSha256": "dbaadcd1e255825db1de008f93a4ff1ceabaf70e4008a5c6172c6df0005b6452",
+    "metadataSha256": "c61f39cb902cc04ea40e039915e2e861fa0ba6a8e3ede51aee00cd451686ffe4",
+    "assetSha256": "1a1b62f85f15f4eabf4fd07ae2b1b5ab433d0c37dea24d1551aeb87a561476b1",
+    "originalSize": [
+      3751,
+      2401
+    ],
+    "assetSize": [
+      1200,
+      768
+    ],
+    "normalizedMAE": 2.5002543131510415,
+    "pixelCorrelation": 0.9984786114062615,
+    "author": "Doc. RNDr. Josef Reischig, CSc.",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "h152",
+    "taskId": "anreal809",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%93%D0%B8%D0%BD%D0%BA%D0%B3%D0%BE_%D0%B1%D0%B8%D0%BB%D0%BE%D0%B1%D0%B0.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%93%D0%B8%D0%BD%D0%BA%D0%B3%D0%BE_%D0%B1%D0%B8%D0%BB%D0%BE%D0%B1%D0%B0.JPG",
+    "originalSha256": "f7dac3226fc5e8ac2fb3d4ebf901415b45bd6a524633bf7c586db0b29a6275a0",
+    "metadataSha256": "4756d7918b60d8d4ba9ea3c9ad7e769bfacbdbce5c0772cc11c43f6062624a3e",
+    "assetSha256": "7a76d5eccf93f9abc08758ee410602e4369547626316b6c0d9b66780165a6d0e",
+    "originalSize": [
+      5472,
+      3648
+    ],
+    "assetSize": [
+      1200,
+      800
+    ],
+    "normalizedMAE": 1.6385650634765625,
+    "pixelCorrelation": 0.9990536644267356,
+    "author": "Дарья Симакова · лаборатория «Микрокосмос»",
+    "license": "CC BY-SA 4.0"
+  }
+]

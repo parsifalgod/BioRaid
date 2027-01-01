@@ -1,0 +1,40 @@
+import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8');
+const clip=(a,b)=>h.slice(h.indexOf(a),h.indexOf(b,h.indexOf(a)+1)),parse=(label)=>{const i=h.indexOf(label)+label.length;return JSON.parse(h.slice(i,h.indexOf(';\n',i)))};
+const key=c=>[c.id,c.part,c.index].join(':');
+const removed=new Map([['mic3-11:4:0',[1,0,3,2]],['micnew15:3:1',[1,0,1,1,0]],['mic5-16:2:1',[1,0,0,0,0]]]);
+const data=parse('const data22='),bank=parse('const olympBank73='),byId=new Map(data.tasks.map(q=>[q.id,q]));
+const helpers=clip('function type26(','function norm26(')+clip('function mark26(','function picture26(')+clip('const olympBank73=','function startOlymp73(');
+const {selectOlymp73,selectOlymp100,selectOlympVerified189,selectOlympHard220,olympRequirements73,olympExamQuestion73,olympCaseScore100}=vm.runInNewContext(helpers+'\n({selectOlymp73,selectOlymp100,selectOlympVerified189,selectOlympHard220,olympRequirements73,olympExamQuestion73,olympCaseScore100})',{gradeField22:(f,v)=>String(v)!==''&&Number(v)===f.value,isPlantCabinet88:()=>false});
+assert(!bank.some(c=>removed.has(key(c))));
+if(process.argv[2]){
+ const old=fs.readFileSync(process.argv[2],'utf8');
+ const start=x=>x.indexOf('const olympBank73=')+'const olympBank73='.length;
+ const end=x=>x.indexOf(';\n',start(x));
+ assert.equal(old.slice(0,start(old)),h.slice(0,start(h)),'all prior source/task/lesson definitions bit-identical');
+ assert.equal(old.slice(end(old)),h.slice(end(h)),'all later source/grader/history definitions bit-identical');
+ const previous=JSON.parse(old.slice(start(old),end(old)));
+ assert.equal(previous.length-bank.length,removed.size);
+ assert.deepEqual(previous.filter(c=>!removed.has(key(c))),bank,'only exact future projection rows removed; order unchanged');
+}
+for(const [k,v] of removed){
+ const [id,part,index]=k.split(':'),q=byId.get(id);
+ assert(q&&!q.legacyAmbiguous132);assert.deepEqual(q.fields[+index].answer,v);
+ const savedSelection={id,part:+part,index:+index,referenceIndices:[]};
+ for(const finishedAt of [undefined,1]){
+  const visible=olympExamQuestion73(q,{ids:[id],selection73:{[id]:savedSelection},tfBank95:true,tfBank98:true,finishedAt});
+  assert.equal(visible.fields.length,1);assert.deepEqual(visible.fields[0].answer,v);
+  const max=+part===3?5:v.length*.5;
+  assert.equal(olympCaseScore100(visible,{fields:{0:v},units:{}}).score,max);
+  assert.equal(olympCaseScore100(visible,{fields:{0:v.map(a=>a===0?1:0)},units:{}}).score,0);
+  // Every number of correctly answered rows yields the original partial points.
+  for(let n=0;n<=v.length;n++){const ans=v.map((a,i)=>i<n?a:null),out=olympCaseScore100(visible,{fields:{0:ans},units:{}});
+   assert.equal(out.score,+part===3?[0,0,1,2,3,5][n]:n*.5);assert.equal(out.max,max);}
+ }
+}
+for(const k of ['micro01:5:1','micro02:5:1','micro03:5:1','micnew04:3:1','micnew05:3:2','micnew10:3:2','mic3-03:4:0','mic3-07:4:1','mol2610:1:2','qualityw8-05:3:0','qualityw8-05:5:1','qualitymiccell31-01:5:3','realmicro167-chemo:3:0'])assert(bank.some(c=>key(c)===k),k);
+function rng(seed){let a=seed;return()=>{let t=a+=0x6D2B79F5;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296}}
+for(let i=1;i<=20;i++)for(const r of [selectOlymp73(bank,byId,olympRequirements73,rng(i)),selectOlymp100(bank,byId,rng(i)),selectOlympVerified189(bank,byId,rng(i)),selectOlympHard220(bank,byId,rng(i))]){
+ assert(r.complete);assert(!r.selected.some(c=>removed.has(key(c))));assert.equal(new Set(r.selected.map(c=>c.id)).size,r.selected.length)
+}
+console.log('PASS 3 trivial author projections excluded in 80 complete fresh variants/rounds; exact old keys/partial scoring preserved; 13 authentic or useful fields retained.');

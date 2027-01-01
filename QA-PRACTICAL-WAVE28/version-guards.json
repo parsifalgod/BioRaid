@@ -1,0 +1,1993 @@
+[
+  {
+    "oldId": "histop02",
+    "newId": "histop02-roi28",
+    "wholeTaskBefore": {
+      "id": "histop02",
+      "bossId": "histo-point",
+      "track": "histo",
+      "title": "Между семенными канальцами",
+      "topic": "Выбор клеточной ниши",
+      "text": "Микрофотография семенника. Выбери не сперматогенную клетку внутри канальца, а область скопления крупных эозинофильных клеток в интерстиции слева по отношению к основному канальцу. На H&E морфологическое распознавание группы поддерживает идентификацию, но не заменяет специфические маркеры.",
+      "fields": [
+        {
+          "type": "point",
+          "label": "Отметь скопление крупных интерстициальных клеток слева",
+          "pointKey": "Эозинофильное скопление между семенными канальцами слева",
+          "regions": [
+            [
+              [
+                7.03,
+                25.7
+              ],
+              [
+                13.47,
+                23.28
+              ],
+              [
+                21.94,
+                23.52
+              ],
+              [
+                27.33,
+                27.03
+              ],
+              [
+                27.72,
+                34.38
+              ],
+              [
+                24.25,
+                40.31
+              ],
+              [
+                19.44,
+                43.75
+              ],
+              [
+                11.84,
+                44.84
+              ],
+              [
+                7.51,
+                41.25
+              ],
+              [
+                5.87,
+                34.45
+              ]
+            ]
+          ],
+          "explanation": "Крупные розовые клетки локализованы вне сперматогенного эпителия между канальцами. Это типичная область клеток Лейдига; уверенное попадание — в данное скопление, а не в пустой промежуток.",
+          "hint": "Ищи внутри указанного тканевого участка, а не на его границе."
+        },
+        {
+          "type": "choice",
+          "label": "Какой гормон связан с этой интерстициальной популяцией?",
+          "options": [
+            "Тестостерон",
+            "ФСГ",
+            "Тироксин",
+            "Альдостерон"
+          ],
+          "answer": 0,
+          "explanation": "Клетки Лейдига синтезируют андрогены в ответ на ЛГ."
+        },
+        {
+          "type": "multi",
+          "label": "Сопоставление клеток",
+          "options": [
+            "Клетки Сертоли находятся внутри сперматогенного эпителия",
+            "Гематотестикулярный барьер образован плотными контактами клеток Сертоли",
+            "Клетки Лейдига — сперматиды, выходящие в просвет",
+            "Сперматогонии преимущественно располагаются у базальной мембраны канальца"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Клеточные популяции канальца и интерстиция различны."
+        }
+      ],
+      "why": "Тренируется поиск клеточной ниши, а не угадывание одной клетки в неразрешимом препарате.",
+      "photo": {
+        "id": "h05",
+        "author": "Nephron",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Seminiferous_tubule_and_sperm.jpg",
+        "alt": "Подлинная микрофотография ткани, неизменённое поле зрения. Выбор точки возможен на увеличенном снимке."
+      },
+      "sources": [
+        {
+          "title": "Оригинальная микрофотография: Nephron · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Seminiferous_tubule_and_sperm.jpg"
+        },
+        {
+          "title": "ЗЭ-2024, 10 класс: интерпретация морфологических препаратов, ч.1 №11",
+          "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/final/biol/tasks-biol-10-teor-final-23-24.pdf#page=4"
+        }
+      ],
+      "levelCalibration": {
+        "grade": "B",
+        "score": 8,
+        "dimensions": {
+          "evidence_inference": 2,
+          "novel_transfer": 1,
+          "multi_step_reasoning": 1,
+          "distractor_quality": 1,
+          "partial_scoring_fit": 2,
+          "no_answer_leak": 1
+        },
+        "date": "2026-12-28"
+      }
+    },
+    "wholeTaskBeforeCanonicalSha256": "1c54d6b3f9072d0bbc5e11720dc6d30ced9fdfceefe71047b7fb527a530e25b5",
+    "newTaskCanonicalSha256": "0bb0504ea591c51be4fb1fd4e0e72aed2aac567c9af08f9fa309e8972ee8389e",
+    "fields": [
+      {
+        "index": 0,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь скопление крупных интерстициальных клеток слева",
+          "pointKey": "Эозинофильное скопление между семенными канальцами слева",
+          "regions": [
+            [
+              [
+                7.03,
+                25.7
+              ],
+              [
+                13.47,
+                23.28
+              ],
+              [
+                21.94,
+                23.52
+              ],
+              [
+                27.33,
+                27.03
+              ],
+              [
+                27.72,
+                34.38
+              ],
+              [
+                24.25,
+                40.31
+              ],
+              [
+                19.44,
+                43.75
+              ],
+              [
+                11.84,
+                44.84
+              ],
+              [
+                7.51,
+                41.25
+              ],
+              [
+                5.87,
+                34.45
+              ]
+            ]
+          ],
+          "explanation": "Крупные розовые клетки локализованы вне сперматогенного эпителия между канальцами. Это типичная область клеток Лейдига; уверенное попадание — в данное скопление, а не в пустой промежуток.",
+          "hint": "Ищи внутри указанного тканевого участка, а не на его границе."
+        },
+        "reason": "Подлинное розовое интерстициальное скопление включает нижний участок и наружный край; старый узкий полигон не принимал очевидные клетки и включал белый просвет."
+      }
+    ],
+    "reason": "Подлинное розовое интерстициальное скопление включает нижний участок и наружный край; старый узкий полигон не принимал очевидные клетки и включал белый просвет.",
+    "photoSha256": "0387702f7c2b27f49ce288abd4d65e33f54b531cac4c34a61e5d3681a5655cfc",
+    "tests": [
+      {
+        "fieldIndex": 0,
+        "point": [
+          20,
+          29
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          20,
+          37
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          28.5,
+          30
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          26.8,
+          35
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          12,
+          48
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          6,
+          49.3
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          17,
+          45.8
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          40,
+          32
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          50,
+          60
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          11.2,
+          35.6
+        ],
+        "expectedBefore": true,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          12,
+          37.8
+        ],
+        "expectedBefore": true,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          8,
+          19.5
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          24,
+          50.5
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      }
+    ]
+  },
+  {
+    "oldId": "anphoto03",
+    "newId": "anphoto03-roi28",
+    "wholeTaskBefore": {
+      "id": "anphoto03",
+      "track": "botany",
+      "plantLab": true,
+      "title": "Микропрепарат 21 · Вторичные ткани осевого органа",
+      "topic": "Анатомия растений · кабинет",
+      "text": "На снимке показан фрагмент поперечного среза утолщающегося осевого органа. Различи периферические и центральные зоны. Вопрос о происхождении тканей относится к общей модели типичного корня; отдельно оцени, достаточно ли самого фрагмента для идентификации органа.",
+      "fields": [
+        {
+          "type": "point",
+          "label": "Отметь массив вторичной ксилемы в центральной нижней части поля",
+          "pointKey": "Радиальные ряды ксилемы",
+          "regions": [
+            [
+              [
+                51.43,
+                55.77
+              ],
+              [
+                58.21,
+                55.77
+              ],
+              [
+                58.21,
+                69.07
+              ],
+              [
+                51.43,
+                69.07
+              ]
+            ]
+          ],
+          "explanation": "Большая внутренняя зона состоит из рядов толстостенных клеток; в этом корне хвойного растения проводящие элементы — трахеиды."
+        },
+        {
+          "type": "point",
+          "label": "Отметь крайний защитный слой у верхней границы среза",
+          "pointKey": "Периферическая перидерма",
+          "regions": [
+            [
+              [
+                47.5,
+                6.34
+              ],
+              [
+                55.71,
+                6.34
+              ],
+              [
+                55.71,
+                9.63
+              ],
+              [
+                47.5,
+                9.63
+              ]
+            ]
+          ],
+          "explanation": "Наружный слой утолщающегося корня — перидерма с опробковевшими клетками."
+        },
+        {
+          "type": "match",
+          "label": "Сопоставь процесс и источник ткани в типичном корне семенного растения",
+          "left": [
+            "Вторичная ксилема",
+            "Вторичная флоэма",
+            "Феллема",
+            "Боковой корень до вторичного утолщения"
+          ],
+          "right": [
+            "Перицикл",
+            "Камбий, производные наружу",
+            "Феллоген, производные наружу",
+            "Камбий, производные внутрь"
+          ],
+          "answer": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "explanation": "Камбий образует вторичные проводящие ткани в противоположных направлениях; пробка имеет происхождение от феллогена; боковые корни обычно закладываются из перицикла."
+        },
+        {
+          "type": "choice",
+          "label": "Можно ли только по данному фрагменту уверенно различить утолщающийся корень и стебель?",
+          "options": [
+            "Да, любой радиальный ряд встречается только в корне",
+            "Нет, вторичная структура сближает анатомию; нужны сведения о первичной ксилеме и органе",
+            "Да, если краевые клетки тёмные",
+            "Да, если нет межклетников"
+          ],
+          "answer": 1,
+          "explanation": "После вторичного роста исходные различия становятся менее заметны; диагностичны экзархность первичной ксилемы, строение центра, следы листьев и происхождение органа."
+        },
+        {
+          "type": "multi",
+          "label": "Какие ткани потенциально продолжают делиться в зрелом утолщающемся органе?",
+          "options": [
+            "Камбий",
+            "Большинство зрелых трахеид",
+            "Феллоген",
+            "Зрелые опробковевшие клетки пробки"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation": "Камбий и феллоген — живые меристемы; зрелые трахеиды и клетки пробки обычно мертвы."
+        }
+      ],
+      "why": "В источнике этот срез определён как корень Pinus со вторичным ростом. Отличие стебля и корня по одному фрагменту вторичных тканей не всегда однозначно. Увеличение, указанное автором: 100x. Изображение масштабировано без кадрирования и изменения цвета; детали видны при увеличении.",
+      "sources": [
+        {
+          "title": "Первичная страница микрофотографии · Berkshire Community College Bioscience Image Library (bccoer) · CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Root-_Pinus_-_36128249361.jpg"
+        },
+        {
+          "title": "Формат практикума ВсОШ, биология, 10 класс, заключительный этап 2024/25",
+          "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-prak-final-24-25.pdf#page=1"
+        },
+        {
+          "title": "OpenStax Biology 2e · анатомия растений",
+          "url": "https://openstax.org/books/biology-2e/pages/30-introduction"
+        }
+      ],
+      "photo": {
+        "id": "h18",
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Root-_Pinus_-_36128249361.jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      }
+    },
+    "wholeTaskBeforeCanonicalSha256": "824a54cd1b7c42cdee874aaa8e7d1a50655ab3836358ce3c0b191f58d6b390ee",
+    "newTaskCanonicalSha256": "e3483915fe36060767f977fd6bbfc141535f4984c0298f6b2ef348af361c45b5",
+    "fields": [
+      {
+        "index": 0,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь массив вторичной ксилемы в центральной нижней части поля",
+          "pointKey": "Радиальные ряды ксилемы",
+          "regions": [
+            [
+              [
+                51.43,
+                55.77
+              ],
+              [
+                58.21,
+                55.77
+              ],
+              [
+                58.21,
+                69.07
+              ],
+              [
+                51.43,
+                69.07
+              ]
+            ]
+          ],
+          "explanation": "Большая внутренняя зона состоит из рядов толстостенных клеток; в этом корне хвойного растения проводящие элементы — трахеиды."
+        },
+        "reason": "Старое прямоугольное окно покрывало одну произвольную часть обширных радиальных рядов. Новая цель сформулирована как область хорошо различимых рядов, крупные полости и наружные ткани исключены."
+      },
+      {
+        "index": 1,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь крайний защитный слой у верхней границы среза",
+          "pointKey": "Периферическая перидерма",
+          "regions": [
+            [
+              [
+                47.5,
+                6.34
+              ],
+              [
+                55.71,
+                6.34
+              ],
+              [
+                55.71,
+                9.63
+              ],
+              [
+                47.5,
+                9.63
+              ]
+            ]
+          ],
+          "explanation": "Наружный слой утолщающегося корня — перидерма с опробковевшими клетками."
+        },
+        "reason": "Целью является видимая наружная дуга, а не произвольный прямоугольник под центром; уточнены светлые щели и границы, не утверждается химический состав по цвету."
+      }
+    ],
+    "reason": "Старое прямоугольное окно покрывало одну произвольную часть обширных радиальных рядов. Новая цель сформулирована как область хорошо различимых рядов, крупные полости и наружные ткани исключены. Целью является видимая наружная дуга, а не произвольный прямоугольник под центром; уточнены светлые щели и границы, не утверждается химический состав по цвету.",
+    "photoSha256": "9a5309074a75346eb41d208d1d292220dc5cd7a71a18beaeb6af593885dc08ec",
+    "tests": [
+      {
+        "fieldIndex": 0,
+        "point": [
+          54.8,
+          62
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          44,
+          56
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          57,
+          52
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          48,
+          75
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          60,
+          82
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          40,
+          58
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          52,
+          31
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          38,
+          76.4
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          48,
+          86.2
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          70,
+          21
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          70,
+          5
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          89,
+          60
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          50,
+          7.5
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          42,
+          6.7
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          39,
+          7.4
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          56.6,
+          5.0
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          64.1,
+          7.9
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          50,
+          1
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          52,
+          12.5
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          63,
+          16
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          60,
+          1.8
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          45,
+          10.7
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          73,
+          6
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      }
+    ]
+  },
+  {
+    "oldId": "anphoto05",
+    "newId": "anphoto05-roi28",
+    "wholeTaskBefore": {
+      "id": "anphoto05",
+      "track": "botany",
+      "plantLab": true,
+      "title": "Микропрепарат 23 · Граница проводящей области",
+      "topic": "Анатомия растений · кабинет",
+      "text": "Подлинная микрофотография фрагмента поперечного среза корня папоротника. Рассмотри округлую стелу и окружающую её широкую паренхиму. Точное число лучей первичной ксилемы по этому окрашенному кадру не требуется.",
+      "fields": [
+        {
+          "type": "point",
+          "label": "Отметь точку внутри хорошо различимой круглой стелы (не на наружной коре)",
+          "pointKey": "Центральный проводящий цилиндр",
+          "regions": [
+            [
+              [
+                36,
+                27
+              ],
+              [
+                56,
+                26
+              ],
+              [
+                69,
+                32
+              ],
+              [
+                77,
+                45
+              ],
+              [
+                75,
+                57
+              ],
+              [
+                65,
+                69
+              ],
+              [
+                48,
+                73
+              ],
+              [
+                34,
+                68
+              ],
+              [
+                25,
+                57
+              ],
+              [
+                25,
+                43
+              ],
+              [
+                30,
+                33
+              ]
+            ]
+          ],
+          "explanation": "Внутри кольцевой границы находится проводящий цилиндр; по этому общему снимку отдельные проводящие элементы различаются хуже."
+        },
+        {
+          "type": "point",
+          "label": "Отметь широкую коровую паренхиму слева сверху, за пределами стелы",
+          "pointKey": "Первичная кора",
+          "regions": [
+            [
+              [
+                6.04,
+                8.97
+              ],
+              [
+                26.04,
+                8.97
+              ],
+              [
+                26.04,
+                20.18
+              ],
+              [
+                6.04,
+                20.18
+              ]
+            ]
+          ],
+          "explanation": "Крупная периферическая паренхима отделена от стелы концентрической границей."
+        },
+        {
+          "type": "match",
+          "label": "Сопоставь функциональные признаки",
+          "left": [
+            "Коровая паренхима",
+            "Эндодерма",
+            "Ксилема",
+            "Флоэма"
+          ],
+          "right": [
+            "Проведение ассимилятов",
+            "Проведение воды",
+            "Радиальный перенос и потенциальное запасание",
+            "Разграничение стелы и коры"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "explanation": "Корневая кора обеспечивает радиальный перенос, эндодерма регулирует обмен со стелой; ксилема и флоэма — осевые проводящие ткани."
+        },
+        {
+          "type": "multi",
+          "label": "Что следует проверить дополнительно, прежде чем описывать стелу как диархную?",
+          "options": [
+            "Расположение групп мелких элементов протоксилемы при большем увеличении",
+            "Их количество по последовательным качественным срезам",
+            "Окраску просветов вне ткани",
+            "Название вида только по цвету красителя"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "explanation": "Диархность определяют по двум полюсам протоксилемы, а не форме общей стелы и цвету препарата."
+        }
+      ],
+      "why": "Срез корня папоротника, увеличение ×40 по подписи автора OKJaguar. Конкретный вид неизвестен. В данном изображении нельзя безошибочно выделить все полюса ксилемы; оцениваем общую топографию. Изображение масштабировано без кадрирования и изменения цвета; детали видны при увеличении.",
+      "sources": [
+        {
+          "title": "Первичная страница микрофотографии · OKJaguar · CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Fern_root_X40.jpg"
+        },
+        {
+          "title": "Формат практикума ВсОШ, биология, 10 класс, заключительный этап 2024/25",
+          "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-prak-final-24-25.pdf#page=1"
+        },
+        {
+          "title": "OpenStax Biology 2e · анатомия растений",
+          "url": "https://openstax.org/books/biology-2e/pages/30-introduction"
+        }
+      ],
+      "photo": {
+        "id": "h20",
+        "author": "OKJaguar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Fern_root_X40.jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      }
+    },
+    "wholeTaskBeforeCanonicalSha256": "574ab7d79c4afb141c14fd264c081f78e5cd738fa80b6ac6a75960e6779a6155",
+    "newTaskCanonicalSha256": "da966b95a7466c288d349b5a7ef369d61fdc1193a665b1e9f9eb7582b62cdf3c",
+    "fields": [
+      {
+        "index": 0,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь точку внутри хорошо различимой круглой стелы (не на наружной коре)",
+          "pointKey": "Центральный проводящий цилиндр",
+          "regions": [
+            [
+              [
+                36,
+                27
+              ],
+              [
+                56,
+                26
+              ],
+              [
+                69,
+                32
+              ],
+              [
+                77,
+                45
+              ],
+              [
+                75,
+                57
+              ],
+              [
+                65,
+                69
+              ],
+              [
+                48,
+                73
+              ],
+              [
+                34,
+                68
+              ],
+              [
+                25,
+                57
+              ],
+              [
+                25,
+                43
+              ],
+              [
+                30,
+                33
+              ]
+            ]
+          ],
+          "explanation": "Внутри кольцевой границы находится проводящий цилиндр; по этому общему снимку отдельные проводящие элементы различаются хуже."
+        },
+        "reason": "Старая маска охватывала только центр стелы, исключая её отчётливо внутреннюю ткань близ ограничивающего кольца."
+      },
+      {
+        "index": 1,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь широкую коровую паренхиму слева сверху, за пределами стелы",
+          "pointKey": "Первичная кора",
+          "regions": [
+            [
+              [
+                6.04,
+                8.97
+              ],
+              [
+                26.04,
+                8.97
+              ],
+              [
+                26.04,
+                20.18
+              ],
+              [
+                6.04,
+                20.18
+              ]
+            ]
+          ],
+          "explanation": "Крупная периферическая паренхима отделена от стелы концентрической границей."
+        },
+        "reason": "Первоначальный узкий прямоугольник отсеивал явно коровую паренхиму верхнего левого сектора."
+      }
+    ],
+    "reason": "Старая маска охватывала только центр стелы, исключая её отчётливо внутреннюю ткань близ ограничивающего кольца. Первоначальный узкий прямоугольник отсеивал явно коровую паренхиму верхнего левого сектора.",
+    "photoSha256": "b691f79c4b87c4c08f215064955a6586eb768004cc3946b4d9b83d5684d9bd7a",
+    "tests": [
+      {
+        "fieldIndex": 0,
+        "point": [
+          50,
+          49
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          50,
+          23
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          50,
+          73.8
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          22.6,
+          53
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          77,
+          50
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          30,
+          65
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          60,
+          72
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          50,
+          14
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          18,
+          48
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          84,
+          50
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          50,
+          85
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          8,
+          12
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          84,
+          80
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          12,
+          14
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          8,
+          24
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          15,
+          26
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          24,
+          8
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          6,
+          6
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          40,
+          34
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          26,
+          33
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          50,
+          50
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          18,
+          41
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          29,
+          34
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          45,
+          16
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      }
+    ]
+  },
+  {
+    "oldId": "anphoto17",
+    "newId": "anphoto17-roi28",
+    "wholeTaskBefore": {
+      "id": "anphoto17",
+      "track": "botany",
+      "plantLab": true,
+      "title": "Микропрепарат 35 · Радиальные полосы и просветы",
+      "topic": "Анатомия растений · кабинет",
+      "text": "Рассмотри фрагмент стебля: зоны с множеством крупных округлых просветов отделены широкими более светлыми радиальными полосами. Для последующей функциональной модели рассматривается древеснеющий побег лианы; сама микрофотография не доказывает жизненную форму и степень гидравлической проводимости.",
+      "fields": [
+        {
+          "type": "point",
+          "label": "Отметь один из двух крупных соседних просветов сосудов в средней левой части кадра",
+          "pointKey": "Просвет сосуда",
+          "regions": [
+            [
+              [
+                20.86,
+                35.61
+              ],
+              [
+                23.93,
+                35.61
+              ],
+              [
+                23.93,
+                38.91
+              ],
+              [
+                20.86,
+                38.91
+              ]
+            ],
+            [
+              [
+                16.64,
+                45.63
+              ],
+              [
+                20.07,
+                45.63
+              ],
+              [
+                20.07,
+                49.81
+              ],
+              [
+                16.64,
+                49.81
+              ]
+            ]
+          ],
+          "explanation": "Крупный просвет сосуда заметен среди более мелких клеток древесины."
+        },
+        {
+          "type": "point",
+          "label": "Отметь широкую радиальную полосу паренхимного луча в правом поле",
+          "pointKey": "Медуллярный луч",
+          "regions": [
+            [
+              [
+                63.71,
+                86.19
+              ],
+              [
+                72.71,
+                86.19
+              ],
+              [
+                72.71,
+                88.59
+              ],
+              [
+                63.71,
+                88.59
+              ]
+            ]
+          ],
+          "explanation": "Широкие светлые полосы клеток разделяют участки вторичной древесины."
+        },
+        {
+          "type": "match",
+          "label": "Сопоставь особенности ткани и биомеханическую/проводящую функцию",
+          "left": [
+            "Очень крупные просветы сосудов",
+            "Широкие паренхимные лучи",
+            "Камбий проводящих участков",
+            "Толстостенные мелкие элементы древесины"
+          ],
+          "right": [
+            "Могут обеспечивать повышенную гибкость и радиальный обмен",
+            "Образует вторичные проводящие ткани",
+            "При прочих равных увеличивают гидравлическую проводимость",
+            "Укрепляют древесинный комплекс"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "explanation": "Сосуды с большим радиусом имеют низкое гидравлическое сопротивление; паренхимные лучи обеспечивают связь и изменяют механику; камбий даёт вторичные проводящие клетки."
+        },
+        {
+          "type": "choice",
+          "label": "В модели двух одинаковых по длине капилляров радиус второго вдвое больше. Как соотносится проводимость по Пуазейлю, если вязкость одинакова?",
+          "options": [
+            "В 2 раза больше",
+            "В 4 раза больше",
+            "В 8 раз больше",
+            "В 16 раз больше"
+          ],
+          "answer": 3,
+          "explanation": "Для ламинарного течения в модели G пропорциональна r⁴; 2⁴ = 16. Реальная древесина сложнее идеального капилляра."
+        },
+        {
+          "type": "multi",
+          "label": "Какие выводы нельзя сделать по одному срезу?",
+          "options": [
+            "Точную проводимость живой лианы",
+            "Точный коэффициент механической жёсткости",
+            "Наличие сосудов с крупными просветами",
+            "Наличие широких лучей"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "explanation": "На фотоснимке можно распознавать морфологию; количественные параметры требуют измерений."
+        }
+      ],
+      "why": "Древеснеющий стебель Aristolochia по источнику BCC. Характерны крупные сосуды и широкие лучи; численный пример — условная физическая модель, не измерение образца. Увеличение, указанное автором: 40x. Изображение масштабировано без кадрирования и изменения цвета; детали видны при увеличении.",
+      "sources": [
+        {
+          "title": "Первичная страница микрофотографии · Berkshire Community College Bioscience Image Library (bccoer) · CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Pith_Rays_in_Aristolochia_(35878373866).jpg"
+        },
+        {
+          "title": "Формат практикума ВсОШ, биология, 10 класс, заключительный этап 2024/25",
+          "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-prak-final-24-25.pdf#page=1"
+        },
+        {
+          "title": "OpenStax Biology 2e · анатомия растений",
+          "url": "https://openstax.org/books/biology-2e/pages/30-introduction"
+        }
+      ],
+      "photo": {
+        "id": "h32",
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Pith_Rays_in_Aristolochia_(35878373866).jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      }
+    },
+    "wholeTaskBeforeCanonicalSha256": "74bd88c9ad99af2b73b0c90bccba22d092854242ee6660dd217700742a04f163",
+    "newTaskCanonicalSha256": "557341b9e7ed1fd91f04cdebfaf8c1cd8ef31ed0b61bf2ceeb4a48a8b0944686",
+    "fields": [
+      {
+        "index": 0,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь один из двух крупных соседних просветов сосудов в средней левой части кадра",
+          "pointKey": "Просвет сосуда",
+          "regions": [
+            [
+              [
+                20.86,
+                35.61
+              ],
+              [
+                23.93,
+                35.61
+              ],
+              [
+                23.93,
+                38.91
+              ],
+              [
+                20.86,
+                38.91
+              ]
+            ],
+            [
+              [
+                16.64,
+                45.63
+              ],
+              [
+                20.07,
+                45.63
+              ],
+              [
+                20.07,
+                49.81
+              ],
+              [
+                16.64,
+                49.81
+              ]
+            ]
+          ],
+          "explanation": "Крупный просвет сосуда заметен среди более мелких клеток древесины."
+        },
+        "reason": "Два старых прямоугольника охватывали только середину крупных просветов; их полигональные контуры расширены внутрь просветов, уточнено визуальное положение."
+      },
+      {
+        "index": 1,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь широкую радиальную полосу паренхимного луча в правом поле",
+          "pointKey": "Медуллярный луч",
+          "regions": [
+            [
+              [
+                63.71,
+                86.19
+              ],
+              [
+                72.71,
+                86.19
+              ],
+              [
+                72.71,
+                88.59
+              ],
+              [
+                63.71,
+                88.59
+              ]
+            ]
+          ],
+          "explanation": "Широкие светлые полосы клеток разделяют участки вторичной древесины."
+        },
+        "reason": "Старое поле не описывало конкретный один из нескольких правых лучей и принимало лишь узкую часть нижнего. Теперь область идентифицируется по топографии и оценивается по протяжённой части именно выбранного луча."
+      }
+    ],
+    "reason": "Два старых прямоугольника охватывали только середину крупных просветов; их полигональные контуры расширены внутрь просветов, уточнено визуальное положение. Старое поле не описывало конкретный один из нескольких правых лучей и принимало лишь узкую часть нижнего. Теперь область идентифицируется по топографии и оценивается по протяжённой части именно выбранного луча.",
+    "photoSha256": "be27cbe5b9f13cfdd49a0f46c5404669efc71e54c4e0bd94cc515b5cf2d3e593",
+    "tests": [
+      {
+        "fieldIndex": 0,
+        "point": [
+          22.5,
+          37
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          18.5,
+          47
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          23.0,
+          40.0
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          22.0,
+          35.3
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          20.4,
+          48.4
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          18.5,
+          50.1
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          18,
+          36
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          20,
+          41.9
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          26,
+          39
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          22.0,
+          45
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          25,
+          51
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          19,
+          58
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          68,
+          87.5
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          75.5,
+          86.2
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          83,
+          86
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          91,
+          87.1
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          95,
+          88.2
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          70,
+          88.3
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          82,
+          77
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          86,
+          94
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          91,
+          77
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          85,
+          80.8
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          92,
+          93
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 1,
+        "point": [
+          76,
+          81.0
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      }
+    ]
+  },
+  {
+    "oldId": "anphoto15",
+    "newId": "anphoto15-roi28",
+    "wholeTaskBefore": {
+      "id": "anphoto15",
+      "track": "botany",
+      "plantLab": true,
+      "title": "Микропрепарат 33 · Пластинка и клеточные комплексы",
+      "topic": "Анатомия растений · кабинет",
+      "text": "На тонком срезе пластинки виден ряд продольных ориентированных одинаково пучков с выраженными окружающими клетками. В крупных пучках различимы широкие просветы ксилемы. Известно, что это лист кукурузы.",
+      "fields": [
+        {
+          "type": "point",
+          "label": "Отметь крупный округлый просвет сосуда слева в главном центральном пучке",
+          "pointKey": "Крупный сосуд метаксилемы",
+          "regions": [
+            [
+              [
+                43.0,
+                41.06
+              ],
+              [
+                45.5,
+                41.06
+              ],
+              [
+                45.5,
+                43.73
+              ],
+              [
+                43.0,
+                43.73
+              ]
+            ]
+          ],
+          "explanation": "Большие просветы ксилемы видны в крупном центральном пучке."
+        },
+        {
+          "type": "choice",
+          "label": "В какой клеточной области у кукурузы NADP-малик-энзим освобождает CO₂ для дальнейшей фиксации?",
+          "options": [
+            "Клетки обкладки проводящего пучка",
+            "Только замыкающие клетки устьиц",
+            "Элементы феллемы",
+            "Пыльцевые клетки"
+          ],
+          "answer": 0,
+          "explanation": "У кукурузы NADP-зависимый малик-энзим декарбоксилирует малат в хлоропластах клеток обкладки; там повышается концентрация CO₂ рядом с Рубиско. Это механизм С₄-фотосинтеза, а не только название окружающих жилку клеток."
+        },
+        {
+          "type": "match",
+          "label": "Сопоставь клетки и функции у C4-растения кукурузы",
+          "left": [
+            "Мезофилл",
+            "Клетки обкладки пучка",
+            "Ксилема",
+            "Флоэма"
+          ],
+          "right": [
+            "Отвод ассимилятов",
+            "Начальная фиксация неорганического углерода с участием ФЕП-карбоксилазы",
+            "Цикл Кальвина при повышенной концентрации CO₂",
+            "Доставка воды"
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "explanation": "При C4-фотосинтезе первичное связывание углерода и цикл Кальвина пространственно разделены. Проводящие ткани обеспечивают обмен с остальным растением."
+        },
+        {
+          "type": "multi",
+          "label": "Какие утверждения обоснованы?",
+          "options": [
+            "Развитая обкладка сама по себе не доказывает C4 у неизвестного растения",
+            "Для кукурузы пространственное разделение процессов подтверждено физиологией",
+            "Окраска препарата позволяет напрямую измерить активность ФЕП-карбоксилазы",
+            "Ксилема и флоэма не являются теми же клетками, что обкладка"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Обкладки есть у многих C3-растений; для вывода о C4 нужны специфическая комбинация анатомии и физиологические данные."
+        }
+      ],
+      "why": "Лист Zea (по этикетке источника). Срез наглядно показывает относительно крупный центральный пучок и последовательность малых пучков; физиологический тип известен для кукурузы, а не выведен только из окраски. Увеличение, указанное автором: 100x. Изображение масштабировано без кадрирования и изменения цвета; детали видны при увеличении.",
+      "sources": [
+        {
+          "title": "Первичная страница микрофотографии · Berkshire Community College Bioscience Image Library (bccoer) · CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_The_Monocotyledonous_Leaf_of_Zea_(37473345581).jpg"
+        },
+        {
+          "title": "Формат практикума ВсОШ, биология, 10 класс, заключительный этап 2024/25",
+          "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-prak-final-24-25.pdf#page=1"
+        },
+        {
+          "title": "OpenStax Biology 2e · анатомия растений",
+          "url": "https://openstax.org/books/biology-2e/pages/30-introduction"
+        }
+      ],
+      "photo": {
+        "id": "h30",
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_The_Monocotyledonous_Leaf_of_Zea_(37473345581).jpg",
+        "alt": "Подлинная микрофотография среза растения; цвет и поле зрения сохранены."
+      }
+    },
+    "wholeTaskBeforeCanonicalSha256": "f56fec9c6529d72424527dccef773bc7a2ff7a37804cccd0b82350a699c5ccce",
+    "newTaskCanonicalSha256": "28aa5cd5d9abc2d87ce70cfd6b039b7824c3df615060d50f376ab2654b286ab8",
+    "fields": [
+      {
+        "index": 0,
+        "fieldBefore": {
+          "type": "point",
+          "label": "Отметь крупный округлый просвет сосуда слева в главном центральном пучке",
+          "pointKey": "Крупный сосуд метаксилемы",
+          "regions": [
+            [
+              [
+                43.0,
+                41.06
+              ],
+              [
+                45.5,
+                41.06
+              ],
+              [
+                45.5,
+                43.73
+              ],
+              [
+                43.0,
+                43.73
+              ]
+            ]
+          ],
+          "explanation": "Большие просветы ксилемы видны в крупном центральном пучке."
+        },
+        "reason": "Старое окно охватывало только центральный прямоугольник; несколько точек глубоко внутри того же просвета не принимались."
+      }
+    ],
+    "reason": "Старое окно охватывало только центральный прямоугольник; несколько точек глубоко внутри того же просвета не принимались.",
+    "photoSha256": "47268fcfff2c4cd7f0702e5d5d2ff5f08bd72868899800b70336b021b96396db",
+    "tests": [
+      {
+        "fieldIndex": 0,
+        "point": [
+          44,
+          42
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          44.5,
+          39.7
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          44.5,
+          44.7
+        ],
+        "expectedBefore": false,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          42.95,
+          42.6
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          45.7,
+          41.6
+        ],
+        "expectedBefore": true,
+        "expectedAfter": true,
+        "kind": "accept"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          42,
+          42.5
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          46.65,
+          42.6
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          44.5,
+          46
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          42.2,
+          38.8
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          49,
+          42.5
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      },
+      {
+        "fieldIndex": 0,
+        "point": [
+          44,
+          35
+        ],
+        "expectedBefore": false,
+        "expectedAfter": false,
+        "kind": "reject"
+      }
+    ]
+  }
+]

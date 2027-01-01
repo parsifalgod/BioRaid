@@ -1,0 +1,374 @@
+[
+  {
+    "id": "bird-contrast-wave27-01",
+    "stations": [
+      "zoo-b03-v2",
+      "zoo-b09-v2"
+    ],
+    "evidence": "A b03c: сплошной тёмный корпус, длинный хвост, жёлтый клюв; B b09a/b09b: точки, вытянутый тонкий клюв, компактный хвост. Этикетки уже размыты.",
+    "assets": [
+      {
+        "file": "birds/b03c.avif",
+        "sha256": "067995f49a6d9dfdbe3bebe8c10d198717e1648fd48e66faf3c1b091a364c709",
+        "license": "CC BY-SA 3.0",
+        "view": "Тушка — боковой вид",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.101954_-_Turdus_merula_merula_Linnaeus,_1758_-_Turdidae_-_bird_skin_specimen.jpeg"
+      },
+      {
+        "file": "birds/b09a.avif",
+        "sha256": "408efafb8f4d99f8ff3b4293a32f29beb42d39356d5ecd8729f50c16e79f6bd4",
+        "license": "CC0",
+        "view": "Тушка — боковой вид",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.144304_1_-_Sturnus_vulgaris_subsp._-_Sturnidae_-_bird_skin_specimen.jpeg"
+      },
+      {
+        "file": "birds/b09b.avif",
+        "sha256": "ca5de0ec42ddd1ad80511df5f22b6aece134354575feab585e748b7bbebb468b",
+        "license": "CC0",
+        "view": "Тушка — другой ракурс",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.144304_2_-_Sturnus_vulgaris_subsp._-_Sturnidae_-_bird_skin_specimen.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "bird-contrast-wave27-02",
+    "stations": [
+      "zoo-b103-v2",
+      "zoo-b315"
+    ],
+    "evidence": "A mount clear pale bill-base; B two mounts grey nape under both profiles, shorter bill. Do not rely on artificial grey eye.",
+    "assets": [
+      {
+        "file": "birds/v66-b103-v66.webp",
+        "sha256": "756605722aacc9b426125b7c2c9868a53392b9b3f7fff0f50029e8df4f104652",
+        "license": "CC BY 4.0",
+        "view": "Чучело — боковой вид",
+        "url": "https://www.gbif.org/occurrence/2570357665"
+      },
+      {
+        "file": "birds/zoo-b315-a.webp",
+        "sha256": "0d688bc6cc8a58d852b6254789e24c8c0401319426f1566239268bb74ecea8fb",
+        "license": "CC BY 4.0",
+        "view": "Чучело — профиль",
+        "url": "https://www.gbif.org/occurrence/2570355280"
+      },
+      {
+        "file": "birds/zoo-b315-b.webp",
+        "sha256": "a4221cf61384f07634b983ae21963f6f3999b8dbce10e7610f94f5e6cd2d0307",
+        "license": "CC BY 4.0",
+        "view": "Другой музейный экземпляр — профиль",
+        "url": "https://www.gbif.org/occurrence/2570357383"
+      }
+    ]
+  },
+  {
+    "id": "bird-contrast-wave27-03",
+    "stations": [
+      "zoo-b248-v2",
+      "zoo-b271-v2"
+    ],
+    "evidence": "A photo0 body and yellow wing marks/black cap; photo1 bill and flank streaks. B first broad beak/wing margin/olive body, second different dull mount. Tiny tag at bottom blurry even native crop.",
+    "assets": [
+      {
+        "file": "birds/zoo-b248-a.webp",
+        "sha256": "bc01e22dbd47336f571ee124c06f305f78fb6796d30809837bc34e0dfb786b1c",
+        "license": "CC BY 4.0",
+        "view": "Чучело — боковой вид",
+        "url": "https://www.gbif.org/occurrence/2570356125"
+      },
+      {
+        "file": "birds/zoo-b248-b.webp",
+        "sha256": "3db7004ced22259f1317168f47e8cb7973b5c1d7259b3ad8e5df901be71b2e78",
+        "license": "CC0 1.0",
+        "view": "Тушка — боковой вид",
+        "url": "https://www.gbif.org/occurrence/3352984346"
+      },
+      {
+        "file": "birds/zoo-b271-a.webp",
+        "sha256": "004a0c1d699edda8860f694ee3ef415432f4dfee868c00c7ec90241fd356f082",
+        "license": "CC BY 4.0",
+        "view": "Чучело — профиль",
+        "url": "https://www.gbif.org/occurrence/1810020216"
+      },
+      {
+        "file": "birds/zoo-b271-b.webp",
+        "sha256": "e285184e9466f0e8f3193fef64bb1b02a859a03170b77003e665caa1ad5061b1",
+        "license": "CC BY 4.0",
+        "view": "Другой музейный экземпляр — профиль",
+        "url": "https://www.gbif.org/occurrence/1810026716"
+      }
+    ]
+  },
+  {
+    "id": "bird-contrast-wave27-04",
+    "stations": [
+      "zoo-b115-v2",
+      "zoo-b117-v2"
+    ],
+    "evidence": "A branch-mounted Hirundo with obvious two elongated outer rectrices, institutional label only; B Apus extended narrow wing and short apparent tail, tag covered.",
+    "assets": [
+      {
+        "file": "birds/v66-b115-v66.webp",
+        "sha256": "3fd4cc186cca99cec1c18eb0b371af39369ccaa69a31784e7ebfe360841319d8",
+        "license": "CC BY 4.0",
+        "view": "Чучело — боковой вид",
+        "url": "https://www.gbif.org/occurrence/858407572"
+      },
+      {
+        "file": "birds/v66-b117-v66.webp",
+        "sha256": "7c2a35a1ef92ebf1f7d58cc5bc569c8f719d9ea59410cc717cc2f238a227f9e0",
+        "license": "CC BY 4.0",
+        "view": "Чучело — боковой вид",
+        "url": "https://www.gbif.org/occurrence/858398683"
+      }
+    ]
+  },
+  {
+    "id": "bird-contrast-wave27-05",
+    "stations": [
+      "zoo-b116-v2",
+      "zoo-b551"
+    ],
+    "evidence": "A white ventrum profile. B mount brown upper, separate ventral photo clear continuous brown chest band. No white rump claim for A.",
+    "assets": [
+      {
+        "file": "birds/v66-b116-v66.webp",
+        "sha256": "f6819646bb11b95f97430044d0390b5fcf591f0a2d08d642c9e4e0bc43dbb72f",
+        "license": "CC BY 4.0",
+        "view": "Чучело — боковой вид",
+        "url": "https://www.gbif.org/occurrence/858397713"
+      },
+      {
+        "file": "birds/zoo-b551-a.webp",
+        "sha256": "cd1e4dbdce5fd8b0ed156b5974dcea9057fba634d549a052984de1f74f701a77",
+        "license": "CC BY 4.0",
+        "view": "Чучело, сбоку",
+        "url": "https://www.gbif.org/occurrence/2570358479"
+      },
+      {
+        "file": "birds/zoo-b551-b.webp",
+        "sha256": "8e06afdff915464a910b200fefab8578c9cebe081add819df26432762c58c3ad",
+        "license": "CC0 1.0",
+        "view": "Коллекционная тушка, снизу",
+        "url": "https://www.gbif.org/occurrence/2434159676"
+      }
+    ]
+  },
+  {
+    "id": "bird-contrast-wave27-06",
+    "stations": [
+      "zoo-b19-v2",
+      "zoo-b251"
+    ],
+    "evidence": "A side/back: only part of front visible, narrower marks. B genuine two views and ventral visible spots of varying shape; never claim all round or species certainty. Tail underside visible, no underwing.",
+    "assets": [
+      {
+        "file": "birds/b19a.avif",
+        "sha256": "b7ed46616eddf4e5c0e45c93fa2e6b9b8463bc4af8cd2d6fe5bb014452095038",
+        "license": "CC BY-SA 3.0",
+        "view": "Тушка — нижне-боковой вид",
+        "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.103148_-_Turdus_philomelos_philomelos_Brehm,_1831_-_Turdidae_-_bird_skin_specimen.jpeg"
+      },
+      {
+        "file": "birds/zoo-b251-a.webp",
+        "sha256": "3786ce2e164377e0c763e08e6844e6cab61b74c965b82619479c20096fc4003f",
+        "license": "CC0 1.0",
+        "view": "Тушка — профиль",
+        "url": "https://www.gbif.org/occurrence/3386827303"
+      },
+      {
+        "file": "birds/zoo-b251-b.webp",
+        "sha256": "9ac893e40f60b553bac43c695d9dcad2ed68611360e9239f2cf88f0e83c36565",
+        "license": "CC0 1.0",
+        "view": "Та же тушка — брюшная сторона",
+        "url": "https://www.gbif.org/occurrence/3386827303"
+      }
+    ]
+  },
+  {
+    "id": "bird-contrast-wave27-07",
+    "stations": [
+      "zoo-b123-v2",
+      "zoo-b556"
+    ],
+    "evidence": "A neck white patch and obvious white stripe on visible folded wing. B two distinct mounts, both no large white patches; no assertion of iridescent neck in faded B.",
+    "assets": [
+      {
+        "file": "birds/v66-b123-v66.webp",
+        "sha256": "27f761835ba40f48323a6dcd28f2129641104e96cd827e4f45856ee8219c7109",
+        "license": "CC BY 4.0",
+        "view": "Чучело — боковой вид",
+        "url": "https://www.gbif.org/occurrence/858407515"
+      },
+      {
+        "file": "birds/zoo-b556-a.webp",
+        "sha256": "598f4bc6b7e009f8763821b597d18734bbaadfca316ac276661e6ac8cb8bd0c4",
+        "license": "CC BY 4.0",
+        "view": "Чучело №1, сбоку",
+        "url": "https://www.gbif.org/occurrence/858407518"
+      },
+      {
+        "file": "birds/zoo-b556-b.webp",
+        "sha256": "24bd12e7e0b515d7af7660ebdcb3afb7b2a335272aa347d2e049ab442154f06d",
+        "license": "CC BY 4.0",
+        "view": "Чучело №2, сбоку",
+        "url": "https://www.gbif.org/occurrence/2570356464"
+      }
+    ]
+  },
+  {
+    "id": "bird-contrast-wave27-08",
+    "stations": [
+      "zoo-b21-v2",
+      "zoo-b531"
+    ],
+    "evidence": "A sharp spotted mantle, B specimen0 unspotted back and grey greater coverts, B second mount for preservation/variation; A mouse prop not diagnostic. B white socket not real eye.",
+    "assets": [
+      {
+        "file": "birds/b21a.avif",
+        "sha256": "e09dc0d0e1290e937e49327b1c3b28b580b60f6184155e1ed9f02b6f2a1b2131",
+        "license": "CC0",
+        "view": "Чучело — боковой вид",
+        "url": "https://commons.wikimedia.org/wiki/File:Falco_tinnunculus_-_Senckenberg_Naturhistorische_Sammlungen_Dresden_-_DSC08199.JPG"
+      },
+      {
+        "file": "birds/zoo-b531-a.webp",
+        "sha256": "5659b4c3a609c8f7485a2670aaf503efae33f9b8e987280bbe24dbd9b68c19fe",
+        "license": "CC0 1.0",
+        "view": "Тушка — профиль самца",
+        "url": "https://www.gbif.org/occurrence/2434214894"
+      },
+      {
+        "file": "birds/zoo-b531-b.webp",
+        "sha256": "654548cb9501e6b8f29a68b69d9540939cd3703009251773663dc7d308d2bcf3",
+        "license": "CC BY 4.0",
+        "view": "Другой музейный экземпляр — профиль",
+        "url": "https://www.gbif.org/occurrence/858407427"
+      }
+    ]
+  },
+  {
+    "id": "skull-contrast-wave27-09",
+    "stations": [
+      "skull-05",
+      "skull-02"
+    ],
+    "evidence": "Exact ventral s05d giant posterior upper molar; s02d two distinct molars behind P4; lateral s05c/s02c support rostral ratios. No actual mandibles in pair.",
+    "assets": [
+      {
+        "file": "skulls/s05d.webp",
+        "sha256": "4dc4cf4a7d1e7a18b06df042b15b40573d81dcc23ec5b96b033d1eee9d3f8bdf",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Снизу (верхний зубной ряд)",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Meles_meles/ventral/"
+      },
+      {
+        "file": "skulls/s05c.webp",
+        "sha256": "76067de17e5bd1fa4e9ae76f45b7a554c031845e97724319ebb1460269236b85",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Сбоку",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Meles_meles/lateral/"
+      },
+      {
+        "file": "skulls/s02d.webp",
+        "sha256": "1f91b6cd2d2c0265b799b4df0bdba14029e91527f41d9b0ee89aab52b1c76e9d",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Снизу (верхний зубной ряд)",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/vulpes_vulpes/ventral/"
+      },
+      {
+        "file": "skulls/s02c.webp",
+        "sha256": "7b5442230cbfda5ee5b56a1ea2262e244b3b159ff4c7290da95dfa14e7e1a16a",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Сбоку",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/vulpes_vulpes/lateral/"
+      }
+    ]
+  },
+  {
+    "id": "skull-contrast-wave27-10",
+    "stations": [
+      "skull-31",
+      "skull-33"
+    ],
+    "evidence": "A x31a scale, visibly elongate and columnar teeth; B x33a high massive skull and partly covered tooth row. Both large incisors; cannot count 3 vs4 from folds alone.",
+    "assets": [
+      {
+        "file": "skulls/x31a-v66.avif",
+        "sha256": "995deab67de5bc569712051c31b3c34a3df5c3d04b9fb058363043a73997b8ac",
+        "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); уменьшен размер, возможна обрезка фона",
+        "view": "Сбоку",
+        "url": "https://commons.wikimedia.org/wiki/File:Ondatra_zibethicus_MHNT.ZOO.2010.11.236.4.jpg"
+      },
+      {
+        "file": "skulls/x33a-v66.webp",
+        "sha256": "5544af54c16f2e954e593761fadc65314130a0396a1fc92739f4d0f4f8d3de65",
+        "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+        "view": "Сбоку",
+        "url": "https://commons.wikimedia.org/wiki/File:Castor_fiber_02_MWNH_1717.jpg"
+      }
+    ]
+  },
+  {
+    "id": "skull-contrast-wave27-11",
+    "stations": [
+      "skull-39",
+      "skull-32-v2"
+    ],
+    "evidence": "A x39a clean anterior maxillary lattice; B x32a contiguous maxilla, similar incisor and diastema; second peg teeth not reliably exposed; B studyOnly family reference permitted for morphology comparison.",
+    "assets": [
+      {
+        "file": "skulls/x39a-v66.webp",
+        "sha256": "fdbaa7dc620c170c607be8af3def2f20abf5915b70c026641d0dde4f5821ac4b",
+        "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+        "view": "Сбоку",
+        "url": "https://commons.wikimedia.org/wiki/File:Lepus_europaeus_02_MWNH_1534.jpg"
+      },
+      {
+        "file": "skulls/x32a-v66.webp",
+        "sha256": "54f68b392794b781665edb254e35b28186a70856338df7a79370db7a3539d963",
+        "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+        "view": "Сбоку",
+        "url": "https://commons.wikimedia.org/wiki/File:Sciurus_vulgaris_02_MWNH_579.jpg"
+      }
+    ]
+  },
+  {
+    "id": "skull-contrast-wave27-12",
+    "stations": [
+      "skull-11",
+      "skull-12-v2"
+    ],
+    "evidence": "A s11e ventral long narrow rostrum W-like crests; s11d separate individual lateral. B s12a broader molars and separate s12b lower jaw. Actual formula counts only reference after grade, not directly tested hidden teeth.",
+    "assets": [
+      {
+        "file": "skulls/s11e.webp",
+        "sha256": "9e70259928ae6a561472bed0f2ac4726822a08b7b4b5f283ca2e0717d43ec124",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Снизу — другой экземпляр (UMMZ 89336)",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Soricomorpha/Talpidae/Talpa_europaea/ventral8682/"
+      },
+      {
+        "file": "skulls/s11d.avif",
+        "sha256": "b1cba8d269c6f8998ead6f31b7188391010557cf55800289645c2722ee435539",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Сбоку (UMMZ 77608)",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Soricomorpha/Talpidae/Talpa_europaea/lateral8686/"
+      },
+      {
+        "file": "skulls/s12a.webp",
+        "sha256": "5ff600a51f8bc82a974fe7de9ef65f57775df092e9bcd039e7287554b097b087",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Снизу (верхний зубной ряд)",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Erinaceomorpha/Erinaceus_europaeus/ventral6282/"
+      },
+      {
+        "file": "skulls/s12b.webp",
+        "sha256": "f0e20a89cf55e59ac1c887c8f6ecb44cae17508830c01d5f2eadc4d7a848d5ac",
+        "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+        "view": "Нижняя челюсть сбоку",
+        "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Erinaceomorpha/Erinaceus_europaeus/lower_lateral6284/"
+      }
+    ]
+  }
+]

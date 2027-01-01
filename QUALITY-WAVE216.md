@@ -1,0 +1,6 @@
+# Wave 216 — correction of actual visual errors and genuine development
+- Ascaris section: original neutral marker A corrected precisely into the cuticle (independently checked pixel in original), D inside intestinal lumen; real genetic rescue, dye permeability/TEM and survival data from C. elegans distinctly separated. 5 fields, 4 timed B, camp. Weak incorrect old marker version archived.
+- Arabidopsis early embryo: primary ZAR1 differential-interference images, cell lineage reporters, mutant and independent CDS1/2 DR5 panels (actual small apical/larger basal cell, not old inverted drawing). Source caption vs Results acknowledged, inconsistent printed percentages not explained away. 5 fields, 3 timed B, two practice, camp. Old graphic/key archived.
+- Orchid pollinia: genuine photographs and time series, original two article tables, conditional temporal overlap model and stated causal limits. 5 fields, 4 timed B, camp. Old model archived.
+- Moss peristome: actual hygroscopic movement, microscopic double-layer anatomy, separated layers and kinetic data, conditional geometry distinct from experiment. 5 fields, 4 timed B, camp. Old schematic archive.
+Source licenses and adaptation details retained, independent source/key checks passed; all 4 original scoring histories unchanged. Named panel navigation.

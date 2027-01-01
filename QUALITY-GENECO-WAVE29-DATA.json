@@ -1,0 +1,183 @@
+{
+  "genetics": {
+    "doi": "10.1371/journal.pone.0000530.t001",
+    "columns": [
+      "arrangement",
+      "sex heterozygous parent",
+      "pooled reported fraction",
+      "pooled CI low",
+      "pooled CI high",
+      "mean of replicate fractions",
+      "replicate CI low",
+      "replicate CI high"
+    ],
+    "rows": [
+      [
+        "AR",
+        "F",
+        "0.475",
+        "0.437",
+        "0.512",
+        "0.476",
+        "0.272",
+        "0.681"
+      ],
+      [
+        "ST",
+        "F",
+        "0.545",
+        "0.518",
+        "0.571",
+        "0.539",
+        "0.326",
+        "0.753"
+      ],
+      [
+        "PP",
+        "F",
+        "0.499",
+        "0.470",
+        "0.528",
+        "0.482",
+        "0.226",
+        "0.737"
+      ],
+      [
+        "SC",
+        "F",
+        "0.554",
+        "0.521",
+        "0.586",
+        "0.560",
+        "0.406",
+        "0.715"
+      ],
+      [
+        "TL",
+        "F",
+        "0.528",
+        "0.489",
+        "0.566",
+        "0.532",
+        "0.372",
+        "0.692"
+      ],
+      [
+        "AR",
+        "M",
+        "0.528",
+        "0.503",
+        "0.553",
+        "0.532",
+        "0.383",
+        "0.682"
+      ],
+      [
+        "ST",
+        "M",
+        "0.544",
+        "0.519",
+        "0.569",
+        "0.528",
+        "0.278",
+        "0.778"
+      ],
+      [
+        "PP",
+        "M",
+        "0.511",
+        "0.482",
+        "0.540",
+        "0.509",
+        "0.351",
+        "0.667"
+      ],
+      [
+        "SC",
+        "M",
+        "0.516",
+        "0.489",
+        "0.543",
+        "0.526",
+        "0.268",
+        "0.783"
+      ],
+      [
+        "TL",
+        "M",
+        "0.509",
+        "0.475",
+        "0.543",
+        "0.502",
+        "0.281",
+        "0.722"
+      ]
+    ],
+    "note": "Published rounded fractions and intervals, not reconstructed integer counts; paper explicitly defines non-recombinant denominator; AR only reciprocal significant p=0.02 in pooled analysis."
+  },
+  "ecology": {
+    "doi": "10.1098/rsbl.2011.1136",
+    "table": 2,
+    "columns": [
+      "year",
+      "typica available",
+      "carbonaria available",
+      "typica eaten/disappeared",
+      "carbonaria eaten/disappeared"
+    ],
+    "rows": [
+      [
+        2002,
+        706,
+        101,
+        162,
+        31
+      ],
+      [
+        2003,
+        731,
+        82,
+        204,
+        24
+      ],
+      [
+        2004,
+        751,
+        53,
+        128,
+        17
+      ],
+      [
+        2005,
+        763,
+        58,
+        166,
+        18
+      ],
+      [
+        2006,
+        774,
+        34,
+        145,
+        6
+      ],
+      [
+        2007,
+        797,
+        14,
+        158,
+        4
+      ]
+    ],
+    "wild_morph_frequency_percent_2001_2007": [
+      12,
+      10,
+      6,
+      7,
+      4,
+      2,
+      1
+    ],
+    "note": "Published classifications; approximately 26% disappearances directly observed predation, trap frequencies interpolated by article authors; crude survival proxy distinct from reported adjusted relative daily survival .91 (CI .84–.97)."
+  }
+}

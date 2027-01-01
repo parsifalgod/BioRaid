@@ -1,0 +1,12 @@
+# Carbon allocation and illuminated starch metabolism
+Primary peer-reviewed study: Baslam et al., PLOS ONE 12 (2017), e0171245, https://doi.org/10.1371/journal.pone.0171245, CC BY 4.0 explicitly stated on publisher's page. Actual Fig.1 staining photographs and starch bars; Fig.4 ^13C pulse-chase; Fig.5 compound δ curves; Fig.6 two analytical techniques; S4 Fig. quantities of starch. Originals and hashes in REAL-VISUAL-SOURCES-29DEC.json. The five original panels are combined, proportionally resized and labeled externally, never redrawn. S4 downloaded in EPS and rasterized with Ghostscript, then inspected. No answer derived from fabricated imagery.
+Science review:
+- Fig.1: continuous light from germination; the five mutant bars > WT; alternative pleiotropic changes can affect synthesis, so data support rather than prove diurnal degradation.
+- Fig.4A: Col-0 and aps1 age 26 d; B Ws-2 and pgi1-2 age 22 d. Light 0–16 h, ^13CO2 pulse 4–9 h. aps1 δ peak ~325‰ and much faster chase loss than WT; pgi1-2 kinetics broadly near own WT despite lower pool (S4B).
+- S4A: WT approx. 18.5 to 32.6 μmol glucose residues/g at 9–12 h, aps1 inset approx. 0.74 to 0.98. Fig.4A δ means WT 135→88‰, aps1 325→14‰. With approximate excess δ relative to −33‰ at pulse initiation, J12/J9 WT=(32.6×121)/(18.5×168) ≈1.269; mutant=(0.98×47)/(0.74×358)≈0.1739; quotient ~7.3. Approximate index of excess label, not absolute isotope quantity, not paired individual data or metabolic flux. Finite graph-reading tolerance 1.1.
+- Fig.5 sucrose loses its enrichment faster than starch; pool size and recycling affect curves.
+- Fig.6 white HPAEC-PAD, grey GC-MS. aps1 ~63 vs mex1/aps1 ~305 nmol maltose/g; difference (305−63)×12/1000=2.904 μmol C/g. This is a static amount, not a rate.
+- Avoid claiming the paper proves an exact/unique alternative pathway or magnitude of recycling; article explicitly notes that label kinetics alone do not quantify flux.
+Full-case author level A (11/12) for contrasting controlled experiments, grade projections B/B/A/B/B. A is the cross-panel graph estimate with isotope baseline, units, retention ratio and confounding pool size; independent review welcome. Not an official task.
+
+Root review: actual composite examined; graph readings support rounded values and provided tolerance. Conservative final whole-case B (9/12); all five exact fields B, including cross-panel arithmetic because its null index and explicit ratio are supplied. Not independently selected model evidence at A level. No numerical changes.

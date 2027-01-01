@@ -1,0 +1,5094 @@
+{
+  "id": "regional-priority-28",
+  "title": "Среднее Поволжье · базовые диагностические группы",
+  "scope": "Учебная подборка существующих станций БиоРейда: документированные региональные таксоны и явно обозначенные сравнительные образцы. Не перечень видов официального тура, не прогноз заданий, не полный список фауны и не свидетельство, что музейные экземпляры собраны в Самарской области. Отдельно по фото оцениваются вид, род, семейство или отряд с действующими историческими ограничениями. Сравнительные виды не входят в региональный числитель. Частоту и современную численность не утверждаем. Фотогалереи источников не копировались.",
+  "groupRationale": {
+    "bird": "Лесные, синантропные, луговые и водные группы; сравнение воробьёв, синиц, вороновых, дятлов, ястребиных, сов, уток, пастушковых, куликов и чаек. Кряква вынесена в дополнение: доступны только головы.",
+    "skull": "Сопоставление зубных формул крупных/мелких хищных, жвачных и нежвачных копытных, зайцеобразных, грызунов, кротов, землероек, рукокрылых; семейные studyOnly не должны попадать в контрольную. Европейская косуля — отдельный сравнительный эталон для C. pygargus; не местный таксон.",
+    "amphibian": "Регионально документированные группы, приоритет распознавания сухих/влажных препаратов и морфологии; несколько полевых фото с честным указанием происхождения. P. vespertinus отдельной точной станции нет, P. fuscus только родовой эталон. Нет точной станции P. lessonae; зелёные лягушки в целом и гибридный комплекс только род. Добавлены четыре не местных сравнительных эталона, чтобы различать отряды. Повторы одних видов доступны лишь как дополнительные ракурсы."
+  },
+  "sources": {
+    "bigYear2026": {
+      "title": "Жигулёвский заповедник: список птиц, отснятых в Самарской области в проекте «Большой год» за 2026 г.",
+      "url": "https://zhreserve.ru/wp-content/uploads/2026/12/%D0%A1%D0%9F%D0%98%D0%A1%D0%9E%D0%9A-%D0%92%D0%98%D0%94%D0%9E%D0%92-%D0%9F%D0%A2%D0%98%D0%A6-20269.pdf",
+      "type": "official-regional-photo-records",
+      "scope": "региональные фотонаблюдения; не оценка частоты"
+    },
+    "birdCad": {
+      "title": "Государственный кадастр Жигулёвского заповедника, птицы 2015–2017 (не включает охотничьи ресурсы)",
+      "url": "https://zhreserve.ru/wp-content/uploads/2020/04/%D0%9F%D1%82%D0%B8%D1%86%D1%8B.pdf",
+      "type": "official-cadastre",
+      "scope": "заповедник и его стационарные учёты; присутствие по отчётным годам, не современный показатель частоты"
+    },
+    "vertebrateCad": {
+      "title": "Государственный кадастр Жигулёвского заповедника, позвоночные 2015–2017 (не включает охотничьи ресурсы)",
+      "url": "https://zhreserve.ru/wp-content/uploads/2020/04/%D0%9F%D0%BE%D0%B7%D0%B2%D0%BE%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B5.pdf",
+      "type": "official-cadastre",
+      "scope": "кадастр; исторические имена уточнить современной систематикой"
+    },
+    "fauna": {
+      "title": "Фауна Жигулёвского заповедника",
+      "url": "https://zhreserve.ru/priroda/fauna/",
+      "type": "official-reserve",
+      "scope": "описание фауны, сезонность и исторические наблюдения; не все виды обычны"
+    },
+    "parkGallery": {
+      "title": "Фотогалерея национального парка «Самарская Лука» (сведения о присутствии, сами фотографии в проект не добавлены)",
+      "url": "https://npsamluka.ru/fotogallery/",
+      "type": "official-national-park",
+      "scope": "иллюстрации региональных видов; не точные оценки численности"
+    },
+    "park": {
+      "title": "Национальный парк «Самарская Лука»: о парке",
+      "url": "https://npsamluka.ru/about/o-parke/",
+      "type": "official-national-park",
+      "scope": "фауна национального парка"
+    },
+    "expedition23": {
+      "title": "Жигулёвский заповедник: экспедиция Самарского университета и заповедника в Хворостянский район 2023",
+      "url": "https://zhreserve.ru/2023/05/05/pamyatniki-prirody-xvorostyanskogo-rajona/",
+      "type": "official-field-expedition",
+      "scope": "регистрация перечисленных видов птиц в весеннем выезде"
+    },
+    "bigYear2024": {
+      "title": "Жигулёвский заповедник: итоги фотоконкурса «Большой год-2024», региональные наблюдения и итоговая таблица",
+      "url": "https://zhreserve.ru/2025/01/24/fotokonkurs-bolshoj-god-2024-57/",
+      "type": "reserve-published-observations",
+      "scope": "наблюдения в Самарской области; не научная оценка численности, не формальный полный список"
+    },
+    "bigYear2022": {
+      "title": "Жигулёвский заповедник: итог фотоконкурса «Большой год-2022», региональный перечень",
+      "url": "https://zhreserve.ru/wp-content/uploads/2022/11/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2-%D0%B2%D1%81%D0%B5%D1%85-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2-.pdf",
+      "type": "reserve-published-observations",
+      "scope": "региональные фотонаблюдения (проверены соответствующие названия), не частота"
+    },
+    "hunting2025": {
+      "title": "Постановление губернатора Самарской области №95 от 21.02.2025, схема охотничьих угодий (перечень животных, не руководство к охоте)",
+      "url": "https://base.garant.ru/411538073/",
+      "type": "regional-government-document-reprint",
+      "scope": "для местных охотничьих ресурсов; административный список, не доказательство конкретного музейного экземпляра"
+    },
+    "mammalStudy": {
+      "title": "Фауна гамазовых клещей мелких млекопитающих природно-территориального комплекса «Самарская Лука» (2016; реальные сборы 2000–2015 гг.)",
+      "url": "https://snv63.ru/2309-4370/article/view/22056/ru_RU",
+      "type": "primary-field-study",
+      "scope": "перечень реально исследованных локальных млекопитающих"
+    },
+    "mammalBatStudy": {
+      "title": "Кириллова и Кириллов и др., гельминтофауна мелких млекопитающих Жигулёвского заповедника, 2017",
+      "url": "https://doi.org/10.24189/ncr.2017.007",
+      "type": "primary-field-study",
+      "scope": "фактические находки видов рукокрылых и мелких млекопитающих; номенклатура 2017"
+    },
+    "amphStudy": {
+      "title": "Файзулин: региональный кадастр земноводных НП «Самарская Лука» 2009",
+      "url": "https://herpeto-volga.ru/literatura/send/49-ekologo-faunisticheskij-obzor/773-rasprostranenie-status-okhrany-i-otsenka-chislennosti-zemnovodnykh-na-territorii-natsionalnogo-parka-samarskaya-luka-materialy-k-kadastru.html",
+      "type": "primary-field-study",
+      "scope": "9 тогда достоверно отмеченных таксонов, синонимы и последующие разделения таксонов учитываются"
+    },
+    "amphRegion": {
+      "title": "Файзулин, Чихляев, Кузовенко и др.: Земноводные Самарской области, 2013–2014",
+      "url": "https://www.researchgate.net/publication/264508574_Amphibians_of_the_Samara_Region",
+      "type": "primary-regional-reference",
+      "scope": "региональные видовые очерки, включая серую жабу и гребенчатого тритона; не все таксоны сейчас найдены в самом заповеднике"
+    },
+    "pelobatesTax": {
+      "title": "Dufresnes et al. 2019: Call a spade a spade, taxonomy and distribution of Pelobates (ZooKeys)",
+      "url": "https://orbi.uliege.be/bitstream/2268/237921/1/Zookeys_2019.pdf",
+      "type": "primary-taxonomy",
+      "scope": "P. vespertinus — восточный вид; топотипическая область Самара; P. fuscus s.str. западнее"
+    },
+    "bufotesTax": {
+      "title": "Файзулин и др., контакт двух форм зелёных жаб в Поволжье (2018)",
+      "url": "https://old-sg.sgu.ru/en/articles/distribution-and-contact-zone-of-two-forms-of-the-green-toad-from-the-bufotes-viridis",
+      "type": "primary-taxonomy",
+      "scope": "контакт генетических форм, нельзя выводить строгий вид по одному рисунку пятен"
+    },
+    "greenFrogStudy": {
+      "title": "Кузовенко и Файзулин, рацион гибридогенной съедобной лягушки Среднего Поволжья",
+      "url": "https://journals.tsutmb.ru/a8/upload/2019-02/3022-3025_%D0%9A%D1%83%D0%B7%D0%BE%D0%B2%D0%B5%D0%BD%D0%BA%D0%BE_%D0%A4%D0%B0%D0%B9%D0%B7%D1%83%D0%BB%D0%B8%D0%BD.pdf",
+      "type": "primary-field-study",
+      "scope": "сосуществование озёрных, прудовых и съедобных лягушек; гибридную форму не определить по простому фото"
+    },
+    "amphTax": {
+      "title": "Amphibian Species of the World, AMNH",
+      "url": "https://amphibiansoftheworld.amnh.org/",
+      "type": "taxonomy-database",
+      "scope": "актуальная номенклатура и ограничения таксономии"
+    },
+    "mammalTax": {
+      "title": "American Society of Mammalogists, Mammal Diversity Database",
+      "url": "https://www.mammaldiversity.org/",
+      "type": "taxonomy-database",
+      "scope": "названия таксонов, не региональный кадастр"
+    }
+  },
+  "stationIds": {
+    "bird": [
+      "zoo-b01",
+      "zoo-b18-v2",
+      "zoo-b312",
+      "zoo-b102",
+      "zoo-b103-v2",
+      "zoo-b315",
+      "zoo-b23-v2",
+      "zoo-b13",
+      "zoo-b02",
+      "zoo-b17-v2",
+      "zoo-b09-v2",
+      "zoo-b10-v2",
+      "zoo-b11",
+      "zoo-b109-v2",
+      "zoo-b110-v2",
+      "zoo-b252",
+      "zoo-b249-v2",
+      "zoo-b19-v2",
+      "zoo-b24-v2",
+      "zoo-b272-v2",
+      "zoo-b275",
+      "zoo-b105-v2",
+      "zoo-b115-v2",
+      "zoo-b348",
+      "zoo-b123-v2",
+      "zoo-b05-v2",
+      "zoo-b260-v2",
+      "zoo-b227-v2",
+      "zoo-b226",
+      "zoo-b14-v2",
+      "zoo-b261",
+      "zoo-b06-v2",
+      "zoo-b20",
+      "zoo-b21-v2",
+      "zoo-b245-v2",
+      "zoo-b246",
+      "zoo-b07",
+      "zoo-b224-v2",
+      "zoo-b140-v2",
+      "zoo-b145-v2",
+      "zoo-b211",
+      "zoo-b126",
+      "zoo-b283",
+      "zoo-b281",
+      "zoo-b205",
+      "zoo-b202",
+      "zoo-b129-v2",
+      "zoo-b16",
+      "zoo-b132",
+      "zoo-b12",
+      "zoo-b137-v2",
+      "zoo-b295",
+      "zoo-b121-v2",
+      "zoo-b128",
+      "zoo-b136",
+      "zoo-b135-v2",
+      "zoo-b223",
+      "zoo-b117-v2",
+      "zoo-b118-v2"
+    ],
+    "skull": [
+      "skull-03",
+      "skull-02",
+      "skull-01",
+      "skull-kuz-28",
+      "skull-22",
+      "skull-kuz-75",
+      "skull-kuz-04-v2",
+      "skull-20",
+      "skull-16",
+      "skull-kuz-02-v2",
+      "skull-kuz-01",
+      "skull-40",
+      "skull-39",
+      "skull-41-v2",
+      "skull-33",
+      "skull-31",
+      "skull-32-v2",
+      "skull-36",
+      "skull-30-v2",
+      "skull-kuz-121",
+      "skull-mouse-v2",
+      "skull-kuz-05-v2",
+      "skull-kuz-30-v2",
+      "skull-kuz-31-v2",
+      "skull-kuz-45-v2",
+      "skull-11",
+      "skull-18-v2",
+      "skull-kuz-97",
+      "skull-noctule-v2",
+      "skull-62-v2"
+    ],
+    "amphibian": [
+      "amph-007",
+      "amph-062",
+      "amph-011",
+      "amph-006",
+      "amph-010",
+      "amph-003",
+      "amph-002",
+      "amph-080",
+      "amph-012",
+      "amph-052",
+      "amph-005",
+      "amph-009",
+      "amph-004",
+      "amph-033"
+    ]
+  },
+  "coreStationIds": {
+    "bird": [
+      "zoo-b01",
+      "zoo-b18-v2",
+      "zoo-b312",
+      "zoo-b102",
+      "zoo-b103-v2",
+      "zoo-b315",
+      "zoo-b23-v2",
+      "zoo-b13",
+      "zoo-b02",
+      "zoo-b17-v2",
+      "zoo-b09-v2",
+      "zoo-b10-v2",
+      "zoo-b11",
+      "zoo-b109-v2",
+      "zoo-b110-v2",
+      "zoo-b252",
+      "zoo-b249-v2",
+      "zoo-b19-v2",
+      "zoo-b24-v2",
+      "zoo-b272-v2",
+      "zoo-b275",
+      "zoo-b105-v2",
+      "zoo-b115-v2",
+      "zoo-b348",
+      "zoo-b123-v2",
+      "zoo-b05-v2",
+      "zoo-b260-v2",
+      "zoo-b227-v2",
+      "zoo-b226",
+      "zoo-b14-v2",
+      "zoo-b261",
+      "zoo-b06-v2",
+      "zoo-b20",
+      "zoo-b21-v2",
+      "zoo-b245-v2",
+      "zoo-b246",
+      "zoo-b07",
+      "zoo-b224-v2",
+      "zoo-b140-v2",
+      "zoo-b145-v2",
+      "zoo-b211",
+      "zoo-b126",
+      "zoo-b283",
+      "zoo-b281",
+      "zoo-b205",
+      "zoo-b202",
+      "zoo-b129-v2",
+      "zoo-b16",
+      "zoo-b132",
+      "zoo-b12",
+      "zoo-b137-v2",
+      "zoo-b295",
+      "zoo-b121-v2",
+      "zoo-b128",
+      "zoo-b136",
+      "zoo-b135-v2",
+      "zoo-b223",
+      "zoo-b117-v2",
+      "zoo-b118-v2"
+    ],
+    "skull": [
+      "skull-03",
+      "skull-02",
+      "skull-01",
+      "skull-kuz-28",
+      "skull-22",
+      "skull-kuz-75",
+      "skull-kuz-04-v2",
+      "skull-20",
+      "skull-16",
+      "skull-kuz-02-v2",
+      "skull-kuz-01",
+      "skull-40",
+      "skull-39",
+      "skull-33",
+      "skull-31",
+      "skull-32-v2",
+      "skull-36",
+      "skull-30-v2",
+      "skull-kuz-121",
+      "skull-mouse-v2",
+      "skull-kuz-05-v2",
+      "skull-kuz-30-v2",
+      "skull-kuz-31-v2",
+      "skull-kuz-45-v2",
+      "skull-11",
+      "skull-18-v2",
+      "skull-kuz-97",
+      "skull-noctule-v2",
+      "skull-62-v2"
+    ],
+    "amphibian": [
+      "amph-007",
+      "amph-062",
+      "amph-011",
+      "amph-006",
+      "amph-010",
+      "amph-003",
+      "amph-002",
+      "amph-080",
+      "amph-012",
+      "amph-052"
+    ]
+  },
+  "regionalDocumentedStationIds": {
+    "bird": [
+      "zoo-b01",
+      "zoo-b18-v2",
+      "zoo-b312",
+      "zoo-b102",
+      "zoo-b103-v2",
+      "zoo-b315",
+      "zoo-b23-v2",
+      "zoo-b13",
+      "zoo-b02",
+      "zoo-b17-v2",
+      "zoo-b09-v2",
+      "zoo-b10-v2",
+      "zoo-b11",
+      "zoo-b109-v2",
+      "zoo-b110-v2",
+      "zoo-b252",
+      "zoo-b249-v2",
+      "zoo-b19-v2",
+      "zoo-b24-v2",
+      "zoo-b272-v2",
+      "zoo-b275",
+      "zoo-b105-v2",
+      "zoo-b115-v2",
+      "zoo-b348",
+      "zoo-b123-v2",
+      "zoo-b05-v2",
+      "zoo-b260-v2",
+      "zoo-b227-v2",
+      "zoo-b226",
+      "zoo-b14-v2",
+      "zoo-b261",
+      "zoo-b06-v2",
+      "zoo-b20",
+      "zoo-b21-v2",
+      "zoo-b245-v2",
+      "zoo-b246",
+      "zoo-b07",
+      "zoo-b224-v2",
+      "zoo-b140-v2",
+      "zoo-b145-v2",
+      "zoo-b211",
+      "zoo-b126",
+      "zoo-b283",
+      "zoo-b281",
+      "zoo-b205",
+      "zoo-b202",
+      "zoo-b129-v2",
+      "zoo-b16",
+      "zoo-b132",
+      "zoo-b12",
+      "zoo-b137-v2",
+      "zoo-b295",
+      "zoo-b121-v2",
+      "zoo-b128",
+      "zoo-b136",
+      "zoo-b135-v2",
+      "zoo-b223",
+      "zoo-b117-v2",
+      "zoo-b118-v2"
+    ],
+    "skull": [
+      "skull-03",
+      "skull-02",
+      "skull-01",
+      "skull-kuz-28",
+      "skull-22",
+      "skull-kuz-75",
+      "skull-kuz-04-v2",
+      "skull-20",
+      "skull-16",
+      "skull-kuz-02-v2",
+      "skull-kuz-01",
+      "skull-40",
+      "skull-39",
+      "skull-33",
+      "skull-31",
+      "skull-32-v2",
+      "skull-36",
+      "skull-30-v2",
+      "skull-kuz-121",
+      "skull-mouse-v2",
+      "skull-kuz-05-v2",
+      "skull-kuz-30-v2",
+      "skull-kuz-31-v2",
+      "skull-kuz-45-v2",
+      "skull-11",
+      "skull-18-v2",
+      "skull-kuz-97",
+      "skull-noctule-v2",
+      "skull-62-v2"
+    ],
+    "amphibian": [
+      "amph-007",
+      "amph-062",
+      "amph-011",
+      "amph-003",
+      "amph-002",
+      "amph-080"
+    ]
+  },
+  "regionalComplexStationIds": {
+    "bird": [],
+    "skull": [],
+    "amphibian": [
+      "amph-006",
+      "amph-010",
+      "amph-012",
+      "amph-052"
+    ]
+  },
+  "comparisonStationIds": {
+    "bird": [],
+    "skull": [
+      "skull-41-v2"
+    ],
+    "amphibian": [
+      "amph-005",
+      "amph-009",
+      "amph-004",
+      "amph-033"
+    ]
+  },
+  "supplementalStationIds": {
+    "bird": [
+      "zoo-b04"
+    ],
+    "skull": [],
+    "amphibian": [
+      "amph-055",
+      "amph-056",
+      "amph-057",
+      "amph-065",
+      "amph-074",
+      "amph-084",
+      "amph-090"
+    ]
+  },
+  "summary": {
+    "groupCounts": {
+      "bird": 59,
+      "skull": 30,
+      "amphibian": 14
+    },
+    "rankCounts": {
+      "bird": {
+        "species": 39,
+        "genus": 20
+      },
+      "skull": {
+        "genus": 18,
+        "family": 11,
+        "species": 1
+      },
+      "amphibian": {
+        "genus": 9,
+        "species": 4,
+        "order": 1
+      }
+    },
+    "regionalMatchCounts": {
+      "bird": {
+        "documented-taxon": 59
+      },
+      "skull": {
+        "documented-taxon": 29,
+        "comparative": 1
+      },
+      "amphibian": {
+        "documented-taxon": 6,
+        "regional-complex-reference": 4,
+        "comparative": 4
+      }
+    },
+    "studyOnlyCounts": {
+      "bird": 0,
+      "skull": 10,
+      "amphibian": 0
+    },
+    "supplementalCount": 8,
+    "newPhotos": 0,
+    "newStations": 0,
+    "uniqueExistingMainAssets": 166
+  },
+  "entries": [
+    {
+      "stationId": "zoo-b01",
+      "group": "bird",
+      "name": "Большая синица",
+      "latin": "Parus major",
+      "historicalOrReferenceConcept": "Parus major",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Сопоставление чёрной макушки и щёк с лазоревкой; две тушки.",
+      "regionalSources": [
+        "expedition23",
+        "bigYear2024"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Синицевые — Paridae",
+        "genus": "Синицы — Parus",
+        "species": "Большая синица — Parus major"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b01a.webp",
+          "view": "Тушка — боковой вид",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.60936_1_-_Parus_major_major_Linnaeus,_1758_-_Paridae_-_bird_skin_specimen.jpeg"
+        },
+        {
+          "file": "birds/b01b.avif",
+          "view": "Тушка — другой экземпляр",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.57689_2_-_Parus_major_major_Linnaeus,_1758_-_Paridae_-_bird_skin_specimen.jpeg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b18-v2",
+      "group": "bird",
+      "name": "Обыкновенная лазоревка",
+      "latin": "Cyanistes caeruleus",
+      "historicalOrReferenceConcept": "Parus caeruleus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Синицевые: две стороны тушки, род без притязания на вид.",
+      "regionalSources": [
+        "bigYear2022"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Синицевые — Paridae",
+        "genus": "Лазоревки — Cyanistes",
+        "species": "Обыкновенная лазоревка — Cyanistes caeruleus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b18a.avif",
+          "view": "Тушка — боковой вид",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.131342_1_-_Parus_caeruleus_satunini_(Zarudny,_1908)_-_Paridae_-_bird_skin_specimen.jpeg"
+        },
+        {
+          "file": "birds/b18b.avif",
+          "view": "Тушка — брюшная сторона",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.131342_2_-_Parus_caeruleus_satunini_(Zarudny,_1908)_-_Paridae_-_bird_skin_specimen.jpeg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b312",
+      "group": "bird",
+      "name": "Буроголовая гаичка",
+      "latin": "Poecile montanus",
+      "historicalOrReferenceConcept": "Parus montanus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Малые синицевые: близкие гаички; осторожное определение по профилям.",
+      "regionalSources": [
+        "fauna"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Синицевые — Paridae",
+        "genus": "Гаички — Poecile",
+        "species": "Буроголовая гаичка — Poecile montanus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b312-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Natural History Museum Rotterdam; NMR998900000346; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570355322"
+        },
+        {
+          "file": "birds/zoo-b312-b.webp",
+          "view": "Тушка — профиль",
+          "credit": "Natural History Museum Rotterdam; NMR998900002140; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570359496"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b102",
+      "group": "bird",
+      "name": "Серая ворона",
+      "latin": "Corvus cornix",
+      "historicalOrReferenceConcept": "Corvus corone",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Чёрно-серый рисунок и вороновые; исторический широкий Corvus corone.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Вороновые — Corvidae",
+        "genus": "Вороны — Corvus",
+        "species": "Серая ворона — Corvus cornix"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b102-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1802526090"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b103-v2",
+      "group": "bird",
+      "name": "Грач",
+      "latin": "Corvus frugilegus",
+      "historicalOrReferenceConcept": "Corvus frugilegus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Форма головы и клюва грача в сравнении с вороной.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Вороновые — Corvidae",
+        "genus": "Вороны — Corvus",
+        "species": "Грач — Corvus frugilegus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b103-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Natural History Museum Rotterdam; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570357665"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b315",
+      "group": "bird",
+      "name": "Галка",
+      "latin": "Coloeus monedula",
+      "historicalOrReferenceConcept": "Coloeus monedula",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Компактная галка против крупных Corvus, два профиля.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Врановые — Corvidae",
+        "genus": "Галки — Coloeus",
+        "species": "Галка — Coloeus monedula"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b315-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Natural History Museum Rotterdam; NMR998900001150; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570355280"
+        },
+        {
+          "file": "birds/zoo-b315-b.webp",
+          "view": "Другой музейный экземпляр — профиль",
+          "credit": "Natural History Museum Rotterdam; NMR998900001124; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570357383"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b23-v2",
+      "group": "bird",
+      "name": "Обыкновенная сорока",
+      "latin": "Pica pica",
+      "historicalOrReferenceConcept": "Pica pica",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Контрастная длиннохвостая морфология вороновых; только род.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Врановые — Corvidae",
+        "genus": "Сороки — Pica",
+        "species": "Обыкновенная сорока — Pica pica"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b23a.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Jacques Monnin; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:M0354_1951-17-026_1.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b13",
+      "group": "bird",
+      "name": "Сойка",
+      "latin": "Garrulus glandarius",
+      "historicalOrReferenceConcept": "Garrulus glandarius",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Голубая полосатая область крыла, короткий крепкий клюв.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Врановые — Corvidae",
+        "genus": "Сойки — Garrulus",
+        "species": "Сойка — Garrulus glandarius"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b13a.avif",
+          "view": "Чучело — боковой вид",
+          "credit": "Fernando Losada Rodríguez; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius.001_-_MSNBrussel.JPG"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b02",
+      "group": "bird",
+      "name": "Домовый воробей",
+      "latin": "Passer domesticus",
+      "historicalOrReferenceConcept": "Passer domesticus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Воробей с неполным ракурсом головы; полезна граница между родом и видом.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Воробьиные — Passeridae",
+        "genus": "Воробьи — Passer",
+        "species": "Домовый воробей — Passer domesticus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b02a.avif",
+          "view": "Тушка — нижне-боковой вид",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.103319_-_Passer_domesticus_domesticus_(Linnaeus,_1758)_-_Ploceidae_-_bird_skin_specimen.jpeg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b17-v2",
+      "group": "bird",
+      "name": "Полевой воробей",
+      "latin": "Passer montanus",
+      "historicalOrReferenceConcept": "Passer montanus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Масштаб и верх/низ тушки; сравнение с домовым воробьём.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Воробьиные — Passeridae",
+        "genus": "Воробьи — Passer",
+        "species": "Полевой воробей — Passer montanus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b17a.webp",
+          "view": "Тушка — спина с масштабной линейкой",
+          "credit": "Erika Tavares, Royal Ontario Museum; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Study_skin_of_Passer_montanus_1.jpg"
+        },
+        {
+          "file": "birds/b17b.webp",
+          "view": "Тушка — брюшная сторона с масштабной линейкой",
+          "credit": "Erika Tavares, Royal Ontario Museum; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Study_skin_of_Passer_montanus_2.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b09-v2",
+      "group": "bird",
+      "name": "Обыкновенный скворец",
+      "latin": "Sturnus vulgaris",
+      "historicalOrReferenceConcept": "Sturnus vulgaris",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Форма клюва, короткий хвост и сезонный рисунок скворца.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Скворцовые — Sturnidae",
+        "genus": "Скворцы — Sturnus",
+        "species": "Обыкновенный скворец — Sturnus vulgaris"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b09a.avif",
+          "view": "Тушка — боковой вид",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.144304_1_-_Sturnus_vulgaris_subsp._-_Sturnidae_-_bird_skin_specimen.jpeg"
+        },
+        {
+          "file": "birds/b09b.avif",
+          "view": "Тушка — другой ракурс",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.144304_2_-_Sturnus_vulgaris_subsp._-_Sturnidae_-_bird_skin_specimen.jpeg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b10-v2",
+      "group": "bird",
+      "name": "Белая трясогузка",
+      "latin": "Motacilla alba",
+      "historicalOrReferenceConcept": "Motacilla alba",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Длинный хвост и рисунок трясогузки на двух ракурсах.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Трясогузковые — Motacillidae",
+        "genus": "Трясогузки — Motacilla",
+        "species": "Белая трясогузка — Motacilla alba"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b10a.avif",
+          "view": "Тушка — боковой вид",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.122715_1_-_Motacilla_alba_subsp._-_Motacillidae_-_bird_skin_specimen.jpeg"
+        },
+        {
+          "file": "birds/b10b.avif",
+          "view": "Тушка — брюшная сторона",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.122715_2_-_Motacilla_alba_subsp._-_Motacillidae_-_bird_skin_specimen.jpeg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b11",
+      "group": "bird",
+      "name": "Зяблик",
+      "latin": "Fringilla coelebs",
+      "historicalOrReferenceConcept": "Fringilla coelebs",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Крыловые полосы, форма клюва зерноядной птицы.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Вьюрковые — Fringillidae",
+        "genus": "Зяблики — Fringilla",
+        "species": "Зяблик — Fringilla coelebs"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b11a.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Wolfmann; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Taxidermied_Chaffinch_(utstoppet_bokfink)_at_Sagv%C3%A5g_primary_school,_Stord,_Norway_IMG_5704.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b109-v2",
+      "group": "bird",
+      "name": "Обыкновенный снегирь",
+      "latin": "Pyrrhula pyrrhula",
+      "historicalOrReferenceConcept": "Pyrrhula pyrrhula",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Снегири: компактная форма, крыловые признаки и крупный семенной клюв.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Вьюрковые — Fringillidae",
+        "genus": "Снегири — Pyrrhula",
+        "species": "Обыкновенный снегирь — Pyrrhula pyrrhula"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b109-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1802522720"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b110-v2",
+      "group": "bird",
+      "name": "Обыкновенный щегол",
+      "latin": "Carduelis carduelis",
+      "historicalOrReferenceConcept": "Carduelis carduelis",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Яркие участки крыла и лица, сравнительная морфология вьюрковых.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Вьюрковые — Fringillidae",
+        "genus": "Щеглы — Carduelis",
+        "species": "Обыкновенный щегол — Carduelis carduelis"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b110-v66.webp",
+          "view": "Тушка — боковой вид",
+          "credit": "Natural History Museum Rotterdam; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570358097"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b252",
+      "group": "bird",
+      "name": "Обыкновенный дубонос",
+      "latin": "Coccothraustes coccothraustes",
+      "historicalOrReferenceConcept": "Coccothraustes coccothraustes",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Мощный клюв дубоноса, сравнение взрослых и ювенильных.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Вьюрковые — Fringillidae",
+        "genus": "Дубоносы — Coccothraustes",
+        "species": "Обыкновенный дубонос — Coccothraustes coccothraustes"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b252-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Natural History Museum Rotterdam; NMR998900001115; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570357693"
+        },
+        {
+          "file": "birds/zoo-b252-b.webp",
+          "view": "Тушка — ювенильный наряд",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.259478.a; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/3418381305"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b249-v2",
+      "group": "bird",
+      "name": "Рябинник",
+      "latin": "Turdus pilaris",
+      "historicalOrReferenceConcept": "Turdus pilaris",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Пятнистость, контраст головы и спины; две поверхности.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Дроздовые — Turdidae",
+        "genus": "Дрозды — Turdus",
+        "species": "Рябинник — Turdus pilaris"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b249-a.webp",
+          "view": "Тушка — профиль",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.259443.a; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/3400945304"
+        },
+        {
+          "file": "birds/zoo-b249-b.webp",
+          "view": "Та же тушка — брюшная сторона",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.259443.a; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/3400945304"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b19-v2",
+      "group": "bird",
+      "name": "Певчий дрозд",
+      "latin": "Turdus philomelos",
+      "historicalOrReferenceConcept": "Turdus philomelos",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Сравнение дроздов; на данном ракурсе вид не гарантирован.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Дроздовые — Turdidae",
+        "genus": "Дрозды — Turdus",
+        "species": "Певчий дрозд — Turdus philomelos"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b19a.avif",
+          "view": "Тушка — нижне-боковой вид",
+          "credit": "Naturalis Biodiversity Center (RMNH collection); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.103148_-_Turdus_philomelos_philomelos_Brehm,_1831_-_Turdidae_-_bird_skin_specimen.jpeg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b24-v2",
+      "group": "bird",
+      "name": "Зарянка",
+      "latin": "Erithacus rubecula",
+      "historicalOrReferenceConcept": "Erithacus rubecula",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Грудь, клюв и профиль зарянки, противопоставление дроздовых/мухоловковых.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Мухоловковые — Muscicapidae",
+        "genus": "Зарянки — Erithacus",
+        "species": "Зарянка — Erithacus rubecula"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b24b.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Matteo De Stefano / MUSE; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_MUSE.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b272-v2",
+      "group": "bird",
+      "name": "Луговой чекан",
+      "latin": "Saxicola rubetra",
+      "historicalOrReferenceConcept": "Saxicola rubetra",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Два наряда лугового чекана; полосы головы, полевые признаки.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Мухоловковые — Muscicapidae",
+        "genus": "Чеканы — Saxicola",
+        "species": "Луговой чекан — Saxicola rubetra"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b272-a.webp",
+          "view": "Чучело — яркий экземпляр",
+          "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0157; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "url": "https://digitaltmuseum.se/0210216559258/"
+        },
+        {
+          "file": "birds/zoo-b272-b.webp",
+          "view": "Другой музейный экземпляр — менее яркий наряд",
+          "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0156; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "url": "https://digitaltmuseum.se/0210216559260/"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b275",
+      "group": "bird",
+      "name": "Славка-черноголовка",
+      "latin": "Sylvia atricapilla",
+      "historicalOrReferenceConcept": "Sylvia atricapilla",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Самец и самка славки; морфологическая вариация по полу.",
+      "regionalSources": [
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Славковые — Sylviidae",
+        "genus": "Славки — Sylvia",
+        "species": "Славка-черноголовка — Sylvia atricapilla"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b275-a.webp",
+          "view": "Чучело — самец, профиль",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-8915; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810024050"
+        },
+        {
+          "file": "birds/zoo-b275-b.webp",
+          "view": "Другой музейный экземпляр — самка",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-8724; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810017765"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b105-v2",
+      "group": "bird",
+      "name": "Обыкновенный поползень",
+      "latin": "Sitta europaea",
+      "historicalOrReferenceConcept": "Sitta europaea",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Силуэт клюва и короткий хвост; осторожный родовой диагноз.",
+      "regionalSources": [
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Поползневые — Sittidae",
+        "genus": "Поползни — Sitta",
+        "species": "Обыкновенный поползень — Sitta europaea"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b105-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407639"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b115-v2",
+      "group": "bird",
+      "name": "Деревенская ласточка",
+      "latin": "Hirundo rustica",
+      "historicalOrReferenceConcept": "Hirundo rustica",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Форма крыльев, хвоста и горла настоящей ласточки.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Воробьинообразные — Passeriformes",
+        "family": "Ласточковые — Hirundinidae",
+        "genus": "Ласточки — Hirundo",
+        "species": "Деревенская ласточка — Hirundo rustica"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b115-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407572"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b348",
+      "group": "bird",
+      "name": "Сизый голубь",
+      "latin": "Columba livia",
+      "historicalOrReferenceConcept": "Columba livia",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Крыло, цветовой тип и клюв голубя; обычный сравнительный образец.",
+      "regionalSources": [
+        "fauna"
+      ],
+      "taxonomy": {
+        "order": "Голубеобразные — Columbiformes",
+        "family": "Голубиные — Columbidae",
+        "genus": "Голуби — Columba",
+        "species": "Сизый голубь — Columba livia"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b348-a.webp",
+          "view": "Чучело — типичный сизый наряд",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-8220; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810025898"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b123-v2",
+      "group": "bird",
+      "name": "Вяхирь",
+      "latin": "Columba palumbus",
+      "historicalOrReferenceConcept": "Columba palumbus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Воробьинообразные и голуби",
+      "priority": "core",
+      "reason": "Крупный голубь и рисунок шеи/крыла; сопоставление с сизым голубем.",
+      "regionalSources": [
+        "fauna"
+      ],
+      "taxonomy": {
+        "order": "Голубеобразные — Columbiformes",
+        "family": "Голубиные — Columbidae",
+        "genus": "Голуби — Columba",
+        "species": "Вяхирь — Columba palumbus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b123-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407515"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b05-v2",
+      "group": "bird",
+      "name": "Большой пёстрый дятел",
+      "latin": "Dendrocopos major",
+      "historicalOrReferenceConcept": "Dendrocopos major",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Дятлы отмечены в фауне; не все одинаково обычны. Зелёный дятел у границы ареала.",
+      "theme": "Дятлы",
+      "priority": "core",
+      "reason": "Рисунок крыла, затылка и лопаток; дорсальный ракурс не подтверждает вид.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Дятлообразные — Piciformes",
+        "family": "Дятловые — Picidae",
+        "genus": "Пёстрые дятлы — Dendrocopos",
+        "species": "Большой пёстрый дятел — Dendrocopos major"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b05b.avif",
+          "view": "Чучело — раскрытые крылья",
+          "credit": "Daderot / Senckenberg Naturhistorische Sammlungen Dresden; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_-_Senckenberg_Naturhistorische_Sammlungen_Dresden_-_DSC08221.JPG"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b260-v2",
+      "group": "bird",
+      "name": "Малый пёстрый дятел",
+      "latin": "Dryobates minor",
+      "historicalOrReferenceConcept": "Dendrocopos minor",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Дятлы отмечены в фауне; не все одинаково обычны. Зелёный дятел у границы ареала.",
+      "theme": "Дятлы",
+      "priority": "core",
+      "reason": "Мелкий размер со шкалой, рисунок спины и головы в нескольких ракурсах.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Дятлообразные — Piciformes",
+        "family": "Дятловые — Picidae",
+        "genus": "Малые пёстрые дятлы — Dryobates",
+        "species": "Малый пёстрый дятел — Dryobates minor"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b260-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Natural History Museum Rotterdam; NMR998900000924; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570356405"
+        },
+        {
+          "file": "birds/zoo-b260-b.webp",
+          "view": "Отдельный экземпляр — профиль, шкала",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-3212; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810022390"
+        },
+        {
+          "file": "birds/zoo-b260-c.webp",
+          "view": "Два других чучела: рисунок спины и головы",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 82-0572; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858398636"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b227-v2",
+      "group": "bird",
+      "name": "Белоспинный дятел",
+      "latin": "Dendrocopos leucotos",
+      "historicalOrReferenceConcept": "Dendrocopos leucotos",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Дятлы отмечены в фауне; не все одинаково обычны. Зелёный дятел у границы ареала.",
+      "theme": "Дятлы",
+      "priority": "core",
+      "reason": "Белая спина/чёрный рисунок; две музейные тушки.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Дятлообразные — Piciformes",
+        "family": "Дятловые — Picidae",
+        "genus": "Пёстрые дятлы — Dendrocopos",
+        "species": "Белоспинный дятел — Dendrocopos leucotos"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b227-a.webp",
+          "view": "Чучело — боковая сторона",
+          "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; MZB 82-5904; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1802525982"
+        },
+        {
+          "file": "birds/zoo-b227-b.webp",
+          "view": "Другой музейный экземпляр — вид на спину и бок",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-8606; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2898875518"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b226",
+      "group": "bird",
+      "name": "Желна (чёрный дятел)",
+      "latin": "Dryocopus martius",
+      "historicalOrReferenceConcept": "Dryocopus martius",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Дятлы отмечены в фауне; не все одинаково обычны. Зелёный дятел у границы ареала.",
+      "theme": "Дятлы",
+      "priority": "core",
+      "reason": "Крупный чёрный дятел, клюв, лапы и поза при лазании.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Дятлообразные — Piciformes",
+        "family": "Дятловые — Picidae",
+        "genus": "Желны — Dryocopus",
+        "species": "Желна (чёрный дятел) — Dryocopus martius"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b226-a.webp",
+          "view": "Чучело — лазательная поза",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-4238; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810012110"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b14-v2",
+      "group": "bird",
+      "name": "Зелёный дятел",
+      "latin": "Picus viridis",
+      "historicalOrReferenceConcept": "Picus viridis",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Дятлы отмечены в фауне; не все одинаково обычны. Зелёный дятел у границы ареала.",
+      "theme": "Дятлы",
+      "priority": "core",
+      "reason": "Зелёный дятел, макушка и лицевая маска; приоритет из-за ошибки пользователя.",
+      "regionalSources": [
+        "fauna"
+      ],
+      "taxonomy": {
+        "order": "Дятлообразные — Piciformes",
+        "family": "Дятловые — Picidae",
+        "genus": "Зелёные дятлы — Picus",
+        "species": "Зелёный дятел — Picus viridis"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b14a.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Auckland War Memorial Museum (Auckland Museum / Tāmaki Paenga Hira); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Picus_viridis_(AM_LB7902).jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b261",
+      "group": "bird",
+      "name": "Седой дятел",
+      "latin": "Picus canus",
+      "historicalOrReferenceConcept": "Picus canus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Дятлы отмечены в фауне; не все одинаково обычны. Зелёный дятел у границы ареала.",
+      "theme": "Дятлы",
+      "priority": "core",
+      "reason": "Седой дятел для сравнения с зелёным; выцветшая кожа ограничивает родом.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Дятлообразные — Piciformes",
+        "family": "Дятловые — Picidae",
+        "genus": "Зелёные дятлы — Picus",
+        "species": "Седой дятел — Picus canus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b261-a.webp",
+          "view": "Чучело — полупрофиль",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0289; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407537"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b06-v2",
+      "group": "bird",
+      "name": "Ястреб-перепелятник",
+      "latin": "Accipiter nisus",
+      "historicalOrReferenceConcept": "Accipiter nisus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Длинный хвост, поперечная исчерченность; сравнение с другими ястребиными.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Ястребообразные — Accipitriformes",
+        "family": "Ястребиные — Accipitridae",
+        "genus": "Ястребы — Accipiter",
+        "species": "Ястреб-перепелятник — Accipiter nisus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b06c.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Hannes Grobe; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Sperber-1_hg.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b20",
+      "group": "bird",
+      "name": "Обыкновенный канюк",
+      "latin": "Buteo buteo",
+      "historicalOrReferenceConcept": "Buteo buteo",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Форма крючковатого клюва и общие пропорции канюка; родовой диагноз.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Ястребообразные — Accipitriformes",
+        "family": "Ястребиные — Accipitridae",
+        "genus": "Канюки — Buteo",
+        "species": "Обыкновенный канюк — Buteo buteo"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b20c.avif",
+          "view": "Чучело — боковой вид",
+          "credit": "BVBurton / Oxford University Museum of Natural History; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Buzzard_Oxford_Natural_History.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b21-v2",
+      "group": "bird",
+      "name": "Обыкновенная пустельга",
+      "latin": "Falco tinnunculus",
+      "historicalOrReferenceConcept": "Cerchneis tinnunculus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Сокол: компактное тело, рисунок перьев и клюв; контраст с чеглоком.",
+      "regionalSources": [
+        "bigYear2024"
+      ],
+      "taxonomy": {
+        "order": "Соколообразные — Falconiformes",
+        "family": "Соколиные — Falconidae",
+        "genus": "Соколы — Falco",
+        "species": "Обыкновенная пустельга — Falco tinnunculus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b21a.avif",
+          "view": "Чучело — боковой вид",
+          "credit": "Daderot / Senckenberg Naturhistorische Sammlungen Dresden; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:Falco_tinnunculus_-_Senckenberg_Naturhistorische_Sammlungen_Dresden_-_DSC08199.JPG"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b245-v2",
+      "group": "bird",
+      "name": "Чеглок",
+      "latin": "Falco subbuteo",
+      "historicalOrReferenceConcept": "Hypotriorchis subbuteo",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Два экземпляра чеглока, сравнение лицевого рисунка и пропорций.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Соколообразные — Falconiformes",
+        "family": "Соколиные — Falconidae",
+        "genus": "Соколы — Falco",
+        "species": "Чеглок — Falco subbuteo"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b245-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Natuurmuseum Brabant Tilburg; NMB998900097563; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2897589590"
+        },
+        {
+          "file": "birds/zoo-b245-b.webp",
+          "view": "Другой музейный экземпляр — полупрофиль",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0178; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407437"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b246",
+      "group": "bird",
+      "name": "Чёрный коршун",
+      "latin": "Milvus migrans",
+      "historicalOrReferenceConcept": "Milvus korschun",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Коршуны: сложенный хвост ограничивает видовой диагноз.",
+      "regionalSources": [
+        "birdCad",
+        "expedition23"
+      ],
+      "taxonomy": {
+        "order": "Ястребообразные — Accipitriformes",
+        "family": "Ястребиные — Accipitridae",
+        "genus": "Коршуны — Milvus",
+        "species": "Чёрный коршун — Milvus migrans"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b246-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-6088; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2518978515"
+        },
+        {
+          "file": "birds/zoo-b246-b.webp",
+          "view": "Другой музейный экземпляр — боковой вид",
+          "credit": "Natural History Museum Rotterdam; NMR998900000669; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570356747"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b07",
+      "group": "bird",
+      "name": "Ушастая сова",
+      "latin": "Asio otus",
+      "historicalOrReferenceConcept": "Asio otus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Ушастые совы: лицевой диск и перьевые пучки, родовой диагноз.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Совообразные — Strigiformes",
+        "family": "Совиные — Strigidae",
+        "genus": "Ушастые совы — Asio",
+        "species": "Ушастая сова — Asio otus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b07a.avif",
+          "view": "Чучело — боковой вид со спины",
+          "credit": "Netha Hussain; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Asio_otus_adult_at_Natural_History_Museum.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b224-v2",
+      "group": "bird",
+      "name": "Длиннохвостая неясыть",
+      "latin": "Strix uralensis",
+      "historicalOrReferenceConcept": "Strix uralensis",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Фронтальный ракурс крупной неясыти, лицевой диск и рисунок.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Совообразные — Strigiformes",
+        "family": "Совиные — Strigidae",
+        "genus": "Неясыти — Strix",
+        "species": "Длиннохвостая неясыть — Strix uralensis"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b224-a.webp",
+          "view": "Чучело — спереди",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-9192; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/4988754800"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b140-v2",
+      "group": "bird",
+      "name": "Серая неясыть",
+      "latin": "Strix aluco",
+      "historicalOrReferenceConcept": "Strix aluco",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дневные хищники и совы",
+      "priority": "core",
+      "reason": "Сравнение с длиннохвостой по корпусу и диску; вид на данном ракурсе не гарантирован.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Совообразные — Strigiformes",
+        "family": "Совиные — Strigidae",
+        "genus": "Неясыти — Strix",
+        "species": "Серая неясыть — Strix aluco"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b140-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Natural History Museum Rotterdam; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570357603"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b145-v2",
+      "group": "bird",
+      "name": "Серая куропатка",
+      "latin": "Perdix perdix",
+      "historicalOrReferenceConcept": "Perdix perdix",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Курообразные",
+      "priority": "core",
+      "reason": "Короткий хвост и серо-рыжий рисунок куропатки; вид не гарантирован, приоритет из-за прошлой ошибки.",
+      "regionalSources": [
+        "expedition23"
+      ],
+      "taxonomy": {
+        "order": "Курообразные — Galliformes",
+        "family": "Фазановые — Phasianidae",
+        "genus": "Куропатки — Perdix",
+        "species": "Серая куропатка — Perdix perdix"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b145-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407450"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b211",
+      "group": "bird",
+      "name": "Обыкновенный перепел",
+      "latin": "Coturnix coturnix",
+      "historicalOrReferenceConcept": "Coturnix coturnix",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Курообразные",
+      "priority": "core",
+      "reason": "Форма корпуса перепела; отсутствие промеров и пола оставляет родовой ответ.",
+      "regionalSources": [
+        "expedition23"
+      ],
+      "taxonomy": {
+        "order": "Курообразные — Galliformes",
+        "family": "Фазановые — Phasianidae",
+        "genus": "Перепела — Coturnix",
+        "species": "Обыкновенный перепел — Coturnix coturnix"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b211-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Auckland Museum; этикетка закрыта; кадрирование; WebP",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Coturnix_coturnix_(AM_LB7998-4).jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b126",
+      "group": "bird",
+      "name": "Хохлатая чернеть",
+      "latin": "Aythya fuligula",
+      "historicalOrReferenceConcept": "Aythya fuligula",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Затылочный хохол, светлые бока, клюв нырка; сравнение с красноголовым.",
+      "regionalSources": [
+        "bigYear2022"
+      ],
+      "taxonomy": {
+        "order": "Гусеобразные — Anseriformes",
+        "family": "Утиные — Anatidae",
+        "genus": "Чернети — Aythya",
+        "species": "Хохлатая чернеть — Aythya fuligula"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b126-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858399157"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b283",
+      "group": "bird",
+      "name": "Красноголовый нырок",
+      "latin": "Aythya ferina",
+      "historicalOrReferenceConcept": "Aythya ferina",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Два музейных ракурса и тёпло окрашенная голова нырка.",
+      "regionalSources": [
+        "bigYear2022"
+      ],
+      "taxonomy": {
+        "order": "Гусеобразные — Anseriformes",
+        "family": "Утиные — Anatidae",
+        "genus": "Чернети — Aythya",
+        "species": "Красноголовый нырок — Aythya ferina"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b283-a.webp",
+          "view": "Чучело — селезень",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0145; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407408"
+        },
+        {
+          "file": "birds/zoo-b283-b.webp",
+          "view": "Другой музейный экземпляр — профиль",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-3990; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810025002"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b281",
+      "group": "bird",
+      "name": "Широконоска",
+      "latin": "Spatula clypeata",
+      "historicalOrReferenceConcept": "Anas clypeata",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Широкий клюв — выразительный морфологический признак утиных.",
+      "regionalSources": [
+        "parkGallery",
+        "bigYear2022"
+      ],
+      "taxonomy": {
+        "order": "Гусеобразные — Anseriformes",
+        "family": "Утиные — Anatidae",
+        "genus": "Широконоски — Spatula",
+        "species": "Широконоска — Spatula clypeata"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b281-a.webp",
+          "view": "Чучело — бурый наряд",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-6693; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810018679"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b205",
+      "group": "bird",
+      "name": "Лебедь-шипун",
+      "latin": "Cygnus olor",
+      "historicalOrReferenceConcept": "Cygnus olor",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Шея, клюв и утолщение его основания; лебедь как тип утиных.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Гусеобразные — Anseriformes",
+        "family": "Утиные — Anatidae",
+        "genus": "Лебеди — Cygnus",
+        "species": "Лебедь-шипун — Cygnus olor"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b205-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "Auckland Museum; кадрирование; WebP",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_(AM_LB15046-1).jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b202",
+      "group": "bird",
+      "name": "Чомга",
+      "latin": "Podiceps cristatus",
+      "historicalOrReferenceConcept": "Podiceps cristatus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Тело и отдельный ракурс головы/лап; сравнение с утками по приспособлениям к плаванию.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Поганкообразные — Podicipediformes",
+        "family": "Поганковые — Podicipedidae",
+        "genus": "Поганки — Podiceps",
+        "species": "Чомга — Podiceps cristatus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b202-a.webp",
+          "view": "Чучело — боковая проекция",
+          "credit": "Auckland Museum; кадрирование; WebP",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Podiceps_cristatus_(AM_LB8458-1).jpg"
+        },
+        {
+          "file": "birds/zoo-b202-b.webp",
+          "view": "Другой экземпляр — голова и лапы",
+          "credit": "Gunnar Creutz; WebP",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Podiceps_cristatus_(taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_7986.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b129-v2",
+      "group": "bird",
+      "name": "Серая цапля",
+      "latin": "Ardea cinerea",
+      "historicalOrReferenceConcept": "Ardea cinerea",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Морфология цапли: ноги, шея и копьевидный клюв.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Пеликанообразные — Pelecaniformes",
+        "family": "Цаплевые — Ardeidae",
+        "genus": "Цапли — Ardea",
+        "species": "Серая цапля — Ardea cinerea"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b129-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407386"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b16",
+      "group": "bird",
+      "name": "Лысуха",
+      "latin": "Fulica atra",
+      "historicalOrReferenceConcept": "Fulica atra",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Лобный щиток и силуэт пастушковых, сравнение с камышницей.",
+      "regionalSources": [
+        "expedition23",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Журавлеобразные — Gruiformes",
+        "family": "Пастушковые — Rallidae",
+        "genus": "Лысухи — Fulica",
+        "species": "Лысуха — Fulica atra"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b16a.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Auckland War Memorial Museum (Auckland Museum / Tāmaki Paenga Hira); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Fulica_atra_(AM_LB8014-4).jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b132",
+      "group": "bird",
+      "name": "Камышница",
+      "latin": "Gallinula chloropus",
+      "historicalOrReferenceConcept": "Gallinula chloropus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Профиль камышницы и клюв; отличия от лысухи.",
+      "regionalSources": [
+        "parkGallery",
+        "bigYear2024"
+      ],
+      "taxonomy": {
+        "order": "Журавлеобразные — Gruiformes",
+        "family": "Пастушковые — Rallidae",
+        "genus": "Камышницы — Gallinula",
+        "species": "Камышница — Gallinula chloropus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b132-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Natural History Museum Rotterdam; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570356833"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b12",
+      "group": "bird",
+      "name": "Чибис",
+      "latin": "Vanellus vanellus",
+      "historicalOrReferenceConcept": "Vanellus vanellus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Хохол и морфология ржанковых; противопоставление длинноклювому бекасу.",
+      "regionalSources": [
+        "bigYear2022"
+      ],
+      "taxonomy": {
+        "order": "Ржанкообразные — Charadriiformes",
+        "family": "Ржанковые — Charadriidae",
+        "genus": "Чибисы — Vanellus",
+        "species": "Чибис — Vanellus vanellus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b12a.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Auckland War Memorial Museum (Auckland Museum / Tāmaki Paenga Hira); изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Vanellus_vanellus_(AM_LB8095-5).jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b137-v2",
+      "group": "bird",
+      "name": "Озёрная чайка",
+      "latin": "Chroicocephalus ridibundus",
+      "historicalOrReferenceConcept": "Larus ridibundus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Крыло и пропорции небольшой чайки; диагноз только рода.",
+      "regionalSources": [
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Ржанкообразные — Charadriiformes",
+        "family": "Чайковые — Laridae",
+        "genus": "Озёрные чайки — Chroicocephalus",
+        "species": "Озёрная чайка — Chroicocephalus ridibundus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b137-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Natural History Museum Rotterdam; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570357473"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b295",
+      "group": "bird",
+      "name": "Чёрная крачка",
+      "latin": "Chlidonias niger",
+      "historicalOrReferenceConcept": "Chlidonias nigra",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Нижняя сторона тушки и отдельное крыло; сравнение крачек с чайками.",
+      "regionalSources": [
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Ржанкообразные — Charadriiformes",
+        "family": "Чайковые — Laridae",
+        "genus": "Болотные крачки — Chlidonias",
+        "species": "Чёрная крачка — Chlidonias niger"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b295-a.webp",
+          "view": "Тушка — брюшная сторона",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.258591.a; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/2845754564"
+        },
+        {
+          "file": "birds/zoo-b295-b.webp",
+          "view": "Отдельное крыло того же экземпляра — нижняя сторона",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.258591.b; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/2845749561"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b121-v2",
+      "group": "bird",
+      "name": "Золотистая щурка",
+      "latin": "Merops apiaster",
+      "historicalOrReferenceConcept": "Merops apiaster",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Длинный тонкий клюв, окраска и форма щурки; регионально значимый представитель ракшеобразных.",
+      "regionalSources": [
+        "birdCad",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Ракшеобразные — Coraciiformes",
+        "family": "Щурковые — Meropidae",
+        "genus": "Щурки — Merops",
+        "species": "Золотистая щурка — Merops apiaster"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b121-v66.webp",
+          "view": "Тушка — боковой вид",
+          "credit": "Natural History Museum Rotterdam; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570355427"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b128",
+      "group": "bird",
+      "name": "Большой крохаль",
+      "latin": "Mergus merganser",
+      "historicalOrReferenceConcept": "Mergus merganser",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Удлинённый узкий клюв крохаля и морфология водоплавающих.",
+      "regionalSources": [
+        "bigYear2022"
+      ],
+      "taxonomy": {
+        "order": "Гусеобразные — Anseriformes",
+        "family": "Утиные — Anatidae",
+        "genus": "Крохали — Mergus",
+        "species": "Большой крохаль — Mergus merganser"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b128-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407424"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b136",
+      "group": "bird",
+      "name": "Обыкновенный бекас",
+      "latin": "Gallinago gallinago",
+      "historicalOrReferenceConcept": "Gallinago gallinago",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Пропорции длинного клюва и полосатость оперения; только Gallinago.",
+      "regionalSources": [
+        "parkGallery",
+        "bigYear2026"
+      ],
+      "taxonomy": {
+        "order": "Ржанкообразные — Charadriiformes",
+        "family": "Бекасовые — Scolopacidae",
+        "genus": "Бекасы — Gallinago",
+        "species": "Обыкновенный бекас — Gallinago gallinago"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b136-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Natural History Museum Rotterdam; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2570356945"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b135-v2",
+      "group": "bird",
+      "name": "Вальдшнеп",
+      "latin": "Scolopax rusticola",
+      "historicalOrReferenceConcept": "Scolopax rusticola",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Клюв и характерная коренастая форма вальдшнепа; отличать от бекасов.",
+      "regionalSources": [
+        "fauna"
+      ],
+      "taxonomy": {
+        "order": "Ржанкообразные — Charadriiformes",
+        "family": "Бекасовые — Scolopacidae",
+        "genus": "Вальдшнепы — Scolopax",
+        "species": "Вальдшнеп — Scolopax rusticola"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b135-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407488"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b223",
+      "group": "bird",
+      "name": "Водяной пастушок",
+      "latin": "Rallus aquaticus",
+      "historicalOrReferenceConcept": "Rallus aquaticus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "core",
+      "reason": "Два профиля пастушка, пропорции ног и клюва.",
+      "regionalSources": [
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Журавлеобразные — Gruiformes",
+        "family": "Пастушковые — Rallidae",
+        "genus": "Пастушки — Rallus",
+        "species": "Водяной пастушок — Rallus aquaticus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/zoo-b223-a.webp",
+          "view": "Чучело — наклонённый корпус",
+          "credit": "Natuurmuseum Brabant Tilburg; NMB998900097700; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/2897591358"
+        },
+        {
+          "file": "birds/zoo-b223-b.webp",
+          "view": "Другой музейный экземпляр — профиль",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-5646; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1810022382"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b117-v2",
+      "group": "bird",
+      "name": "Чёрный стриж",
+      "latin": "Apus apus",
+      "historicalOrReferenceConcept": "Apus apus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Стрижи и ласточки",
+      "priority": "core",
+      "reason": "Отличить стрижа от ласточки по крыльям, короткому клюву и хвостовому силуэту (родовая оценка).",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Стрижеобразные — Apodiformes",
+        "family": "Стрижиные — Apodidae",
+        "genus": "Стрижи — Apus",
+        "species": "Чёрный стриж — Apus apus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b117-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858398683"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b118-v2",
+      "group": "bird",
+      "name": "Обыкновенная кукушка",
+      "latin": "Cuculus canorus",
+      "historicalOrReferenceConcept": "Cuculus canorus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Дятлы и другие лесные отряды",
+      "priority": "core",
+      "reason": "Кукушкообразные: пропорции хвоста и полосатый низ; сравнение с мелкими хищными птицами, только род.",
+      "regionalSources": [
+        "birdCad"
+      ],
+      "taxonomy": {
+        "order": "Кукушкообразные — Cuculiformes",
+        "family": "Кукушковые — Cuculidae",
+        "genus": "Кукушки — Cuculus",
+        "species": "Обыкновенная кукушка — Cuculus canorus"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/v66-b118-v66.webp",
+          "view": "Чучело — боковой вид",
+          "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; изменено: кадрирование, размер изображения, маскировка этикетки при необходимости; цвет сохранён; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858407505"
+        }
+      ]
+    },
+    {
+      "stationId": "zoo-b04",
+      "group": "bird",
+      "name": "Кряква",
+      "latin": "Anas platyrhynchos",
+      "historicalOrReferenceConcept": "Anas platyrhyncha",
+      "defensibleRank": "limited",
+      "studyOnly": false,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Водно-болотные и луговые птицы",
+      "priority": "supplemental",
+      "reason": "Лишь две головы кряквы; полезный дополнительный учебный эталон клюва и головы, не полноценное определение тушки.",
+      "regionalSources": [
+        "fauna",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "order": "Гусеобразные — Anseriformes",
+        "family": "Утиные — Anatidae",
+        "genus": "Речные утки — Anas",
+        "species": "Кряква — Anas platyrhynchos"
+      },
+      "photoProvenance": [
+        {
+          "file": "birds/b04d.avif",
+          "view": "Чучело — голова, экземпляр 1",
+          "credit": "David J. Stang; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_18zz.jpg"
+        },
+        {
+          "file": "birds/b04c.avif",
+          "view": "Чучело — голова, экземпляр 2",
+          "credit": "David J. Stang; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_19zz.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-03",
+      "group": "skull",
+      "name": "Серый волк",
+      "latin": "Canis lupus",
+      "historicalOrReferenceConcept": "Canis lupus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Волк в области известен, но официальная страница заповедника сообщает о давнем отсутствии постоянного обитания именно внутри заповедника.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Челюсти крупных псовых, дифференцированные хищнические зубы.",
+      "regionalSources": [
+        "hunting2025",
+        "fauna"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Canis lupus",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s03c.avif",
+          "view": "Сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Canis_lupus/lateral/"
+        },
+        {
+          "file": "skulls/s03d.webp",
+          "view": "Нижняя челюсть сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Canis_lupus/lower_lateral/"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-02",
+      "group": "skull",
+      "name": "Обыкновенная лисица",
+      "latin": "Vulpes vulpes",
+      "historicalOrReferenceConcept": "Vulpes vulpes",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Псовые: вытянутая морда, хищнические зубы и нёбная сторона.",
+      "regionalSources": [
+        "hunting2025",
+        "fauna"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Vulpes vulpes",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s02c.webp",
+          "view": "Сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/vulpes_vulpes/lateral/"
+        },
+        {
+          "file": "skulls/s02d.webp",
+          "view": "Снизу (верхний зубной ряд)",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/vulpes_vulpes/ventral/"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-01",
+      "group": "skull",
+      "name": "Горностай",
+      "latin": "Mustela erminea",
+      "historicalOrReferenceConcept": "Mustela erminea",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Мелкое кунье; отличие родового силуэта от крупных хищников.",
+      "regionalSources": [
+        "hunting2025",
+        "fauna"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Mustela erminea",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            2
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s01a.webp",
+          "view": "Сбоку (другой экземпляр)",
+          "credit": "Naturalis Biodiversity Center / Wikimedia Commons; перекодировано в WebP для тренажёра",
+          "license": "CC0; обрезаны этикетки, мерная шкала отсутствует",
+          "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MAM.8778.a_lat_-_Mustela_erminea_Linnaeus_-_skull.jpeg"
+        },
+        {
+          "file": "skulls/s01b.webp",
+          "view": "Спереди (другой экземпляр)",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+          "url": "https://commons.wikimedia.org/wiki/File:Mustela_erminea_01_MWNH_382e.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-28",
+      "group": "skull",
+      "name": "Ласка",
+      "latin": "Mustela nivalis",
+      "historicalOrReferenceConcept": "Mustela nivalis",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Масштаб и зубные дуги: наглядное сравнение с более крупными куньими.",
+      "regionalSources": [
+        "hunting2025",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Mustela nivalis",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            2
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-28a.webp",
+          "view": "Череп и нижняя челюсть сбоку, шкала",
+          "credit": "Naturalis Biodiversity Center; ZMA.MAM.23330.a; кадрированы этикетки, сохранена шкала, перекодировано в WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/2432527019"
+        },
+        {
+          "file": "skulls/kuz-28b.webp",
+          "view": "Верхняя и нижняя зубные дуги, шкала",
+          "credit": "Naturalis Biodiversity Center; ZMA.MAM.23330.a; кадрированы этикетки, сохранена шкала, перекодировано в WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/2432527019"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-22",
+      "group": "skull",
+      "name": "Лесной хорёк",
+      "latin": "Mustela putorius",
+      "historicalOrReferenceConcept": "Mustela putorius",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Хорёк: зубная формула куньих и боковой вид челюсти.",
+      "regionalSources": [
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Mustela putorius",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            2
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s22a.webp",
+          "view": "Сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Mustela_putorius/lateral/"
+        },
+        {
+          "file": "skulls/s22b.webp",
+          "view": "Нижняя челюсть сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Mustela_putorius/lower_lateral/"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-75",
+      "group": "skull",
+      "name": "Хорёк (эталон: степной)",
+      "latin": "Mustela eversmanii",
+      "historicalOrReferenceConcept": "Mustela eversmanni",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Степной хорёк: шкала, обе дуги, сравнение с лесным хорьком без видового требования.",
+      "regionalSources": [
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Mustela eversmanii",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            2
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-75a.webp",
+          "view": "Верхняя и нижняя зубные дуги, масштаб",
+          "credit": "Naturalis Biodiversity Center; RMNH.MAM.53372; кадрированы этикетки и пустой фон; WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/2432559435"
+        },
+        {
+          "file": "skulls/kuz-75b.webp",
+          "view": "Череп и нижняя челюсть сбоку, масштаб",
+          "credit": "Naturalis Biodiversity Center; RMNH.MAM.53372; кадрированы этикетки и пустой фон; WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/2432559435"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-04-v2",
+      "group": "skull",
+      "name": "Куница (эталон: лесная куница)",
+      "latin": "Martes martes",
+      "historicalOrReferenceConcept": "Martes martes",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Куница: нёбная сторона и челюсть, отличия зубного ряда от Mustela.",
+      "regionalSources": [
+        "fauna",
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Martes martes",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            2
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-04a.webp",
+          "view": "Сбоку",
+          "credit": "Naturalis Biodiversity Center, RMNH.MAM.45240.a / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+          "license": "CC0",
+          "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.45240.a_lat/format/large"
+        },
+        {
+          "file": "skulls/kuz-04b.webp",
+          "view": "Вид нёба и нижней челюсти",
+          "credit": "Naturalis Biodiversity Center, RMNH.MAM.45240.a / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+          "license": "CC0",
+          "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.45240.a_pal/format/large"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-20",
+      "group": "skull",
+      "name": "Енотовидная собака",
+      "latin": "Nyctereutes procyonoides",
+      "historicalOrReferenceConcept": "Nyctereutes procyonoides",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Енотовидная собака: более дробящие поверхности щёчных зубов против типичных псовых.",
+      "regionalSources": [
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Nyctereutes procyonoides",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s20a.webp",
+          "view": "Сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Nyctereutes_procyonoides/lateral/"
+        },
+        {
+          "file": "skulls/s20b.webp",
+          "view": "Нижняя челюсть сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Nyctereutes_procyonoides/lower_lateral/"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-16",
+      "group": "skull",
+      "name": "Обыкновенная рысь",
+      "latin": "Lynx lynx",
+      "historicalOrReferenceConcept": "Felis lynx",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Кошачий тип черепа: короткая морда и сокращённые премоляры; родовая оценка.",
+      "regionalSources": [
+        "hunting2025",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Lynx lynx",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            2,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            1
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s16c.webp",
+          "view": "Снизу (верхний зубной ряд)",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Felidae/Lynx_lynx/ventral5460/"
+        },
+        {
+          "file": "skulls/s16d.webp",
+          "view": "Сверху",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Felidae/Lynx_lynx/dorsal5459/"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-02-v2",
+      "group": "skull",
+      "name": "Выдра (эталон: обыкновенная)",
+      "latin": "Lutra lutra",
+      "historicalOrReferenceConcept": "Lutra lutra",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Образец эталонный; происхождение фотографии не приравнено к территории Самары.",
+      "theme": "Хищные",
+      "priority": "core",
+      "reason": "Выдра: морфология челюстей околоводного куньего, изучение эталона после определения семейства.",
+      "regionalSources": [
+        "park",
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Lutra lutra",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            2
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-02a.webp",
+          "view": "Сбоку; нижняя челюсть разъята",
+          "credit": "Naturalis Biodiversity Center, RMNH.MAM.44302 / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+          "license": "CC0",
+          "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_lat/format/large"
+        },
+        {
+          "file": "skulls/kuz-02b.webp",
+          "view": "Нёбно; нижняя челюсть отдельно",
+          "credit": "Naturalis Biodiversity Center, RMNH.MAM.44302 / GBIF; уменьшено и перекодировано в WebP; кадрирован фон и скрыты этикетки",
+          "license": "CC0",
+          "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.44302_pal/format/large"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-01",
+      "group": "skull",
+      "name": "Лось",
+      "latin": "Alces alces",
+      "historicalOrReferenceConcept": "Alces alces",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Копытные и зайцеобразные",
+      "priority": "core",
+      "reason": "Лось: верхняя зубная дуга, отсутствие верхних резцов, сравнение с кабаном.",
+      "regionalSources": [
+        "fauna",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Alces alces",
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-01a.webp",
+          "view": "Сбоку",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; уменьшено и перекодировано в WebP",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Alces_male_1546_MWNH_03.jpg"
+        },
+        {
+          "file": "skulls/kuz-01b.webp",
+          "view": "Верхняя зубная дуга снизу",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; уменьшено и перекодировано в WebP",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Alces_male_1546_MWNH_05.jpg"
+        },
+        {
+          "file": "skulls/kuz-01c.webp",
+          "view": "Передняя часть челюстей",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; уменьшено и перекодировано в WebP",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Alces_male_1546_MWNH_07.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-40",
+      "group": "skull",
+      "name": "Кабан",
+      "latin": "Sus scrofa",
+      "historicalOrReferenceConcept": "Sus scrofa",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Копытные и зайцеобразные",
+      "priority": "core",
+      "reason": "Кабан: клыки, резцы и бугорчатые моляры; один ракурс, нормативная формула.",
+      "regionalSources": [
+        "fauna",
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Sus scrofa",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x40a-v66.webp",
+          "view": "Сверху и спереди",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-39",
+      "group": "skull",
+      "name": "Заяц-русак",
+      "latin": "Lepus europaeus",
+      "historicalOrReferenceConcept": "Lepus europaeus",
+      "defensibleRank": "family",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Копытные и зайцеобразные",
+      "priority": "core",
+      "reason": "Зайцеобразные: дополнительная пара верхних резцов, отличие от грызунов; боковой ракурс, семейство.",
+      "regionalSources": [
+        "fauna",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Lepus europaeus",
+        "formula": {
+          "upper": [
+            2,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x39a-v66.webp",
+          "view": "Сбоку",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Lepus_europaeus_02_MWNH_1534.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-41-v2",
+      "group": "skull",
+      "name": "Европейская косуля",
+      "latin": "Capreolus capreolus",
+      "historicalOrReferenceConcept": "Capreolus capreolus",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "comparative",
+      "regionNote": "В Жигулях официально C. pygargus, на станции европейская косуля C. capreolus; семейство, не местный вид.",
+      "theme": "Копытные и зайцеобразные",
+      "priority": "comparison",
+      "reason": "Оленевые: жвачный зубной аппарат; сравнительный образец для местной сибирской косули, не доказательство присутствия европейской.",
+      "regionalSources": [
+        "fauna",
+        "hunting2025",
+        "mammalTax"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Capreolus capreolus",
+        "formula": {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x41a-v66.webp",
+          "view": "Косой верхний ракурс",
+          "credit": "MAKY.OREL / Карлов университет; перекодировано в WebP для тренажёра",
+          "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Capreolus_capreolus_-_cranium.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-33",
+      "group": "skull",
+      "name": "Европейский бобр",
+      "latin": "Castor fiber",
+      "historicalOrReferenceConcept": "Castor fiber",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Бобр: крупные резцы и премоляры, растительноядная водная морфология.",
+      "regionalSources": [
+        "hunting2025",
+        "parkGallery"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Castor fiber",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            1,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            1,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x33a-v66.webp",
+          "view": "Сбоку",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Castor_fiber_02_MWNH_1717.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-31",
+      "group": "skull",
+      "name": "Ондатра",
+      "latin": "Ondatra zibethicus",
+      "historicalOrReferenceConcept": "Ondatra zibethica",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Ондатра: полуводный грызун; сравнение с бобром по отсутствию премоляров.",
+      "regionalSources": [
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Ondatra zibethicus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x31a-v66.avif",
+          "view": "Сбоку",
+          "credit": "Roger Culos / Muséum de Toulouse, коллекция Jacques Perrin de Brichambaut; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Ondatra_zibethicus_MHNT.ZOO.2010.11.236.4.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-32-v2",
+      "group": "skull",
+      "name": "Обыкновенная белка",
+      "latin": "Sciurus vulgaris",
+      "historicalOrReferenceConcept": "Sciurus vulgaris",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Белка: дробящий ряд с премолярами, только семейство при единственном ракурсе.",
+      "regionalSources": [
+        "parkGallery",
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Sciurus vulgaris",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            1,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x32a-v66.webp",
+          "view": "Сбоку",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Sciurus_vulgaris_02_MWNH_579.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-36",
+      "group": "skull",
+      "name": "Обыкновенный хомяк",
+      "latin": "Cricetus cricetus",
+      "historicalOrReferenceConcept": "Cricetus cricetus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Хомяк: нёбная сторона и нижняя челюсть, сравнение с полёвками.",
+      "regionalSources": [
+        "hunting2025"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Cricetus cricetus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x36a-v66.webp",
+          "view": "Снизу, нижняя челюсть отдельно",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Cricetus_cricetus_03_MWNH_244.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-30-v2",
+      "group": "skull",
+      "name": "Обыкновенная полёвка",
+      "latin": "Microtus arvalis",
+      "historicalOrReferenceConcept": "Microtus arvalis",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Обыкновенная полёвка: учебный череп, частное фото без музея; одинаковая формула не доказывает род.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Microtus arvalis",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x30a-v66.webp",
+          "view": "Частная фотография черепа — коллекция не установлена",
+          "credit": "José-Manuel Benito Álvarez; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/); уменьшен размер, возможна обрезка фона",
+          "url": "https://commons.wikimedia.org/wiki/File:Craneo-Microtus_arvalis_asturianus-Lateralis.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-121",
+      "group": "skull",
+      "name": "Хомяковые (эталон: рыжая полёвка)",
+      "latin": "Clethrionomys glareolus",
+      "historicalOrReferenceConcept": "Clethrionomys glareolus",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Рыжая полёвка: музейный профиль и отдельный учебный препарат; не объединять размеры.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Clethrionomys glareolus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-121a.webp",
+          "view": "Музейный образец — сбоку; без шкалы",
+          "credit": "Klaus Rassinger и Gerhard Cammerer, Museum Wiesbaden, MWNH 1075; WebP, при необходимости уменьшен размер; производная под той же лицензией",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Clethrionomys_glareolus_MWNH_1075.jpg"
+        },
+        {
+          "file": "skulls/kuz-121b.webp",
+          "view": "Другой препарат — сверху, сбоку, снизу и нижняя челюсть",
+          "credit": "Soebe, учебный препарат начала 1990-х, фотография 08.12.2004, музейная принадлежность не установлена; WebP, при необходимости уменьшен размер; производная под той же лицензией",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:R%C3%B6telmaussch%C3%A4del.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-mouse-v2",
+      "group": "skull",
+      "name": "Мышь (эталон: домовая мышь)",
+      "latin": "Mus musculus",
+      "historicalOrReferenceConcept": "Mus musculus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Домовая мышь: четыре проекции и масштаб, сравнение с полёвками по коренным.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Mus musculus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/mouse-v2-lateral.webp",
+          "view": "Череп сбоку (KU 75084, длина 21 мм)",
+          "credit": "Rebecca Hawkins, экземпляр KU 75084, University of Kansas Biodiversity Institute; фото перекодировано в WebP (только для некоммерческого обучения)",
+          "license": "CC BY-NC 4.0",
+          "url": "https://whatsthisskull.com/browse/mus-musculus/"
+        },
+        {
+          "file": "skulls/mouse-v2-ventral.webp",
+          "view": "Верхняя зубная дуга, нёбная сторона (тот же экземпляр)",
+          "credit": "Rebecca Hawkins, экземпляр KU 75084, University of Kansas Biodiversity Institute; фото перекодировано в WebP (только для некоммерческого обучения)",
+          "license": "CC BY-NC 4.0",
+          "url": "https://whatsthisskull.com/browse/mus-musculus/"
+        },
+        {
+          "file": "skulls/mouse-v2-dorsal.webp",
+          "view": "Череп сверху (тот же экземпляр)",
+          "credit": "Rebecca Hawkins, экземпляр KU 75084, University of Kansas Biodiversity Institute; фото перекодировано в WebP (только для некоммерческого обучения)",
+          "license": "CC BY-NC 4.0",
+          "url": "https://whatsthisskull.com/browse/mus-musculus/"
+        },
+        {
+          "file": "skulls/mouse-v2-toulouse.webp",
+          "view": "Череп сверху и половины нижней челюсти, другой экземпляр, шкала 1 см",
+          "credit": "Roger Culos / Muséum de Toulouse, MHNT.ZOO.2010.11.236.29; уменьшено и перекодировано в WebP; CC BY-SA 4.0",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Mus_musculus_MHNT.ZOO.2010.11.236.29.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-05-v2",
+      "group": "skull",
+      "name": "Крыса (эталон: серая крыса)",
+      "latin": "Rattus norvegicus",
+      "historicalOrReferenceConcept": "Rattus norvegicus",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Серая крыса: родовой морфотип, но этому экземпляру достаточен семейный ответ.",
+      "regionalSources": [
+        "vertebrateCad"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Rattus norvegicus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-05a.webp",
+          "view": "Сбоку и снизу",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; уменьшено и перекодировано в WebP",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_01_MWNH_325.jpg"
+        },
+        {
+          "file": "skulls/kuz-05b.webp",
+          "view": "Сверху (другой музейный экземпляр)",
+          "credit": "Eric Polk / Southeast Alaska Discovery Center; уменьшено и перекодировано в WebP",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_skull.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-30-v2",
+      "group": "skull",
+      "name": "Водяная полёвка",
+      "latin": "Arvicola amphibius",
+      "historicalOrReferenceConcept": "Arvicola terrestris",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Водяная полёвка: несколько ракурсов и шкала; семейство, не строгий вид.",
+      "regionalSources": [
+        "hunting2025",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Arvicola amphibius",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-30a.webp",
+          "view": "Череп и челюсть сбоку",
+          "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_02_MWNH_885.jpg"
+        },
+        {
+          "file": "skulls/kuz-30b.webp",
+          "view": "Верхняя и нижняя зубные дуги, шкала",
+          "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_03_MWNH_885.jpg"
+        },
+        {
+          "file": "skulls/kuz-30c.webp",
+          "view": "Косой фронтальный ракурс",
+          "credit": "Klaus Rassinger und Gerhard Cammerer / Museum Wiesbaden; MWNH 885; уменьшен размер и перекодировано в WebP",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Arvicola_terrestris_04_MWNH_885.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-31-v2",
+      "group": "skull",
+      "name": "Мышь-малютка",
+      "latin": "Micromys minutus",
+      "historicalOrReferenceConcept": "Micromys minutus",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Мышь-малютка: малый череп и зубная формула; сравнение с домовой мышью.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Micromys minutus",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-31a.webp",
+          "view": "Верхняя зубная дуга, увеличение, масштаб 1 мм",
+          "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; ZD 1972.2455; уменьшен размер и перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1919685789"
+        },
+        {
+          "file": "skulls/kuz-31b.webp",
+          "view": "Череп сверху, размерная шкала",
+          "credit": "Phaedra Kokkini; The Trustees of the Natural History Museum, London; ZD 1972.2455; кадрированы этикетки, сохранена шкала, перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1919685789"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-45-v2",
+      "group": "skull",
+      "name": "Полевая мышь (эталон)",
+      "latin": "Apodemus agrarius",
+      "historicalOrReferenceConcept": "Apodemus agrarius",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Грызуны",
+      "priority": "core",
+      "reason": "Полевая мышь: вариация мурид, полезна как семейный сравнительный эталон.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Apodemus agrarius",
+        "formula": {
+          "upper": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "lower": [
+            1,
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-45a.webp",
+          "view": "Нёбная сторона и нижняя челюсть, масштаб",
+          "credit": "TAM - Estonian Museum of Natural History; TAMZ0042344; кадрированы этикетки, цвет и шкала сохранены; WebP",
+          "license": "CC BY-NC 4.0",
+          "url": "https://www.gbif.org/occurrence/3003734119"
+        },
+        {
+          "file": "skulls/kuz-45b.webp",
+          "view": "Череп сбоку и нижняя челюсть, масштаб",
+          "credit": "TAM - Estonian Museum of Natural History; TAMZ0042344; кадрированы этикетки, цвет и шкала сохранены; WebP",
+          "license": "CC BY-NC 4.0",
+          "url": "https://www.gbif.org/occurrence/3003734119"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-11",
+      "group": "skull",
+      "name": "Европейский крот",
+      "latin": "Talpa europaea",
+      "historicalOrReferenceConcept": "Talpa europaea",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Насекомоядные и рукокрылые",
+      "priority": "core",
+      "reason": "Крот: 44 зуба, две музейные проекции разных экземпляров; сравнить с землеройкой.",
+      "regionalSources": [
+        "hunting2025",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Talpa europaea",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            4,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s11d.avif",
+          "view": "Сбоку (UMMZ 77608)",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Soricomorpha/Talpidae/Talpa_europaea/lateral8686/"
+        },
+        {
+          "file": "skulls/s11e.webp",
+          "view": "Снизу — другой экземпляр (UMMZ 89336)",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Soricomorpha/Talpidae/Talpa_europaea/ventral8682/"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-18-v2",
+      "group": "skull",
+      "name": "Обыкновенная бурозубка",
+      "latin": "Sorex araneus",
+      "historicalOrReferenceConcept": "Sorex araneus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Насекомоядные и рукокрылые",
+      "priority": "core",
+      "reason": "Бурозубка: удлинённое рыло, дифференцированные зубы и нижняя челюсть.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Sorex araneus",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "lower": [
+            1,
+            1,
+            1,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/s18a.avif",
+          "view": "Сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Soricomorpha/Soricidae/Sorex/Sorex_araneus/lateral8477/"
+        },
+        {
+          "file": "skulls/s18b.webp",
+          "view": "Нижняя челюсть сбоку",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Soricomorpha/Soricidae/Sorex/Sorex_araneus/lower_lateral8479/"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-kuz-97",
+      "group": "skull",
+      "name": "Белозубка (эталон: малая)",
+      "latin": "Crocidura suaveolens",
+      "historicalOrReferenceConcept": "Crocidura suaveolens",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Исторические учёты Crocidura suaveolens в широком понимании; современное разграничение комплекса требует сравнения и подтверждения происхождения.",
+      "theme": "Насекомоядные и рукокрылые",
+      "priority": "core",
+      "reason": "Белозубка: пять ракурсов с масштабом; сопоставить зубную формулу с бурозубкой.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Crocidura suaveolens",
+        "formula": {
+          "upper": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "lower": [
+            1,
+            1,
+            1,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/kuz-97a.webp",
+          "view": "Череп сбоку; масштаб",
+          "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 62180; изменён размер, WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/1317254955"
+        },
+        {
+          "file": "skulls/kuz-97b.webp",
+          "view": "Верхняя зубная дуга; масштаб",
+          "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 62180; изменён размер, WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/1317254955"
+        },
+        {
+          "file": "skulls/kuz-97c.webp",
+          "view": "Нижняя зубная дуга; масштаб",
+          "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 62180; изменён размер, WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/1317254955"
+        },
+        {
+          "file": "skulls/kuz-97d.webp",
+          "view": "Нижняя челюсть сбоку; масштаб",
+          "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 62180; изменён размер, WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/1317254955"
+        },
+        {
+          "file": "skulls/kuz-97e.webp",
+          "view": "Череп сверху; масштаб",
+          "credit": "Katie Sayers; Smithsonian Institution, NMNH, Mammals; USNM 62180; изменён размер, WebP",
+          "license": "CC0",
+          "url": "https://www.gbif.org/occurrence/1317254955"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-noctule-v2",
+      "group": "skull",
+      "name": "Рыжая вечерница",
+      "latin": "Nyctalus noctula",
+      "historicalOrReferenceConcept": "Nyctalus noctula",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Насекомоядные и рукокрылые",
+      "priority": "core",
+      "reason": "Вечерница: обе дуги, сравнение с ночницей, осторожное определение рода.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalBatStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Nyctalus noctula",
+        "formula": {
+          "upper": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/noctule-v2-lat.webp",
+          "view": "Сбоку, обе челюсти",
+          "credit": "Naturalis Biodiversity Center, RMNH.MAM.30787; Нидерланды, Ede-Kernhem, 14.03.1976; кадрированы этикетки, сохранена миллиметровая шкала, цвет не изменён, WebP",
+          "license": "CC0 1.0; https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.30787_lat/format/large"
+        },
+        {
+          "file": "skulls/noctule-v2-pal.webp",
+          "view": "Снизу и нижний зубной ряд",
+          "credit": "Naturalis Biodiversity Center, RMNH.MAM.30787; Нидерланды, Ede-Kernhem, 14.03.1976; кадрированы этикетки, сохранена миллиметровая шкала, цвет не изменён, WebP",
+          "license": "CC0 1.0; https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://medialib.naturalis.nl/file/id/RMNH.MAM.30787_pal/format/large"
+        }
+      ]
+    },
+    {
+      "stationId": "skull-62-v2",
+      "group": "skull",
+      "name": "Водяная ночница",
+      "latin": "Myotis daubentonii",
+      "historicalOrReferenceConcept": "Myotis daubentoni",
+      "defensibleRank": "family",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Насекомоядные и рукокрылые",
+      "priority": "core",
+      "reason": "Водяная ночница: обе зубные дуги; семейный референс местного вида.",
+      "regionalSources": [
+        "vertebrateCad",
+        "mammalBatStudy"
+      ],
+      "taxonomy": {
+        "referenceSpecies": "Myotis daubentonii",
+        "formula": {
+          "upper": [
+            2,
+            1,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        }
+      },
+      "photoProvenance": [
+        {
+          "file": "skulls/x62b-v66.webp",
+          "view": "Верхний зубной ряд",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae/Myotis_daubentonii/utr5621/"
+        },
+        {
+          "file": "skulls/x62c-v66.webp",
+          "view": "Нижний зубной ряд",
+          "credit": "Phil Myers / Animal Diversity Web; перекодировано в WebP для тренажёра",
+          "license": "CC BY-NC-SA 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/); для некоммерческого обучения",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Chiroptera/Vespertilionidae/Myotis_daubentonii/ltr5624/"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-007",
+      "group": "amphibian",
+      "name": "Обыкновенный тритон",
+      "latin": "Lissotriton vulgaris",
+      "historicalOrReferenceConcept": "Lissotriton vulgaris",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Хвостатые: малый/гребенчатый тритон",
+      "priority": "core",
+      "reason": "Музейная серия из настоящих влажных экземпляров, спина и брюхо; род без строгого видового ответа.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Хвостатые (Caudata)",
+        "family": "Настоящие саламандры (Salamandridae)",
+        "genus": "Малые тритоны (Lissotriton)",
+        "species": "Обыкновенный тритон (Lissotriton vulgaris)",
+        "referenceSpecies": "Lissotriton vulgaris"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/b6bb1670675a8a.avif",
+          "view": "Музейная серия · фиксированные экземпляры, вид сверху",
+          "credit": "Lennart Lennuk · Estonian museum collection / PlutoF · TAMZ0270361 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/6116241751"
+        },
+        {
+          "file": "amphibians/a6e012f8902976.avif",
+          "view": "Музейная серия · брюшная проекция тех же экземпляров",
+          "credit": "Lennart Lennuk · Estonian museum collection / PlutoF · TAMZ0270361 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/6116241751"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-062",
+      "group": "amphibian",
+      "name": "Гребенчатый тритон",
+      "latin": "Triturus cristatus",
+      "historicalOrReferenceConcept": "Triturus cristatus",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Указан в более широкой Самарской области в региональных видовых очерках. Не утверждаем современного присутствия именно в Жигулёвском заповеднике.",
+      "theme": "Хвостатые: малый/гребенчатый тритон",
+      "priority": "core",
+      "reason": "Полевой эталон с бугорчатой кожей и хвостом; в регионе редкий, а не повсеместный вид; британская география фото обеспечивает видовой референс.",
+      "regionalSources": [
+        "amphRegion"
+      ],
+      "taxonomy": {
+        "order": "Хвостатые (Caudata)",
+        "family": "Настоящие саламандры (Salamandridae)",
+        "genus": "Гребенчатые тритоны (Triturus)",
+        "species": "Гребенчатый тритон (Triturus cristatus)",
+        "referenceSpecies": "Triturus cristatus"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/4f02bf6da4d303d1-kz2.webp",
+          "view": "Полевой экземпляр · Англия, дорсальный ракурс",
+          "credit": "Jacqueline Worthington · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/614996132/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6159304296"
+        },
+        {
+          "file": "amphibians/c75c443cbad73be8-kz2.webp",
+          "view": "Полевой экземпляр · Англия, вид сверху и хвост",
+          "credit": "Jacqueline Worthington · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/614996165/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6159304296"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-011",
+      "group": "amphibian",
+      "name": "Краснобрюхая жерлянка",
+      "latin": "Bombina bombina",
+      "historicalOrReferenceConcept": "Bombina bombina",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Бесхвостые: жерлянки",
+      "priority": "core",
+      "reason": "Живое животное, контраст брюха и спины; сравнить с желтобрюхой. Фото не музейная тушка.",
+      "regionalSources": [
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Жерлянковые (Bombinatoridae)",
+        "genus": "Жерлянки (Bombina)",
+        "species": "Краснобрюхая жерлянка (Bombina bombina)",
+        "referenceSpecies": "Bombina bombina"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/8bbf3c01c2437d-v66.avif",
+          "view": "Полевой экземпляр · защитная поза, брюшная поверхность",
+          "credit": "Vsevolod Rudyi · iNaturalist / GBIF · https://www.inaturalist.org/photos/634678747 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6195790426"
+        },
+        {
+          "file": "amphibians/973202eaf20543-v66.avif",
+          "view": "Животное в природе · тот же экземпляр, спинная сторона",
+          "credit": "Vsevolod Rudyi · iNaturalist / GBIF · https://www.inaturalist.org/photos/634678735 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6195790426"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-006",
+      "group": "amphibian",
+      "name": "Чесночница (род Pelobates)",
+      "latin": "Pelobates sp.",
+      "historicalOrReferenceConcept": "Pelobates fuscus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "regional-complex-reference",
+      "regionNote": "В Самаре восточная P. vespertinus (типовая область); P. fuscus в старых списках употреблён широко. Экземпляр не подтверждает местный вид, только родовой эталон.",
+      "theme": "Бесхвостые: чесночницы",
+      "priority": "core",
+      "reason": "Влажный экземпляр по каталогу P. fuscus; сравнить округлую голову и копательную адаптацию. Родовая оценка.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy",
+        "pelobatesTax"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Чесночницевые (Pelobatidae)",
+        "genus": "Чесночницы (Pelobates)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Pelobates fuscus"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/4b84cdb6d0a0c9.avif",
+          "view": "Музейный образец · фиксированный препарат, вид сверху",
+          "credit": "Naturalis Biodiversity Center · RMNH.RENA.48224 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/4508896646"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-010",
+      "group": "amphibian",
+      "name": "Зелёная жаба (группа Bufotes viridis)",
+      "latin": "Bufotes sp.",
+      "historicalOrReferenceConcept": "Bufotes viridis",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "regional-complex-reference",
+      "regionNote": "В Поволжье зона контакта генетических форм Bufotes; фото не доказывает принадлежность к конкретной локальной форме.",
+      "theme": "Бесхвостые: настоящие жабы",
+      "priority": "core",
+      "reason": "Полевая документация экземпляра в ёмкости; общий рисунок зелёных жаб. Не выдавать за музейный влажный препарат.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy",
+        "bufotesTax"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие жабы (Bufonidae)",
+        "genus": "Зелёные жабы (Bufotes)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Bufotes viridis"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/204a3c2a5d7a5e-v66.avif",
+          "view": "Экземпляр в ёмкости · полевая документация, состояние фиксации не установлено",
+          "credit": "SGAV-and-NHMD · Arter.dk / Natural History Museum Denmark · Arter_30859899 · кадрировано, размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/5893762927"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-003",
+      "group": "amphibian",
+      "name": "Серая жаба",
+      "latin": "Bufo bufo",
+      "historicalOrReferenceConcept": "Bufo bufo",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Серая жаба отмечена в более широком региональном исследовании; не в перечне достоверных 9 видов НП.",
+      "theme": "Бесхвостые: настоящие жабы",
+      "priority": "core",
+      "reason": "Музейные сухие и фиксированные экземпляры; паротиды, короткие лапы, кожа; род без доказанного вида.",
+      "regionalSources": [
+        "amphRegion"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие жабы (Bufonidae)",
+        "genus": "Жабы (Bufo)",
+        "species": "Серая жаба (Bufo bufo)",
+        "referenceSpecies": "Bufo bufo"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/661ed403125906.avif",
+          "view": "Музейный образец · сухой препарат, боковая проекция",
+          "credit": "Porvoo Museum / FinBIF · http://id.luomus.fi/JA.109234 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/6442502305"
+        },
+        {
+          "file": "amphibians/9d1dfb7c06fb41.avif",
+          "view": "Музейный образец · сухой препарат, вид сверху",
+          "credit": "Porvoo Museum / FinBIF · http://id.luomus.fi/JA.109234 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/6442502305"
+        },
+        {
+          "file": "amphibians/a9858d89d13da5.avif",
+          "view": "Музейный образец · фиксированный препарат в банке",
+          "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 82-8373 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858402459"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-002",
+      "group": "amphibian",
+      "name": "Бурая лягушка (род Rana)",
+      "latin": "Rana sp.",
+      "historicalOrReferenceConcept": "Rana arvalis",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Бесхвостые: бурые лягушки",
+      "priority": "core",
+      "reason": "Два ракурса сухого музейного экземпляра R. arvalis; род Rana, не выводить вид из одного силуэта.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие лягушки (Ranidae)",
+        "genus": "Лягушки (Rana)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Rana arvalis"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/59796b1fa1a88d.webp",
+          "view": "Музейный образец · сухой препарат, боковая проекция",
+          "credit": "Granroth, Janne · Finnish Museum of Natural History (Luomus) · http://id.luomus.fi/KS.MS1786 · кадрировано (этикетка или фон убраны); перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/3440080516"
+        },
+        {
+          "file": "amphibians/31b1e9ffa1d5d4.webp",
+          "view": "Музейный образец · сухой препарат, передняя проекция",
+          "credit": "Granroth, Janne · Finnish Museum of Natural History (Luomus) · http://id.luomus.fi/KS.MS1786 · кадрировано (этикетка или фон убраны); перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/3440080516"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-080",
+      "group": "amphibian",
+      "name": "Бурые лягушки (род Rana)",
+      "latin": "Rana sp.",
+      "historicalOrReferenceConcept": "Rana temporaria",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "",
+      "theme": "Бесхвостые: бурые лягушки",
+      "priority": "core",
+      "reason": "Музейный влажный экземпляр R. temporaria из Франции, несколько ракурсов; у фиксированных препаратов родовой ответ.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие лягушки (Ranidae)",
+        "genus": "Бурые лягушки (Rana)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Rana temporaria"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/49deecff4946e3b7-kz6.webp",
+          "view": "Музейный влажный препарат · Динь, Франция · спинная проекция",
+          "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1920.1.20.190 / GBIF · https://data.nhm.ac.uk/media/6b98386e-b8ed-4019-9abd-fa24b65c1bfb · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1056651570"
+        },
+        {
+          "file": "amphibians/d0d025b824b86464-kz6.webp",
+          "view": "Тот же музейный препарат · брюшная проекция",
+          "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1920.1.20.190 / GBIF · https://data.nhm.ac.uk/media/a4a6b5dc-b5e7-46e0-b224-4d98923fe4e2 · кадрировано; размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1056651570"
+        },
+        {
+          "file": "amphibians/d722ac4985bc2051-kz6.webp",
+          "view": "Тот же музейный препарат · боковая проекция",
+          "credit": "The Trustees of the Natural History Museum, London · NHMUK · 1920.1.20.190 / GBIF · https://data.nhm.ac.uk/media/fe1c612b-246a-4289-98be-cb6b7a2b6ab5 · кадрировано; размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/1056651570"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-012",
+      "group": "amphibian",
+      "name": "Водяная лягушка (род Pelophylax)",
+      "latin": "Pelophylax sp.",
+      "historicalOrReferenceConcept": "Pelophylax ridibundus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "regional-complex-reference",
+      "regionNote": "В области встречаются R/L/E-формы; фото P. ridibundus по каталогу, нужен генетический/морфометрический комплекс для строгого определения.",
+      "theme": "Бесхвостые: зелёные лягушки",
+      "priority": "core",
+      "reason": "Полевые фотографии и общий морфотип Pelophylax; из снимка не выводится вид или гибридность.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy",
+        "greenFrogStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие лягушки (Ranidae)",
+        "genus": "Зелёные лягушки (Pelophylax)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Pelophylax ridibundus"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/75726228c193d3-v66.avif",
+          "view": "Животное в природе · вид сверху",
+          "credit": "Marios Thoma · iNaturalist / GBIF · https://www.inaturalist.org/photos/616861075 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6399055662"
+        },
+        {
+          "file": "amphibians/9a47d7b773adbd-v66.webp",
+          "view": "Животное в природе · второй экземпляр, голова",
+          "credit": "Marios Thoma · iNaturalist / GBIF · https://www.inaturalist.org/photos/616866779 · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6234951363"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-052",
+      "group": "amphibian",
+      "name": "Зелёные лягушки (род Pelophylax)",
+      "latin": "Pelophylax sp.",
+      "historicalOrReferenceConcept": "Pelophylax esculentus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "regional-complex-reference",
+      "regionNote": "Регионально документирован P. esculentus complex, но немецкая фотосерия не доказывает гибридный генотип и не является местным препаратом.",
+      "theme": "Бесхвостые: зелёные лягушки",
+      "priority": "core",
+      "reason": "Другой сравнительный полевой эталон зелёной лягушки, подписанный съедобной; учебный пример ограничения распознавания гибрида.",
+      "regionalSources": [
+        "amphStudy",
+        "greenFrogStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие лягушки (Ranidae)",
+        "genus": "Зелёные лягушки (Pelophylax)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Pelophylax esculentus"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/c17b0c87cb8bc442-kz2.webp",
+          "view": "Полевой экземпляр · водоём, Гамбург",
+          "credit": "Aiwok · Wikimedia Commons · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelophylax_esculentus_1.jpg"
+        },
+        {
+          "file": "amphibians/e94fd96c3b3e4868-kz2.webp",
+          "view": "Полевой экземпляр · общий вид, тот же район",
+          "credit": "Aiwok · Wikimedia Commons · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelophylax_esculentus_2.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-005",
+      "group": "amphibian",
+      "name": "Желтобрюхая жерлянка",
+      "latin": "Bombina variegata",
+      "historicalOrReferenceConcept": "Bombina variegata",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "comparative",
+      "regionNote": "Не утверждается присутствие B. variegata в Самарской области; учебный европейский сравнительный вид.",
+      "theme": "Сравнительные формы: жерлянки и иные отряды",
+      "priority": "comparison",
+      "reason": "Музейный образец желтобрюхой жерлянки; сравнение с краснобрюхой по брюху (при зафиксированном ракурсе отличия ограничены).",
+      "regionalSources": [
+        "amphTax"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Жерлянковые (Bombinatoridae)",
+        "genus": "Жерлянки (Bombina)",
+        "species": "Желтобрюхая жерлянка (Bombina variegata)",
+        "referenceSpecies": "Bombina variegata"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/e989470b034761.webp",
+          "view": "Музейный образец · препарат, боковая проекция",
+          "credit": "Porvoo Museum / FinBIF · http://id.luomus.fi/JA.109215 · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/6442502303"
+        },
+        {
+          "file": "amphibians/52c92c02bb293e.webp",
+          "view": "Музейный образец · препарат, вид сверху",
+          "credit": "Porvoo Museum / FinBIF · http://id.luomus.fi/JA.109215 · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/6442502303"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-009",
+      "group": "amphibian",
+      "name": "Огненная саламандра",
+      "latin": "Salamandra salamandra",
+      "historicalOrReferenceConcept": "Salamandra salamandra",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "comparative",
+      "regionNote": "Огненная саламандра — не региональный вид; сравнительный эталон хвостатых.",
+      "theme": "Сравнительные формы: жерлянки и иные отряды",
+      "priority": "comparison",
+      "reason": "Реальные влажные препараты, отличие наземного хвостатого от тритонов; эффект фиксации на окраску.",
+      "regionalSources": [
+        "amphTax"
+      ],
+      "taxonomy": {
+        "order": "Хвостатые (Caudata)",
+        "family": "Настоящие саламандры (Salamandridae)",
+        "genus": "Саламандры (Salamandra)",
+        "species": "Огненная саламандра (Salamandra salamandra)",
+        "referenceSpecies": "Salamandra salamandra"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/796e76f94c1c54.avif",
+          "view": "Музейный образец · фиксированный препарат, спинная проекция",
+          "credit": "Zoological Research Museum Alexander Koenig / LIB · ZFMK-HERP-036842 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/3770755595"
+        },
+        {
+          "file": "amphibians/9fe67fe05123d7.webp",
+          "view": "Музейный образец · брюшная проекция того же образца",
+          "credit": "Zoological Research Museum Alexander Koenig / LIB · ZFMK-HERP-036842 · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://www.gbif.org/occurrence/3770755595"
+        },
+        {
+          "file": "amphibians/5ddbbf9cff95ec.webp",
+          "view": "Музейный образец · фиксированный препарат в банке, второй экземпляр",
+          "credit": "Vidal Fugardo, Jordi · Museu de Ciències Naturals de Barcelona · MZB 83-0341 · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/858404081"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-004",
+      "group": "amphibian",
+      "name": "Квакша (род Hyla)",
+      "latin": "Hyla sp.",
+      "historicalOrReferenceConcept": "Hyla arborea",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "comparative",
+      "regionNote": "Не утверждается присутствие квакши в Самарской области; сравнительный представитель Anura.",
+      "theme": "Сравнительные формы: жерлянки и иные отряды",
+      "priority": "comparison",
+      "reason": "Высушенный музейный экземпляр квакши, пальцевые диски и общий силуэт; только род.",
+      "regionalSources": [
+        "amphTax"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Квакши (Hylidae)",
+        "genus": "Квакши (Hyla)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Hyla arborea"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/3772201ea09855.avif",
+          "view": "Музейный образец · высушенный экземпляр, вид сверху",
+          "credit": "NTNU University Museum / DigitaltMuseum · VMA011286 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6398495560"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-033",
+      "group": "amphibian",
+      "name": "Водная червяга (отряд Gymnophiona)",
+      "latin": "Gymnophiona",
+      "historicalOrReferenceConcept": "Typhlonectes natans",
+      "defensibleRank": "order",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "comparative",
+      "regionNote": "Червяги отсутствуют в региональной фауне; сравнительный образец третьего отряда земноводных.",
+      "theme": "Сравнительные формы: жерлянки и иные отряды",
+      "priority": "comparison",
+      "reason": "Безногие земноводные: кольца и отсутствие конечностей, аквариумный/полевой образец; только уровень отряда.",
+      "regionalSources": [
+        "amphTax"
+      ],
+      "taxonomy": {
+        "order": "Безногие (Gymnophiona)",
+        "family": "Водные червяги (Typhlonectidae)",
+        "genus": "Водные червяги (Typhlonectes)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Typhlonectes natans"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/9a6dedb7bf5973-v66.avif",
+          "view": "Животное в воде · полевой/аквариумный пример",
+          "credit": "Alan Jeon · iNaturalist / GBIF · 255126911 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/5007074599"
+        },
+        {
+          "file": "amphibians/2af93858f6319e-v66.avif",
+          "view": "Животное в воде · второй ракурс",
+          "credit": "Alan Jeon · iNaturalist / GBIF · 255126911 · размер уменьшен; перекодировано в AVIF для тренажёра",
+          "license": "CC0 1.0",
+          "url": "https://www.gbif.org/occurrence/5007074599"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-055",
+      "group": "amphibian",
+      "name": "Остромордая лягушка",
+      "latin": "Rana arvalis",
+      "historicalOrReferenceConcept": "Rana arvalis",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Другой референс той же выбранной группы; не новая историческая или региональная концепция.",
+      "theme": "Дополнительные ракурсы и стадии",
+      "priority": "supplemental",
+      "reason": "Полевой видовой эталон остромордой лягушки с брачной окраской; пара к музейной amph-002.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие лягушки (Ranidae)",
+        "genus": "Бурые лягушки (Rana)",
+        "species": "Остромордая лягушка (Rana arvalis)",
+        "referenceSpecies": "Rana arvalis"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/66c6f9876d8818bf-kz2.webp",
+          "view": "Полевой экземпляр · Нижняя Саксония, весенняя брачная окраска",
+          "credit": "Christian Fischer · Wikimedia Commons · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:RanaArvalisBlueMale3.jpg"
+        },
+        {
+          "file": "amphibians/dc5f4525009e244e-kz2.webp",
+          "view": "Полевой экземпляр · Швеция, обычная окраска",
+          "credit": "Tanzania · Wikimedia Commons · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Rana_arvalis_in_Sweden.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-056",
+      "group": "amphibian",
+      "name": "Обыкновенный тритон",
+      "latin": "Lissotriton vulgaris",
+      "historicalOrReferenceConcept": "Lissotriton vulgaris",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Другой референс той же выбранной группы; не новая историческая или региональная концепция.",
+      "theme": "Дополнительные ракурсы и стадии",
+      "priority": "supplemental",
+      "reason": "Полевой видовой эталон обыкновенного тритона, брачный наряд; пара к amph-007.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Хвостатые (Caudata)",
+        "family": "Настоящие саламандры (Salamandridae)",
+        "genus": "Малые тритоны (Lissotriton)",
+        "species": "Обыкновенный тритон (Lissotriton vulgaris)",
+        "referenceSpecies": "Lissotriton vulgaris"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/3c0227cc8d2856fa-kz2.webp",
+          "view": "Полевой экземпляр · Нидерланды, брюшно-боковой вид самца",
+          "credit": "Piet Spaans (Viridiflavus); цвет исходного файла скорректировал Togabi · Wikimedia Commons · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 2.5",
+          "url": "https://commons.wikimedia.org/wiki/File:LissotritonVulgarisMaleWater.JPG"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-057",
+      "group": "amphibian",
+      "name": "Травяная лягушка",
+      "latin": "Rana temporaria",
+      "historicalOrReferenceConcept": "Rana temporaria",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Другой референс той же выбранной группы; не новая историческая или региональная концепция.",
+      "theme": "Дополнительные ракурсы и стадии",
+      "priority": "supplemental",
+      "reason": "Полевой видовой эталон травяной лягушки, сравнить с amph-080.",
+      "regionalSources": [
+        "vertebrateCad",
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие лягушки (Ranidae)",
+        "genus": "Бурые лягушки (Rana)",
+        "species": "Травяная лягушка (Rana temporaria)",
+        "referenceSpecies": "Rana temporaria"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/531a0bdbf2222cca-kz2.webp",
+          "view": "Полевой экземпляр · Англия, боковая проекция",
+          "credit": "Francois Jordaan · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/608947858/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6130392296"
+        },
+        {
+          "file": "amphibians/759d1bc6da3a280b-kz2.webp",
+          "view": "Полевой экземпляр · Англия, вид сверху",
+          "credit": "Francois Jordaan · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/608947851/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6130392296"
+        },
+        {
+          "file": "amphibians/509f0b8c02c5064b-kz2.webp",
+          "view": "Полевой экземпляр · Англия, размер относительно руки",
+          "credit": "Francois Jordaan · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/608947861/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6130392296"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-065",
+      "group": "amphibian",
+      "name": "Серая жаба",
+      "latin": "Bufo bufo",
+      "historicalOrReferenceConcept": "Bufo bufo",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Другой референс той же выбранной группы; не новая историческая или региональная концепция.",
+      "theme": "Дополнительные ракурсы и стадии",
+      "priority": "supplemental",
+      "reason": "Полевой видовой эталон серой жабы, сравнить с музейной amph-003.",
+      "regionalSources": [
+        "amphRegion"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие жабы (Bufonidae)",
+        "genus": "Жабы (Bufo)",
+        "species": "Серая жаба (Bufo bufo)",
+        "referenceSpecies": "Bufo bufo"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/43acb3b88976b3a0-kz3.webp",
+          "view": "Полевой экземпляр · Англия, боковая проекция",
+          "credit": "Phill Robinson · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/664603214/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6334139103"
+        },
+        {
+          "file": "amphibians/449a3fe5b4540643-kz3.webp",
+          "view": "Полевой экземпляр · Англия, вид сверху",
+          "credit": "Phill Robinson · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/664604878/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6334139103"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-074",
+      "group": "amphibian",
+      "name": "Зелёная жаба",
+      "latin": "Bufotes viridis",
+      "historicalOrReferenceConcept": "Bufotes viridis",
+      "defensibleRank": "species",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "regional-complex-reference",
+      "regionNote": "Другой референс той же выбранной группы; не новая историческая или региональная концепция.",
+      "theme": "Дополнительные ракурсы и стадии",
+      "priority": "supplemental",
+      "reason": "Немецкий видовой образец B. viridis; сравнить с неопределимой по виду локальной группой, не считать локальной формой.",
+      "regionalSources": [
+        "bufotesTax",
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Настоящие жабы (Bufonidae)",
+        "genus": "Зелёные жабы (Bufotes)",
+        "species": "Зелёная жаба (Bufotes viridis)",
+        "referenceSpecies": "Bufotes viridis"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/d1abebc49de7c7d7-kz4.webp",
+          "view": "Полевой экземпляр · Нижняя Саксония, Германия, боковой вид",
+          "credit": "Dr. Sven Gippner · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/666368459/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6334261531"
+        },
+        {
+          "file": "amphibians/13fea95b1ceff22a-kz4.webp",
+          "view": "Другой полевой экземпляр · Нижняя Саксония, Германия",
+          "credit": "Dr. Sven Gippner · iNaturalist / GBIF · https://inaturalist-open-data.s3.amazonaws.com/photos/666368092/original.jpg · размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6334101070"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-084",
+      "group": "amphibian",
+      "name": "Чесночницы (род Pelobates)",
+      "latin": "Pelobates sp.",
+      "historicalOrReferenceConcept": "Pelobates fuscus",
+      "defensibleRank": "genus",
+      "studyOnly": false,
+      "timedEligible": true,
+      "regionalMatch": "regional-complex-reference",
+      "regionNote": "Другой референс той же выбранной группы; не новая историческая или региональная концепция.",
+      "theme": "Дополнительные ракурсы и стадии",
+      "priority": "supplemental",
+      "reason": "Подлинный музейный влажный ряд развития плюс взрослый P. fuscus; сравнить с amph-006, не местный вид.",
+      "regionalSources": [
+        "pelobatesTax"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Чесночницевые (Pelobatidae)",
+        "genus": "Чесночницы (Pelobates)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Pelobates fuscus"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/c4ea515df303337d-kz6.webp",
+          "view": "Музейный влажный ряд развития · серия личинок и метаморфов",
+          "credit": "Simon Loader · The Trustees of the Natural History Museum, London · NHMUK · 2026.08709 / GBIF · https://data.nhm.ac.uk/media/df127c34-89d7-4dac-8309-6389a13c3789 · кадрировано; размер уменьшен; перекодировано в WebP",
+          "license": "CC BY 4.0",
+          "url": "https://www.gbif.org/occurrence/6540017605"
+        },
+        {
+          "file": "amphibians/9da5358943cf4515-kz6.webp",
+          "view": "Полевой взрослый самец · Нижняя Саксония, Германия · брюшко и подошвы",
+          "credit": "Christian Fischer · Wikimedia Commons · размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:PelobatesFuscusVentral.jpg"
+        }
+      ]
+    },
+    {
+      "stationId": "amph-090",
+      "group": "amphibian",
+      "name": "Жерлянки (род Bombina)",
+      "latin": "Bombina sp.",
+      "historicalOrReferenceConcept": "Bombina bombina",
+      "defensibleRank": "genus",
+      "studyOnly": true,
+      "timedEligible": false,
+      "regionalMatch": "documented-taxon",
+      "regionNote": "Другой референс той же выбранной группы; не новая историческая или региональная концепция.",
+      "theme": "Дополнительные ракурсы и стадии",
+      "priority": "supplemental",
+      "reason": "Музейный влажный референс жерлянок с личинками; studyOnly, не включать в контрольную.",
+      "regionalSources": [
+        "amphStudy"
+      ],
+      "taxonomy": {
+        "order": "Бесхвостые (Anura)",
+        "family": "Жерлянковые (Bombinatoridae)",
+        "genus": "Жерлянки (Bombina)",
+        "species": "Вид не определяется однозначно",
+        "referenceSpecies": "Bombina bombina"
+      },
+      "photoProvenance": [
+        {
+          "file": "amphibians/2319490afc1c20e5-kz7.webp",
+          "view": "Музейная влажная экспозиция · две взрослые особи и две личинки · обе поверхности",
+          "credit": "Emőke Dénes · Cambridge University Museum of Zoology · Wikimedia Commons · кадрировано; размер уменьшен; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Ke_-_Bombina_bombina_-_1.jpg"
+        }
+      ]
+    }
+  ],
+  "uiNotes": [
+    "Не раскрывать entries.name/latin/taxonomy/why/фото-кредиты до отправки ответа в слепом варианте. Показывать только режим, количество, типологию раунда.",
+    "При выборе контрольной соблюдать обычное ограничение studyOnly и активные экзаменационные правила. Региональность не повышает допустимый ранг определения.",
+    "Добавление фильтра не создаёт задач, видов или фотографий и не изменяет историю."
+  ]
+}

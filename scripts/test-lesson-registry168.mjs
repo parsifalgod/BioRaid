@@ -1,0 +1,11 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const root=new URL('../',import.meta.url),h=fs.readFileSync(new URL('source/base.html',root),'utf8'),w=fs.readFileSync(new URL('worker/index.js',root),'utf8');
+const clip=(a,b)=>{const i=h.indexOf(a),j=h.indexOf(b,i);assert(i>=0&&j>i);return h.slice(i,j)};
+const context={safe:String,chart:()=>'<svg/>',fmt:String,document:{addEventListener:()=>{}}};
+vm.runInNewContext(clip('const course=[],chapters=[];','// Separate lesson progress')+'\nthis.courseKeys=course.map(x=>x.key)',context);
+const keysStart=w.indexOf('const LESSON_KEYS=')+'const LESSON_KEYS='.length;assert(keysStart>'const LESSON_KEYS='.length);
+const serverKeys=JSON.parse(w.slice(keysStart,w.indexOf(';',keysStart)));
+assert.equal(new Set(serverKeys).size,serverKeys.length);
+assert.deepEqual([...context.courseKeys].sort(),serverKeys.sort(),'all lesson IDs in browser must be recognized in cloud progress');
+for(const id of ['inv-silk-geometry167','botany-root-barrier167','micro-chemo-feedback167'])assert(serverKeys.includes(id));
+console.log('PASS client course and server progress registry are identical: '+serverKeys.length+' lesson IDs (single and double quoted source declarations).');

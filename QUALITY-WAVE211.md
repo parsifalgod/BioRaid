@@ -1,0 +1,5 @@
+# Wave 211 — authentic mechanisms across microbiology, molecular biology and invertebrates
+- Nakane eLife 73405: light-controlled phototaxis, real TEM, kymographs, c-di-GMP and pilus trajectories; exact source and actual figure numbering, contradictions in prose/caption transparently noted. 6 fields, 4 timed B, camp.
+- Veltri eLife 76038: NGD vs COMD RNA decay, genuine northern blots, ribosome profiles and exact data, conditional kinetic model; 6 fields, four timed (1 independently A), camp.
+- Hughes PLOS e41243/Ziegler PLOS e37520: true sea-urchin specimens/SEM, separate CT/MRI species, diet and prey-opening graphs; conditional mixture threshold with honest time/graph limits and notation discrepancy handled. 5 fields, 4 timed B, camp; old weak version archived.
+UI: plant camp shortcut now reports actual lesson count, quick access to latest 48 active tasks, verified data collection count excludes retired tasks. All photos original/adapted CC licensed, panel links and independent scientific checks.

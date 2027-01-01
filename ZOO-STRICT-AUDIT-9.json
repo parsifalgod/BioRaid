@@ -1,0 +1,802 @@
+{
+  "title": "Независимая видовая QA-выборка wave9",
+  "sampleSize": 25,
+  "imageCount": 53,
+  "recommendedGenusOnly": [
+    "zoo-b18",
+    "zoo-b19",
+    "zoo-b247",
+    "zoo-b271",
+    "zoo-b385"
+  ],
+  "directPreSubmitLeaks": [
+    "zoo-b18",
+    "zoo-b318"
+  ],
+  "patternCounts": {
+    "traits": [
+      {
+        "nOptions": 6,
+        "nTrue": 4,
+        "stations": 12
+      },
+      {
+        "nOptions": 6,
+        "nTrue": 3,
+        "stations": 6
+      },
+      {
+        "nOptions": 5,
+        "nTrue": 3,
+        "stations": 7
+      }
+    ],
+    "features": [
+      {
+        "nOptions": 4,
+        "nTrue": 2,
+        "stations": 4
+      },
+      {
+        "nOptions": 4,
+        "nTrue": 3,
+        "stations": 13
+      },
+      {
+        "nOptions": 5,
+        "nTrue": 4,
+        "stations": 5
+      },
+      {
+        "nOptions": 5,
+        "nTrue": 2,
+        "stations": 1
+      },
+      {
+        "nOptions": 5,
+        "nTrue": 3,
+        "stations": 2
+      }
+    ]
+  },
+  "featurePattern1101": 8,
+  "versionPolicy": "Не применять suggestedChanges к существующему ID. В случае нового оценивания — сохранить прежний ID/ключ в архиве, новая revisionOf версия с корректными полями; смена exam eligibility без смены истории возможна как временная мера.",
+  "uiRecommendation": "worker/zoo-ui.js renderChoiceGroup: перемешивать только порядок отображения пар (item, исходный индекс), сохраняя исходный value=i и проверку grade/drafts. Не переставлять массив traits/features у старого ID. Новый порядок должен быть стабильным в пределах попытки и review. Группу features можно показывать после фиксации таксономии либо убрать таксон-слова в новых версиях. Не исключать все атипичные числа: на новых версиях добавить независимые правдоподобные ложные пункты; не делать равное число верных во всех заданиях.",
+  "rows": [
+    {
+      "id": "zoo-b18",
+      "latin": "Cyanistes caeruleus",
+      "scope": "genus-only",
+      "severity": "P0",
+      "visibleEvidence": "Оба кадра показывают жёлтый низ и голубоватый участок крыла; лицо частично затенено или закрыто старой маской, голубая макушка не показана убедительно.",
+      "issue": "features[0] напрямую содержит «Лазоревку», латинские Parus и Cyanistes; открыто до ответа. Видовое подтверждение слабее, чем в хорошо видимом взрослом наряде.",
+      "recommendation": "Архивировать старый ID при выпуске версии -v2; genus-only до добавления чёткого профиля/верха головы и крыла. Не считать строгим историческим охватом до замены. Новый текст без названия вида.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 0,
+          "label": "Вне размножения может кормиться семенами и мелкими беспозвоночными",
+          "correct": true,
+          "explanation": "Пища разнообразна; в холодное время возрастает роль растительных кормов."
+        }
+      ],
+      "scopeNote": "Точный вид в каталоге, но на фото уверенно род Cyanistes; голубую макушку и рисунок лица затруднительно оценить. Род засчитывается, видовой экзамен не используется. ",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/blue-tit",
+        "https://www.bto.org/learn/about-birds/birdfacts/about-birdfacts/identification",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.131342_1_-_Parus_caeruleus_satunini_(Zarudny,_1908)_-_Paridae_-_bird_skin_specimen.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.131342_2_-_Parus_caeruleus_satunini_(Zarudny,_1908)_-_Paridae_-_bird_skin_specimen.jpeg"
+      ],
+      "originalPatterns": {
+        "traits": "011011",
+        "features": "1001"
+      }
+    },
+    {
+      "id": "zoo-b19",
+      "latin": "Turdus philomelos",
+      "scope": "genus-only",
+      "severity": "P1",
+      "visibleEvidence": "Один наклонный кадр: бурый верх, светлый низ с пестринами, хвост; заметна лишь часть пятен.",
+      "issue": "Тёмные пятна сами по себе не отделяют Turdus philomelos от T. viscivorus; нет шкалы, чистого брюшного вида, подкрылья. traits[0] «хвост ... без развитого хохла» смешивает несвязанные части.",
+      "recommendation": "Будущая версия genus-only, старый ключ в архив; для species-level поиск взрослого чучела с фронтальным низом и шкалой, сравнением острых каплевидных пятен и размеров. Не требовать угадывать вид.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "Хвост не образует глубокой вилки",
+          "correct": true,
+          "explanation": "На изображении различим хвост дрозда, а не ласточки."
+        }
+      ],
+      "scopeNote": "Форма пятен и размеры не подтверждены несколькими ракурсами; род Turdus правильный.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/skills/bird-identification/videos/thrushes-song-and-mistle",
+        "https://www.bto.org/sites/default/files/u23/downloads/pdfs/factsheet_thrushes.pdf#page=2",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.103148_-_Turdus_philomelos_philomelos_Brehm,_1831_-_Turdidae_-_bird_skin_specimen.jpeg"
+      ],
+      "originalPatterns": {
+        "traits": "111010",
+        "features": "1110"
+      }
+    },
+    {
+      "id": "zoo-b109",
+      "latin": "Pyrrhula pyrrhula",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Чучело яркого взрослого самца: чёрная шапочка, короткий массивный клюв, серый верх, оранжево-красный низ.",
+      "issue": "Самца нельзя автоматически распространить на самок. traits[3] спрашивает невидимое надхвостье, причём красный цвет — ложный; traits[1]/[2] — зеркальные альтернативы.",
+      "recommendation": "Сохранить strict. В будущей редакции заменить невидимый признак независимым ложным видимым признаком, указать возраст/пол только в разборе.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 3,
+          "label": "Светлая грудь с густыми продольными штрихами",
+          "correct": false,
+          "explanation": "На ярком самце поле груди практически однотонное."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/bullfinch",
+        "https://www.gbif.org/occurrence/1802522720"
+      ],
+      "originalPatterns": {
+        "traits": "110010",
+        "features": "1001"
+      }
+    },
+    {
+      "id": "zoo-b110",
+      "latin": "Carduelis carduelis",
+      "scope": "species",
+      "severity": "P1",
+      "visibleEvidence": "Красная маска, чёрно-белая голова, яркая жёлтая перевязь чёрного крыла; ноги частично закрыты проволокой.",
+      "issue": "traits[2] про перепончатые лапы не проверяется уверенно на этом кадре. features[0]/[1] почти синонимичны (извлекает семена из корзинок и добывает семена сложноцветных). Часть этикетки видна около маски, нет подтверждённого имени.",
+      "recommendation": "Strict сохранить. В версии -v2 заменить одно дублирование и невидимые лапы. Отдельно расширить маску бирки только по полигону, не на птицу. Не определять пол по оттенку маски.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 2,
+          "label": "Голова имеет равномерный серо-бурый рисунок без красной маски",
+          "correct": false,
+          "explanation": "Красное, белое и чёрное распределены на лице и голове."
+        },
+        {
+          "group": "features",
+          "index": 1,
+          "label": "Вне гнездового сезона может кормиться в группах на семеноносных травянистых растениях",
+          "correct": true,
+          "explanation": "Щеглы часто собираются в кормовые стаи."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/goldfinch",
+        "https://www.bto.org/sites/default/files/shared_documents/ringing/associated_files/goldfinch-sexing-guide.pdf",
+        "https://www.gbif.org/occurrence/2570358097"
+      ],
+      "originalPatterns": {
+        "traits": "110101",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b247",
+      "latin": "Phoenicurus phoenicurus",
+      "scope": "genus-only",
+      "severity": "P1",
+      "visibleEvidence": "Мужская тушка серо-верхняя, тёмное горло, рыжая грудь и хвост; тусклая третья птица с рыжим хвостом. На 1300px профиле белое круглое поле является наполнителем глазницы, белый лоб не различим.",
+      "issue": "Полезный видовой маркер белого лба отсутствует на данном кадре; восточные формы P. ochruros с оранжевым низом и гибриды могут перекрываться. traits[3] составное: «вся грудь чёрная, светлый лоб отсутствует»; вторая часть фактически необозрима.",
+      "recommendation": "Будущий genus-only или новый снимок с отчётливо видимым белым налобным полем, серым верхом и хвостом; не приписывать белый лоб глазу. Сохранить старые ответы.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 3,
+          "label": "У яркого экземпляра вся грудь однотонно серо-чёрная, рыжего поля нет",
+          "correct": false,
+          "explanation": "Рыже-оранжевый участок груди на двух ракурсах заметен."
+        }
+      ],
+      "scopeNote": "Белый лоб, необходимый для уверенного отличия от ряда близких форм, не подтверждается этим ракурсом. Род Phoenicurus засчитывается.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=130856",
+        "https://prod.hintermannweber.ch/volumes/documents/Identification-and-temporal-distribution-of-hybrid-redstarts-and-Eastern-Black-Redstart-in-Europe.pdf",
+        "https://www.bto.org/learn/about-birds/birdfacts/redstart",
+        "https://www.gbif.org/occurrence/3352979343",
+        "https://www.gbif.org/occurrence/2570356652"
+      ],
+      "originalPatterns": {
+        "traits": "01101",
+        "features": "1100"
+      }
+    },
+    {
+      "id": "zoo-b248",
+      "latin": "Spinus spinus",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Мужской экземпляр с чёрным теменем, жёлтыми отметинами крыла и стройным коническим клювом; вторые экземпляры пёстрые и менее яркие.",
+      "issue": "traits[1] перегружен несколькими независимыми отрицаниями. features[0] про животный корм птенцов подтверждён как возможный, но не основной и чрезмерно общий.",
+      "recommendation": "Сохранить strict; сделать один отрицательный признак на одно наблюдение, не смешивать клюв и рисунок крыла.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 1,
+          "label": "Сложенное крыло основного экземпляра лишено жёлтых отметин",
+          "correct": false,
+          "explanation": "Жёлтые участки крыла отчётливо видимы."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/siskin",
+        "https://www.gbif.org/occurrence/2570356125",
+        "https://www.gbif.org/occurrence/3352984346",
+        "https://www.gbif.org/occurrence/858408079"
+      ],
+      "originalPatterns": {
+        "traits": "100111",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b249",
+      "latin": "Turdus pilaris",
+      "scope": "species",
+      "severity": "P1",
+      "visibleEvidence": "В профиль сероватая голова и каштановые плечи, брюшной вид показывает рыжевато-охристую пёструю грудь, беловатый низ и тёмный хвост.",
+      "issue": "traits[2] и [3] практически повторяют друг друга. traits[0] объединяет голову и надхвостье, а полноценного спинного ракурса нет.",
+      "recommendation": "Strict сохранить. Сузить [0] до видимой головы, разделить [1]/[3] на цвет спины и хвоста, убрать повторение пестрин; исторически вид хорошо определяется.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "Голова заметно серее каштановой области спины",
+          "correct": true,
+          "explanation": "В профиль виден контраст серой головы и бурой спины."
+        },
+        {
+          "group": "traits",
+          "index": 1,
+          "label": "Спина имеет каштаново-бурый оттенок",
+          "correct": true,
+          "explanation": "В боковом ракурсе виден цвет плечевых перьев."
+        },
+        {
+          "group": "traits",
+          "index": 3,
+          "label": "Хвост значительно темнее каштановой спины",
+          "correct": true,
+          "explanation": "На обоих ракурсах рулевые тёмные."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/fieldfare",
+        "https://www.bto.org/learn/skills/bird-identification/videos/redwing-and-fieldfare",
+        "https://www.gbif.org/occurrence/3400945304"
+      ],
+      "originalPatterns": {
+        "traits": "111100",
+        "features": "1100"
+      }
+    },
+    {
+      "id": "zoo-b250",
+      "latin": "Turdus iliacus",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Два чучела: очень широкая светлая бровь, контрастные рыжие бока, пятнистый низ, бурый верх.",
+      "issue": "Диагноз сильный; traits[1] и [0] — зеркальные формулировки брови, что позволяет решить пару без второй независимой проверки.",
+      "recommendation": "Сохранить strict; будущая версия заменить [0] близким, но отличным ложным признаком.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "По всему переднему краю шеи имеется широкий сплошной белый полумесяц",
+          "correct": false,
+          "explanation": "Такой полумесяц характерен белозобому дрозду, а здесь бровь и пестрины."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/redwing",
+        "https://www.bto.org/learn/skills/bird-identification/videos/redwing-and-fieldfare",
+        "https://www.gbif.org/occurrence/1810014531",
+        "https://www.gbif.org/occurrence/1810016476"
+      ],
+      "originalPatterns": {
+        "traits": "010111",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b265",
+      "latin": "Oriolus oriolus",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Яркий самец жёлтый с чёрными крыльями/хвостом, без широкой затылочной маски; другой экземпляр зеленоватый со штрихами низа.",
+      "issue": "features[4] «плодоядность означает обязательную зависимость от водоёмов» слишком абсурдный дистрактор без биологического анализа. traits[0]/[4] зеркально дублируют цвет крыла.",
+      "recommendation": "Strict сохранить. Предложить научно правдоподобный отрицательный признак экологии, не дублировать цвет.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 4,
+          "label": "Гнездо представляет собой глубокую камеру, выдолбленную в стволе",
+          "correct": false,
+          "explanation": "Гнездо подвешено в развилке ветвей; иволга не выдалбливает дупло."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/golden-oriole",
+        "https://www.gbif.org/occurrence/2434183677",
+        "https://www.gbif.org/occurrence/858397142"
+      ],
+      "originalPatterns": {
+        "traits": "101001",
+        "features": "11110"
+      }
+    },
+    {
+      "id": "zoo-b271",
+      "latin": "Chloris chloris",
+      "scope": "genus-only",
+      "severity": "P1",
+      "visibleEvidence": "Два выцветших небольших чучела: зеленовато-бурый фон, желтоватые поля крыла, конический клюв. Полноценный рисунок наружных маховых, хвоста и серого профиля головы плохо различим.",
+      "issue": "Хорошо узнаваема европейская зеленушка в типичном наряде, но по этим тусклым снимкам не исключаются C. sinica / другие восточные Chloris без уточнения географии и полноценного крыла.",
+      "recommendation": "Будущий genus-only в экзамене или добавить взрослый диагностичный экземпляр европейского происхождения с крылом и хвостом. В учебной версии допустимо каталожное имя; не выдавать документ за видимый признак.",
+      "proposedChanges": [],
+      "scopeNote": "Точный вид подтверждён музейным каталогом. Для отличения близких зеленушек по фото недостаточно деталей крыла и яркого видового контраста; род Chloris засчитывается.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/greenfinch",
+        "https://www.gbif.org/occurrence/1810020216",
+        "https://www.gbif.org/occurrence/1810026716"
+      ],
+      "originalPatterns": {
+        "traits": "110010",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b272",
+      "latin": "Saxicola rubetra",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Яркий и бледный чеканы с отчётливыми белыми бровями; охристый низ и светлая отметина крыла. Бирки физически перекрывают часть ног/брюха.",
+      "issue": "Два отрицательных features[0]/[3] построены как абсолюты «всегда» и дают подсказки к выбору. Но диагноз лугового чекана надёжный по совместной морфологии двух препаратов.",
+      "recommendation": "Strict сохранить. Заменить одну абсолютную формулировку на конкретную экологическую гипотезу, оставить только видимые признаки.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 0,
+          "label": "На зимовке кормится главным образом твёрдыми семенами, собранными непосредственно из крупных сухих шишек",
+          "correct": false,
+          "explanation": "Чекан преимущественно питается мелкими беспозвоночными."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/whinchat",
+        "https://digitaltmuseum.se/0210216559258/",
+        "https://digitaltmuseum.se/0210216559260/"
+      ],
+      "originalPatterns": {
+        "traits": "01110",
+        "features": "00101"
+      }
+    },
+    {
+      "id": "zoo-b273",
+      "latin": "Prunella modularis",
+      "scope": "species",
+      "severity": "P1",
+      "visibleEvidence": "На чучеле и тушке тонкий клюв, серо-светлая голова/грудь и буро-полосатая спина. Нет чёрного горла или яркой брови других завирушек.",
+      "issue": "traits[1] и [3] частично перекрываются. features[1]/[2] проверяют полиандрию дважды как утверждение и логическое отрицание.",
+      "recommendation": "Strict сохранить. Заменить [2] независимым утверждением о питании птенцов; при пересмотре увеличить разнообразие паттернов.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 2,
+          "label": "Основу рациона гнездовых птенцов составляют твёрдые семена",
+          "correct": false,
+          "explanation": "Птенцы получают прежде всего мягких беспозвоночных."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/dunnock",
+        "https://www.gbif.org/occurrence/1810024619",
+        "https://www.gbif.org/occurrence/2570356880"
+      ],
+      "originalPatterns": {
+        "traits": "110101",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b274",
+      "latin": "Motacilla cinerea",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Длинный хвост, серая спина, жёлтый низ в одной тушке; другой препарат показывает более тусклый наряд и длинные рулевые. Сочетание отличает от M. flava.",
+      "issue": "traits[1] «На живом виде ожидаем...» не наблюдательный язык; [4] почти прямое отрицание. Указать, что видовой критерий — сочетание, а не жёлтый цвет сам по себе.",
+      "recommendation": "Strict сохранить. В следующей версии переписать два зеркальных признака, используя независимый рисунок головы/передней части корпуса.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 1,
+          "label": "Хвост заметно выступает за конец сложенного крыла",
+          "correct": true,
+          "explanation": "У обеих птиц видны сравнительно длинные рулевые."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/grey-wagtail",
+        "https://www.gbif.org/occurrence/2570357083",
+        "https://www.gbif.org/occurrence/858407553"
+      ],
+      "originalPatterns": {
+        "traits": "011101",
+        "features": "01101"
+      }
+    },
+    {
+      "id": "zoo-b275",
+      "latin": "Sylvia atricapilla",
+      "scope": "species",
+      "severity": "OK",
+      "visibleEvidence": "Два чучела с однотонным низом и чёткими тёмной и каштановой шапочками; типичный взрослый половой контраст.",
+      "issue": "Прямой подсказки в labels нет, различающие признаки видны. Пол и возраст следует объяснять осторожно: молодые тоже с коричневой шапочкой.",
+      "recommendation": "Сохранить strict; в разборе указать, что без информации об возрасте коричневый цвет не доказывает самку.",
+      "proposedChanges": [],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/blackcap",
+        "https://www.gbif.org/occurrence/1810024050",
+        "https://www.gbif.org/occurrence/1810017765"
+      ],
+      "originalPatterns": {
+        "traits": "011001",
+        "features": "0111"
+      }
+    },
+    {
+      "id": "zoo-b310",
+      "latin": "Lophophanes cristatus",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Два чучела с заострённым контрастным хохлом, характерным лицевым рисунком и коротким клювом.",
+      "issue": "traits[0] зеркально отрицает [3]. features: 4 из 5 правильны, единственный ложный начинается абсолютом «всегда».",
+      "recommendation": "Strict сохранить. В версии улучшить независимость признаков и добавить ложный, но правдоподобный признак, без смены старых ключей.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "На затылке отдельное круглое белое пятно на сплошном чёрном фоне, как у московки",
+          "correct": false,
+          "explanation": "У хохлатой синицы вместо этого характерные полосы лица и хохол."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/coal-tit",
+        "https://www.gbif.org/occurrence/2570356535",
+        "https://www.gbif.org/occurrence/858407621"
+      ],
+      "originalPatterns": {
+        "traits": "01110",
+        "features": "11110"
+      }
+    },
+    {
+      "id": "zoo-b311",
+      "latin": "Periparus ater",
+      "scope": "species",
+      "severity": "OK",
+      "visibleEvidence": "Спинная Naturalis-тушка показывает белое пятно затылка, боковая — светлые щёки, чёрную шапочку и светлые отметины крыла; дополнительное чучело анфас.",
+      "issue": "Ключевые черты действительно видимы, в том числе затылочный маркер, которому не следует приравнивать белый наполнитель глазницы.",
+      "recommendation": "Strict сохранить. Использовать текущие несколько ракурсов как эталон качества для других синицевых.",
+      "proposedChanges": [],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/coal-tit",
+        "https://www.gbif.org/occurrence/2434114034",
+        "https://digitaltmuseum.se/0210216559070/"
+      ],
+      "originalPatterns": {
+        "traits": "001101",
+        "features": "0111"
+      }
+    },
+    {
+      "id": "zoo-b317",
+      "latin": "Fringilla montifringilla",
+      "scope": "species",
+      "severity": "P1",
+      "visibleEvidence": "Яркий самец в парном чучеле: тёмная голова, оранжевые грудь и плечи, беловатый низ, белые отметины крыла; второй экземпляр тусклее.",
+      "issue": "На парном чучеле остаётся вторая вертикальная рукописная бирка под правой птицей. В аудиторском повороте прочитаны цифры промеров, не уверенно таксон; прямой утечки вида не доказано. Большая часть фона — подставка.",
+      "recommendation": "Strict сохранить. Заново обрезать кадр вокруг двух птиц, убрав нижнюю выступающую бирку/недоступные промеры. Не закрывать ноги; разбор по возрасту/полу без предположений.",
+      "proposedChanges": [],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/brambling",
+        "https://www.gbif.org/occurrence/1810025778",
+        "https://www.gbif.org/occurrence/3400952303"
+      ],
+      "originalPatterns": {
+        "traits": "110110",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b318",
+      "latin": "Linaria cannabina",
+      "scope": "species",
+      "severity": "P0",
+      "visibleEvidence": "Яркая тушка: красноватая грудь, бурый верх, умеренный клюв, тёмные маховые со светлыми краями; второй менее яркий экземпляр.",
+      "issue": "features[0] прямо называет «коноплянки», показывается до таксономии; биологическая информация превращается в выдачу ответа. features[0]/[4] частично дублируются.",
+      "recommendation": "Strict сохранить, но немедленно исключить из честного нового экзамена до версии -v2, где биология описана без названия таксона. Старый ключ и старые ответы оставить архивными.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 0,
+          "label": "Самка обычно строит чашевидное гнездо с растительным материалом и мягкой выстилкой",
+          "correct": true,
+          "explanation": "Гнездо — открытая чаша; эта морфология не называет таксон."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.bto.org/learn/about-birds/birdfacts/linnet",
+        "https://www.gbif.org/occurrence/2570357384",
+        "https://www.gbif.org/occurrence/2570357380"
+      ],
+      "originalPatterns": {
+        "traits": "01101",
+        "features": "10101"
+      }
+    },
+    {
+      "id": "zoo-b320",
+      "latin": "Acanthis flammea",
+      "scope": "species",
+      "severity": "P1",
+      "visibleEvidence": "На NMR-тушке видны маленький жёлтоватый клюв, красный налоб, штрихи низа и отсутствие большой красной маски щегла; второе чучело демонстрирует красную макушку.",
+      "issue": "Старые границы Acanthis flammea/cabaret/hornemanni не равны современной концепции AviList. Нельзя считать морфотипы тремя отдельными историческими концептами. features[2] и [4] частично повторяют кормовую специализацию.",
+      "recommendation": "Strict сохранить на актуальном широко объединённом концепте; указать, что визуальный диагноз не доказывает прежнюю узкую форму и не даёт тройного охвата. В новой редакции одна экологическая характеристика независимо от размера клюва.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 4,
+          "label": "В северных районах может размножаться в низких кустарниковых сообществах",
+          "correct": true,
+          "explanation": "Чечётки заселяют бореальные леса и кустарниковую тундру."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.nature.com/articles/s41467-021-27173-z",
+        "https://www.avilist.org/avilist-published/",
+        "https://www.bto.org/learn/about-birds/birdfacts/redpoll",
+        "https://www.gbif.org/occurrence/2570357392",
+        "https://www.gbif.org/occurrence/1810020351"
+      ],
+      "originalPatterns": {
+        "traits": "01110",
+        "features": "11101"
+      }
+    },
+    {
+      "id": "zoo-b325",
+      "latin": "Emberiza bruniceps",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Взрослый самец с каштановой головой и контрастно жёлтым низом, два ракурса одной тушки плюс отдельное чучело.",
+      "issue": "Схожая E. melanocephala у яркого типичного самца черноголовая; гибридные формы возможны. features[2] «Никогда не строит собственного гнезда» слишком очевиден.",
+      "recommendation": "Strict сохранить для представленного яркого морфотипа, не переносить диагноз на самок/гибридных птиц; в новой редакции ложный признак конкретнее.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 2,
+          "label": "Для строительства гнезда обязательно выбирает только глубокие дупла стволов",
+          "correct": false,
+          "explanation": "Обычны гнёзда-чаши среди низкой кустовой растительности."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/1802522810",
+        "https://www.gbif.org/occurrence/2434167409"
+      ],
+      "originalPatterns": {
+        "traits": "101110",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b326",
+      "latin": "Emberiza cia",
+      "scope": "species",
+      "severity": "P2",
+      "visibleEvidence": "Два чучела с полосатой головой, одно сероватое, другое выцветшее; тушка показывает серую голову и рыжие участки нижней стороны. Совместное сочетание соответствует типичному E. cia.",
+      "issue": "features[2] про возраст/состояние пера — мета-утверждение о диагнозе, а не собственно биология. При сравнении азиатских E. godlewskii нужно учитывать интенсивность полос и тёплого низа; старый цвет не универсален.",
+      "recommendation": "Strict сохранить для показанной совокупности; обновить объяснение на полосы по сторонам темени, через глаз и под щекой и сизую грудь/охристый низ. Биологический дистрактор может быть более содержательным.",
+      "proposedChanges": [
+        {
+          "group": "features",
+          "index": 2,
+          "label": "Вне размножения рацион может смещаться к семенам растений",
+          "correct": true,
+          "explanation": "Для овсянок нормальна сезонная смена долей семян и беспозвоночных."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?epi=207&id=131054",
+        "https://www.gbif.org/occurrence/858407660",
+        "https://www.gbif.org/occurrence/858407661",
+        "https://www.gbif.org/occurrence/2434152437"
+      ],
+      "originalPatterns": {
+        "traits": "10101",
+        "features": "10111"
+      }
+    },
+    {
+      "id": "zoo-b329",
+      "latin": "Phoenicurus ochruros",
+      "scope": "species",
+      "severity": "P1",
+      "visibleEvidence": "Тёмно-серый мужчина с очень тёмным лицом/грудью и рыжим хвостом; тусклый второй экземпляр. Сочетание лучше подходит европейской чернушке, чем обычной горихвостке.",
+      "issue": "traits[0] и [2] в значительной части повторяют рыжий хвост; окраска самки сама по себе вид не доказывает. В азиатских формах горихвосток и гибридах бывают промежуточные признаки.",
+      "recommendation": "Strict сохранить только по яркому взрослому экземпляру, не по тусклому. В новой версии убрать дублирование; уточнить, что отличие имеет смысл для сочетания признаков, не для пола и рода вообще.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "На сложенном крыле яркой тушки имеется широкая чисто белая прямоугольная панель",
+          "correct": false,
+          "explanation": "На этой тушке заметны более светлые края пера, но не широкое чисто белое поле. Выраженность панели зависит от возраста и формы."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=130855",
+        "https://prod.hintermannweber.ch/volumes/documents/Identification-and-temporal-distribution-of-hybrid-redstarts-and-Eastern-Black-Redstart-in-Europe.pdf",
+        "https://www.gbif.org/occurrence/2570370217",
+        "https://www.gbif.org/occurrence/2433937671"
+      ],
+      "originalPatterns": {
+        "traits": "111001",
+        "features": "1110"
+      }
+    },
+    {
+      "id": "zoo-b376",
+      "latin": "Turdus ruficollis",
+      "scope": "species",
+      "severity": "P1",
+      "visibleEvidence": "Два ракурса одного музейного экземпляра: рыжее горло и передний участок низа, заметно более белое брюшко, рыжеватые рулевые без широкой ржавой полосатости крыла.",
+      "issue": "Исторический «темнозобый дрозд» T. ruficollis в Кузнецове был шире современной номинальной краснозобой формы. Нельзя отдельно начислить исторический охват чернозобой форме без проверки исторического концепта. traits[0] «нет крупного хохла» низкоинформативен.",
+      "recommendation": "Strict сохранить как морфологически подтверждённый номинальный краснозобый и ровно один исторический концепт. В будущей версии вместо отсутствия хохла спросить о рисунке кроющих крыла; не складывать с T. atrogularis как новый исторический вид.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 0,
+          "label": "Спинной ракурс показывает в основном бурые кроющие крыла, а не широкие рыжие каёмки всех кроющих",
+          "correct": true,
+          "explanation": "На боковом ракурсе крыло относительно однотонное; это помогает отличать рыжего дрозда Науманна."
+        }
+      ],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2434114683"
+      ],
+      "originalPatterns": {
+        "traits": "111001",
+        "features": "1110"
+      }
+    },
+    {
+      "id": "zoo-b378",
+      "latin": "Ficedula mugimaki",
+      "scope": "species",
+      "severity": "OK",
+      "visibleEvidence": "Полноразмерное изображение: чёрный верх, белый участок именно позади светлого наполнителя глазницы, белое крыло, оранжевая грудь; второй ракурс подтверждает оранжевый низ.",
+      "issue": "Признаки соответствуют яркому самцу, достаточны в комплексе. Не путать круглую вставку глазницы с белой отметиной позади глаза; светлая полоска пера действительно видна отдельно.",
+      "recommendation": "Strict сохранить; в разборе явно указать, что «позади глаза» относится к перьевой отметине, не к музейной вставке.",
+      "proposedChanges": [],
+      "scopeNote": null,
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://www.gbif.org/occurrence/2434200467"
+      ],
+      "originalPatterns": {
+        "traits": "010011",
+        "features": "1101"
+      }
+    },
+    {
+      "id": "zoo-b385",
+      "latin": "Passer hispaniolensis",
+      "scope": "genus-only",
+      "severity": "P1",
+      "visibleEvidence": "Тёмно-каштановое темя, тёмный верх груди и светлая щека у яркой тушки; другой экземпляр тусклый. В оригинальном размере 510px крупная прямоугольная маска закрывает нижнюю грудь и значимую часть боков.",
+      "issue": "traits[4] требует видимых боковых продольных пестрин — большая часть реально скрыта маской. В Иберийской зоне известны промежуточные Passer hispaniolensis × domesticus; самки близки. Нельзя доказывать вид одним чёрным пятном горла и коричневым теменем.",
+      "recommendation": "Future genus-only, либо более качественный взрослый самец с чётким видом испещрённой нижней груди/боков. Не заменять старый ключ без версии. Установить контекст «два разных экземпляра» без называния самки как доказательства вида.",
+      "proposedChanges": [
+        {
+          "group": "traits",
+          "index": 4,
+          "label": "У яркой тушки видна тёмная область горла и верхней части груди",
+          "correct": true,
+          "explanation": "Верх груди виден; нижние бока перекрыты биркой и не могут считаться наблюдаемым признаком."
+        }
+      ],
+      "scopeNote": "На фото не полностью различимы боковые пестрины и нижняя грудь. Вид подтверждён музейным каталогом, но близких воробьёв и промежуточные наряды исключить нельзя; род Passer засчитывается.",
+      "sources": [
+        "https://djvu.online/file/Rpusx662FHi9B",
+        "https://www.avilist.org/checklist/v2026/",
+        "https://ardeola.org/uploads/articles/docs/52.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6875665/",
+        "https://www.gbif.org/occurrence/2570357223",
+        "https://www.gbif.org/occurrence/2570356291"
+      ],
+      "originalPatterns": {
+        "traits": "01101",
+        "features": "01111"
+      }
+    }
+  ]
+}

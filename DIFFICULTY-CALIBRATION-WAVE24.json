@@ -1,0 +1,875 @@
+{
+  "audit": "evidence-audit-wave24",
+  "scope": "26 uncalibrated qualityEvidence records, frozen source after previous waves; 114 eligible, 2 in each track, explicit disjoint with wave22/23. No whole-bank inference. Ratings prepatch.",
+  "rubric": [
+    "evidence_inference",
+    "novel_transfer",
+    "multi_step_reasoning",
+    "distractor_quality",
+    "partial_scoring_fit",
+    "no_answer_leak"
+  ],
+  "reference": "2024/25 and 2025/26 grade-10 final theoretical task formats, six strict wave19 dimensions",
+  "labels": [
+    {
+      "id": "final104bot06",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "37c840ed61cbe1e3791db1f96dfbc0434f3619f55040efb2493a5c6ca4f188ac",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "A",
+      "evidence": "Wood sections require geometric interpretation; oblique cylinder profile and area transfer independent of direct anatomical recall.",
+      "observedExamProjections": [
+        {
+          "id": "final104bot06",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "anlab6-06-finalv2",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "e1241354ec85ed1ef1d913e876e6d7ea9673286b52a11c798be5c0a820681fa2",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Model of serial sections useful but several choices/TF restate premise or earlier match; four choice keys 0,1,2,3. No false claim of actual specimen.",
+      "observedExamProjections": [
+        {
+          "id": "anlab6-06-finalv2",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "anlab6-06-finalv2",
+          "index": 5,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "anlab6-06-finalv2",
+          "index": 6,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final105carb06",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "45d9d268850708ffcca43215d1da01eba459914bb49b63ed71cc6896065584b0",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Independent ATP and carbon constrain fluxes; same rank of carbon/CO2 alone and redox partition require integration.",
+      "observedExamProjections": [
+        {
+          "id": "final105carb06",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "final103carb03",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "9c2672c1998dd25e669441f6120d1ad1826bdb737086b5e198ab40eee1250c74",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Trace position-specific isotopes through TK/TA/TK; independent conservation, correctly not inferred as identical pool labeling.",
+      "observedExamProjections": [
+        {
+          "id": "final103carb03",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "finalWave5hc04",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "3622cc95bcf97a606013bef57e424cc9ade068e69895cfb173d9dbf3a7b5b286",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Mechanism stipulated in text; useful Part II gradient/time/control readout. K row slight 90→85 residual conflicts with literally zero other losses; clarify small residual.",
+      "observedExamProjections": [
+        {
+          "id": "finalWave5hc04",
+          "index": 0,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "final103hc06",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "626456fb0a6b7fd05c4fda16e6e2f022bec25106069d906c352d1448418e096d",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Actual mechanism of X/Y provided verbatim in stem; TF checks largely direct comparison and knowledge supplied, not causal inference. Distinct from useful training.",
+      "observedExamProjections": [
+        {
+          "id": "final103hc06",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "qualityw19-01",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "f7fc69485205ed4b03ba69abdfa0fae8b72eda5998aeebdaac7b58f7efdd7c34",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Separates synthesis before block, loss afterward, restart and reserve beginnings; different cohorts justify support, not direct individual tracking. Orthogonal readouts.",
+      "observedExamProjections": [
+        {
+          "id": "qualityw19-01",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityw19-01",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualitydna22-02",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "623103beb204b6c1c0b0fc8f0b9039447a219f181a2fc9b2b36ba1f5eee58dda",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Physical intervals and independent copy count distinguish contact/overlap, missing labels, interventions and separate units. Strong controls and partial scoring.",
+      "observedExamProjections": [
+        {
+          "id": "qualitydna22-02",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualitydna22-02",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "qualitydna22-02",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualityw10-04",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "0605671d8bad42d1a861766b00b98bd9b4a900a4183500be80182dfa8262d47a",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Cross-species soil reciprocal and factorial independent treatments; difference of differences plus scope limits, exact additive interaction scale.",
+      "observedExamProjections": [
+        {
+          "id": "qualityw10-04",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityw10-04",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final109eco01",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "d8488dbfc88fd91e71a40401ced5d18cb1c962a34632f27ba1a294417e318751",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Life tables require weighted products and nonlinear Euler-Lotka with identical R0 and distinct lambda; steady structure and age effects.",
+      "observedExamProjections": [
+        {
+          "id": "final109eco01",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "qualitytf16-02",
+      "track": "gen",
+      "visual": false,
+      "record_sha256": "8ffc5c4815d2b763c5bbb7f4e02fc2116b0bf547f83711f89fbf760e0ea59ba7",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Text-only gamete proportions; basic Mendelian conditional denominators, no independent experimental data. Valid reinforcement, not evidence Part III.",
+      "observedExamProjections": [
+        {
+          "id": "qualitytf16-02",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "finalWave4molgen06",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "a5b31795d7de8615fd3576bacdc2c57175c4ff168e503e599c9c82159b2d6982",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Linked marker phase plus gametophytic pollen filter and embryo offspring; conditional fractions and nonidentifiability.",
+      "observedExamProjections": [
+        {
+          "id": "finalWave4molgen06",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "qualityhisto21-02",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "4824dcdc9e2476f33b474f0b5b9b4c749c17094383e2f03d21a9be59d17be757",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Read actual schematic trajectories and separate cargo table, distinguish dynamic EB3 ends from all MTs; compute velocity and signed transport. Does not masquerade as microscopy.",
+      "observedExamProjections": [
+        {
+          "id": "qualityhisto21-02",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityhisto21-02",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "qualityhisto21-02",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "qualityhisto21-02",
+          "index": 3,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        },
+        {
+          "id": "qualityhisto21-02",
+          "index": 4,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final103hc03",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "db1ec3a68d8c89611911f519fb78ad6cabe3cb09a7bea4330832e8148110d998",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Direct count and unit conversion, interpret stereological bias. Useful foundational model; limited transfer in three numeric claims.",
+      "observedExamProjections": [
+        {
+          "id": "final103hc03",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "qualityw20-02",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "55b70c4f000299cbbd97b7a62a4e50b3cc52061c9131d15a6e064c1fed38b961",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "A",
+      "evidence": "Orthogonal marker, activation, binding and Fc-control distinguish pathways; multiplicative conditional denominator. No microbiological procedure.",
+      "observedExamProjections": [
+        {
+          "id": "qualityw20-02",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityw20-02",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualityw16-03",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "f895ade5f693030dc0f2f4af8cc3bf2c18e31d51ce53095757bb28ef78d00492",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Independent passive nodal solution, same somatic V different dendritic V; location-specific shunt and propagation fraction.",
+      "observedExamProjections": [
+        {
+          "id": "qualityw16-03",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityw16-03",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualityw20-04",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "5378b87d4eaa3ebbd162c8bc3236dc57ac2a50e61bf76483609c2898f45e166d",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Three fluxes and independent water measurement predict signs, source proportion and concentration; no generalization to all insects.",
+      "observedExamProjections": [
+        {
+          "id": "qualityw20-04",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityw20-04",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final109inv04",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "5635b9e864a32fe26554b6c8abef121624818a32408d901ccbe77d074bb89c58",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Different partitions of retained vs swallowed vs assimilation, denominator and absolute/fraction distinction.",
+      "observedExamProjections": [
+        {
+          "id": "final109inv04",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "final104mic06",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "ac0c012dfc28c3e745d0d5a97a440262a821f21e4f6d346a5a1b1a01ea14f660",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Orthogonal rescue valuable, but direct panel comparison with a limited list of three defects; near-zero residual ambiguous with words complete loss.",
+      "observedExamProjections": [
+        {
+          "id": "final104mic06",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "qualitytf16-01",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "e9148b50012253459d2c75ab431bcfd8ca7839707adee64b97e1db6e888f20e6",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Graph duplicates analytic functions in stem. Model mathematical threshold and rate-vs-yield contrast valid, not required to interpret observed data.",
+      "observedExamProjections": [
+        {
+          "id": "qualitytf16-01",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "phnew19",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "b3897925e5cab346fe55dba3157d3c8d8f6d08d22c2aad6fb2a102092a5b3764",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Part IV two obvious matches disclosed in stem (A zeaxanthin and C dark); Part III ratio and baseline correction genuinely data-based, keep.",
+      "observedExamProjections": [
+        {
+          "id": "phnew19",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "phnew01",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "747b3006e61f3e3a994ec5370947ebfb2a3246e5992e81d8b05921b99b3acf11",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Model curve reversible, independently normalized. Numerical ratios and genotype inference useful but mainly direct points and mechanism given.",
+      "observedExamProjections": [
+        {
+          "id": "phnew01",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "qualityw18-02",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "46eba5deff779484340e8d76a0ff61c80dad4b68a34c8f42ede8485f7cff32ab",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Resistances in series and selective rescue independent of stomatal response; functional control, relative vs absolute resistance.",
+      "observedExamProjections": [
+        {
+          "id": "qualityw18-02",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityw18-02",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final108plant05",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "1d56074461e70a74aeb22bd30d14b1515e60751f19daccd2da04c2206efdad00",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Carbon, ATP and reducing equivalents, independent limits and leak compensation. Explicit model stoichiometry not generic all plants.",
+      "observedExamProjections": [
+        {
+          "id": "final108plant05",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "qualityw20-05",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "3e3f170a412f540f9f8d31db3f29d6590e7e5270586a7cc768b6b817190a0c81",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "random",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "A",
+      "evidence": "Independent channel localization and conductance of two membranes and osmotic driver, serial resistance. Matching direct but control/calc integrate.",
+      "observedExamProjections": [
+        {
+          "id": "qualityw20-05",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "qualityw20-05",
+          "index": 1,
+          "part": 5,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final104vert04",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "285b6b7929493e381e67f8f2fc6a9f2ed3e328a384f62014efbcaff4f143ffd0",
+      "cohort": "qualityEvidence-uncalibrated",
+      "stratum": "visual",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 12,
+      "label": "A",
+      "evidence": "Separates oxygen delivery, extraction, Hb capacity, and affinity; P50 effect measurement must be explicitly contextualized separately from blood measurements.",
+      "observedExamProjections": [
+        {
+          "id": "final104vert04",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "counts": {
+      "A": 17,
+      "B": 9
+    },
+    "mean": 10.538461538461538,
+    "visual": 25,
+    "svg": 22,
+    "photo": 0,
+    "plot": 3,
+    "numeric": 11,
+    "checkedFields": 47,
+    "checkedTFMatchRows": 157,
+    "checkedChoice": 4
+  },
+  "sampling": {
+    "baseSha": "4c620c2417918a8266a40503e0730bb2e15981c0421edaf109a82bfae89d0548",
+    "totalTasks": 1710,
+    "totalEvidence": 184,
+    "eligible": 114,
+    "sample": {
+      "botany": 2,
+      "carbon": 2,
+      "cell": 2,
+      "dna": 2,
+      "eco": 2,
+      "gen": 2,
+      "histo": 2,
+      "human": 2,
+      "inv": 2,
+      "micro": 2,
+      "photo": 2,
+      "plant": 2,
+      "zoo": 2
+    },
+    "visualCount": 25,
+    "method": "SHA256(evidence-wave24-random-20261228|ID) within track; one then SHA256(evidence-wave24-visual-20261228|ID) within remaining visual pool. No fallbacks."
+  }
+}

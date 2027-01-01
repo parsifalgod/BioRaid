@@ -1,0 +1,41 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import vm from 'node:vm';import crypto from 'node:crypto';
+const root=process.argv[2]||new URL('../',import.meta.url).pathname;const rd=p=>fs.readFileSync(path.join(root,p),'utf8');const ui=rd('worker/zoo-ui.js'),db=JSON.parse(rd('source/zoo-specimens.json')),backend=rd('worker/backend.js'),build=rd('build-game.py');
+const shared=n=>ui.split('// BEGIN regional '+n)[1].split('\n').slice(1).join('\n').split('// END regional '+n)[0];
+assert.ok(build.includes("parts.append(zoo_ui.split('// BEGIN regional specimen rubric v236',1)"));
+const ctx={ZOO_SPECIMENS:db,bytes:x=>JSON.stringify(x).length,json:(x,status=200)=>({x,status}),getProfile:async()=>({}),ZOO_GROUPS:{skull:'Черепа',bird:'Птицы',amphibian:'Земноводные'},console};
+vm.createContext(ctx);vm.runInContext(shared('specimen rubric v236')+'\n'+shared('skull rubric v235')+'\n'+backend.slice(backend.indexOf('async function zooSubmit('),backend.indexOf('// The comparison mode'))+'\nthis.grade=regionalSpecimenScore236;this.submit=zooSubmit;',ctx);
+const id='regional-natterjack-240',q=db.find(q=>q.id===id),ref=db.find(q=>q.id==='amph-014');assert(q.regionalWet240&&q.regionalSheet&&q.regionalSpecimen236);assert.equal(q.images.length,3);assert(q.images.every(i=>i.specimen));assert(!q.identificationRank&&!q.wetSpecimenOnly&&!q.kuznetsovPack);assert(q.regionalPrompt237.includes('Зевенара'));assert(ref.images.some(i=>i.specimen===false));assert.equal(q.images.filter(i=>i.url==='https://www.gbif.org/occurrence/4508896353').length,2);
+assert.equal(new Set(q.images.map(x=>x.sourceSha256)).size,2);assert.equal(new Set(q.images.map(x=>x.sha256)).size,3);
+for(const im of q.images){assert.ok(['CC0','CC BY 4.0'].includes(im.license));assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'source/zoo-assets',im.file))).digest('hex'),im.sha256);assert(im.cropSource.every((v,i)=>Number.isInteger(v)&&v>=0&&v<=im.sourceSize[i%2]));assert(!/камышов|epidalea|calamita/i.test(im.view))}
+assert.equal(q.images[2].url,'https://www.gbif.org/occurrence/858407165');assert.equal(q.images[2].license,'CC BY 4.0');assert(q.images[2].view.includes('выцветший'));
+const full={class236:'Amphibia',order236:'Anura',family236:'Bufonidae',genus236:'Epidalea',species236:'Epidalea calamita',role236:'Консумент',orders236:'II III','fact236-0':'Временно размножается в мелких прогреваемых водоёмах'};
+const fields=['class236','order236','family236','genus236','species236'],weights=[.5,1,1,2,2];let checks=0;
+for(let mask=0;mask<32;mask++)for(const [role,o,trophic] of [['консумент','1,2',1],['консумент','2,3',3],['консумент','I III',1],['консумент','2',2],['консумент','3',2],['консумент','1',1],['консумент','',1],['консумент','2,4',1],['консумент','2,2',2],['продуцент','2,3',0],['','II,III',0],['консумент','II, неправильное',1]]){
+ const a={...full,role236:role,orders236:o};
+ fields.forEach((f,i)=>{if(!(mask>>i&1))a[f]='неверный таксон'});
+ const g=ctx.grade(q,a),pts=weights.reduce((sum,w,i)=>sum+((mask>>i&1)?w:0),trophic);
+ assert.equal(g.score,pts);assert.equal(g.total,9.5);assert.equal(g.manualMax236,6);assert.equal(g.manualEligible236,!!(mask&24));checks++;
+}
+assert.equal(ctx.grade(q,{...full,genus236:'Epidaleaa'}).score,8.5);assert.equal(ctx.grade(q,{...full,species236:'Bufo calamita'}).score,9.5);assert.equal(ctx.grade(q,{...full,species236:'Камышовая жаба'}).score,9.5);
+assert.equal(ctx.grade(q,{...full,genus236:'Bufo'}).score,7.5);assert.equal(ctx.grade(q,{...full,species236:'Epidalea'}).score,7.5);assert.equal(ctx.grade(q,{...full,species236:'Bufo bufo'}).score,7.5);
+const a={id:'test-regional-natterjack-240',group:'amphibian',taskId:q.id,at:Date.now(),mode:'exam',score:15.5,total:15.5,manualEligible236:true,results:[],answers:{...full,genus236:'Bufo',species236:'Bufo',orders236:'1,2'},roundId:'r'};
+let row;const fake={prepare:()=>({bind:(...x)=>({run:()=>{row=JSON.parse(x.at(-1));return {meta:{changes:1}}}})})};
+assert.equal((await ctx.submit(fake,'u',a)).status,200);assert.equal(row.zoo.score,3.5);assert.equal(row.zoo.total,9.5);assert.equal(row.zoo.manualEligible236,false);assert.equal(row.partsTotal,9.5);assert.equal(row.zoo.answers['fact236-0'],full['fact236-0']);assert.equal(row.answer.at(-6).answer,full['fact236-0']);assert.equal(row.answer.at(-6).correct,null);
+const local={globalThis:null,module:{exports:{}},ZOO_SPECIMENS:db,crypto:{randomUUID:()=>a.id}};local.globalThis=local;vm.createContext(local);const enhanced=ui.replace('module.exports={grade,','module.exports={set240:s=>{state=s;session=s.session},grade,');vm.runInContext(enhanced,local);
+const tools=local.module.exports,plain=x=>JSON.parse(JSON.stringify(x));assert.equal(tools.sanitizedLocal({history:[row.zoo],pending:[]}).history.length,1);assert.equal(tools.sanitizedLocal({history:[{...row.zoo,taskId:'amph-014'}],pending:[]}).history.length,0);
+assert(!tools.makeQueue('amphibian','practice').includes(q.id));assert(tools.makeQueue('amphibian','exam',[q.id]).includes(q.id));assert(!tools.wetAmphIds.includes(q.id));assert.equal(tools.grade(ref,{animal:'Bufo calamita'}).score,1);
+const qA='regional-skull-a-235',qB='regional-skull-b-235',bird='regional-specimen-236',birdB='regional-hoopoe-239',amph='regional-amph-237',group='regional-cabinet238';
+assert.deepEqual(plain(tools.cabinetQueue238(qA)),[qA,bird,amph]);
+for(const skull of[qA,qB])for(const birdId of[bird,birdB])for(const wet of[amph,id])assert.deepEqual(plain(tools.cabinetQueue238(skull,birdId,wet)),[skull,birdId,wet]);
+assert(!tools.isCabinetQueue238([qA,amph,id]));assert(!tools.isCabinetQueue238([qA,amph,bird]));assert(!tools.isCabinetQueue238([qA,bird,id,amph]));
+let history=[{taskId:qA,at:100},{taskId:bird,at:100},{taskId:amph,at:100}];assert.deepEqual(plain(tools.chooseCabinet239(history)),[qB,birdB,id]);history.push({taskId:qB,at:200},{taskId:birdB,at:200},{taskId:id,at:200},{taskId:id,at:10});assert.deepEqual(plain(tools.chooseCabinet239(history)),[qA,bird,amph]);
+const session={group,mode:'exam',minutes:45,queue:[qA,birdB,id],index:2,deadline:Date.now()+2500000,drafts:{[id]:full},attempts:{},finished:false};
+assert.deepEqual(plain(tools.sanitizedLocal({session,history:[],pending:[]}).session.queue),session.queue);
+const mk=(taskId,roundId,at,score,total,manualMax236)=>({id:taskId+roundId,taskId,roundId,at,mode:'exam',score,total,manualMax236,manualEligible236:true,answers:{}});
+const old=[mk(qA,'old-round',100,9,9,0),mk(bird,'old-round',100,9.5,9.5,6),mk(amph,'old-round',100,9.5,9.5,6)];
+const fresh=[mk(qB,'new-round',200,9,9,0),mk(birdB,'new-round',200,9.5,9.5,6),mk(id,'new-round',200,9.5,9.5,6)];
+tools.set240({history:[...fresh,...old,mk(id,'isolated',300,9.5,9.5,6)],pending:[],session:null});
+assert.deepEqual(plain(tools.lastCabinet238().queue),[qB,birdB,id]);
+tools.set240({history:[...old,fresh[0],fresh[2],mk(amph,'new-round',200,9.5,9.5,6)],pending:[],session:null});assert.deepEqual(plain(tools.lastCabinet238().queue),[qA,bird,amph]);
+assert.equal((await ctx.submit(fake,'u',{...a,answers:{...a.answers,'fact236-0':'x'.repeat(51000)}})).status,400);
+console.log(checks,'exact wet rank × trophic combinations, actual museum/derivative rights and hashes, adult-only trophic scope, historical species synonym, strict independent worksheet and all 8 cabinet variants with actual saved IDs; server recomputation passed.');

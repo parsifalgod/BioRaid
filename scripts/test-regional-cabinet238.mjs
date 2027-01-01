@@ -1,0 +1,44 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import vm from 'node:vm';
+const root=process.argv[2]||new URL('../',import.meta.url).pathname;const rd=p=>fs.readFileSync(path.join(root,p),'utf8');const ui=rd('worker/zoo-ui.js'),db=JSON.parse(rd('source/zoo-specimens.json'));
+const storage=new Map();const localStorage={getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,String(v))};
+const context={globalThis:null,module:{exports:{}},ZOO_SPECIMENS:db,crypto:{randomUUID:()=>('test-'+Math.random())},localStorage};context.globalThis=context;vm.createContext(context);
+const source=ui.replace('module.exports={grade,','module.exports={setCabinetTest238:(s,k)=>{state=s;storageKey=k;session=s.session},grade,');assert.notEqual(source,ui);vm.runInContext(source,context);const api=context.module.exports,plain=x=>JSON.parse(JSON.stringify(x));
+const qA='regional-skull-a-235',qB='regional-skull-b-235',bird='regional-specimen-236',amph='regional-amph-237',group='regional-cabinet238',keys=[qA,qB,bird,amph],ids=plain(api.cabinetQueue238(qA));assert.deepEqual(ids,[qA,bird,amph]);
+for(const id of [qA,qB])assert.deepEqual(plain(api.makeQueue(group,'exam',[id,bird,amph])),[id,bird,amph]);
+for(const invalid of [[qA,amph,bird],[qA,bird],[qA,qB,amph],[qA,bird,amph,qB],[],[qB,bird,bird]])assert.deepEqual(plain(api.makeQueue(group,'exam',invalid)),[]);
+assert.deepEqual(plain(api.makeQueue(group,'practice',ids)),[]);assert(!api.makeQueue('all','exam').some(id=>keys.includes(id)));assert(!api.makeQueue('all','practice').some(id=>keys.includes(id)));
+assert(!api.hasAnswer({formulaScope:'half'}));assert(!api.hasAnswer({formulaScope:'whole',formula:Array(8).fill('')}));assert(api.hasAnswer({formulaScope:'half',formula:['0']}));
+const skullA=api.grade({id:qA,group:'skull',regionalSheet:true,regionalOrder:'Грызуны',regionalLatin:'Rodentia',regionalDiet:'Травянистые растения',formula:{upper:[1,0,1,3],lower:[1,0,1,3]}},{animal:'Rodentia',formula:[1,0,1,3,1,0,1,3],diet:'Травянистые растения'},'exam','round-X');
+const birdFull={class236:'Aves',order236:'Passeriformes',family236:'Passeridae',genus236:'Passer',species236:'Passer montanus',role236:'консумент',orders236:'1,2'};
+const amphFull={class236:'Amphibia',order236:'Urodela',family236:'Salamandridae',genus236:'Salamandra',species236:'Salamandra salamandra',role236:'консумент',orders236:'2,3'};
+const facts=Object.fromEntries(Array.from({length:6},(_,i)=>['fact236-'+i,'unique fact '+i]));
+const mk=(id,ans)=>api.grade(db.find(x=>x.id===id),{...ans,...facts},'exam','round-X');
+const b=mk(bird,birdFull),a=mk(amph,amphFull);const all=[skullA,b,a];
+const state={history:all,pending:[],session:{group,mode:'exam',minutes:45,queue:ids,index:1,deadline:Date.now()+2500000,drafts:{[bird]:birdFull},attempts:{},finished:false}};
+api.setCabinetTest238(state,'test-scope');
+assert.equal(plain(api.sanitizedLocal(state)).session.deadline,state.session.deadline);
+assert.equal(plain(api.sanitizedLocal(state)).session.index,1);
+assert.deepEqual(plain(api.sanitizedLocal(state)).session.drafts[bird],birdFull);
+assert.equal(api.sanitizedLocal({...state,session:{...state.session,queue:[qA,amph,bird]}}).session,null);
+assert.equal(api.sanitizedLocal({...state,session:{...state.session,mode:'practice'}}).session,null);
+const summary=api.cabinetSummary238(all);assert.equal(summary.autoPoints,28);assert.equal(summary.autoMax,28);assert.equal(summary.manualMax,12);assert.equal(summary.checked,0);assert.equal(summary.done,false);
+let count=0;for(let i=0;i<64;i++)for(let j=0;j<64;j++){
+ const m1=Array.from({length:6},(_,k)=>k).filter(k=>i>>k&1),m2=Array.from({length:6},(_,k)=>k).filter(k=>j>>k&1);
+ for(const [x,m] of [[b,m1],[a,m2]]){const key='test-scope:specimen-manual236:'+x.id;storage.set(key,JSON.stringify(m));storage.set(key+':confirmed',JSON.stringify(m))}
+ const s=api.cabinetSummary238(all);assert.equal(s.autoPoints,28);assert.equal(s.points,m1.length+m2.length);assert.equal(s.conditional,28+m1.length+m2.length);assert.equal(s.checked,2);assert.equal(s.done,true);count++;
+}
+storage.set('test-scope:specimen-manual236:'+a.id,'[0,1]');
+assert.equal(api.cabinetSummary238(all).done,false);
+const bad=mk(amph,{...amphFull,genus236:'wrong',species236:'wrong'});
+const badKey='test-scope:specimen-manual236:'+bad.id;storage.set(badKey,'[0,1,2,3,4,5]');storage.set(badKey+':confirmed','[0,1,2,3,4,5]');
+assert.deepEqual(plain(api.manualState238(bad).marked),[]);assert.equal(api.manualState238(bad).confirmed,true);
+assert.equal(api.cabinetSummary238([skullA,b,bad]).conditional,30);
+const dup={...b,answers:{...b.answers,'fact236-1':b.answers['fact236-0'],'fact236-2':''}};
+storage.set('test-scope:specimen-manual236:'+b.id,'[0,1,2,3,4,5,5,99]');
+assert.deepEqual(plain(api.manualState238(dup).marked),[0,3,4,5]);
+assert.deepEqual(plain(api.lastCabinet238().queue),ids);
+api.setCabinetTest238({...state,history:[skullA,b]},'test-scope');assert.equal(api.lastCabinet238(),null);
+api.setCabinetTest238({...state,history:[skullA,{...b,mode:'practice'},a]},'test-scope');assert.equal(api.lastCabinet238(),null);
+api.setCabinetTest238({...state,history:[...all,{...skullA,id:'isolated',roundId:'isolated',at:Date.now()+1000}]},'test-scope');assert.deepEqual(plain(api.lastCabinet238().queue),ids);
+assert.equal(api.grade(db.find(x=>x.id==='amph-009'),{animal:'Salamandra salamandra'}).score,1);
+console.log(count,'manual point combinations with exact auto 28/full 40; unconfirmed/duplicate/wrong-genus gates, stored queue and same-round recovery, blank metadata, old source grading passed.');

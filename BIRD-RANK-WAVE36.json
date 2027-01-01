@@ -1,0 +1,505 @@
+[
+  {
+    "oldId": "zoo-b453",
+    "newId": "zoo-b453-v2",
+    "historicalName": "Larus melanocephalus",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b453",
+      "group": "bird",
+      "name": "Черноголовая чайка",
+      "latin": "Ichthyaetus melanocephalus",
+      "order": "Ржанкообразные — Charadriiformes",
+      "family": "Чайковые — Laridae",
+      "genus": "Черноголовые чайки — Ichthyaetus",
+      "species": "Черноголовая чайка — Ichthyaetus melanocephalus",
+      "images": [
+        {
+          "file": "birds/zoo-b453-a.webp",
+          "view": "Чучело — светлая голова",
+          "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; MZB 2003-0057; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/858412834",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b453-b.webp",
+          "view": "Другой музейный экземпляр — небрачный наряд",
+          "credit": "©MCNB; Museu de Ciències Naturals de Barcelona; MZB 82-1380; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/858399194",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "У показанных птиц небольшие тёмные отметины вокруг глаза на светлой голове",
+          "explanation": "Брачный чёрный капюшон вне сезона исчезает."
+        },
+        {
+          "correct": false,
+          "label": "Хвост резко развилен, крайние перья очень длинные",
+          "explanation": "Характернее крачке."
+        },
+        {
+          "correct": true,
+          "label": "Клюв у взрослой птицы сравнительно крепкий и красный",
+          "explanation": "Цвет на старом препарате может измениться."
+        },
+        {
+          "correct": false,
+          "label": "У взрослой чёрные широкие вершины маховых и белый передний край крыла",
+          "explanation": "Такова озёрная чайка."
+        },
+        {
+          "correct": true,
+          "label": "У взрослой светлые маховые без широких чёрных концов",
+          "explanation": "Хорошо отличается от озёрной чайки с тёмными концами."
+        }
+      ],
+      "features": [
+        {
+          "correct": false,
+          "label": "Размножение происходит исключительно высоко в хвойных деревьях",
+          "explanation": "Наземное гнездование."
+        },
+        {
+          "correct": false,
+          "label": "У всех молодых особей светлые концы маховых, как у взрослых",
+          "explanation": "Молодые и неполовозрелые птицы отличаются рисунком крыла."
+        },
+        {
+          "correct": true,
+          "label": "Гнездится колониями на водоёмах и прибрежных участках",
+          "explanation": "Может гнездиться рядом с другими чайками."
+        },
+        {
+          "correct": true,
+          "label": "Рацион включает беспозвоночных и рыб",
+          "explanation": "Может кормиться на суше."
+        }
+      ],
+      "explanation": "У взрослых ключевы светлые концы крыльев и чёрный капюшон; у молодых цвет крыла существенно отличается.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 108",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог MZB 2003-0057 (GBIF occurrence 858412834)",
+          "url": "https://www.gbif.org/occurrence/858412834"
+        },
+        {
+          "title": "Музейный каталог MZB 82-1380 (GBIF occurrence 858399194)",
+          "url": "https://www.gbif.org/occurrence/858399194"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "У показанных особей небрачный или переходный наряд. Светлые концы крыльев поддерживают диагноз, но из-за отсутствия взрослого капюшона и чётких первостепенных маховых вид указан по каталогу.",
+      "rankAliases": {
+        "species": [
+          "Черноголовая чайка — Larus melanocephalus",
+          "Larus melanocephalus",
+          "Ichthyaetus melanocephalus"
+        ],
+        "genus": [
+          "Larus"
+        ]
+      },
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b453",
+      "historicalName": "Larus melanocephalus",
+      "modernName": "Ichthyaetus melanocephalus",
+      "page": 108,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "У показанных особей небрачный или переходный наряд. Светлые концы крыльев поддерживают диагноз, но из-за отсутствия взрослого капюшона и чётких первостепенных маховых вид указан по каталогу."
+    },
+    "canonicalOldSha256": "0bf2a1c9793a907ffe4d61168b0d235568586727df7250dc4bb69aa9c6647e45",
+    "reason": "Диагностичен первый самостоятельный препарат: на сложенном крыле видны белые вершины первостепенных маховых без контрастных широких чёрных концов, одновременно тяжёлый клюв со слегка загнутой вершиной, красноватый с тёмной полосой перед вершиной, светлый корпус/верх и тёмные отметины вокруг глаза на светлой голове. Взрослый тип крыла (небрачный наряд головы) отличает черноголовую чайку от озёрной (у взрослой устойчиво чёрные вершины), малой (очень мелкий клюв, у небрачной обычно тёмный клюв/другая голова), морского голубка (значительно тоньше и длиннее клюв) и крупных средиземноморских Ichthyaetus с тёмными вершинами крыла. Цвет клюва/ног чучела не решает вида; важна форма и рисунок пера. Второй, сильно выцветший отдельный препарат только для сравнения, сам по себе вид не доказывает. Пол и точный возраст не определяем."
+  },
+  {
+    "oldId": "zoo-b454",
+    "newId": "zoo-b454-v2",
+    "historicalName": "Cepphus grylle",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b454",
+      "group": "bird",
+      "name": "Обыкновенный чистик",
+      "latin": "Cepphus grylle",
+      "order": "Ржанкообразные — Charadriiformes",
+      "family": "Чистиковые — Alcidae",
+      "genus": "Чистики — Cepphus",
+      "species": "Обыкновенный чистик — Cepphus grylle",
+      "images": [
+        {
+          "file": "birds/zoo-b454-a.webp",
+          "view": "Чучело — взрослый брачный наряд",
+          "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0346; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://digitaltmuseum.se/0210216558994/",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b454-b.webp",
+          "view": "Другой музейный экземпляр — профиль",
+          "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0345; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://digitaltmuseum.se/0210216558992/",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "У брачной взрослой птицы тёмный корпус и большое белое крыловое поле",
+          "explanation": "Контрастный рисунок характерен чистикам."
+        },
+        {
+          "correct": true,
+          "label": "Красноватые ноги у взрослых",
+          "explanation": "У живых птиц цвет ярко выражен."
+        },
+        {
+          "correct": false,
+          "label": "У взрослого клюв очень высокий и несёт яркие цветные пластины",
+          "explanation": "Характерен тупику."
+        },
+        {
+          "correct": false,
+          "label": "В центре крупного белого крыла проходит отчётливая широкая чёрная перевязь",
+          "explanation": "У обычного чистика белое поле обычно цельное; у близких чистиков рисунок иной."
+        },
+        {
+          "correct": false,
+          "label": "Хвост заметно длиннее сложенного крыла",
+          "explanation": "Чистиковые короткохвостые."
+        },
+        {
+          "correct": true,
+          "label": "Клюв длинный, узкий и тёмный",
+          "explanation": "От гагарки отличается тонким клювом."
+        }
+      ],
+      "features": [
+        {
+          "correct": false,
+          "label": "Гнездится только в чашеобразном гнезде на ветвях",
+          "explanation": "Не характерно."
+        },
+        {
+          "correct": true,
+          "label": "Ныряет за рыбой и донными беспозвоночными",
+          "explanation": "Под водой использует крылья."
+        },
+        {
+          "correct": true,
+          "label": "Гнездится в скальных расщелинах и каменистых укрытиях",
+          "explanation": "Обычно у моря."
+        },
+        {
+          "correct": false,
+          "label": "Гребёт под водой только ногами, не используя крылья",
+          "explanation": "Чистиковые — крылодвижущие ныряльщики."
+        }
+      ],
+      "explanation": "Чистик хорошо определяется по белому крыловому полю и красным ногам, но от близких тихоокеанских чистиков требуется проверить рисунок белого поля, число рулевых или испод крыла.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 119",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог SKABM0346 (GBIF occurrence 6248259362)",
+          "url": "https://www.gbif.org/occurrence/6248259362"
+        },
+        {
+          "title": "Музейный каталог SKABM0345 (GBIF occurrence 6248261347)",
+          "url": "https://www.gbif.org/occurrence/6248261347"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Род Cepphus: тёмный взрослый с белым крылом хорошо диагностирует группу, но без испода крыла и подсчёта рулевых нельзя исключить близких чистиков.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b454",
+      "historicalName": "Cepphus grylle",
+      "modernName": "Cepphus grylle",
+      "page": 119,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Род Cepphus: тёмный взрослый с белым крылом хорошо диагностирует группу, но без испода крыла и подсчёта рулевых нельзя исключить близких чистиков."
+    },
+    "canonicalOldSha256": "10e6194a767cd8ad4177e1fda7df6069ea20aecf83da21fb2cd7ad0bc5e34dc4",
+    "reason": "Два разных чучела в тёмном, взрослом брачном типе оперения сами по себе показывают чёрно-бурый корпус, голова без крупных белых «очков» и большое цельное белое поле на видимой наружной стороне сложенного крыла. У тихоокеанского C. columba в нормальном соответствующем наряде широкая тёмная клиновидная полоса пересекает белое поле, у C. carbo взрослого типа белые очки вокруг глаз, а не такой широкий белый крыльевой участок. На обоих показанных экземплярах белые поля цельные и отсутствие клина различимо; не требуем белого подкрылья, поскольку оно не предъявлено. Красноватые ноги первого поддерживают облик рода, но цвет мягких частей старого чучела не доказывает вид. Пол и точный возраст не устанавливаем. Номера обоих экспонатов скрыты перед ответом."
+  },
+  {
+    "oldId": "zoo-b682",
+    "newId": "zoo-b682-v2",
+    "historicalName": "Podiceps caspicus",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b682",
+      "group": "bird",
+      "name": "Черношейная поганка",
+      "latin": "Podiceps nigricollis",
+      "order": "Поганкообразные — Podicipediformes",
+      "family": "Поганковые — Podicipedidae",
+      "genus": "Поганки — Podiceps",
+      "species": "Черношейная поганка — Podiceps nigricollis",
+      "images": [
+        {
+          "file": "birds/zoo-b682-a.webp",
+          "view": "Чучело, сбоку",
+          "credit": "Natural History Museum Rotterdam; NMR998900000633; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/2570355746",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b682-b.webp",
+          "view": "Другое чучело, сбоку; самка",
+          "credit": "Natural History Museum Rotterdam; NMR998900000640; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/2570355932",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": false,
+          "label": "На голове длинный клюв с кожным мешком",
+          "explanation": "Такого строения нет."
+        },
+        {
+          "correct": true,
+          "label": "Клюв тонкий, довольно короткий, слегка вздёрнутый",
+          "explanation": "Полезно при сравнении с красношейной поганкой."
+        },
+        {
+          "correct": true,
+          "label": "Голова и шея у одного экземпляра тёмные",
+          "explanation": "Брачный наряд."
+        },
+        {
+          "correct": true,
+          "label": "За глазом веер светлых золотистых перьев",
+          "explanation": "Характерная деталь взрослых поганок некоторых видов."
+        },
+        {
+          "correct": false,
+          "label": "Хвост имеет длинные рулевые, как у фазана",
+          "explanation": "Хвост короток."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "От красношейной поганки различается деталями профиля головы и клюва",
+          "explanation": "Окраска ушных пучков не единственный признак."
+        },
+        {
+          "correct": false,
+          "label": "Оперение шеи обязательно одинаковое в брачный и зимний периоды",
+          "explanation": "Сезонно меняется."
+        },
+        {
+          "correct": true,
+          "label": "Способна преследовать под водой мелких беспозвоночных",
+          "explanation": "Поганки добывают водную пищу."
+        },
+        {
+          "correct": false,
+          "label": "У поганок пальцы передних конечностей образуют плавательные перепонки",
+          "explanation": "Передние конечности превращены в крылья."
+        }
+      ],
+      "explanation": "Черношейную поганку отличают от красношейной по комплексу формы клюва, головы и деталей брачного оперения. При малом разрешении фото требуется осторожность.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 21",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог NMR998900000633 (GBIF occurrence 2570355746)",
+          "url": "https://www.gbif.org/occurrence/2570355746"
+        },
+        {
+          "title": "Музейный каталог NMR998900000640 (GBIF occurrence 2570355932)",
+          "url": "https://www.gbif.org/occurrence/2570355932"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Малое разрешение музейных снимков; профиль клюва и детали головы следует проверить дополнительно.",
+      "rankAliases": {
+        "species": [
+          "Черношейная поганка — Podiceps caspicus",
+          "Podiceps caspicus",
+          "Podiceps nigricollis"
+        ]
+      },
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b682",
+      "historicalName": "Podiceps caspicus",
+      "modernName": "Podiceps nigricollis",
+      "page": 21,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Малое разрешение музейных снимков; профиль клюва и детали головы следует проверить дополнительно."
+    },
+    "canonicalOldSha256": "2f36f10c505fa22abf8ab604abaf26c5fa55e16d5d3e49b66b7bb1c92781dcbd",
+    "reason": "Первый препарат хотя и небольшой по разрешению, чётко предъявляет видовой комплекс брачного типа: чёрную голову и чёрную переднюю часть шеи, очень высокий покатый/крутой лоб и тонкий немного вздёрнутый клюв, веером расходящиеся золотистые перья за глазом. У красношейной поганки P. auritus шея и грудь каштановые, золотые перья тянутся назад более линейными «рожками», клюв прямее. У других поганок нет всего этого комплекса. Второе, отдельное выцветшее чучело имеет похожий контур головы и ушной веер, но цвет шеи у него менее надежен. Решает первый вид; пол и дата съёмки не определены. Красный искусственный глаз не используется как видовой признак."
+  },
+  {
+    "oldId": "zoo-b553",
+    "newId": "zoo-b553-v2",
+    "historicalName": "Monticola saxatilis",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b553",
+      "group": "bird",
+      "name": "Пёстрый каменный дрозд",
+      "latin": "Monticola saxatilis",
+      "order": "Воробьинообразные — Passeriformes",
+      "family": "Мухоловковые — Muscicapidae",
+      "genus": "Каменные дрозды — Monticola",
+      "species": "Пёстрый каменный дрозд — Monticola saxatilis",
+      "images": [
+        {
+          "file": "birds/zoo-b553-a.webp",
+          "view": "Тушка №1, снизу",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.94584; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2434197884",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b553-b.webp",
+          "view": "Тушка №2, снизу",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.94583; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2434198855",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "Хвост рыжеватый, крылья более тёмные",
+          "explanation": "Полезный видовой рисунок."
+        },
+        {
+          "correct": false,
+          "label": "Сплошной жёлтый низ и тёмное крыло с яркой жёлтой полосой",
+          "explanation": "Не рисунок каменного дрозда."
+        },
+        {
+          "correct": true,
+          "label": "Голова и шея у самца сизые",
+          "explanation": "Чётко отделены по цвету от низа."
+        },
+        {
+          "correct": true,
+          "label": "На груди и животе взрослого самца выражен рыжевато-оранжевый цвет",
+          "explanation": "Контрастирует с синевато-серой головой."
+        },
+        {
+          "correct": false,
+          "label": "У взрослого самца низ полностью тёмно-синий, как у номинативной формы синего каменного дрозда",
+          "explanation": "Оранжевый низ выражен явно."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Обитает преимущественно в каменистых открытых ландшафтах",
+          "explanation": "Горные склоны и скальные участки."
+        },
+        {
+          "correct": true,
+          "label": "Питается насекомыми и другими мелкими животными, может есть ягоды",
+          "explanation": "Смешанный рацион с животной основой."
+        },
+        {
+          "correct": true,
+          "label": "Взрослые самки гораздо менее яркие, чем самцы",
+          "explanation": "Половой диморфизм выражен."
+        },
+        {
+          "correct": false,
+          "label": "У всех дроздовых есть белая поперечная полоса на пояснице",
+          "explanation": "Рисунок сильно различается между видами."
+        },
+        {
+          "correct": false,
+          "label": "Относится к современному семейству настоящих дроздов Turdidae",
+          "explanation": "Monticola сегодня в Muscicapidae."
+        }
+      ],
+      "explanation": "Рыжеватый низ и серо-синяя голова взрослого самца особенно характерны. Для сравнения с дальневосточными каменными дроздами важно оценить также спину и основание хвоста.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 204",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог RMNH.AVES.94584 (GBIF occurrence 2434197884)",
+          "url": "https://www.gbif.org/occurrence/2434197884"
+        },
+        {
+          "title": "Музейный каталог RMNH.AVES.94583 (GBIF occurrence 2434198855)",
+          "url": "https://www.gbif.org/occurrence/2434198855"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Наряд характерен, но поясница и крыло видны неполно.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b553",
+      "historicalName": "Monticola saxatilis",
+      "modernName": "Monticola saxatilis",
+      "page": 204,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Наряд характерен, но поясница и крыло видны неполно."
+    },
+    "canonicalOldSha256": "804794ef5e418cf5a0b3969ea7ae49eeb5be4da96f8cc4ec3413f658dbbbbf57",
+    "reason": "На обоих самостоятельных препаратах (две разные тушки, нижняя сторона) отчётлива сизо-голубая область подбородка и горла, резко сменяющаяся оранжево-рыжими грудью и брюхом с светлыми каёмками пера. На втором особенно хорошо видны рыже-оранжевые рулевые хвоста, в отличие от тёмных рулевых у синего каменного дрозда M. solitarius, в том числе у восточной формы philippensis с рыжеватым низом. Первое и второе фото не доказывают белое пятно поясницы: спина не показана. Комплекс сизого горла, рыжего низа и рыжих рулевых достаточен для типичного самцового наряда пёстрого каменного дрозда в исторической российской фауне; точную фазу линьки/возраст не определяем."
+  }
+]

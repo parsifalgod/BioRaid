@@ -1,0 +1,15 @@
+{
+  "name": "sites-worker-esm-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "node scripts/test.mjs",
+    "restore-source": "python3 scripts/restore-source.py",
+    "pack-source": "python3 scripts/pack-source.py",
+    "prebuild": "python3 scripts/restore-source.py",
+    "pretest": "python3 scripts/restore-source.py"
+  }
+}

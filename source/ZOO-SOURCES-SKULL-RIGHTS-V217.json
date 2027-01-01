@@ -1,0 +1,907 @@
+{
+  "assets": [
+    {
+      "file": "skulls/v217-cheetah-front.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_01_MWNH_717.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Acinonyx_jubatus_01_MWNH_717.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 717",
+      "originalSha256": "d8156bb6abc11cf7b29e02f15f96a6c1fe30430fa1e529311509d9609920ecf6",
+      "bytes": 132648,
+      "sha256": "f0b86f2361dd1372fbd23a24991e6821572ba073f66bd248514fbf0e269b70e6",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1395,
+        1300
+      ],
+      "cropSource": [
+        748,
+        117,
+        3621,
+        2794
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Acinonyx jubatus 01 MWNH 717.jpg",
+        "id": 34131727,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Acinonyx_jubatus_01_MWNH_717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "3dd8df4164b75fb364d3da9dc10f4c12b5ddc982",
+        "info": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_01_MWNH_717.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "Cheetah <i>Acinonyx jubatus</i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Acinonyx-jubatus",
+        "path": "/workspace/scratch/accf243f8794/wave217-skull-rights/ref/34131727.jpg"
+      }
+    },
+    {
+      "file": "skulls/v217-cheetah-side.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_02_MWNH_717.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Acinonyx_jubatus_02_MWNH_717.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 717",
+      "originalSha256": "c717bc59ce5974207a8ad71269cf7c6d193348f743676042e79c3da1f5ec74fe",
+      "bytes": 188772,
+      "sha256": "3e8103a50a4c7ed92209550109e8b388a41c70a9fb366927140cb16a47a27f21",
+      "sourceSize": [
+        4288,
+        2729
+      ],
+      "size": [
+        1500,
+        951
+      ],
+      "cropSource": [
+        135,
+        36,
+        4225,
+        2630
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Acinonyx jubatus 02 MWNH 717.jpg",
+        "id": 34131924,
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Acinonyx_jubatus_02_MWNH_717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "9ac299b498aa69a69157dc4dec88eafb831750f2",
+        "info": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_02_MWNH_717.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "Cheetah <i>Acinonyx jubatus</i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Acinonyx-jubatus",
+        "path": "/workspace/scratch/accf243f8794/wave217-skull-rights/ref/34131924.jpg"
+      }
+    },
+    {
+      "file": "skulls/v217-cheetah-upper.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_03_MWNH_717.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Acinonyx_jubatus_03_MWNH_717.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 717",
+      "originalSha256": "059ec90a75b57aba546d7f866fe3a3318954c1495462bcb6ad9fe5a403977648",
+      "bytes": 117666,
+      "sha256": "fce4a7d50d74ca8e6408dfbe1fefb05964d9549d05bca37ff654121bb571d83c",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1500,
+        1142
+      ],
+      "cropSource": [
+        459,
+        180,
+        3964,
+        2848
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Acinonyx jubatus 03 MWNH 717.jpg",
+        "id": 34132795,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Acinonyx_jubatus_03_MWNH_717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "9536b804a93d9851ec536b0129a09dab7a8a7f07",
+        "info": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_03_MWNH_717.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "Cheetah <i>Acinonyx jubatus</i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Acinonyx-jubatus",
+        "path": "/workspace/scratch/accf243f8794/wave217-skull-rights/ref/34132795.jpg"
+      }
+    },
+    {
+      "file": "skulls/v217-cheetah-lower.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_04_MWNH_717.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Acinonyx_jubatus_04_MWNH_717.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 717",
+      "originalSha256": "180f112433fa7a9d8578fb4f7b7e2bc056a3695d5f035b9947e08128ac5f0171",
+      "bytes": 77330,
+      "sha256": "fc4d9ec9273db8b17f5739dec26cb7a0d147bac4bf0280a0cad4e24b7c35ba58",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1500,
+        1047
+      ],
+      "cropSource": [
+        901,
+        631,
+        3973,
+        2776
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Acinonyx jubatus 04 MWNH 717.jpg",
+        "id": 34131993,
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Acinonyx_jubatus_04_MWNH_717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "05230a6374b005343277b4a86627cb06c8e23fca",
+        "info": "https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_04_MWNH_717.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "Cheetah <i>Acinonyx jubatus</i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Acinonyx-jubatus",
+        "path": "/workspace/scratch/accf243f8794/wave217-skull-rights/ref/34131993.jpg"
+      }
+    },
+    {
+      "file": "skulls/v217-otter-side.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1039520172",
+      "source": "https://images.collections.yale.edu/iiif/2/ypm:4beb870d-1a53-4024-8cda-9871962adedf/full/!1920,1920/0/default.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "institution": "Yale Peabody Museum",
+      "author": "Susan B. Hochgraf",
+      "catalog": "YPM MAM 007070",
+      "originalSha256": "91641f2e75c6d08de83e43429eaa41b6f8b7d07b31eb45a685b19f4b1d09fb64",
+      "bytes": 106348,
+      "sha256": "f195b9c645d5c035278b2971b9fbbb763a86a81cdb410d3bcec7d7607fa3bc4d",
+      "sourceSize": [
+        1920,
+        1280
+      ],
+      "size": [
+        1320,
+        930
+      ],
+      "cropSource": [
+        260,
+        180,
+        1580,
+        1110
+      ],
+      "maskSource": [
+        [
+          1080,
+          350,
+          1252,
+          455
+        ],
+        [
+          833,
+          608,
+          932,
+          707
+        ]
+      ],
+      "masksBeforeAnswer": [
+        [
+          62.1212,
+          18.2795,
+          13.0304,
+          11.2904
+        ],
+        [
+          43.409,
+          46.0215,
+          7.5001,
+          10.6452
+        ]
+      ],
+      "sourceMetadata": {
+        "occurrence": 1039520172,
+        "scientificName": "Enhydra lutris (Linnaeus, 1758)",
+        "sourceMedia": {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Enhydra lutris (YPM MAM 007070). Digital Image: Yale Peabody Museum; photo by Susan B. Hochgraf 2022",
+          "creator": "Susan B. Hochgraf",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://images.collections.yale.edu/iiif/2/ypm:4beb870d-1a53-4024-8cda-9871962adedf/full/!1920,1920/0/default.jpg"
+        },
+        "basisOfRecord": "PRESERVED_SPECIMEN",
+        "preparations": "skeleton (skull only)",
+        "country": "Japan",
+        "locality": null
+      }
+    },
+    {
+      "file": "skulls/v217-otter-front.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1039520172",
+      "source": "https://images.collections.yale.edu/iiif/2/ypm:7199043e-97ab-4c80-8b50-53919980223d/full/!1920,1920/0/default.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "institution": "Yale Peabody Museum",
+      "author": "Susan B. Hochgraf",
+      "catalog": "YPM MAM 007070",
+      "originalSha256": "588f23aa4d17a1ea90a402011cab65a56b03f2eb3d8d3d66613d0dcbac100cef",
+      "bytes": 71432,
+      "sha256": "39adfe1339aed4e97c21cd9ad68c117ac49757d4b35c5904071d87549463bd81",
+      "sourceSize": [
+        1920,
+        1280
+      ],
+      "size": [
+        950,
+        910
+      ],
+      "cropSource": [
+        480,
+        200,
+        1430,
+        1110
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "occurrence": 1039520172,
+        "scientificName": "Enhydra lutris (Linnaeus, 1758)",
+        "sourceMedia": {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Enhydra lutris (YPM MAM 007070). Digital Image: Yale Peabody Museum; photo by Susan B. Hochgraf 2022",
+          "creator": "Susan B. Hochgraf",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://images.collections.yale.edu/iiif/2/ypm:7199043e-97ab-4c80-8b50-53919980223d/full/!1920,1920/0/default.jpg"
+        },
+        "basisOfRecord": "PRESERVED_SPECIMEN",
+        "preparations": "skeleton (skull only)",
+        "country": "Japan",
+        "locality": null
+      }
+    },
+    {
+      "file": "skulls/v217-otter-palate-jaws.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1039528035",
+      "source": "https://images.collections.yale.edu/iiif/2/ypm:977dd242-b3b2-4023-93db-3e1573114c11/full/full/0/default.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "institution": "Yale Peabody Museum",
+      "author": "YPM Vertebrate Zoology staff",
+      "catalog": "YPM MAM 007069",
+      "originalSha256": "7e3f8f6e610cd36ed97bc3a656eacd003d41bb05d94f7e93a93134c6850630c1",
+      "bytes": 222152,
+      "sha256": "b73d300ac68353e1aafbb907d50ed96dcaa1ab83d08967c701655683b0cf2d14",
+      "sourceSize": [
+        1362,
+        1462
+      ],
+      "size": [
+        1280,
+        863
+      ],
+      "cropSource": [
+        45,
+        12,
+        1325,
+        875
+      ],
+      "maskSource": [
+        [
+          1127,
+          58,
+          1362,
+          349
+        ],
+        [
+          375,
+          200,
+          418,
+          287
+        ],
+        [
+          660,
+          273,
+          725,
+          353
+        ],
+        [
+          958,
+          136,
+          1049,
+          201
+        ]
+      ],
+      "masksBeforeAnswer": [
+        [
+          84.5312,
+          5.3302,
+          15.4688,
+          33.7197
+        ],
+        [
+          25.7812,
+          21.7844,
+          3.3595,
+          10.0812
+        ],
+        [
+          48.0468,
+          30.2433,
+          5.0782,
+          9.2701
+        ],
+        [
+          71.3281,
+          14.3684,
+          7.1094,
+          7.532
+        ]
+      ],
+      "sourceMetadata": {
+        "occurrence": 1039528035,
+        "scientificName": "Enhydra lutris (Linnaeus, 1758)",
+        "sourceMedia": {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Enhydra lutris (YPM MAM 007069). Digital Image: Yale Peabody Museum; photo by YPM Vertebrate Zoology staff 2021-07-09",
+          "creator": "YPM Vertebrate Zoology staff",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://images.collections.yale.edu/iiif/2/ypm:977dd242-b3b2-4023-93db-3e1573114c11/full/full/0/default.jpg"
+        },
+        "basisOfRecord": "PRESERVED_SPECIMEN",
+        "preparations": "skeleton (skull only)",
+        "country": "Japan",
+        "locality": null
+      }
+    },
+    {
+      "file": "skulls/v217-otter-dorsal.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/1039520172",
+      "source": "https://images.collections.yale.edu/iiif/2/ypm:950030b7-a918-4bd2-bdd7-9ecd4526fe46/full/!1920,1920/0/default.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "institution": "Yale Peabody Museum",
+      "author": "Susan B. Hochgraf",
+      "catalog": "YPM MAM 007070",
+      "originalSha256": "f266f95a4c124fb28a137ea8bfec69180b0e8d521dfe1b64faebbc2011fe2190",
+      "bytes": 108214,
+      "sha256": "2f628adf972071374829da3a69b3cb09659e196d14af59108c7547b51910e76e",
+      "sourceSize": [
+        1920,
+        1280
+      ],
+      "size": [
+        1350,
+        980
+      ],
+      "cropSource": [
+        330,
+        120,
+        1680,
+        1100
+      ],
+      "maskSource": [
+        [
+          1190,
+          779,
+          1360,
+          910
+        ]
+      ],
+      "masksBeforeAnswer": [
+        [
+          63.7037,
+          67.2448,
+          12.5926,
+          13.3675
+        ]
+      ],
+      "sourceMetadata": {
+        "occurrence": 1039520172,
+        "scientificName": "Enhydra lutris (Linnaeus, 1758)",
+        "sourceMedia": {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Enhydra lutris (YPM MAM 007070). Digital Image: Yale Peabody Museum; photo by Susan B. Hochgraf 2022",
+          "creator": "Susan B. Hochgraf",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://images.collections.yale.edu/iiif/2/ypm:950030b7-a918-4bd2-bdd7-9ecd4526fe46/full/!1920,1920/0/default.jpg"
+        },
+        "basisOfRecord": "PRESERVED_SPECIMEN",
+        "preparations": "skeleton (skull only)",
+        "country": "Japan",
+        "locality": null
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "oldID": "skull-kuz-03",
+      "newID": "skull-kuz-03-v217",
+      "historicalName": "Enhydra lutris",
+      "page": 146,
+      "rank": "species"
+    },
+    {
+      "oldID": "skull-kuz-25-v2",
+      "newID": "skull-kuz-25-v217",
+      "historicalName": "Acinonyx jubatus",
+      "page": 165,
+      "rank": "species"
+    }
+  ],
+  "strictCoverageIncrement": 0,
+  "exactHistoricalContrasts": [
+    "skull-contrast-09",
+    "skull-contrast-wave31-03"
+  ],
+  "oldSnapshots": [
+    {
+      "id": "skull-kuz-03",
+      "group": "skull",
+      "name": "Калан",
+      "latin": "Enhydra lutris",
+      "acceptedNames": [
+        "калан",
+        "морская выдра",
+        "Enhydra lutris",
+        "Enhydra"
+      ],
+      "formula": {
+        "upper": [
+          3,
+          1,
+          3,
+          1
+        ],
+        "lower": [
+          2,
+          1,
+          3,
+          2
+        ]
+      },
+      "diet": "Преимущественно беспозвоночные",
+      "dietOptions": [
+        "Растительноядное",
+        "Хищное",
+        "Всеядное",
+        "Преимущественно беспозвоночные",
+        "Нектар и пыльца",
+        "Питание кровью позвоночных"
+      ],
+      "images": [
+        {
+          "file": "skulls/kuz-03a.webp",
+          "view": "Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lateral/",
+          "credit": "Phil Myers, University of Michigan Museum of Zoology specimen 103762 / Animal Diversity Web; уменьшено и перекодировано в WebP",
+          "license": "CC BY-NC-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        },
+        {
+          "file": "skulls/kuz-03b.webp",
+          "view": "Вид снизу (нёбо)",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/ventral/",
+          "credit": "Phil Myers, University of Michigan Museum of Zoology specimen 103762 / Animal Diversity Web; уменьшено и перекодировано в WebP",
+          "license": "CC BY-NC-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        },
+        {
+          "file": "skulls/kuz-03c.webp",
+          "view": "Правая ветвь нижней челюсти сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lower_lateral/",
+          "credit": "Phil Myers, University of Michigan Museum of Zoology specimen 103762 / Animal Diversity Web; уменьшено и перекодировано в WebP",
+          "license": "CC BY-NC-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        },
+        {
+          "file": "skulls/kuz-03d.webp",
+          "view": "Правая ветвь нижней челюсти сверху",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lower_dorsal/",
+          "credit": "Phil Myers, University of Michigan Museum of Zoology specimen 103762 / Animal Diversity Web; уменьшено и перекодировано в WebP",
+          "license": "CC BY-NC-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      ],
+      "traits": [
+        {
+          "label": "Щёчные зубы с широкими округлыми поверхностями",
+          "correct": true,
+          "explanation": "Приспособлены к раздавливанию твёрдых оболочек добычи."
+        },
+        {
+          "label": "По три нижних резца на сторону",
+          "correct": false,
+          "explanation": "У калана их два, в отличие от речной выдры."
+        },
+        {
+          "label": "Клыки полностью отсутствуют",
+          "correct": false,
+          "explanation": "Хорошо видны в боковом ракурсе."
+        }
+      ],
+      "features": [],
+      "explanation": "Один череп из зоологического музея Мичиганского университета, № 103762. Сильные челюсти и широкие округлые щёчные зубы позволяют дробить раковины моллюсков, панцири ракообразных и скелеты морских ежей. На нижней челюсти четыре резца, то есть по два на сторону. Всего 32 постоянных зуба. Калан относится к хищным, но наиболее характерный тип питания среди предложенных вариантов — преимущественно беспозвоночные; рыба также может входить в рацион.",
+      "sources": [
+        {
+          "title": "Mammalian Species: Enhydra lutris",
+          "url": "https://academic.oup.com/mspecies/article-pdf/doi/10.2307/3503844/8070880/133-1.pdf#page=1"
+        },
+        {
+          "title": "Government of Canada: Sea Otter status report",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/sea-otter-2022.html"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lateral/"
+        },
+        {
+          "title": "Источник фотографии: Вид снизу (нёбо)",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/ventral/"
+        },
+        {
+          "title": "Источник фотографии: Правая ветвь нижней челюсти сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lower_lateral/"
+        },
+        {
+          "title": "Источник фотографии: Правая ветвь нижней челюсти сверху",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lower_dorsal/"
+        }
+      ],
+      "identificationRank": "species",
+      "referenceSpecies": "Enhydra lutris",
+      "kuznetsovPack": true
+    },
+    {
+      "id": "skull-kuz-25-v2",
+      "group": "skull",
+      "name": "Гепард",
+      "latin": "Acinonyx jubatus",
+      "acceptedNames": [
+        "гепард",
+        "Acinonyx jubatus"
+      ],
+      "formula": {
+        "upper": [
+          3,
+          1,
+          3,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          2,
+          1
+        ]
+      },
+      "diet": "Хищное",
+      "dietOptions": [
+        "Растительноядное",
+        "Хищное",
+        "Всеядное",
+        "Преимущественно беспозвоночные",
+        "Нектар и пыльца",
+        "Питание кровью позвоночных"
+      ],
+      "images": [
+        {
+          "file": "skulls/kuz-25a.webp",
+          "view": "Череп и нижняя челюсть сбоку",
+          "url": "https://www.gbif.org/occurrence/665811688",
+          "credit": "Rebecca A. Banasiak : Field Museum of Natural History - Zoology; Field Museum of Natural History; 39475; уменьшен размер и перекодировано в WebP",
+          "license": "CC BY-NC 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        {
+          "file": "skulls/kuz-25b.webp",
+          "view": "Нижняя зубная дуга",
+          "url": "https://www.gbif.org/occurrence/665811688",
+          "credit": "Rebecca A. Banasiak : Field Museum of Natural History - Zoology; Field Museum of Natural History; 39475; уменьшен размер и перекодировано в WebP",
+          "license": "CC BY-NC 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "traits": [
+        {
+          "label": "Высокий короткий свод черепа и относительно короткая морда",
+          "correct": true,
+          "explanation": "Высокие пропорции черепа характерны для гепарда."
+        },
+        {
+          "label": "Щёчные зубы с высокосложенными эмалевыми призмами, растущими всю жизнь",
+          "correct": false,
+          "explanation": "Это описание зубов некоторых растительноядных, не гепарда."
+        },
+        {
+          "label": "Острые клыки и хищнические зубы обеспечивают захват и расчленение добычи",
+          "correct": true,
+          "explanation": "Гепард относится к кошачьим, специализированным на питании животной пищей."
+        }
+      ],
+      "features": [],
+      "explanation": "В пределах исторической фауны современных кошачьих вид определим по видимой совокупности признаков: высокий выпуклый лобный свод, укороченная морда, относительно небольшие верхние клыки и отсутствие выраженной щели позади верхнего клыка при сомкнутых челюстях. Передняя зубная часть нижней челюсти не поднята ступенью над уровнем ряда. Именно такое сочетание описано в сравнительной краниологии Acinonyx; одна только округлая голова не была бы достаточна. Род Acinonyx имеет один ныне живущий вид A. jubatus. Нижняя отдельная дуга показывает по два премоляра и одному моляру. Норматив 30 зубов; при двусторонней редукции малого верхнего P2 допустим полный вариант 28. Невидимый противоположный верхний ряд, размер носовой полости и подвид по снимку не определяем. Эталон FMNH 39475 из Танзании не является азиатским подвидом из СССР, однако относится к тому же современному виду. Гепард — хищник, преимущественно добывает копытных.",
+      "sources": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 165 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "University of the Free State: формула 30",
+          "url": "https://www.ufs.ac.za/natagri/departments-and-divisions/animal-science-home/alpru/alpru-home/unlisted-pages/predator-species/cheetah"
+        },
+        {
+          "title": "Mammalian Species 771, Acinonyx jubatus, редукция P2",
+          "url": "https://academic.oup.com/mspecies/article/doi/10.1644/771/2600836"
+        },
+        {
+          "title": "Источник фотографии: Череп и нижняя челюсть сбоку",
+          "url": "https://www.gbif.org/occurrence/665811688"
+        },
+        {
+          "title": "Источник фотографии: Нижняя зубная дуга",
+          "url": "https://www.gbif.org/occurrence/665811688"
+        },
+        {
+          "title": "University of Texas DigiMorph, P. Owen: отличительные признаки черепа и закрытых челюстей Acinonyx",
+          "url": "https://www2.geo.utexas.edu/specimens/Acinonyx_jubatus/female/"
+        },
+        {
+          "title": "MDD: Acinonyx jubatus и историческое региональное присутствие",
+          "url": "https://www.mammaldiversity.org/taxon/1005979/"
+        }
+      ],
+      "identificationRank": "species",
+      "referenceSpecies": "Acinonyx jubatus",
+      "formulaAlternatives": [
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            1
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            1
+          ]
+        }
+      ],
+      "kuznetsovPack": true,
+      "revisionOf": "skull-kuz-25",
+      "speciesDiagnosisScope": "Современные живые виды в историческом региональном сравнении; не определение подвида."
+    }
+  ],
+  "priorLedger": [
+    {
+      "stationId": "skull-kuz-03",
+      "modernName": "Enhydra lutris",
+      "status": "verified-species",
+      "historicalName": "Enhydra lutris",
+      "page": 146
+    },
+    {
+      "stationId": "skull-kuz-25-v2",
+      "historicalName": "Acinonyx jubatus",
+      "modernName": "Acinonyx jubatus",
+      "page": 165,
+      "status": "verified-species",
+      "reviewNote": "Wave37: диагностическая комбинация высоких лобных костей, относительно небольших клыков и отсутствия широкой щели позади верхнего клыка видима в сомкнутых челюстях. Acinonyx имеет один живущий вид; видовой, не подвидовой диагноз."
+    }
+  ],
+  "contrastFlags": [
+    {
+      "old": {
+        "id": "skull-contrast-09",
+        "group": "skull",
+        "stationIds": [
+          "skull-kuz-03",
+          "skull-kuz-22-v2"
+        ],
+        "photos": [
+          "skulls/kuz-03a.webp",
+          "skulls/kuz-22a.webp"
+        ],
+        "photoSets": [
+          [
+            "skulls/kuz-03a.webp",
+            "skulls/kuz-03b.webp",
+            "skulls/kuz-03d.webp"
+          ],
+          [
+            "skulls/kuz-22a.webp",
+            "skulls/kuz-22b.webp",
+            "skulls/kuz-22c.webp"
+          ]
+        ],
+        "title": "Дробящие коронки у хищных",
+        "prompt": "Сравните форму поверхности моляров и режущие края. Какая из зубных систем лучше подходит для дробления твёрдой добычи?",
+        "questions": [
+          {
+            "label": "Который препарат имеет более выраженные широкие дробящие щёчные коронки?",
+            "options": [
+              "B",
+              "A",
+              "Обa одинаково",
+              "Ни один"
+            ],
+            "answer": 1,
+            "explanation": "У A особенно крупные округлые жевательные площадки."
+          },
+          {
+            "label": "Какой корм лучше согласуется с морфологией A?",
+            "options": [
+              "Только листья",
+              "Только мягкие насекомые",
+              "Раковины и панцири беспозвоночных",
+              "Только семена"
+            ],
+            "answer": 2,
+            "explanation": "Широкие округлые зубы эффективно дробят твёрдые покровы добычи."
+          },
+          {
+            "label": "Что можно заключить из сравнения?",
+            "options": [
+              "Число зубов определяет всю специализацию",
+              "B обязательно растительноядный",
+              "Оба обязательно едят только рыбу",
+              "Две формы могут иметь одинаковое число зубов, но отличаться жевательной функцией"
+            ],
+            "answer": 3,
+            "explanation": "Обе нормы 32; форма коронок определяет функциональное различие."
+          }
+        ],
+        "comparison": "A — Enhydra lutris, калан: широкие щёчные коронки помогают дробить раковины и панцири. B — Mellivora capensis, медоед: куньи с более универсальным режуще-дробящим аппаратом. Оба входят в Mustelidae и имеют норму 32, но распределение типов зубов различно.\nA2/A3: В A задние щёчные коронки очень широкие, округлые, с крупными массивными площадками жевания.\nB1/B2/B3: В B щёчный ряд включает более отчётливые режущие коронки, чем у A, а нижняя челюсть массивная с большой высокой задней ветвью.\nA1/B1: Клыки имеются у обоих: разница функциональной специализации выражена не их наличием, а формой щёчных зубов.",
+        "limits": "Кость не сообщает конкретную съеденную пищу, а дробящие зубы не являются признаком только растений. Не переносите морфологию калана на всех выдровых.",
+        "sources": [
+          {
+            "title": "Government Canada sea otter biology and diet",
+            "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/sea-otter-2022.html"
+          },
+          {
+            "title": "Mammalian Species №721, Mellivora capensis",
+            "url": "https://www.science.smith.edu/departments/Biology/VHAYSSEN/msi/pdf/721_Mellivora_capensis.pdf"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lateral/"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/ventral/"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lower_dorsal/"
+          },
+          {
+            "title": "Музейный фотоисточник B",
+            "url": "https://www.gbif.org/occurrence/665804920"
+          }
+        ]
+      },
+      "new": {
+        "id": "skull-contrast-09",
+        "group": "skull",
+        "stationIds": [
+          "skull-kuz-03",
+          "skull-kuz-22-v2"
+        ],
+        "photos": [
+          "skulls/kuz-03a.webp",
+          "skulls/kuz-22a.webp"
+        ],
+        "photoSets": [
+          [
+            "skulls/kuz-03a.webp",
+            "skulls/kuz-03b.webp",
+            "skulls/kuz-03d.webp"
+          ],
+          [
+            "skulls/kuz-22a.webp",
+            "skulls/kuz-22b.webp",
+            "skulls/kuz-22c.webp"
+          ]
+        ],
+        "title": "Дробящие коронки у хищных",
+        "prompt": "Сравните форму поверхности моляров и режущие края. Какая из зубных систем лучше подходит для дробления твёрдой добычи?",
+        "questions": [
+          {
+            "label": "Который препарат имеет более выраженные широкие дробящие щёчные коронки?",
+            "options": [
+              "B",
+              "A",
+              "Обa одинаково",
+              "Ни один"
+            ],
+            "answer": 1,
+            "explanation": "У A особенно крупные округлые жевательные площадки."
+          },
+          {
+            "label": "Какой корм лучше согласуется с морфологией A?",
+            "options": [
+              "Только листья",
+              "Только мягкие насекомые",
+              "Раковины и панцири беспозвоночных",
+              "Только семена"
+            ],
+            "answer": 2,
+            "explanation": "Широкие округлые зубы эффективно дробят твёрдые покровы добычи."
+          },
+          {
+            "label": "Что можно заключить из сравнения?",
+            "options": [
+              "Число зубов определяет всю специализацию",
+              "B обязательно растительноядный",
+              "Оба обязательно едят только рыбу",
+              "Две формы могут иметь одинаковое число зубов, но отличаться жевательной функцией"
+            ],
+            "answer": 3,
+            "explanation": "Обе нормы 32; форма коронок определяет функциональное различие."
+          }
+        ],
+        "comparison": "A — Enhydra lutris, калан: широкие щёчные коронки помогают дробить раковины и панцири. B — Mellivora capensis, медоед: куньи с более универсальным режуще-дробящим аппаратом. Оба входят в Mustelidae и имеют норму 32, но распределение типов зубов различно.\nA2/A3: В A задние щёчные коронки очень широкие, округлые, с крупными массивными площадками жевания.\nB1/B2/B3: В B щёчный ряд включает более отчётливые режущие коронки, чем у A, а нижняя челюсть массивная с большой высокой задней ветвью.\nA1/B1: Клыки имеются у обоих: разница функциональной специализации выражена не их наличием, а формой щёчных зубов.",
+        "limits": "Кость не сообщает конкретную съеденную пищу, а дробящие зубы не являются признаком только растений. Не переносите морфологию калана на всех выдровых.",
+        "sources": [
+          {
+            "title": "Government Canada sea otter biology and diet",
+            "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/sea-otter-2022.html"
+          },
+          {
+            "title": "Mammalian Species №721, Mellivora capensis",
+            "url": "https://www.science.smith.edu/departments/Biology/VHAYSSEN/msi/pdf/721_Mellivora_capensis.pdf"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lateral/"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/ventral/"
+          },
+          {
+            "title": "Музейный фотоисточник A",
+            "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Mustelidae/Enhydra_lutris/lower_dorsal/"
+          },
+          {
+            "title": "Музейный фотоисточник B",
+            "url": "https://www.gbif.org/occurrence/665804920"
+          }
+        ],
+        "historicalPhotoReference": true
+      }
+    }
+  ]
+}

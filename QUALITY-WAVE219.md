@@ -1,0 +1,4 @@
+# Wave 219 — post-inhibitory rebound and material biology
+- Fallah et al. eLife 102308 (2025): real published anatomy and electrophysiological PPN traces, rostral/caudal cholinergic and other neuronal populations, SNr input and behavioral control. Exact published medians, individual Dryad series not falsely claimed downloaded. Independent multi-step periodic rebound threshold field A; 4 B, camp. Conditional model clearly distinguished from measurements.
+- Krings et al. Frontiers Zoology 2022 DOI10.1186/s12983-022-00465-w: chiton radula actual SEM, EDX Fe/Ca, maturation and mechanical fracture trials, exact Supplement table, two model constraints. Independent B/B/B+/B+, last practice; 5 fields,4 timed B, camp. Old evidence-weak problem archived. Dry/wet attachment protocols and EDTA non-specificity acknowledged.
+CC BY4.0, original sources and exact verified keys, named zoom panels; no official question attribution.

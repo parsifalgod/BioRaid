@@ -1,0 +1,1315 @@
+{
+  "audit": "wave16",
+  "scope": "42 old cases; seven tracks, six each, pre-patch",
+  "rubric": [
+    "evidence_inference",
+    "novel_transfer",
+    "multi_step_reasoning",
+    "distractor_quality",
+    "partial_scoring_fit",
+    "no_answer_leak"
+  ],
+  "reference": "Same strict A rubric as waves6/7/9/11/13/14/15. Risk-targeted prepatch sample; not an estimate of all bank.",
+  "labels": [
+    {
+      "id": "assay01",
+      "track": "dna",
+      "visual": false,
+      "record_sha256": "4bd2c06e111a66e6ae705dc237e0be65afca3ae078a97aa4b9cbbf2a951b1729",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Normalized fold change plus distinct artifact controls; raw Ct values explicitly given.",
+      "observedExamProjections": [
+        {
+          "id": "assay01",
+          "index": 3,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "brxnmd2",
+      "track": "dna",
+      "visual": false,
+      "record_sha256": "18e7cb062d3bb27246d36d913922267290e5f309bce32e8d75e6acaf1f933cd4",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Three independent perturbation signatures distinguish transcript abundance, ribosome density and protein flux; alternative mechanisms acknowledged.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "dnanew21",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "9d705fbc9a1a79e1e675f132829de11758377009143591baa5888715b85487f9",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Correct orientation in rendered figure, but stem reproduces every coordinate/direction; direct geometry.",
+      "observedExamProjections": [
+        {
+          "id": "dnanew21",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "molvis05",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "a3f996d16b9eee9d4a35586985a5ea5033d6e5f9a3627e674dead72feffe11be",
+      "riskPriority": 0,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Gel bands allow independent +/- inference; only one simple follow-on inference, distractors obvious.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "molvis02",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "94b4f25bbe362e0ad42b426e591a8857901466aeb74fa25caf8f0edf1f8bc9f1",
+      "riskPriority": 0,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "A",
+      "evidence": "Independent ribosome geometry and nascent peptide, subsequent translocation and reverse-complement anticodon.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "molvis01",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "9fd865579bf478ca4de5ca726b5e4b4c797ec33846cff758f1376dfbd7fcb9bf",
+      "riskPriority": 0,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "A",
+      "evidence": "Independent fork diagram, infer leading/lagging and distinguish already extended chain from new primer requirement.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "gen3new27",
+      "track": "gen",
+      "visual": false,
+      "record_sha256": "0ee016bd04e34e0ac2e3720e81ef780fb6ae79706a52d5d40528a0dd224a30f8",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Conditional phase, allele frequency and mapping; table duplicates prose, penetrance/cross require clarity.",
+      "observedExamProjections": [
+        {
+          "id": "gen3new27",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen3new27",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen3new27",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gen5new25",
+      "track": "gen",
+      "visual": false,
+      "record_sha256": "87e0142b8ff32b324c4f2e6ae70aac2ad721fae0e64bead23cb1450218324f23",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Four reciprocal contrasts and interaction sign; graph absent, table redundant; mass vs organelle count ambiguous.",
+      "observedExamProjections": [
+        {
+          "id": "gen5new25",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen5new25",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen5new25",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gennew27",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "3717b9a2390efb2ec1042e44e4374a28441e94a1250fa1f2aa77f1bf2979f5c9",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Frequency-dependent recurrence and stable interior equilibrium; formula and graph given.",
+      "observedExamProjections": [
+        {
+          "id": "gennew27",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gen3new13",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "527c4a086505a95e7c3fbd5168ece0a0d8cbf7aca1f71664761cd2ded7571644",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Factorial reaction norms and sign crossover; duplicated chart, table and stem.",
+      "observedExamProjections": [
+        {
+          "id": "gen3new13",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gennew17",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "99768563158fb0d93621660b6878b47556baf86e3715bd7ca0fb4f96de8d7e30",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Poisson parity and inversion; exact model formula given, most matching directly repeats parity.",
+      "observedExamProjections": [
+        {
+          "id": "gennew17",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "gennew17",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "gen3new19",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "01e1310a2963125d1d8fecf3366b7b871ef52a2700076350428f69e8019a3d49",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Derive haplotype frequencies from LD; recurrence provided, plotted answer D directly shown.",
+      "observedExamProjections": [
+        {
+          "id": "gen3new19",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen3new19",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "gen3new19",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "cell03",
+      "track": "cell",
+      "visual": false,
+      "record_sha256": "387f22e9070a4368cd9527616e6c62f689ebf654ffa8e006db3156ec8869344e",
+      "riskPriority": 2,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent protection assay and multiple competing controls; distinguish membrane barrier from intrinsic protease resistance.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "celnew17",
+      "track": "cell",
+      "visual": false,
+      "record_sha256": "7f0c6f3ca1ddf1fde87a508bbe0975f559e972ba244aca4f3798066c32604be0",
+      "riskPriority": 2,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent fate outcomes and counterfactual controls distinguish specification, determination and terminal differentiation.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "celint5-07",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "e8086469205aae6fbd6a8a54b7636dbe9c0489f1cd560e7b2992b67600408509",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent dose series and ultrastructural validation distinguish foci and centriole biogenesis from DNA replication; no cure-all overclaim.",
+      "observedExamProjections": [
+        {
+          "id": "celint5-07",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "celint5-07",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "celint5-05",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "b4778f4b2a9735ec3efecb1eec23e2696b68484c115a90046b578147f96b12d4",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent time-course and cargo retention establish dynamic identity, not absence of all vesicular traffic.",
+      "observedExamProjections": [
+        {
+          "id": "celint5-05",
+          "index": 0,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "celint5-05",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "celdeep16",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "f5204a8a457e9a7afcd51ef05c72764e4f16eea66f0c2b6fc3e600e29728ec17",
+      "riskPriority": 2,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Mosaic labels plus fusion-independent differentiation, meaningful alternative; all quantities duplicated in diagram.",
+      "observedExamProjections": [
+        {
+          "id": "celdeep16",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "celdeep16",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celdeep14",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "8583725c9bab4692b3b687a9b087f4ff7951ab99560e58cb65c72fd14ed040ec",
+      "riskPriority": 2,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Ligand/receptor rescue and mosaic inference; diagram repeats numbers, real RET-independent exception requires model assumption.",
+      "observedExamProjections": [
+        {
+          "id": "celdeep14",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "celdeep14",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco6new23",
+      "track": "eco",
+      "visual": false,
+      "record_sha256": "2326346387ce90fe23ef0d86c5010e1731667b4994613aa83dcb26478eaff89a",
+      "riskPriority": 5,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Factorial soil history and sterilization control; all data given twice.",
+      "observedExamProjections": [
+        {
+          "id": "eco6new23",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "eco6new23",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco3-23",
+      "track": "eco",
+      "visual": false,
+      "record_sha256": "9a4206b02604dfc182a6d8cad85ca385322fcd24a5cb6f5466b067c6fefd2265",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Sign epistasis in fitness landscape, derive local maxima and distinguish additive model; no independent visual evidence.",
+      "observedExamProjections": [
+        {
+          "id": "eco3-23",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "eco3-23",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco6new10",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "4e902104d31c4e9a4cb97320bb06f7caff29d2953e298fcf99525f44a663adbe",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "2×2 interaction, different signs and mechanistic restraint; graph/prose duplicate.",
+      "observedExamProjections": [
+        {
+          "id": "eco6new10",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "eco6new10",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco6new28",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "3beba84fbfe2cb53ca849c30e7193acd827d3a1c7770bd59ca5a3018693fa291",
+      "riskPriority": 7,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Frequency-dependent mimicry and contrast with Müllerian; direct two-point ratio and definitions.",
+      "observedExamProjections": [
+        {
+          "id": "eco6new28",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco6new18",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "b28babd3207f4035f30e7ff9196089229155a6094d86c33b0f6f2effb4473811",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Mismatched timing requires daily minima; all numbers duplicated.",
+      "observedExamProjections": [
+        {
+          "id": "eco6new18",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "eco6new08",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "bfade6ee7007061320ee61f8292b3c604e3ecb9f85e35da67042fe69cf4579e1",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Bayes conditioning is useful but graph duplicates probabilities and separate match gives numeric answer.",
+      "observedExamProjections": [
+        {
+          "id": "eco6new08",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vnew326",
+      "track": "zoo",
+      "visual": false,
+      "record_sha256": "fdd564085a4b5dc68383204e92c8c3f7bd8bc0e4b16e8dcadc1f6068d7c66c15",
+      "riskPriority": 2,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Given speed product, six straightforward arithmetic matches and direct caution.",
+      "observedExamProjections": [
+        {
+          "id": "vnew326",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "vnew326",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "zoo6-28",
+      "track": "zoo",
+      "visual": false,
+      "record_sha256": "915eac12f17d6485495d1b6d7efefa3c4212738a57d021f745b4359d5609ee5d",
+      "riskPriority": 2,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Given fetal shunt volumes and simple sum; most targets repeat stem.",
+      "observedExamProjections": [
+        {
+          "id": "zoo6-28",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "zoo6-23",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "8c1e88935499c87379f7f8d44d2b4a231d7261d3da76d5e0725470e2c70bdf2d",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Energy versus power and temporal concentration; prose gives all values, curve useful but redundant.",
+      "observedExamProjections": [
+        {
+          "id": "zoo6-23",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "zoo6-23",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "zoo6-30",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "c57b8e9eca7249685427cf25c633944970f8418d35aac127de348d3f982afd56",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Relative developmental maturation not absolute mass; direct subtractions, duplicate graph.",
+      "observedExamProjections": [
+        {
+          "id": "zoo6-30",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "zoo6-27",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "f28ccaf8d67ec800855f8e778eb61d4b69fa31ef917a78254502bfaa5b556927",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Volume-conserving elastic buffering and phase-average flow; graph duplicates values.",
+      "observedExamProjections": [
+        {
+          "id": "zoo6-27",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "zoo6-27",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "zoo6-33",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "273f453e8b8390c0bb57795aea560155dd3741683ebdbdcb28acb25ec16a305f",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Conservation, volume slope and area conversion; graph redundant but multistep.",
+      "observedExamProjections": [
+        {
+          "id": "zoo6-33",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "zoo6-33",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new29",
+      "track": "inv",
+      "visual": false,
+      "record_sha256": "18deaf298b3a4eb012be5a15363dc8f86675e633de072922dfe5b34ce7d99127",
+      "riskPriority": 3,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Separate path and time from sliding speed; functional matching and arithmetic repetitive.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new29",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new29",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new29",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new31",
+      "track": "inv",
+      "visual": false,
+      "record_sha256": "ddb6ebd93ad23e5469081c654b2531c69baa1dc7941d513cd6ca7d68bf5465f9",
+      "riskPriority": 1,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Chelicerate identification and direct character recognition; Decapoda insufficiently diagnosed prepatch.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new31",
+          "index": 1,
+          "part": 2,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new31",
+          "index": 2,
+          "part": 1,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new05",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "166a0f9c5066da8e33321501dd3e7c8ef2668ad038c63f504da5169134299060",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 0,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Local pH and calcification response; ambiguous two ion definitions prepatch.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new05",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new05",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new05",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new27",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "034b2c667def1bb92c7566769e67006fde523e6c409d655082fadbeacf070c04",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Chemical response with constant mechanical load; curve and baseline contrast, direct structure matches.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new27",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new27",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new27",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "invnew05",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "b95230e862c6010f8b9540ec45946ba5be2b5d8c18c6be920efd5b6d7cb32385",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Regeneration polarity interventions distinguish anterior/posterior identity, numeric graph and table duplicate.",
+      "observedExamProjections": [
+        {
+          "id": "invnew05",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "inv6new11",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "2eb5b9286da897151e7167aa51b2e44853eb619238e3d47f274c840b18f44abd",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Host-associated larval outcome graph supports differences but not cause; direct endpoint ratio.",
+      "observedExamProjections": [
+        {
+          "id": "inv6new11",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new11",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        },
+        {
+          "id": "inv6new11",
+          "index": 2,
+          "part": 5,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic3-15",
+      "track": "micro",
+      "visual": false,
+      "record_sha256": "b6b6cb9816a48f648110202eb674d4eeea6b7d8e63aa5e9dde11d69d32cfb4c4",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Jaccard set operation directly listed in TF, simple overlap; index title misleading.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-15",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "mic3-15",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic3-05",
+      "track": "micro",
+      "visual": false,
+      "record_sha256": "eb48ab33857d407f8c7933a352bcd051d4717776dc926eedfb359be0cd411e43",
+      "riskPriority": 4,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Counts cells vs aggregates; direct arithmetic, no image despite wording.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-05",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "mic3-05",
+          "index": 2,
+          "part": 2,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic3-16",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "f18a18115e980a70960399e11613d347f7928a07607ee6a7115c388a137079b7",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Corrected fraction explicitly plotted; genome-per-cell assumption required.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-16",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "mic3-16",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "micnew21",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "b17c6f3335e4bcdc593bf5eaa0888b831c9c8c4bc5abb03d7146224604436910",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Stem gives intervals and curve assignments before reading the abstract chart; conceptual reinforcement only.",
+      "observedExamProjections": [
+        {
+          "id": "micnew21",
+          "index": 1,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic3-17",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "fb1d6ff4cd93661b4c6e71e859e4228436a6c16d7af80818af699c68b3e99f9c",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Rarefaction curve independent values but trend described beforehand, direct lookup and uncertainty.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-17",
+          "index": 0,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "mic3-17",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    },
+    {
+      "id": "mic3-14",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "f42cbbc8d47f31fde9d65f5fddd5075968ec4e21e9c4d76e59db40567d64ffc6",
+      "riskPriority": 6,
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 7,
+      "label": "C",
+      "evidence": "Simpson arithmetic, both exact diversity values included in matching options; duplicate chart.",
+      "observedExamProjections": [
+        {
+          "id": "mic3-14",
+          "index": 1,
+          "part": 4,
+          "referenceIndices": []
+        },
+        {
+          "id": "mic3-14",
+          "index": 2,
+          "part": 3,
+          "referenceIndices": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "counts": {
+      "B": 26,
+      "A": 7,
+      "C": 9
+    },
+    "mean": 8.261904761904763,
+    "visual": 28,
+    "numeric": 26
+  }
+}

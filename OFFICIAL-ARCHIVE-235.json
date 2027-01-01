@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "reg-2025-26-10",
+    "season": "2025/26",
+    "stage": "regional",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=1&stage=4",
+    "materials": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/reg/biol/tasks-biol-10-teor-reg-25-26.pdf",
+        "pages": 38,
+        "kind": "theory",
+        "label": "Теория · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "fd41204ada693bd568555cc17b32a3bc2b9d208e85822f4a3c059ce91e480f48",
+        "variant": "Вариант № 1",
+        "maxScore": 165,
+        "partMaxScores": [
+          40,
+          75,
+          50
+        ],
+        "note": "Теория: максимум 165 баллов (40 + 75 + 50 по трём частям).",
+        "durationMinutes": 180
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/reg/biol/tasks-biol-10-prak-reg-25-26.pdf",
+        "pages": 13,
+        "kind": "practical",
+        "label": "Практика · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–6"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 7,
+            "pages": "7–8"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 9,
+            "pages": "9–13"
+          }
+        ],
+        "sha256": "05fdfd19cdf785431c2be9ebfec5c973fbf1b923f341481753289304904eea19",
+        "durationMinutes": 180,
+        "note": "Для кабинета физиологии нужен видеоматериал. Видео для участника лежит в полном федеральном комплекте."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/reg/biol/77-ans-biol-10-teor-reg-25-26.pdf",
+        "pages": 2,
+        "kind": "theory-key",
+        "label": "Официальные ответы к теории",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "be0563aea65a95a5afcde9d2bcfd3ff448917aec40639605c64f2abbedc2b7c9",
+        "variant": "Вариант № 1",
+        "maxScore": 165,
+        "partMaxScores": [
+          40,
+          75,
+          50
+        ],
+        "note": "Теория: максимум 165 баллов (40 + 75 + 50 по трём частям)."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/reg/biol/krit-biol-10-prak-reg-25-26.pdf",
+        "pages": 14,
+        "kind": "practical-key",
+        "label": "Критерии и ответы к практике",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "d3ab0d35cb327e296627e3e67195ab358a147c6c8ab4aebf08797e11498c418c",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–9"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 10,
+            "pages": "10–12"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 13,
+            "pages": "13–14"
+          }
+        ]
+      },
+      {
+        "kind": "practical",
+        "label": "Федеральный комплект с видео для участника",
+        "format": "zip",
+        "sizeBytes": 113641338,
+        "containsAnswers": true,
+        "url": "https://vso.edsoo.ru/public.php/dav/files/oajTmj8jwLDZQ4c/?accept=zip",
+        "note": "Полный архив ЦПМК, 114 МБ. Для кабинета физиологии открой в папке «Задания» → «2 тур» файл 10_ПТ-26рег_Человек_Видео.mp4. Это видео к заданиям, не разбор. В соседней папке есть ключи."
+      }
+    ],
+    "note": "Московский комплект, вариант № 1 теории. Теория и практика для 10 класса. Не распространяй эти баллы на другие сезоны и варианты. По п. 2.5 требований ЦПМК каждый тур длится 180 минут.",
+    "sourceIndex": "https://biocpm.ru/496395-regionalnyy-etap",
+    "timingSource": "https://vso.edsoo.ru/public.php/dav/files/q8pdzFDBSZor7Tf/?accept=zip"
+  },
+  {
+    "season": "2025/26",
+    "stage": "final",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=1&stage=5",
+    "materials": [
+      {
+        "kind": "theory",
+        "label": "Теоретический тур · задания",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/final/biol/tasks-biol-10-teor-final-25-26.pdf",
+        "format": "pdf",
+        "pages": 47,
+        "sha256": "6b1a0487b39921a4012c4a18bfcc6cbc26f831c9ef49a55bef41454bf3ba90db",
+        "sections": [
+          {
+            "label": "Часть 1 · 30 б.",
+            "page": 1
+          },
+          {
+            "label": "Часть 2 · 65 б.",
+            "page": 13
+          },
+          {
+            "label": "Часть 3 · 65 б.",
+            "page": 25
+          },
+          {
+            "label": "Часть 4 · 38 б.",
+            "page": 37
+          },
+          {
+            "label": "Часть 5 · 13 б.",
+            "page": 46
+          }
+        ],
+        "note": "Частей: 5. Максимум за теорию: 211 первичных баллов, до пересчёта результатов."
+      },
+      {
+        "kind": "theory-key",
+        "label": "Ключ теории · по частям",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/final/biol/ans-biol-10-teor-final-25-26.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "70cf6946278e3cf27e8b66d34a701dd25da138588216cb43481ce025dae0c606",
+        "containsAnswers": true
+      },
+      {
+        "kind": "practical",
+        "label": "Практический тур · задания и бланки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/final/biol/tasks-biol-10-prak-final-25-26.pdf",
+        "format": "pdf",
+        "pages": 20,
+        "sha256": "4a1c51076be582b4bdf8934ba5cdc7e5186ecfad0a8937a9067d0080f3acaeae",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 5
+          },
+          {
+            "label": "Микробиология",
+            "page": 12
+          },
+          {
+            "label": "Физиология человека",
+            "page": 16
+          }
+        ],
+        "note": "Некоторые кабинеты отсылают к очным образцам, видео, звуку или материалам рабочего места; сам PDF их не заменяет."
+      },
+      {
+        "kind": "practical-key",
+        "label": "Практика · материалы для проверки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/final/biol/krit-biol-10-prak-final-25-26.pdf",
+        "format": "pdf",
+        "pages": 10,
+        "sha256": "98b9e1e8003287be7880e64c8b20eca5bf0e47c6eb71e1803dba06b1c2cae1c6",
+        "containsAnswers": true,
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 3
+          },
+          {
+            "label": "Микробиология",
+            "page": 6
+          },
+          {
+            "label": "Физиология человека",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "kind": "practical",
+        "label": "Анатомия растений · отдельное задание",
+        "url": "https://zsfond.ru/wp-content/uploads/2026/04/anatomiya-rastenij_10-klass.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "8b27851a73823ed0b87e4852a5d453a1c3a3c685defba6b10d79bfcad373d275",
+        "note": "Отдельный файл организатора. Бланки и критерии см. в материалах ЦПМ этого же года."
+      },
+      {
+        "kind": "practical",
+        "label": "Зоология позвоночных · отдельное задание",
+        "url": "https://zsfond.ru/wp-content/uploads/2026/04/zoologiya-pozvonochnyh-zhivotnyh_10-klass.pdf",
+        "format": "pdf",
+        "pages": 5,
+        "sha256": "dd3e56517ff4303f8ee2ec28b016ff6c0a2ed167cc70c58af22c851b643980a6",
+        "note": "Отдельный файл организатора. Бланки и критерии см. в материалах ЦПМ этого же года."
+      },
+      {
+        "kind": "practical",
+        "label": "Микробиология · отдельное задание",
+        "url": "https://zsfond.ru/wp-content/uploads/2026/04/mikrobiologiya_10-klass.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "639dab82580cf9e482f8fb9283e821216b079ced4d641ee464f194c3a38b9a7a",
+        "note": "Отдельный файл организатора. Бланки и критерии см. в материалах ЦПМ этого же года."
+      },
+      {
+        "kind": "practical",
+        "label": "Физиология человека · отдельное задание",
+        "url": "https://zsfond.ru/wp-content/uploads/2026/04/fiziologiya-cheloveka_10-klass.pdf",
+        "format": "pdf",
+        "pages": 4,
+        "sha256": "871385c3142b9b35fae35fa9fa03ebc55d34aca85b3c097ff0c94bb596319723",
+        "note": "Отдельный файл организатора. Бланки и критерии см. в материалах ЦПМ этого же года."
+      }
+    ],
+    "formatSource": "https://zsfond.ru/wp-content/uploads/2026/02/trebovaniya-ze-2025-26-vsosh-biologiya.pdf",
+    "note": "Два тура по 240 минут. На практике четыре кабинета, работа в каждом до 45 минут без краткого инструктажа. Теорию и практику переводят на шкалу 0–100 отдельно; итог — их среднее."
+  },
+  {
+    "id": "reg-2024-25-10",
+    "season": "2024/25",
+    "stage": "regional",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=2&stage=4",
+    "materials": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/reg/biol/tasks-biol-10-teor-reg-24-25.pdf",
+        "pages": 34,
+        "kind": "theory",
+        "label": "Теория · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "a8b6ebd9d39162a36969ce902dcd83bb778d77d00dd8a29002cfb768f8676281",
+        "variant": "Вариант № 1",
+        "maxScore": 201,
+        "partMaxScores": [
+          40,
+          60,
+          101
+        ],
+        "note": "Теория: максимум 201 баллов (40 + 60 + 101 по трём частям).",
+        "durationMinutes": 180
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/reg/biol/tasks-biol-10-prak-reg-24-25.pdf",
+        "pages": 9,
+        "kind": "practical",
+        "label": "Практика · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "2ff42b5e3fdfa2943d5d4fa61ecc45c6dacf10346c7f3541c567a256351b757c",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–3"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 4,
+            "pages": "4–5"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 6,
+            "pages": "6–9"
+          }
+        ],
+        "durationMinutes": 180,
+        "note": "Для кабинета физиологии нужен видеоматериал. Видео для участника лежит в полном федеральном комплекте."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/reg/biol/ans-biol-10-teor-reg-24-25.pdf",
+        "pages": 2,
+        "kind": "theory-key",
+        "label": "Официальные ответы к теории",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "e6b130958739c1f1e255c401395de7cf4dba60daaff017d440bc800d8f1b1f8e",
+        "variant": "Вариант № 1",
+        "maxScore": 201,
+        "partMaxScores": [
+          40,
+          60,
+          101
+        ],
+        "note": "Теория: максимум 201 баллов (40 + 60 + 101 по трём частям)."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/reg/biol/ans-biol-10-prak-reg-24-25.pdf",
+        "pages": 7,
+        "kind": "practical-key",
+        "label": "Критерии и ответы к практике",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "5ad130d97a6eb9e242a5b106facd9f7d005ba2e229ec6be0f7b0c4108dbeedb4",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–3"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 4,
+            "pages": "4–6"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 7,
+            "pages": "7"
+          }
+        ]
+      },
+      {
+        "kind": "practical",
+        "label": "Федеральный комплект с видео для участника",
+        "format": "zip",
+        "sizeBytes": 142687114,
+        "containsAnswers": true,
+        "url": "https://vso.edsoo.ru/public.php/dav/files/D8KZASz3QDe5mxb/?accept=zip",
+        "note": "Полный архив ЦПМК, 143 МБ. Для кабинета физиологии открой в папке «Задания» → «2 тур» файл 10_ПТ-25рег_Человек_Видео.mp4. Это видео к заданиям, не разбор. В соседней папке есть ключи."
+      }
+    ],
+    "note": "Московский комплект, вариант № 1 теории. Теория и практика для 10 класса. Не распространяй эти баллы на другие сезоны и варианты. По п. 2.5 требований ЦПМК каждый тур длится 180 минут.",
+    "sourceIndex": "https://biocpm.ru/496395-regionalnyy-etap",
+    "timingSource": "https://vso.edsoo.ru/public.php/dav/files/DtHG8ookQWkFH6m"
+  },
+  {
+    "season": "2024/25",
+    "stage": "final",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=2&stage=5",
+    "materials": [
+      {
+        "kind": "theory",
+        "label": "Теоретический тур · задания",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-teor-final-24-25.pdf",
+        "format": "pdf",
+        "pages": 44,
+        "sha256": "6593a2977b931e9f4492d39912540281c508e3ce0290a377df12ac8497a906b7",
+        "sections": [
+          {
+            "label": "Часть 1 · 20 б.",
+            "page": 1
+          },
+          {
+            "label": "Часть 2 · 75 б.",
+            "page": 9
+          },
+          {
+            "label": "Часть 3 · 60 б.",
+            "page": 20
+          },
+          {
+            "label": "Часть 4 · 53 б.",
+            "page": 33
+          },
+          {
+            "label": "Часть 5 · 9 б.",
+            "page": 44
+          }
+        ],
+        "note": "Частей: 5. Максимум за теорию: 217 первичных баллов, до пересчёта результатов."
+      },
+      {
+        "kind": "theory-key",
+        "label": "Ключ теории · по частям",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/ans-biol-10-teor-final-24-25.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "cfd5f3cc9433c9b42564c974c0b36691baeb0cbac9f238740f417453945ef0ec",
+        "containsAnswers": true
+      },
+      {
+        "kind": "practical",
+        "label": "Практический тур · задания и бланки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-prak-final-24-25.pdf",
+        "format": "pdf",
+        "pages": 16,
+        "sha256": "a039970fd9cccc6deea027617861da3b13b168445238adeb85d6487ce4a5791e",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Биохимия и физиология растений",
+            "page": 4
+          },
+          {
+            "label": "Зоология позвоночных · бланк",
+            "page": 10
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 12
+          }
+        ],
+        "note": "Некоторые кабинеты отсылают к очным образцам, видео, звуку или материалам рабочего места; сам PDF их не заменяет."
+      },
+      {
+        "kind": "practical-key",
+        "label": "Практика · материалы для проверки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/ans-biol-10-prak-final-24-25.pdf",
+        "format": "pdf",
+        "pages": 29,
+        "sha256": "739402acc5b11f8fa264c7d0d767acd5eef1275a50fabc755ed4bab5a5d96906",
+        "containsAnswers": true,
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Фото препарата и разбор",
+            "page": 9
+          },
+          {
+            "label": "Биохимия и физиология растений",
+            "page": 14
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 20
+          },
+          {
+            "label": "Физиология человека и животных · лист",
+            "page": 29
+          }
+        ],
+        "note": "Материалы различаются по кабинетам. На с. 9–13 — реальные фотографии препарата; для физиологии опубликован лист, а не полный разбор."
+      }
+    ]
+  },
+  {
+    "id": "reg-2023-24-10",
+    "season": "2023/24",
+    "stage": "regional",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=3&stage=4",
+    "materials": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/reg/biol/tasks-biol-10-teor-reg-23-24.pdf",
+        "pages": 24,
+        "kind": "theory",
+        "label": "Теория · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "0603a8868e9ab4ed2ad62395e2be0ece675abd6ee0043b66566e2c08dfd1eebd",
+        "variant": "Вариант № 1",
+        "maxScore": 121.5,
+        "partMaxScores": [
+          30,
+          60,
+          31.5
+        ],
+        "note": "Теория: максимум 121,5 баллов (30 + 60 + 31,5 по трём частям)."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/reg/biol/tasks-biol-10-prak-reg-23-24.pdf",
+        "pages": 13,
+        "kind": "practical",
+        "label": "Практика · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "f86c74be9bbc201604799cf30ec927ef4a8cf076ec570caa448555248e551529",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–3"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 4,
+            "pages": "4–5"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 6,
+            "pages": "6–13"
+          }
+        ]
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/reg/biol/ans-biol-10-teor-reg-23-24.pdf",
+        "pages": 2,
+        "kind": "theory-key",
+        "label": "Официальные ответы к теории",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "6429e951f0c4fd59c29c53377f8bab7a88dd0b42d6c558d49aa85201df32bc52",
+        "variant": "Вариант № 1",
+        "maxScore": 121.5,
+        "partMaxScores": [
+          30,
+          60,
+          31.5
+        ],
+        "note": "Теория: максимум 121,5 баллов (30 + 60 + 31,5 по трём частям). PDF начинается с официальных исправлений к матрице; ключ на стр. 2."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/reg/biol/ans-biol-10-prak-reg-23-24.pdf",
+        "pages": 9,
+        "kind": "practical-key",
+        "label": "Критерии и ответы к практике",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "c24e98a04d062aa7a6a91eafb72a2bf3f4d45ed245b302f4083c242159110fed",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–2"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 3,
+            "pages": "3–5"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 6,
+            "pages": "6–9"
+          }
+        ]
+      }
+    ],
+    "note": "Московский комплект, вариант № 1 теории. Теория и практика для 10 класса. Не распространяй эти баллы на другие сезоны и варианты.",
+    "sourceIndex": "https://biocpm.ru/496395-regionalnyy-etap"
+  },
+  {
+    "season": "2023/24",
+    "stage": "final",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=3&stage=5",
+    "materials": [
+      {
+        "kind": "theory",
+        "label": "Теоретический тур · задания",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/final/biol/tasks-biol-10-teor-final-23-24.pdf",
+        "format": "pdf",
+        "pages": 44,
+        "sha256": "d902cd53cb336672a2af8bdb8b26869a941e68c9d2c04bb30fd04dbed4d1f86f",
+        "sections": [
+          {
+            "label": "Часть 1 · 20 б.",
+            "page": 1
+          },
+          {
+            "label": "Часть 2 · 75 б.",
+            "page": 7
+          },
+          {
+            "label": "Часть 3 · 60 б.",
+            "page": 18
+          },
+          {
+            "label": "Часть 4 · 58,5 б.",
+            "page": 29
+          },
+          {
+            "label": "Часть 5 · 13 б.",
+            "page": 39
+          }
+        ],
+        "note": "Частей: 5. Максимум за теорию: 226,5 первичных баллов, до пересчёта результатов."
+      },
+      {
+        "kind": "theory-key",
+        "label": "Ключ теории · по частям",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/final/biol/ans-biol-10-teor-final-23-24.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "037eda87ed3113517b0f9062344c81946d5d5c9b744d2c54f643b8066b7fc3ed",
+        "containsAnswers": true
+      },
+      {
+        "kind": "practical",
+        "label": "Практический тур · задания и бланки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/final/biol/tasks-biol-10-prak-final-23-24.pdf",
+        "format": "pdf",
+        "pages": 16,
+        "sha256": "1b68f4e7348417869abf388b3186329672231ba66cf79b77766ebfcb50590518",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Биология развития",
+            "page": 4
+          },
+          {
+            "label": "Зоология позвоночных · бланк",
+            "page": 11
+          },
+          {
+            "label": "Микробиология",
+            "page": 13
+          }
+        ],
+        "note": "Некоторые кабинеты отсылают к очным образцам, видео, звуку или материалам рабочего места; сам PDF их не заменяет."
+      },
+      {
+        "kind": "practical-key",
+        "label": "Практика · материалы для проверки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2023-24/final/biol/krit-biol-10-prak-final-23-24.pdf",
+        "format": "pdf",
+        "pages": 8,
+        "sha256": "6cbc1c37d280313bef403e56bb6a41b5dacd4e3f91b8adf8df4c287334840bd7",
+        "containsAnswers": true,
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Биология развития",
+            "page": 2
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 4
+          },
+          {
+            "label": "Микробиология",
+            "page": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reg-2022-23-10",
+    "season": "2022/23",
+    "stage": "regional",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=4&stage=4",
+    "materials": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/reg/biol/tasks-biol-10-11-teor-reg-22-23.pdf",
+        "pages": 28,
+        "kind": "theory",
+        "label": "Теория · 10–11 классы",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "5c5a54713ac01673a5b14bdbb012011b87b039a59f7c3dfc7f601e9a86c5fd4c",
+        "variant": "Вариант № 1",
+        "maxScore": 180,
+        "partMaxScores": [
+          50,
+          80,
+          50
+        ],
+        "note": "Теория: максимум 180 баллов (50 + 80 + 50 по трём частям)."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/reg/biol/tasks-biol-10-prak-reg-22-23.pdf",
+        "pages": 14,
+        "kind": "practical",
+        "label": "Практика · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "cceb2e0b3a16b2094bdc89798c9965a717115d7a8f9ded8c4ec105d976007678",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–3"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 5,
+            "pages": "5–6"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 7,
+            "pages": "7–14"
+          }
+        ],
+        "containsOrganizerHints": true,
+        "note": "На стр. 4 организаторам раскрыто название растения. При первой попытке работай со стр. 1–3, затем переходи сразу к стр. 5."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/reg/biol/ans-biol-10-11-teor-reg-22-23.pdf",
+        "pages": 4,
+        "kind": "theory-key",
+        "label": "Официальные ответы к теории",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "45f31fb4312e928f96b8733cc153cb2d11d9e3ae4fd043a4ba701e00b443000c",
+        "variant": "Вариант № 1",
+        "maxScore": 180,
+        "partMaxScores": [
+          50,
+          80,
+          50
+        ],
+        "note": "Теория: максимум 180 баллов (50 + 80 + 50 по трём частям)."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/reg/biol/ans-biol-10-prak-reg-22-23.pdf",
+        "pages": 7,
+        "kind": "practical-key",
+        "label": "Критерии и ответы к практике",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "8d3e28e15d4bcad0710465e9f320be4d07375bb1d159a8e26bce541ffb77212f",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–2"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 3,
+            "pages": "3–5"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 6,
+            "pages": "6–7"
+          }
+        ]
+      }
+    ],
+    "note": "Московский комплект, вариант № 1 теории. Общая теория для 10–11 классов; отдельная практика для 10 класса. Не распространяй эти баллы на другие сезоны и варианты.",
+    "sourceIndex": "https://biocpm.ru/496395-regionalnyy-etap"
+  },
+  {
+    "season": "2022/23",
+    "stage": "final",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=4&stage=5",
+    "materials": [
+      {
+        "kind": "theory",
+        "label": "Теоретический тур · задания",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/final/biol/tasks-biol-10-teor-final-22-23.pdf",
+        "format": "pdf",
+        "pages": 48,
+        "sha256": "34bb378a74941f7e9ed21a150e6b4470563d3df20720a5a43f565f417aed1c3b",
+        "sections": [
+          {
+            "label": "Часть 1 · 40 б.",
+            "page": 1
+          },
+          {
+            "label": "Часть 2 · 90 б.",
+            "page": 14
+          },
+          {
+            "label": "Часть 3 · 40 б.",
+            "page": 26
+          },
+          {
+            "label": "Часть 4 · 54 б.",
+            "page": 34
+          },
+          {
+            "label": "Часть 5 · 13 б.",
+            "page": 44
+          }
+        ],
+        "note": "Частей: 5. Максимум за теорию: 237 первичных баллов, до пересчёта результатов."
+      },
+      {
+        "kind": "theory-key",
+        "label": "Ключ теории · по частям",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/final/biol/ans-biol-10-teor-final-22-23.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "b57ce40a50e3377d7fbef37c15be026bbc6da925bddeba503f8e883793f817ea",
+        "containsAnswers": true
+      },
+      {
+        "kind": "practical",
+        "label": "Практический тур · задания и бланки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/final/biol/tasks-biol-10-prak-final-22-23.pdf",
+        "format": "pdf",
+        "pages": 13,
+        "sha256": "c897e2a434baf98b9c143a58901b4a6b2d5421efb8cd968a7f9ac2879a5f13fd",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Зоология позвоночных · бланк",
+            "page": 4
+          },
+          {
+            "label": "Микробиология",
+            "page": 6
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 11
+          }
+        ],
+        "note": "Некоторые кабинеты отсылают к очным образцам, видео, звуку или материалам рабочего места; сам PDF их не заменяет."
+      },
+      {
+        "kind": "practical-key",
+        "label": "Практика · материалы для проверки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2022-23/final/biol/anskrit-biol-10-prak-final-22-23.pdf",
+        "format": "pdf",
+        "pages": 16,
+        "sha256": "cca6e9c64e084eb6cf3e35949bb2ee412d2c67623454bea481f403150d5bda13",
+        "containsAnswers": true,
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 5
+          },
+          {
+            "label": "Микробиология",
+            "page": 12
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reg-2021-22-10",
+    "season": "2021/22",
+    "stage": "regional",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=5&stage=4",
+    "materials": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/tasks-biol-10-11-teor-reg-21-22.pdf",
+        "pages": 29,
+        "kind": "theory",
+        "label": "Теория · 10–11 классы",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "5b13633865317347cab42040ff7419da8a74df100acc9d04810a64f2f5347051",
+        "variant": "Вариант № 1",
+        "maxScore": 173.5,
+        "partMaxScores": [
+          49,
+          75,
+          49.5
+        ],
+        "note": "В исходном бланке 174,5; федеральный исправленный ключ подтверждает снятие I.1. Максимум 173,5 (49 + 75 + 49,5).",
+        "printedMaxScore": 174.5
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/tasks-biol-10-prak-reg-21-22.pdf",
+        "pages": 19,
+        "kind": "practical",
+        "label": "Практика · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "2d9e9cc2aec00b3225acdbea0b9f53ed0f455dfa6012b41cd00b228ed9a32a4f",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–6"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 7,
+            "pages": "7–11"
+          },
+          {
+            "label": "Анатомия и физиология человека и животных",
+            "page": 12,
+            "pages": "12–19"
+          }
+        ]
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/ans-biol-10-11-teor-reg-21-22.pdf",
+        "pages": 1,
+        "kind": "theory-key",
+        "label": "Официальные ответы к теории",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "45c7391cd0df08145940a7293b45bbc5af3e953b84ad9a1e56e3d8d7b5210752",
+        "variant": "Вариант № 1",
+        "maxScore": 173.5,
+        "partMaxScores": [
+          49,
+          75,
+          49.5
+        ],
+        "note": "В исходном бланке 174,5; федеральный исправленный ключ подтверждает снятие I.1. Максимум 173,5 (49 + 75 + 49,5).",
+        "printedMaxScore": 174.5
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/reg/biol/ans-biol-10-prak-reg-21-22.pdf",
+        "pages": 9,
+        "kind": "practical-key",
+        "label": "Критерии и ответы к практике",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "f194e0cfdaacd2ac7d6316513d5b227954501e0f7abd77db0b6c2049cb51cbd7",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1,
+            "pages": "1–3"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 4,
+            "pages": "4–6"
+          },
+          {
+            "label": "Анатомия и физиология человека и животных",
+            "page": 7,
+            "pages": "7–9"
+          }
+        ],
+        "note": "Включает официальные уточнения критериев."
+      }
+    ],
+    "note": "Московский комплект, вариант № 1 теории. Общая теория для 10–11 классов; отдельная практика для 10 класса. Не распространяй эти баллы на другие сезоны и варианты.",
+    "sourceIndex": "https://biocpm.ru/496395-regionalnyy-etap"
+  },
+  {
+    "season": "2021/22",
+    "stage": "final",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=5&stage=5",
+    "materials": [
+      {
+        "kind": "theory",
+        "label": "Теоретический тур · задания",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/final/biol/tasks-biol-10-teor-final-21-22.pdf",
+        "format": "pdf",
+        "pages": 42,
+        "sha256": "d1bb45d0e1a7289bc00874afb696c82537272f3470cdd90a964caa98ff5fb9da",
+        "sections": [
+          {
+            "label": "Часть 1 · 40 б.",
+            "page": 1
+          },
+          {
+            "label": "Часть 2 · 75 б.",
+            "page": 13
+          },
+          {
+            "label": "Часть 3 · 60 б.",
+            "page": 22
+          },
+          {
+            "label": "Часть 4 · 34,5 б.",
+            "page": 34
+          }
+        ],
+        "note": "Частей: 4. Максимум за теорию: 209,5 первичных баллов, до пересчёта результатов."
+      },
+      {
+        "kind": "theory-key",
+        "label": "Ключ теории · по частям",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/final/biol/ans-biol-10-teor-final-21-22.pdf",
+        "format": "pdf",
+        "pages": 2,
+        "sha256": "b6b78b829af4754d343fdf7d12624e4aa65cd0a69b3ce8a20fad961e6d7d15b7",
+        "containsAnswers": true
+      },
+      {
+        "kind": "practical",
+        "label": "Практический тур · задания и бланки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2021-22/final/biol/tasks-biol-10-prak-final-21-22.pdf",
+        "format": "pdf",
+        "pages": 20,
+        "sha256": "64d12edc67436e13b6d9fe5b0c576bd6b4ab5734088ec6852fbc48bf1ad7ee77",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Зоология позвоночных · бланк",
+            "page": 5
+          },
+          {
+            "label": "Микробиология",
+            "page": 7
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 12
+          }
+        ],
+        "note": "Некоторые кабинеты отсылают к очным образцам, видео, звуку или материалам рабочего места; сам PDF их не заменяет."
+      },
+      {
+        "kind": "video",
+        "format": "video",
+        "label": "Практика · видеоразбор «Сириус Олимп»",
+        "url": "https://youtu.be/phbEkeTDu9M",
+        "containsAnswers": true,
+        "note": "Официальный разбор для 10 класса. В проверенном каталоге отдельного PDF-ключа практики нет."
+      }
+    ],
+    "note": "Теория этого финала состоит из четырёх частей, не пяти. Для практики опубликован видеоразбор вместо отдельного файла ответов в каталоге ЦПМ."
+  },
+  {
+    "id": "reg-2020-21-10",
+    "season": "2020/21",
+    "stage": "regional",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=6&stage=4",
+    "materials": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/tasks-biol-10-11-teor-reg-20-21.pdf",
+        "pages": 24,
+        "kind": "theory",
+        "label": "Теория · 10–11 классы",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "d6c724a4fec45d15071e0fc22360e4694b0d59987f1afafc0d1da0acd9fe0c15",
+        "variant": "Вариант № 1",
+        "note": "Напечатано 165 баллов. В I.21 все клетки закрашены, однозначный ключ не установлен. Подтверждённая сумма остальных позиций — до 164; общий официальный знаменатель не установлен.",
+        "printedMaxScore": 165,
+        "printedPartMaxScores": [
+          40,
+          75,
+          50
+        ],
+        "verifiedSubtotalMax": 164,
+        "denominatorUnconfirmed": true
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/tasks-biol-10-prak-reg-20-21.pdf",
+        "pages": 17,
+        "kind": "practical",
+        "label": "Практика · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "6de7fd8b9b3eb5e5a05d0dc6ce07345fb689e840ab8e9c3ac6fe8d23989256cc",
+        "sections": [
+          {
+            "label": "Физиология и анатомия растений",
+            "page": 1,
+            "pages": "1–5"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 6,
+            "pages": "6–12"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 13,
+            "pages": "13–17"
+          }
+        ]
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/ans-biol-10-11-teor-reg-20-21.pdf",
+        "pages": 1,
+        "kind": "theory-key",
+        "label": "Официальные ответы к теории",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "ebe72f7d16f2ca240b8dd51e74852e53b702b0a556b7e879c1ed3460ca65f246",
+        "variant": "Вариант № 1",
+        "note": "Напечатано 165 баллов. В I.21 все клетки закрашены, однозначный ключ не установлен. Подтверждённая сумма остальных позиций — до 164; общий официальный знаменатель не установлен.",
+        "printedMaxScore": 165,
+        "printedPartMaxScores": [
+          40,
+          75,
+          50
+        ],
+        "verifiedSubtotalMax": 164,
+        "denominatorUnconfirmed": true
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/reg/biol/ans-biol-10-prak-reg-20-21.pdf",
+        "pages": 4,
+        "kind": "practical-key",
+        "label": "Критерии и ответы к практике",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "40b9b4d2681e18debf474596514ca015e78264344c118e7f95d5d635d0e52aed",
+        "sections": [
+          {
+            "label": "Физиология и анатомия растений",
+            "page": 1,
+            "pages": "1–2"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 2,
+            "pages": "2"
+          },
+          {
+            "label": "Физиология человека и животных",
+            "page": 3,
+            "pages": "3–4"
+          }
+        ]
+      }
+    ],
+    "note": "Московский комплект, вариант № 1 теории. Общая теория для 10–11 классов; отдельная практика для 10 класса. Не распространяй эти баллы на другие сезоны и варианты.",
+    "sourceIndex": "https://biocpm.ru/496395-regionalnyy-etap"
+  },
+  {
+    "season": "2020/21",
+    "stage": "final",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=6&stage=5",
+    "materials": [
+      {
+        "kind": "theory",
+        "label": "Теоретический тур · задания",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/final/biol/tasks-biol-10-teor-final-20-21.pdf",
+        "format": "pdf",
+        "pages": 52,
+        "sha256": "092bda62221c26b3eaf701785be962a34c1c0d02e550b330f7649d932b3d44c9",
+        "sections": [
+          {
+            "label": "Часть 1 · 40 б.",
+            "page": 1
+          },
+          {
+            "label": "Часть 2 · 75 б.",
+            "page": 17
+          },
+          {
+            "label": "Часть 3 · 50 б.",
+            "page": 30
+          },
+          {
+            "label": "Часть 4 · 65 б.",
+            "page": 39
+          },
+          {
+            "label": "Часть 5 · 12,5 б.",
+            "page": 50
+          }
+        ],
+        "note": "Частей: 5. Максимум за теорию: 242,5 первичных баллов, до пересчёта результатов."
+      },
+      {
+        "kind": "theory-key",
+        "label": "Ключ теории · по частям",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/final/biol/ans-biol-10-teor-final-20-21.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "3c256a0139542e5e1423e136b37f728556b39404d93f5be3751109b0e74589cf",
+        "containsAnswers": true
+      },
+      {
+        "kind": "practical",
+        "label": "Практический тур · задания и бланки",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/final/biol/tasks-biol-10-prak-final-20-21.pdf",
+        "format": "pdf",
+        "pages": 17,
+        "sha256": "deef0efa580105de76e504ea8e3df19b8a26e5d993195ee8eda71c4b7e7b840c",
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          },
+          {
+            "label": "Биология индивидуального развития",
+            "page": 4
+          },
+          {
+            "label": "Биохимия и биотехнология",
+            "page": 8
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 13
+          }
+        ],
+        "note": "В сборнике есть примеры ответов по зоологии, с. 14–15.",
+        "containsAnswers": true
+      },
+      {
+        "kind": "practical-key",
+        "label": "Практика · ответы по анатомии растений",
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2020-21/final/biol/ans-biol-10-prak-final-20-21.pdf",
+        "format": "pdf",
+        "pages": 3,
+        "sha256": "4872470d1f753e1fa4c95b941e69cfe9c74e410a06810d6abe6eed6f0e9f8f40",
+        "containsAnswers": true,
+        "sections": [
+          {
+            "label": "Анатомия растений",
+            "page": 1
+          }
+        ],
+        "note": "В этом отдельном файле только кабинет анатомии растений."
+      }
+    ]
+  },
+  {
+    "id": "reg-2019-20-10",
+    "season": "2019/20",
+    "stage": "regional",
+    "grade": 10,
+    "sourcePage": "https://vos.olimpiada.ru/tasks?subject=biol&year=7&stage=4",
+    "materials": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2019-20/region/biol/tasks-biol-10-11-teor-reg-19-20.pdf",
+        "pages": 22,
+        "kind": "theory",
+        "label": "Теория · 10–11 классы",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "62e74fb2502a4344209936f10c91daa3c747239eaf57dc34881b39c1d9534952",
+        "variant": "Вариант № 1",
+        "maxScore": 145,
+        "partMaxScores": [
+          40,
+          75,
+          30
+        ],
+        "note": "Теория: максимум 145 баллов (40 + 75 + 30 по трём частям)."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2019-20/region/biol/tasks-biol-10-prak-reg-19-20.pdf",
+        "pages": 9,
+        "kind": "practical",
+        "label": "Практика · 10 класс",
+        "format": "pdf",
+        "containsAnswers": false,
+        "sha256": "1efe29d2a05ca5f8d625e120f9bd6f2aaf0aed0e7fc049c7ddd248ec45994c48",
+        "sections": [
+          {
+            "label": "Морфология и анатомия растений",
+            "page": 1,
+            "pages": "1–4"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 5,
+            "pages": "5"
+          },
+          {
+            "label": "Биология человека",
+            "page": 6,
+            "pages": "6–9"
+          }
+        ]
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2019-20/region/biol/ans-biol-10-11-teor-reg-19-20.pdf",
+        "pages": 1,
+        "kind": "theory-key",
+        "label": "Официальные ответы к теории",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "eb5410be1e417a22dc0ea598472715ef73dff37ae921d3cb19050c8b1dca8410",
+        "variant": "Вариант № 1",
+        "maxScore": 145,
+        "partMaxScores": [
+          40,
+          75,
+          30
+        ],
+        "note": "Теория: максимум 145 баллов (40 + 75 + 30 по трём частям)."
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2019-20/region/biol/ans-biol-10-prak-reg-19-20.pdf",
+        "pages": 8,
+        "kind": "practical-key",
+        "label": "Критерии и ответы к практике",
+        "format": "pdf",
+        "containsAnswers": true,
+        "sha256": "a9ccd3157a7146488a2aeb620bc74b7f1f925c0cbb0d77efe4be153637bac4c7",
+        "sections": [
+          {
+            "label": "Морфология и анатомия растений",
+            "page": 1,
+            "pages": "1–3"
+          },
+          {
+            "label": "Зоология позвоночных",
+            "page": 3,
+            "pages": "3"
+          },
+          {
+            "label": "Биология человека",
+            "page": 4,
+            "pages": "4–8"
+          }
+        ]
+      }
+    ],
+    "note": "Московский комплект, вариант № 1 теории. Общая теория для 10–11 классов; отдельная практика для 10 класса. Не распространяй эти баллы на другие сезоны и варианты.",
+    "sourceIndex": "https://biocpm.ru/496395-regionalnyy-etap"
+  },
+  {
+    "season": "2019/20",
+    "grade": 10,
+    "stage": "final",
+    "sourcePage": "https://vos.olimpiada.ru/team/year/2020",
+    "status": "cancelled",
+    "materials": [],
+    "note": "Заключительный этап не проводился. Итоги сезона подвели по результатам регионального этапа согласно приказу Минпросвещения № 189 от 28.04.2020. Финального варианта за этот год нет."
+  }
+]

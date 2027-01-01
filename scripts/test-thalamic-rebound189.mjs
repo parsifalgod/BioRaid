@@ -1,0 +1,27 @@
+import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict'; import crypto from 'node:crypto';
+const root=new URL('../',import.meta.url),h=fs.readFileSync(new URL('source/base.html',root),'utf8'),manifest=JSON.parse(fs.readFileSync(new URL('REAL-VISUAL-SOURCES-29DEC.json',root),'utf8'));
+const id='neuroW3-07-real189',oldid='neuroW3-07',key='human-thalamic-rebound189';
+const clip=(a,b)=>{const i=h.indexOf(a), j=h.indexOf(b,i+a.length);assert(i>=0&&j>i,[a,b].join(' → '));return h.slice(i,j)};const d=JSON.parse(clip('const data22=',';\n').slice('const data22='.length));
+const {mark26,type26,olympCandidate73,olympExamQuestion73,olympScore73}=vm.runInNewContext([clip('const norm22=','function cofactor22('),clip('function realText22(','const tracks22='),clip('function type26(','function picture26('),clip('const olympBank73=','function startOlymp73('),'({mark26,type26,olympCandidate73,olympExamQuestion73,olympScore73})'].join('\n'),{isPlantCabinet88:q=>q.track==='botany'});
+const by=new Map(d.tasks.map(q=>[q.id,q])),q=by.get(id),old=by.get(oldid),F=q.fields;assert(q.realData&&q.photo?.license==='CC BY 4.0');assert.equal(q.qualityRevisionOf,oldid);assert.equal(old.legacyAmbiguous132,true);assert.equal(old.correctedVersion135,id);
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');const m=manifest.find(a=>a.photo?.id==='h4040');assert(m&&m.sha256===sha(new URL('source/histo/h4040.jpg',root)));
+// Historical snapshot retained exactly; archive metadata excluded before the comparison.
+const sorted=v=>Array.isArray(v)?v.map(sorted):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,sorted(v[k])])):v;
+const oldbase=Object.fromEntries(Object.entries(old).filter(([k])=>!['legacyAmbiguous132','correctedVersion135','qualityReviewReason'].includes(k)));
+// Python json.dumps(sort_keys=True, ensure_ascii=False) includes one space after separators: reproduce via serializer to check byte-identical semantics.
+const pyjson=v=>Array.isArray(v)?'['+v.map(pyjson).join(', ')+']':v&&typeof v==='object'?'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+': '+pyjson(v[k])).join(', ')+'}':JSON.stringify(v);
+assert.equal(crypto.createHash('sha256').update(pyjson(oldbase)).digest('hex'),m.previousTaskSHA256);
+const bank=JSON.parse(clip('const olympBank73=',';\n').slice('const olympBank73='.length));assert.equal(bank.filter(c=>c.id===oldid).length,0);const projs=bank.filter(c=>c.id===id);assert.equal(projs.length,6);
+const grades=JSON.parse(clip('const olympProjectedGrades154=',';\n').slice('const olympProjectedGrades154='.length));assert(!Object.keys(grades).some(k=>k.startsWith(oldid+':')));let tests=0;
+function cartesian(n,r,callback,prefix=[]){if(n===0){callback(prefix);return}for(let i=0;i<r;i++)cartesian(n-1,r,callback,[...prefix,i]);}
+for(const f of F){assert(f.explanation.length>70);const t=type26(f);if(t==='num'){for(const v of [String(f.value),String(f.value).replace('.',','),f.value.toFixed(2),f.value.toFixed(1),f.value.toExponential(3)]){assert(mark26(f,v,f.unit),v);tests++;}assert(!mark26(f,'-100000',f.unit));assert(!mark26(f,String(f.value),'мл'));tests+=2;}else if(t==='tf'||t==='match'){assert(t!=='tf'||f.options.length===5&&f.answer.length===5);cartesian(f.answer.length,t==='match'?f.right.length:2,x=>{assert.equal(mark26(f,x),x.every((v,i)=>v===f.answer[i]));tests++;});assert(!mark26(f,f.answer.slice(1)));tests++;}else throw Error('unhandled '+t);}
+for(const c of projs){assert(olympCandidate73(by,c));assert.equal(grades[`${id}:${c.part}:${c.index}`],'B');const ex=olympExamQuestion73(q,{ids:[q.id],selection73:{[q.id]:c},tfBank95:true,tfBank98:true});assert.equal(ex.title,'Задание 1');assert.equal(ex.fields.length,1);assert.equal(ex.photo.id,q.photo.id);assert.equal(ex.table,q.table);const f=ex.fields[0],v=f.answer??String(f.value);assert.equal(olympScore73(c.part,f,v,f.unit).score,olympScore73(c.part,f,v,f.unit).max);tests++;}
+// Independently recompute from case parameters and the rounded displayed probability table.
+const area=(A,r,f,s,w)=>{const J=u=>u*Array.from({length:8},(_,i)=>(i+1)/(i+1+r/u)).reduce((a,b)=>a*b,1);return A*(w*J(f)+(1-w)*J(s));};
+assert(Math.abs(200*area(8.88,38.63,273.40,1022,.775)/area(6.32,39.88,65.80,2600,.629)-F[0].value)<1e-10);
+const ctrl=q.table[1],dual=q.table[4];assert(Math.abs((dual[2]/dual[1])/(ctrl[2]/ctrl[1])-F[1].value)<1e-5);
+assert.equal(100*81/1371,F[4].value);assert.deepEqual(F[2].answer,[1,0,1,0,1]);assert.deepEqual(F[3].answer,[5,0,4,2,1]);assert.deepEqual(F[5].answer,[1,0,0,1,0]);
+for(const [i,v] of [[0,'106,4'],[0,'106'],[1,'1,55'],[1,'1,6'],[4,'5,91'],[4,'5,9']])assert(mark26(F[i],v,F[i].unit),`${i}:${v}`);
+for(const [i,v] of [[0,'53.2'],[0,'187.98'],[0,'1.064'],[1,'0.931'],[1,'0.645'],[4,'5.51'],[4,'2.93']])assert(!mark26(F[i],v,F[i].unit),`${i}:${v}`);
+assert.match(h,/scienceLesson\("human-thalamic-rebound189",/);assert.match(h,/humanTerms64\["human-thalamic-rebound189"\]/);const camps=JSON.parse(fs.readFileSync(new URL('SCIENCE-CAMPS-29DEC.json',root),'utf8'));assert.equal(camps.filter(x=>x.key===key).length,1);const w=fs.readFileSync(new URL('worker/index.js',root),'utf8');const list=JSON.parse(w.match(/^const LESSON_KEYS=(.*?);$/m)[1]);assert.equal(list.filter(x=>x===key).length,1);
+console.log(`PASS ${id}: 6 fields, ${projs.length} independent projections, ${tests} production grader checks, source panel SHA, exact legacy snapshot, probability/charge/threshold arithmetic and unit traps, registered camp.`);

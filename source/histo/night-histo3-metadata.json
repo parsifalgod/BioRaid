@@ -1,0 +1,502 @@
+[
+  {
+    "candidate": 1,
+    "file": "Graafian follicle.jpg",
+    "filename": "cand01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Graafian_follicle.jpg",
+    "author": "Dr. Roshan Nasimudeen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Histology of Graafian follicle with labelled parts.",
+    "originalSize": [
+      960,
+      540
+    ],
+    "size": [
+      960,
+      540
+    ],
+    "bytes": 87652,
+    "output": "h94.jpg",
+    "outputSize": [
+      960,
+      540
+    ],
+    "outputBytes": 87652
+  },
+  {
+    "candidate": 4,
+    "file": "Serous salivary gland.jpg",
+    "filename": "cand04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serous_salivary_gland.jpg",
+    "author": "Netha Hussain",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Histology of a serous salivary gland",
+    "originalSize": [
+      2048,
+      1536
+    ],
+    "size": [
+      1200,
+      900
+    ],
+    "bytes": 170414,
+    "output": "h95.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 170414
+  },
+  {
+    "candidate": 5,
+    "file": "Adrenal gland (medulla).JPG",
+    "filename": "cand05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Adrenal_gland_(medulla).JPG",
+    "author": "Jpogi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Author's own picture.  Digital camera shot though a microscope; human adrena gland.",
+    "originalSize": [
+      2816,
+      2112
+    ],
+    "size": [
+      1200,
+      900
+    ],
+    "bytes": 282190,
+    "output": "h96.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 282190
+  },
+  {
+    "candidate": 9,
+    "file": "Portal triad.JPG",
+    "filename": "cand09.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Portal_triad.JPG",
+    "author": "Uploaded by User:Reytan from Department of Histology, Jagiellonian University Medical College,and edited by User:T-310",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Portal triad(artery,vein,bile duct)of Liver tissue.",
+    "originalSize": [
+      521,
+      428
+    ],
+    "size": [
+      521,
+      428
+    ],
+    "bytes": 43089,
+    "output": "h97.jpg",
+    "outputSize": [
+      521,
+      428
+    ],
+    "outputBytes": 43089
+  },
+  {
+    "candidate": 10,
+    "file": "Connective Tissue Hyaline Cartilage (26989336477).jpg",
+    "filename": "cand10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336477).jpg",
+    "author": "Berkshire Community College  Bioscience Image Library",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "cross section: hyaline cartilage\n\nmagnification: 200x",
+    "originalSize": [
+      3264,
+      1840
+    ],
+    "size": [
+      1200,
+      677
+    ],
+    "bytes": 223099,
+    "output": "h98.jpg",
+    "outputSize": [
+      1200,
+      677
+    ],
+    "outputBytes": 223099
+  },
+  {
+    "candidate": 11,
+    "file": "Skeletal-muscle 058 thin section.png",
+    "filename": "cand11.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Skeletal-muscle_058_thin_section.png",
+    "author": "RWhitwam",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Photomicrograph taken from Michigan Histological and Vitual Microscopy Learning Resources website, https://histology.medicine.umich.edu/full-slide-list.\nSite originally compiled by Kent Christensen, Ph.D., J. Matthew Velkey, Ph.D., Lloyd M. Stoolman, M.D., Laura Hessler, and Diedra Mosley-Brower. Currently, it is curated by Michael Hortsch, Ph.D.\nTaken from slide 058 Thin Section, Skeletal muscle, longitudinal section, H&E, 83X.\n\nhttps://histologyslides.med.umich.edu/Histology/Basic%20Tissues/Muscle/058thin_HISTO_83X.htm",
+    "originalSize": [
+      1750,
+      762
+    ],
+    "size": [
+      1200,
+      522
+    ],
+    "bytes": 72645,
+    "output": "h99.jpg",
+    "outputSize": [
+      1200,
+      522
+    ],
+    "outputBytes": 72645
+  },
+  {
+    "candidate": 12,
+    "file": "Rabbitspinalcord40x.jpg",
+    "filename": "cand12.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rabbitspinalcord40x.jpg",
+    "author": "John Alan Elson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Rabbit spinal cord @ 40X",
+    "originalSize": [
+      1024,
+      768
+    ],
+    "size": [
+      1024,
+      768
+    ],
+    "bytes": 254222,
+    "output": "h100.jpg",
+    "outputSize": [
+      1024,
+      768
+    ],
+    "outputBytes": 254222
+  },
+  {
+    "candidate": 14,
+    "file": "Ganglienzellen.tif",
+    "filename": "cand14.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ganglienzellen.tif",
+    "author": "Jan Homann",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Das Bild zeigt zwei verschiedene Typen von Retina Ganglienzellen, Ganglienzellen bilden den Output der Retina zum Gehirn. Diese Zellen kodieren, basierend auf dem Input der darüberliegenden Nervenzellschichten in der Retina (zum Beispiel den hier rot eingefärbten Starburst-Amakrinzellen, verschiedene Aspekte der visuellen Welt. Die Zelle mit den dünneren Dendriten zum Beispiel kodiert (mithilfe des darüber liegenden Netzwerkes von Starburst Amakrinzellen, Bipolaren Zellen und Horizontalen Zellen und Photorezeptoren), die Bewegungsrichtung von Objektion, die auf die Retina projiziert werden. Diese Information wird dann vom Gehirn genutzt, um zum Beispiel das Auge zu stabilisieren.",
+    "originalSize": [
+      1024,
+      943
+    ],
+    "size": [
+      960,
+      884
+    ],
+    "bytes": 280849,
+    "output": "h101.jpg",
+    "outputSize": [
+      960,
+      884
+    ],
+    "outputBytes": 280849
+  },
+  {
+    "candidate": 16,
+    "file": "Muskel glatt 1.JPG",
+    "filename": "cand16.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Muskel_glatt_1.JPG",
+    "author": "Rollroboter",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Light micrograph of longitudinally sectioned smooth muscle tissue (Masson/Goldner-staining",
+    "originalSize": [
+      4106,
+      2771
+    ],
+    "size": [
+      1200,
+      810
+    ],
+    "bytes": 165481,
+    "output": "h102.jpg",
+    "outputSize": [
+      1200,
+      810
+    ],
+    "outputBytes": 165481
+  },
+  {
+    "candidate": 17,
+    "file": "Kidney-medulla.JPG",
+    "filename": "cand17.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Kidney-medulla.JPG",
+    "author": "Jpogi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Author' own picture. Human Kidney (Medulla). Digital camera shot through a microscope.",
+    "originalSize": [
+      2816,
+      2112
+    ],
+    "size": [
+      1200,
+      900
+    ],
+    "bytes": 353328,
+    "output": "h103.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 353328
+  },
+  {
+    "candidate": 18,
+    "file": "Histology of thin skin.jpg",
+    "filename": "cand18.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_thin_skin.jpg",
+    "author": "Bhavya akula",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "microscopic view of thin skin is shown with H&E stain",
+    "originalSize": [
+      720,
+      796
+    ],
+    "size": [
+      720,
+      796
+    ],
+    "bytes": 72491,
+    "output": "h104.jpg",
+    "outputSize": [
+      720,
+      796
+    ],
+    "outputBytes": 72491
+  },
+  {
+    "candidate": 21,
+    "file": "Normal gastric mucosa low mag.jpg",
+    "filename": "cand21.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_gastric_mucosa_low_mag.jpg",
+    "author": "Nephron",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Low magnification micrograph of normal (human) gastric mucosa, i.e. inner most layer of the stomach. H&E stain.\nRelated images\n\n\t\t\n\t\t\t\n\t\t\t Low mag.\n\t\t\n\t\t\n\t\t\t\n\t\t\t Intermed. mag.\n\t\t\n\nOther images\nGastric antrum:\n\n\n\t\t\n\t\t\t\n\t\t\t Intermed. mag.\n\t\t\n\t\t\n\t\t\t\n\t\t\t High mag.\n\t\t\n\t\t\n\t\t\t\n\t\t\t Very high mag.",
+    "originalSize": [
+      4272,
+      2848
+    ],
+    "size": [
+      1200,
+      800
+    ],
+    "bytes": 360230,
+    "output": "h105.jpg",
+    "outputSize": [
+      1200,
+      800
+    ],
+    "outputBytes": 360230
+  },
+  {
+    "candidate": 25,
+    "file": "Ovarian follicle.png",
+    "filename": "cand25.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ovarian_follicle.png",
+    "author": "TiagoLubiana",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Ovarian follicle. H&E stain.",
+    "originalSize": [
+      800,
+      480
+    ],
+    "size": [
+      800,
+      480
+    ],
+    "bytes": 113156,
+    "output": "h106.jpg",
+    "outputSize": [
+      800,
+      480
+    ],
+    "outputBytes": 113156
+  },
+  {
+    "candidate": 26,
+    "file": "Corpus amylaceum, Prostate.jpg",
+    "filename": "cand26.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Corpus_amylaceum,_Prostate.jpg",
+    "author": "CoRus13",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Prostate, corpus amylaceum. H&E Stain.",
+    "originalSize": [
+      4272,
+      2848
+    ],
+    "size": [
+      1200,
+      800
+    ],
+    "bytes": 185273,
+    "output": "h107.jpg",
+    "outputSize": [
+      1200,
+      800
+    ],
+    "outputBytes": 185273
+  },
+  {
+    "candidate": 27,
+    "file": "Arteriole elastic membrane.jpg",
+    "filename": "cand27.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Arteriole_elastic_membrane.jpg",
+    "author": "Pathologist without beard",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Arteriole elastic membrane under microscope",
+    "originalSize": [
+      2464,
+      2056
+    ],
+    "size": [
+      1200,
+      1001
+    ],
+    "bytes": 242629,
+    "output": "h108.jpg",
+    "outputSize": [
+      1200,
+      1001
+    ],
+    "outputBytes": 242629
+  },
+  {
+    "candidate": 28,
+    "file": "Histology of ovarian stroma.jpg",
+    "filename": "cand28.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_ovarian_stroma.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histopathology of woven or storiform pattern, as demonstrated for normal ovarian stroma histology. H&E stain.",
+    "originalSize": [
+      2048,
+      1532
+    ],
+    "size": [
+      1200,
+      897
+    ],
+    "bytes": 290269,
+    "output": "h109.jpg",
+    "outputSize": [
+      1200,
+      897
+    ],
+    "outputBytes": 290269
+  },
+  {
+    "candidate": 30,
+    "file": "Eosinophil.jpg",
+    "filename": "cand30.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Eosinophil.jpg",
+    "author": "Itayba",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "אאוזונופיל מתוך משטח דם, מקובע במתנול, צבוע בצביעת גימזה, מצולם באובייקטיב שמן X63.",
+    "originalSize": [
+      498,
+      359
+    ],
+    "size": [
+      498,
+      359
+    ],
+    "bytes": 19498,
+    "output": "h110.jpg",
+    "outputSize": [
+      498,
+      359
+    ],
+    "outputBytes": 19498
+  },
+  {
+    "candidate": 31,
+    "file": "Neutrophil.jpg",
+    "filename": "cand31.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Neutrophil.jpg",
+    "author": "Tommaso Leonardi",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "Neutrophil granulocyte smear, MayGrunwal-Giemsa. 100x oil immersion",
+    "originalSize": [
+      800,
+      600
+    ],
+    "size": [
+      800,
+      600
+    ],
+    "bytes": 65047,
+    "output": "h111.jpg",
+    "outputSize": [
+      800,
+      600
+    ],
+    "outputBytes": 65047
+  },
+  {
+    "candidate": 33,
+    "file": "Macrophage.jpg",
+    "filename": "cand33.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Macrophage.jpg",
+    "author": "The original uploader was Obli at English Wikipedia.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "A macrophage of a mouse forming two processes to phagocytize two smaller particles, possibly pathogens.",
+    "originalSize": [
+      1280,
+      1024
+    ],
+    "size": [
+      1200,
+      960
+    ],
+    "bytes": 139869,
+    "output": "h112.jpg",
+    "outputSize": [
+      1200,
+      960
+    ],
+    "outputBytes": 139869
+  },
+  {
+    "candidate": 45,
+    "file": "Pacinian corpuscle.jpg",
+    "filename": "cand45.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacinian_corpuscle.jpg",
+    "author": "علاء",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Pacinian corpuscle",
+    "originalSize": [
+      575,
+      500
+    ],
+    "size": [
+      575,
+      500
+    ],
+    "bytes": 41300,
+    "output": "h113.jpg",
+    "outputSize": [
+      575,
+      500
+    ],
+    "outputBytes": 41300
+  }
+]

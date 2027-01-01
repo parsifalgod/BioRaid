@@ -1,0 +1,284 @@
+[
+  {
+    "id": "h320",
+    "file": "h320.jpg",
+    "isComposite": true,
+    "uniqueNewSourcePhotos": 0,
+    "sourcePhotoIds": [
+      "h12",
+      "h61",
+      "h62"
+    ],
+    "compositeSourceIds": [
+      "h12",
+      "h61",
+      "h62"
+    ],
+    "sourcePanels": [
+      {
+        "label": "A",
+        "sourcePhotoId": "h12",
+        "sourceFile": "h12.jpg",
+        "sourceSha256": "a745d17e23a4c3ba369fece011169a2e2a8ec422535e73ccf871ac878954bbb2",
+        "sourceSize": [
+          1280,
+          722
+        ],
+        "pixelRect": [
+          16,
+          80,
+          1296,
+          802
+        ],
+        "id": "h12",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Young_Herbaceous_Dicot_Root_Ranunculus_(34745654101).jpg",
+        "alt": "Подлинная микрофотография растения, неизменённое поле зрения. Можно отметить точку на увеличенном снимке.",
+        "descriptionAfterAnswer": "Ranunculus, молодой корень, 40× по автору. Верх/низ контура подходят к краю кадра."
+      },
+      {
+        "label": "B",
+        "sourcePhotoId": "h61",
+        "sourceFile": "h61.jpg",
+        "sourceSha256": "bfae4d9014662706d4a76852de8f22529f38d19c4e740ae862b5f98190316716",
+        "sourceSize": [
+          1200,
+          676
+        ],
+        "pixelRect": [
+          1320,
+          80,
+          2520,
+          756
+        ],
+        "id": "h61",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Monocot_Root_Smilax_(35165045414).jpg",
+        "alt": "Подлинная микрофотография растительного препарата.",
+        "descriptionAfterAnswer": "Smilax, первичный корень однодольного с большой сердцевиной, 40× по автору."
+      },
+      {
+        "label": "C",
+        "sourcePhotoId": "h62",
+        "sourceFile": "h62.jpg",
+        "sourceSha256": "9322d0e372758ee56f0a322a6c09573a6cddcc60f61c278766d039255a1045df",
+        "sourceSize": [
+          1200,
+          676
+        ],
+        "pixelRect": [
+          668,
+          890,
+          1868,
+          1566
+        ],
+        "id": "h62",
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Root_Quercus_(36248754875).jpg",
+        "alt": "Подлинная микрофотография поперечного среза неизвестного органа, без указания диагноза.",
+        "descriptionAfterAnswer": "Quercus, старый корень со вторичным ростом, 40× по автору. Наружная кайма у рамки."
+      }
+    ],
+    "outputSize": [
+      2536,
+      1582
+    ],
+    "sha256": "491277130f699fd1181fb2f485ba3bd99046ed736db5525442f18d266b0dcb1f",
+    "bytes": 2628703,
+    "transformation": "Коллекция подлинных ранее опубликованных микрофотографий: сохранены размеры в пикселях, ориентация, внутренняя разметка и цвет исходных кадров; белый фон/буквы снаружи, перекодирование JPEG."
+  },
+  {
+    "id": "h321",
+    "file": "h321.jpg",
+    "isComposite": true,
+    "uniqueNewSourcePhotos": 0,
+    "sourcePhotoIds": [
+      "h290",
+      "h291",
+      "h292"
+    ],
+    "compositeSourceIds": [
+      "h290",
+      "h291",
+      "h292"
+    ],
+    "sourcePanels": [
+      {
+        "label": "A",
+        "sourcePhotoId": "h290",
+        "sourceFile": "h290.jpg",
+        "sourceSha256": "3ca90fc8cec9fab92790281c57bffd87b8a1937c6173c5c6611e88c3f8b595c4",
+        "sourceSize": [
+          483,
+          362
+        ],
+        "pixelRect": [
+          16,
+          80,
+          499,
+          442
+        ],
+        "id": "h290",
+        "author": "Sofia D. Koblova, Paula J. Rudall, Dmitry D. Sokoloff, Dennis W. Stevenson, Margarita V. Remizowa (2022), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://doi.org/10.3389/fpls.2021.813915",
+        "alt": "Цельный микросрез неизвестного органа растения.",
+        "descriptionAfterAnswer": "Duckea junciformis Fig.2B, синасцидиатная зона на уровне прикрепления семязачатков, групповая шкала 200 мкм, без полоски на B."
+      },
+      {
+        "label": "B",
+        "sourcePhotoId": "h291",
+        "sourceFile": "h291.jpg",
+        "sourceSha256": "98e68794fc634d76ff8b4fdc8b1c5f45612c00a8ed894a0487db2f010f94d698",
+        "sourceSize": [
+          500,
+          410
+        ],
+        "pixelRect": [
+          523,
+          80,
+          1023,
+          490
+        ],
+        "id": "h291",
+        "author": "Sofia D. Koblova, Paula J. Rudall, Dmitry D. Sokoloff, Dennis W. Stevenson, Margarita V. Remizowa (2022), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://doi.org/10.3389/fpls.2021.813915",
+        "alt": "Цельный микросрез неизвестного органа растения.",
+        "descriptionAfterAnswer": "Duckea junciformis Fig.2E, симпликатная зона с центральной щелью, исходная полоска 200 мкм."
+      },
+      {
+        "label": "C",
+        "sourcePhotoId": "h292",
+        "sourceFile": "h292.jpg",
+        "sourceSha256": "b13c134b89da7ab7023db60f22ace6dd60e807fc9ed54b4f7da06a64544bbbd5",
+        "sourceSize": [
+          474,
+          375
+        ],
+        "pixelRect": [
+          1047,
+          80,
+          1521,
+          455
+        ],
+        "id": "h292",
+        "author": "Sofia D. Koblova, Paula J. Rudall, Dmitry D. Sokoloff, Dennis W. Stevenson, Margarita V. Remizowa (2022), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://doi.org/10.3389/fpls.2021.813915",
+        "alt": "Цельный микросрез неизвестного органа растения.",
+        "descriptionAfterAnswer": "Saxofridericia compressa Fig.5F, одногнёздная гемисимпликатная область на уровне плацент, групповая шкала 400 мкм без полоски на F."
+      }
+    ],
+    "outputSize": [
+      1537,
+      506
+    ],
+    "sha256": "ed60dee3d29e697b2c3ff6d81cb476e727abcca2e1d40c8427371f945e20e303",
+    "bytes": 799908,
+    "transformation": "Коллекция подлинных ранее опубликованных микрофотографий: сохранены размеры в пикселях, ориентация, внутренняя разметка и цвет исходных кадров; белый фон/буквы снаружи, перекодирование JPEG."
+  },
+  {
+    "id": "h322",
+    "file": "h322.jpg",
+    "isComposite": true,
+    "uniqueNewSourcePhotos": 0,
+    "sourcePhotoIds": [
+      "h301",
+      "h302",
+      "h303"
+    ],
+    "compositeSourceIds": [
+      "h301",
+      "h302",
+      "h303"
+    ],
+    "sourcePanels": [
+      {
+        "label": "A",
+        "sourcePhotoId": "h301",
+        "sourceFile": "h301.jpg",
+        "sourceSha256": "a3db7a2a733216d2e3ae40976045fdc9237fc6ca4cad510e85c2c451784f494b",
+        "sourceSize": [
+          620,
+          1086
+        ],
+        "pixelRect": [
+          16,
+          80,
+          636,
+          1166
+        ],
+        "id": "h301",
+        "author": "David Kradolfer, Lars Hennig, Claudia Köhler (2013), PLOS Genetics",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://doi.org/10.1371/journal.pgen.1003163",
+        "alt": "Цельный микросрез неизвестного органа растения.",
+        "descriptionAfterAnswer": "Arabidopsis thaliana, 6 суток после опыления контрольного скрещивания, сердцевидный зародыш, Fig.1D left, групповая шкала 100 мкм без полоски на данном кадре."
+      },
+      {
+        "label": "B",
+        "sourcePhotoId": "h302",
+        "sourceFile": "h302.jpg",
+        "sourceSha256": "467ada4fbc888d6678754f17ead76e59ee914417d9950c74e774179fcadaa726",
+        "sourceSize": [
+          397,
+          402
+        ],
+        "pixelRect": [
+          660,
+          80,
+          1057,
+          482
+        ],
+        "id": "h302",
+        "author": "Yaohua Zhang, Xin Li, Suxin Yang, Xianzhong Feng (2017), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://doi.org/10.3389/fpls.2017.00139",
+        "alt": "Цельный микросрез неизвестного органа растения.",
+        "descriptionAfterAnswer": "Arabidopsis thaliana, нормальная линия Col-0, около 10 суток после опыления, согнутый зародыш, Fig.5F, 100 мкм."
+      },
+      {
+        "label": "C",
+        "sourcePhotoId": "h303",
+        "sourceFile": "h303.jpg",
+        "sourceSha256": "1ee747c6ea4606ab760990fa5a8842c2184e94d36e70ab2db86fea1fc47bf598",
+        "sourceSize": [
+          396,
+          402
+        ],
+        "pixelRect": [
+          660,
+          570,
+          1056,
+          972
+        ],
+        "id": "h303",
+        "author": "Yaohua Zhang, Xin Li, Suxin Yang, Xianzhong Feng (2017), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://doi.org/10.3389/fpls.2017.00139",
+        "alt": "Цельный микросрез неизвестного органа растения.",
+        "descriptionAfterAnswer": "Arabidopsis thaliana, линия Atzou-4 того же возраста, задержка роста, сохранение клеточного эндосперма, Fig.5G, 50 мкм."
+      }
+    ],
+    "outputSize": [
+      1073,
+      1182
+    ],
+    "sha256": "ea0e1b794f23a47300786d3bc1fb21475d5189e1eb07a33ee4a9f4343119a23b",
+    "bytes": 931705,
+    "transformation": "Коллекция подлинных ранее опубликованных микрофотографий: сохранены размеры в пикселях, ориентация, внутренняя разметка и цвет исходных кадров; белый фон/буквы снаружи, перекодирование JPEG."
+  }
+]

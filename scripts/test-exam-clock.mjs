@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const h=fs.readFileSync(new URL('../source/base.html',import.meta.url),'utf8');
+const code=h.slice(h.indexOf('function examTime31('),h.indexOf('function syncExamClock31('));
+const time=vm.runInNewContext(code+'\nexamTime31');
+const start=1_000_000;
+assert.equal(time({startedAt:start,goalMin:10},start+90_000).label,'Осталось 8:30');
+assert.equal(time({startedAt:start,goalMin:10},start+600_000).late,true);
+assert.equal(time({startedAt:start,goalMin:10},start+661_000).label,'Время вышло · сверх ориентира 1:01');
+assert.equal(time({startedAt:start},start+120_000).label,'Прошло 2:00');
+assert.equal(time({startedAt:start,goalMin:10,finishedAt:start+120_000},start+800_000).label,'Затрачено 2:00 · ориентир 10:00');
+console.log('PASS: exam elapsed, goal, expiry, finished state and legacy clock.');

@@ -1,0 +1,80 @@
+{
+  "worksheetId": "regional-natterjack-240",
+  "ordinaryStationId": "amph-014",
+  "newAssets": [
+    {
+      "file": "amphibians/v240-natterjack-a.webp",
+      "view": "А · основной препарат из Нидерландов, спинная проекция; масштаб",
+      "credit": "Naturalis Biodiversity Center; RMNH.RENA.48228; CC0; кадрирование скрывает этикеточный текст, сохраняет масштаб и морфологию; WebP.",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://www.gbif.org/occurrence/4508896353",
+      "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.RENA.48228/format/large",
+      "sourceSha256": "1e3b697035ff4117b6de457afb5621c4bcbab1abe955377f71a75eeb67e58a0c",
+      "sha256": "fc691f63bec79e2810f7885c1e64638c0325660793016d58685a4e55a1908530",
+      "bytes": 265922,
+      "cropSource": [
+        520,
+        100,
+        1920,
+        1200
+      ],
+      "sourceSize": [
+        1920,
+        1275
+      ],
+      "specimen": true
+    },
+    {
+      "file": "amphibians/v240-natterjack-detail.webp",
+      "view": "А · увеличение спины и головы того же препарата",
+      "credit": "Naturalis Biodiversity Center; RMNH.RENA.48228; CC0; увеличенный фрагмент того же исходного кадра, рисунок и цвет сохранены; WebP.",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://www.gbif.org/occurrence/4508896353",
+      "originalUrl": "https://medialib.naturalis.nl/file/id/RMNH.RENA.48228/format/large",
+      "sourceSha256": "1e3b697035ff4117b6de457afb5621c4bcbab1abe955377f71a75eeb67e58a0c",
+      "sha256": "7e2bd6055dcc0c8608d528cd06428b413a4c9e8c7c878c1988f978b8e06a5829",
+      "bytes": 175964,
+      "cropSource": [
+        680,
+        110,
+        1280,
+        920
+      ],
+      "sourceSize": [
+        1920,
+        1275
+      ],
+      "specimen": true
+    },
+    {
+      "file": "amphibians/v240-natterjack-b.webp",
+      "view": "Б · независимый испанский образец в банке, выцветший",
+      "credit": "Vidal Fugardo, Jordi / Museu de Ciències Naturals de Barcelona; MZB 86-1758; CC BY 4.0; кадрирование и WebP, без изменения видимой окраски.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://www.gbif.org/occurrence/858407165",
+      "originalUrl": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N878881/full/max/0/default.jpg",
+      "sourceSha256": "b37ac4390eb5f8aa86de816f5f288e5baaaeaa875fa4817db360380b6b45d0bd",
+      "sha256": "735f0bb6667bd54accb1d8f223c66682954f0bbd3fa449bb339a51080f076588",
+      "bytes": 88744,
+      "cropSource": [
+        55,
+        445,
+        945,
+        1355
+      ],
+      "sourceSize": [
+        945,
+        1417
+      ],
+      "specimen": true
+    }
+  ],
+  "newUniquePhotographs": 1,
+  "reusedOriginalSource": "RMNH.RENA.48228, GBIF 4508896353, two real new crops from existing source; old live reference excluded",
+  "independentComparison": "MZB 86-1758, GBIF 858407165, one photo with exact CC BY4; heavily faded, non-diagnostic at species rank by itself",
+  "coverageIncrement": 0,
+  "sourceLimit": "NRM 5940 not downloaded/published because exact media licence absent and provider terms restricted; no inferred rights from occurrence dataset metadata"
+}

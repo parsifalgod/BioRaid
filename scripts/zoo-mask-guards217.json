@@ -1,0 +1,69 @@
+{
+  "masks": [
+    {
+      "id": "amph-006",
+      "group": "amphibian",
+      "file": "amphibians/4b84cdb6d0a0c9.avif",
+      "size": [
+        691,
+        1040
+      ],
+      "sha256": "d37a17542e6ac03a69a9fff6bc057a7ba5ef8886ab55e11dab12b9f3bf65a539",
+      "masksBeforeAnswer": [
+        [
+          74,
+          69.5,
+          12,
+          16.5
+        ],
+        [
+          67.5,
+          87.5,
+          12.5,
+          8
+        ]
+      ],
+      "pixelRects": [
+        [
+          511.34,
+          722.8,
+          594.26,
+          894.4
+        ],
+        [
+          466.425,
+          910.0,
+          552.8,
+          993.2
+        ]
+      ]
+    },
+    {
+      "id": "zoo-b702",
+      "group": "bird",
+      "file": "birds/zoo-b702-a.webp",
+      "size": [
+        1300,
+        868
+      ],
+      "sha256": "0dbce78c366981da42313b9de77e6764ca8544cc38212f6088589db9ac3efa6a",
+      "masksBeforeAnswer": [
+        [
+          29,
+          49.5,
+          38.5,
+          6
+        ]
+      ],
+      "pixelRects": [
+        [
+          377.0,
+          429.66,
+          877.5,
+          481.74
+        ]
+      ]
+    }
+  ],
+  "fieldLabels": {}
+}

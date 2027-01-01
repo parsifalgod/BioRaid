@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
+const h=fs.readFileSync(process.argv[2]||new URL('../source/base.html',import.meta.url),'utf8'),clip=(a,b)=>h.slice(h.indexOf(a),h.indexOf(b,h.indexOf(a)+1));
+const {gradeField22,numericIssue139}=vm.runInNewContext(clip('function realText22(','function count22(').slice(0,clip('function realText22(','function count22(').indexOf('\n}',clip('function realText22(','function count22(').indexOf('function gradeField22('))+2)+clip('function numericIssue139(','function issue26(')+'\n({gradeField22,numericIssue139})');
+assert.match(numericIssue139({value:0.000012},'0,00'),/до нуля/);
+assert.match(numericIssue139({value:-18},'18'),/знак противоположный/);
+assert.match(numericIssue139({value:.25},'25'),/степень десяти/);
+assert.match(numericIssue139({value:2,unit:'л',units:{'мл':.001}},'2','мл'),/другой разрешённой единице/);
+assert.match(numericIssue139({value:100},'7x'),/Нужно число/);
+assert.match(numericIssue139({value:12},'11,5'),/целое значение/);
+assert(gradeField22({value:.123456},'0,12'));assert(!gradeField22({value:.000012},'0,00'));
+console.log('PASS numeric feedback distinct invalid, unit, zero, sign, scale, integer and legitimate rounding; no grade-rule change.');

@@ -1,0 +1,377 @@
+[
+  {
+    "candidate": 20,
+    "file": "Histology of normal fundic mucosa.png",
+    "filename": "cand20.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_fundic_mucosa.png",
+    "author": "Carrasco G, Corvalan AH",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Histology of normal fundic mucosa. H&E 10x; square 40x. Antral mucosa is formed by branched coiled tubular glands lined by secretory cells similar in appearance to the surface mucus cells.",
+    "originalSize": [
+      1418,
+      1050
+    ],
+    "size": [
+      1200,
+      889
+    ],
+    "bytes": 241417,
+    "output": "h129.jpg",
+    "outputSize": [
+      1200,
+      889
+    ],
+    "outputBytes": 241417
+  },
+  {
+    "candidate": 21,
+    "file": "Histology of ovarian surface epithelium.jpg",
+    "filename": "cand21.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_ovarian_surface_epithelium.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of ovarian surface epithelium. H&E stain. The epithelium is the chain-like covering with round dark blue nuclei at top.",
+    "originalSize": [
+      2048,
+      1532
+    ],
+    "size": [
+      1200,
+      897
+    ],
+    "bytes": 154073,
+    "output": "h130.jpg",
+    "outputSize": [
+      1200,
+      897
+    ],
+    "outputBytes": 154073
+  },
+  {
+    "candidate": 24,
+    "file": "Histology of pars distalis of the anterior pituitary with chromophobes, basophils, and acidophils.jpg",
+    "filename": "cand24.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_pars_distalis_of_the_anterior_pituitary_with_chromophobes,_basophils,_and_acidophils.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of pars distalis of the anterior pituitary with chromophobes, basophils, and acidophils, annotated",
+    "originalSize": [
+      2048,
+      1532
+    ],
+    "size": [
+      1200,
+      897
+    ],
+    "bytes": 184985,
+    "output": "h131.jpg",
+    "outputSize": [
+      1200,
+      897
+    ],
+    "outputBytes": 184985
+  },
+  {
+    "candidate": 25,
+    "file": "Histology of postmenopausal myometrium, intermediate magnification.jpg",
+    "filename": "cand25.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_postmenopausal_myometrium,_intermediate_magnification.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of postmenopausal myometrium, intermediate magnification. HE stain.",
+    "originalSize": [
+      2080,
+      1536
+    ],
+    "size": [
+      1200,
+      886
+    ],
+    "bytes": 289818,
+    "output": "h132.jpg",
+    "outputSize": [
+      1200,
+      886
+    ],
+    "outputBytes": 289818
+  },
+  {
+    "candidate": 26,
+    "file": "Histology of proliferative endometrium.jpg",
+    "filename": "cand26.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_proliferative_endometrium.jpg",
+    "author": "Douglas A. Gibson, Ioannis Simitsidellis, Frances Collins and Philippa T.K. Saunders",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Histology of proliferative endometrium: long curving glands (G) and some stromal edema (H&E stain)",
+    "originalSize": [
+      720,
+      985
+    ],
+    "size": [
+      720,
+      985
+    ],
+    "bytes": 252178,
+    "output": "h133.jpg",
+    "outputSize": [
+      720,
+      985
+    ],
+    "outputBytes": 252178
+  },
+  {
+    "candidate": 29,
+    "file": "Histology of secretory endometrium.jpg",
+    "filename": "cand29.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_secretory_endometrium.jpg",
+    "author": "Douglas A. Gibson, Ioannis Simitsidellis, Frances Collins and Philippa T.K. Saunders",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Histology of secretory endometrium: Prominent glands (G), which have a dilated lumen and an irregular outer border stretching down into the basal compartment. In the luminal (functional) layer immune cells are readily detected (most of these are likely to be macrophages and uterine natural killer (uNK) cells), as are areas of decidualised fibroblasts (DEC) close to arterioles. (H&E stain)",
+    "originalSize": [
+      716,
+      955
+    ],
+    "size": [
+      716,
+      955
+    ],
+    "bytes": 252734,
+    "output": "h134.jpg",
+    "outputSize": [
+      716,
+      955
+    ],
+    "outputBytes": 252734
+  },
+  {
+    "candidate": 30,
+    "file": "Histology of seminal vesicle glands on H&E stain.jpg",
+    "filename": "cand30.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_seminal_vesicle_glands_on_H%26E_stain.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of seminal vesicle glands on H&E stain. They may mimic prostatic adenocarcinoma by crowded glands with enlarged hyperchromatic and irregular nuclei, but will have inconspicuous nucleoli and coarse refractile golden brown lipofuscin granules",
+    "originalSize": [
+      2048,
+      1532
+    ],
+    "size": [
+      1200,
+      897
+    ],
+    "bytes": 253139,
+    "output": "h135.jpg",
+    "outputSize": [
+      1200,
+      897
+    ],
+    "outputBytes": 253139
+  },
+  {
+    "candidate": 33,
+    "file": "Histology of synovial membrane.jpg",
+    "filename": "cand33.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_synovial_membrane.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of a synovial membrane. H&E stain.",
+    "originalSize": [
+      2048,
+      1237
+    ],
+    "size": [
+      1200,
+      725
+    ],
+    "bytes": 231638,
+    "output": "h136.jpg",
+    "outputSize": [
+      1200,
+      725
+    ],
+    "outputBytes": 231638
+  },
+  {
+    "candidate": 34,
+    "file": "Histology of thalamic neuron.jpg",
+    "filename": "cand34.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_thalamic_neuron.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of thalamic neuron.",
+    "originalSize": [
+      2048,
+      1532
+    ],
+    "size": [
+      1200,
+      897
+    ],
+    "bytes": 185598,
+    "output": "h137.jpg",
+    "outputSize": [
+      1200,
+      897
+    ],
+    "outputBytes": 185598
+  },
+  {
+    "candidate": 35,
+    "file": "Histology of the mesothelial lining of a hernia sac.jpg",
+    "filename": "cand35.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_the_mesothelial_lining_of_a_hernia_sac.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of the peritoneal mesothelial lining of a hernia sac, and underlying fibrous tissue. H&E stain.",
+    "originalSize": [
+      2048,
+      845
+    ],
+    "size": [
+      1200,
+      495
+    ],
+    "bytes": 79158,
+    "output": "h138.jpg",
+    "outputSize": [
+      1200,
+      495
+    ],
+    "outputBytes": 79158
+  },
+  {
+    "candidate": 28,
+    "file": "Histology of rete ovarii.jpg",
+    "filename": "cand28.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_rete_ovarii.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Histology of rete ovarii, in the hilum of an ovary.",
+    "originalSize": [
+      4032,
+      3024
+    ],
+    "size": [
+      1200,
+      900
+    ],
+    "bytes": 489247,
+    "output": "h139.jpg",
+    "outputSize": [
+      1200,
+      900
+    ],
+    "outputBytes": 489247
+  },
+  {
+    "candidate": 37,
+    "file": "Esôfago – HE – 400x.png",
+    "filename": "cand37.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Es%C3%B4fago_%E2%80%93_HE_%E2%80%93_400x.png",
+    "author": "Guido Fregapani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Esôfago – HE – 400x\nLegenda:\n1.Célula epitelial\n2.Linfócito\n3.Fibroblasto\n\n4.Matriz extracelular do tecido conjuntivo",
+    "originalSize": [
+      1503,
+      1137
+    ],
+    "size": [
+      1200,
+      908
+    ],
+    "bytes": 133721,
+    "output": "h140.jpg",
+    "outputSize": [
+      1200,
+      908
+    ],
+    "outputBytes": 133721
+  },
+  {
+    "candidate": 38,
+    "file": "Esôfago – HE – 20x.png",
+    "filename": "cand38.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Es%C3%B4fago_%E2%80%93_HE_%E2%80%93_20x.png",
+    "author": "Guido Fregapani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Esôfago – HE – 20x\nLegenda:\n1.Tecido muscular liso\n2.Agregados linfóides\n3.Camada mucosa\n3.1.Tecido epitelial estratificado pavimentoso não-queratinizado\n3.2.Lâmina própria\n4.Camada submucosa\n4.1. Tecido conjuntivo irregular denso\n5.Vaso sanguíneo\n6.Ducto excretor\n7.Glândulas mucosas\n\n8.Luz do esôfago",
+    "originalSize": [
+      1514,
+      1137
+    ],
+    "size": [
+      1200,
+      901
+    ],
+    "bytes": 193656,
+    "output": "h141.jpg",
+    "outputSize": [
+      1200,
+      901
+    ],
+    "outputBytes": 193656
+  },
+  {
+    "candidate": 40,
+    "file": "Sequential sections of a colon crypt showing normal high expression of PMS2 (A), ERCC1 (B) and ERCC4 (C).tiff",
+    "filename": "cand40.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sequential_sections_of_a_colon_crypt_showing_normal_high_expression_of_PMS2_(A),_ERCC1_(B)_and_ERCC4_(C).tiff",
+    "author": "Chaya5260",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Sequential sections of the same colon crypt with immunohistochemical staining (brown) showing normal high expression of DNA repair proteins PMS2 (A), ERCC1 (B) and ERCC4 (XPF) (C). This crypt is from the biopsy of a 58 year old male patient who never had colonic neoplasia and the crypt has high expression of these DNA repair proteins in absorptive cell nuclei throughout most of the crypt. Note that PMS2 and ERCC4 (XPF) expression (in panels A and C) are each reduced or absent in the nuclei of cells at the top of the crypt and within the surface of the colonic lumen between crypts.  Original image, also in a publication.[1]",
+    "originalSize": [
+      2007,
+      1033
+    ],
+    "size": [
+      1200,
+      618
+    ],
+    "bytes": 211456,
+    "output": "h142.jpg",
+    "outputSize": [
+      1200,
+      618
+    ],
+    "outputBytes": 211456
+  },
+  {
+    "candidate": 39,
+    "file": "Colon 1.tif",
+    "filename": "cand39.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Colon_1.tif",
+    "author": "Abhimanu.pandey",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Immunofluorescence staining showing proximal part of the large intestine from 8 weeks old mouse.  Cells are stained for beta-actin (red), proliferating cell nuclear antigen (green) and nucleus (blue). This image was taken using a Zeiss microscope (20x objective).",
+    "originalSize": [
+      2752,
+      2208
+    ],
+    "size": [
+      1200,
+      963
+    ],
+    "bytes": 398669,
+    "output": "h143.jpg",
+    "outputSize": [
+      1200,
+      963
+    ],
+    "outputBytes": 398669
+  }
+]

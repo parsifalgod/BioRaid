@@ -1,0 +1,172 @@
+[
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 0,
+    "point": [
+      20,
+      50
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 0,
+    "point": [
+      50,
+      46
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 0,
+    "point": [
+      5,
+      30
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      47.8,
+      46.5
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      49.5,
+      46.6
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      20,
+      50
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      55,
+      52
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto205-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      48.9,
+      48.5
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 0,
+    "point": [
+      73.8,
+      36.8
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 0,
+    "point": [
+      26,
+      48
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 0,
+    "point": [
+      62,
+      43.6
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      26,
+      48
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      50,
+      50
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 1,
+    "point": [
+      15,
+      45
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 2,
+    "point": [
+      62,
+      43.6
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 2,
+    "point": [
+      73.8,
+      36.8
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "task": "anphoto207-finalv2",
+    "fieldIndex": 2,
+    "point": [
+      26,
+      48
+    ],
+    "expected": false,
+    "actual": false
+  }
+]

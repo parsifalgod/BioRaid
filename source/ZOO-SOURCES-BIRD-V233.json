@@ -1,0 +1,234 @@
+{
+  "revision": {
+    "oldID": "zoo-b17-v2",
+    "newID": "zoo-b17-v233"
+  },
+  "oldSnapshot": {
+    "id": "zoo-b17-v2",
+    "group": "bird",
+    "name": "Полевой воробей",
+    "latin": "Passer montanus",
+    "order": "Воробьинообразные — Passeriformes",
+    "family": "Воробьиные — Passeridae",
+    "genus": "Воробьи — Passer",
+    "species": "Полевой воробей — Passer montanus",
+    "images": [
+      {
+        "file": "birds/b17a.webp",
+        "view": "Тушка — спина с масштабной линейкой",
+        "credit": "Erika Tavares, Royal Ontario Museum; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Study_skin_of_Passer_montanus_1.jpg"
+      },
+      {
+        "file": "birds/b17b.webp",
+        "view": "Тушка — брюшная сторона с масштабной линейкой",
+        "credit": "Erika Tavares, Royal Ontario Museum; изменено: размер, кадрирование и/или маскировка этикеток; цвет сохранён; перекодировано в WebP для тренажёра",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Study_skin_of_Passer_montanus_2.jpg"
+      }
+    ],
+    "traits": [
+      {
+        "label": "Каштаново-бурая макушка",
+        "correct": true,
+        "explanation": "На верхнем ракурсе нет серой центральной шапочки, характерной для самца домового воробья."
+      },
+      {
+        "label": "Продольно-пёстрая бурая спина",
+        "correct": true,
+        "explanation": "На верхнем ракурсе тёмные центры перьев дают пёстрый рисунок."
+      },
+      {
+        "label": "Синяя макушка, жёлтый низ",
+        "correct": false,
+        "explanation": "Это окраска лазоревки, не воробья."
+      },
+      {
+        "label": "Удлинённые рулевые с белым наружным краем",
+        "correct": false,
+        "explanation": "Так выглядит длиннохвостая трясогузка."
+      },
+      {
+        "label": "Короткое тело, относительно короткий хвост",
+        "correct": true,
+        "explanation": "Таковы пропорции небольшого воробья."
+      },
+      {
+        "label": "Светлое брюшко и тёмное горло",
+        "correct": true,
+        "explanation": "На нижнем ракурсе чёрный участок горла хорошо выделяется."
+      }
+    ],
+    "features": [
+      {
+        "label": "У взрослых характерно отдельное тёмное пятно на светлой щеке",
+        "correct": true,
+        "explanation": "Лицевой рисунок помогает отличать его от домового воробья; на музейных ракурсах пятно может оказаться скрытым."
+      },
+      {
+        "label": "Гнездится в дуплах и подходящих укрытиях",
+        "correct": true,
+        "explanation": "Может занимать искусственные гнездовья."
+      },
+      {
+        "label": "Самец и самка практически одинаково окрашены",
+        "correct": true,
+        "explanation": "В отличие от домового воробья половой диморфизм окраски слаб."
+      },
+      {
+        "label": "Самец всегда имеет серую макушку как у домового воробья",
+        "correct": false,
+        "explanation": "Полевой воробей имеет каштановую макушку."
+      }
+    ],
+    "explanation": "По двум ракурсам можно распознать мелкого воробья (Passer). Музейный каталог определяет экземпляр как полевого воробья. Самый полезный полевой признак — отдельное темное пятно на светлой щеке — не просматривается здесь, поэтому точное видовое определение только по этим фото не строго.",
+    "sources": [
+      {
+        "title": "IOC World Bird List v15.2: систематика",
+        "url": "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/"
+      },
+      {
+        "title": "RSPB: определение и экология вида",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/tree-sparrow"
+      },
+      {
+        "title": "Музейная фотография и лицензия",
+        "url": "https://commons.wikimedia.org/wiki/File:Study_skin_of_Passer_montanus_1.jpg"
+      },
+      {
+        "title": "Музейная фотография и лицензия",
+        "url": "https://commons.wikimedia.org/wiki/File:Study_skin_of_Passer_montanus_2.jpg"
+      }
+    ],
+    "speciesUncertain": true,
+    "speciesUncertaintyNote": "Верх и низ небольшой тушки с линейкой показывают бурое темя, пеструю спину и тёмное горло; лицевая сторона плохо доступна, характерное изолированное черное щечное пятно не видно, клюв скрыт. Окраска и длина тушки поддерживают полевого воробья, но не исключают все близкие Passer с каштановым верхом, включая рыжего воробья, либо неидеально подготовленные тушки.",
+    "revisionOf": "zoo-b17"
+  },
+  "priorLedger": {
+    "stationId": "zoo-b17-v2",
+    "historicalName": "Passer montanus",
+    "modernName": "Passer montanus",
+    "page": 251,
+    "speciesIdentification": "genus-only",
+    "reviewNote": "Верх и низ небольшой тушки с линейкой показывают бурое темя, пеструю спину и тёмное горло; лицевая сторона плохо доступна, характерное изолированное черное щечное пятно не видно, клюв скрыт. Окраска и длина тушки поддерживают полевого воробья, но не исключают все близкие Passer с каштановым верхом, включая рыжего воробья, либо неидеально подготовленные тушки.",
+    "legacyStationId": "zoo-b17"
+  },
+  "strictCoverageIncrement": 1,
+  "assets": [
+    {
+      "file": "birds/v233-tree-a-skin.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/2570356689",
+      "source": "https://www.nmr-pics.nl/PICTURES/NMR998900001513A.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Natural History Museum Rotterdam",
+      "institution": "Natural History Museum Rotterdam",
+      "catalog": "NMR998900001513",
+      "preparations": "study skin no treatment",
+      "specimenGroup": "A",
+      "gbifID": 2570356689,
+      "originalSha256": "cb75906df05af5c5973f1cc35e839058e9ab0f6cce024c0f2fce92beb287db52",
+      "sha256": "3668726e14341a11c7f327a3177c123ab9e84c9bc227330817535002a0fc962a",
+      "bytes": 10878,
+      "sourceSize": [
+        510,
+        268
+      ],
+      "size": [
+        267,
+        141
+      ],
+      "cropSource": [
+        243,
+        5,
+        510,
+        146
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": [],
+      "catalogSex": "Male",
+      "lifeStage": "Adult",
+      "country": "Portugal",
+      "locality": "South of Guia, near Tauagueira"
+    },
+    {
+      "file": "birds/v233-tree-b-mount.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/858398679",
+      "source": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N892799/full/max/0/default.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Vidal Fugardo, Jordi",
+      "institution": "Museu de Ciències Naturals de Barcelona",
+      "catalog": "MZB 82-0621",
+      "preparations": "pell naturalitzada (sec)",
+      "specimenGroup": "B",
+      "gbifID": 858398679,
+      "originalSha256": "6d8a10d5620734dc83dcf5d6f2d0f5cee5eecf27fd9d471fb9e324adb5f7963a",
+      "sha256": "e95891ff0ae543a09ebbfdaa868d28fd2f6e81d701a9675da9c3435b1f47da01",
+      "bytes": 89872,
+      "sourceSize": [
+        945,
+        1417
+      ],
+      "size": [
+        724,
+        830
+      ],
+      "cropSource": [
+        64,
+        120,
+        788,
+        950
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": [],
+      "catalogSex": "Indeterminate",
+      "lifeStage": null,
+      "country": "Spain",
+      "locality": null
+    },
+    {
+      "file": "birds/v233-tree-b-detail.webp",
+      "sourcePage": "https://www.gbif.org/occurrence/858398679",
+      "source": "https://iiif.coeli.cat/iiif/ICUB-NAT/HeritageObject/N892799/full/max/0/default.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Vidal Fugardo, Jordi",
+      "institution": "Museu de Ciències Naturals de Barcelona",
+      "catalog": "MZB 82-0621",
+      "preparations": "pell naturalitzada (sec)",
+      "specimenGroup": "B",
+      "gbifID": 858398679,
+      "originalSha256": "6d8a10d5620734dc83dcf5d6f2d0f5cee5eecf27fd9d471fb9e324adb5f7963a",
+      "sha256": "a1b12ec317b49897549e491768b397893791e0bcd628aef24bd74ceab9e6c51b",
+      "bytes": 14854,
+      "sourceSize": [
+        945,
+        1417
+      ],
+      "size": [
+        262,
+        220
+      ],
+      "cropSource": [
+        485,
+        150,
+        747,
+        370
+      ],
+      "detailOf": "birds/v233-tree-b-mount.webp",
+      "masksBeforeAnswer": [],
+      "catalogSex": "Indeterminate",
+      "lifeStage": null,
+      "country": "Spain",
+      "locality": null
+    }
+  ],
+  "archivedAssets": {
+    "birds/b17a.webp": "40157d9428c1a3f814a3069fcce07b5efabbe87eed1c7907f127cadd39f617c2",
+    "birds/b17b.webp": "843788bd4c2e6bd269ac1b545490e7c552aed4e337e5a4319972a97c4b4da0fb"
+  }
+}

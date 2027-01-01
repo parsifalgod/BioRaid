@@ -1,0 +1,24 @@
+# Wave251 — plant physiology timed quality audit
+Pinned exact sample of 16 field projections, all previously B. The two practice-only downgrades target answer-given matching, not brevity or the subject itself. Original questions, fields, solutions, IDs, whole-case calibration and previous exam snapshots are unchanged.
+Official benchmark: grade-10 final 2024/25, https://vos.olimpiada.ru/upload/files/Arhive_tasks/2024-25/final/biol/tasks-biol-10-teor-final-24-25.pdf . Part II no.7 tests CAM by applying a mechanism to observations; IV no.11 (ABC mutants) requires interpreting a model and IV no.15 requires inferring amino acids from molecular interactions. Part V nos.1–2 test real stoichiometric/ventilation balances, including concise calculation. Official tests also contain ordinary knowledge matching; the purpose here is to keep the verified **author B** pool stronger, not claim that every final question is complex. Source figures/data inspected, no official text copied.
+ 
+| Exact field | Verification and demand | Decision |
+|---|---|---|
+| ph3new14:4:0 | 90 Fd − 18 nitrite − 12 cyclic = 60 FNR, 3 NH₄⁺, 30 NADPH, 78 external e⁻; distinct normalization and linked balances. | B keep |
+| ph3new16:4:0 | Individual signed ion flows directly supplied; H⁺ +120, Cl⁻ −80, K⁺ exit −25; net +15; 2 concept pairs directly named. Correct model, inadequate additional inference in six-row match. | C practice-only; future projection removed |
+| ph3new23:3:1 | A and B photon absorption 70/50, electron flux 8.4/9; requires comparing opposite trends and recognizes independent measurement of R/T. | B keep |
+| ph3new26:4:0 | Centers 0.8/1.2 supplied by explicit 1:1 premises, e⁻=3.2 and ratio1.5 one-step, conceptual distractors transparent. Correct model but thin evidence-dependent matching. | C practice-only; future projection removed |
+| ph4new06:4:0 | 48 JII; f=.4, JI=60, cyclic=12; equal excitation hypothesis gives JII=60 and conflicts with measured O₂. | B keep |
+| ph4new06:3:1 | Separate gross and net O₂, dependency on additional branches, no assumption equal light split; key [1,1,0,1,0]. | B keep |
+| ph4new06:5:2 | Compute 12/60=.20 cyclic fraction among PSI turnovers, not photons incident or all electrons. | B keep |
+| realplant163-fes1:3:0 | Robe et al PLOS 10.1371/journal.pone.0237998 Fig1/6/7 original, authentic panels: Chl b→a, Fe b/b, Zn b/b vs control a, Mn b→a. mRNA ≠ transport, common letters ≠ exact equality. | B keep |
+| realplant163-fes1:5:4 | Fig7A first dilution satisfying simultaneous criteria is 1/5 (Chl b,c; Mn b vs original a), 20×.2×.400=1.6µmol *initial solution*, not measured uptake. | B keep |
+| realplant183-pi-root-hair:3:1 | Savage et al PLOS 10.1371/journal.pone.0075452 Fig2/5/6; true positional H/N bias, normalized length, cpc vs cpc/etc1; morphology ≠ Pi flux. | B keep |
+| realplant183-pi-root-hair:5:2 | WT max finite control H/N ~47→30, rounded 50→30, cpc infinity excluded; N=10→20 and area ratio (20×160)/(10×70)=32/7. Conditional capture model—not actual nutrient flux. | B keep |
+| realplant187-c4-co2-aquaporin:3:0 | Ermakova et al eLife 70095 Fig1/1S3/2; two repeated CO₂ assays, low-pH control, freeze/thaw water assay; GFP localization not direct permeability; only 2;7 supports consistent CO₂ effect. | B keep |
+| realplant187-c4-co2-aquaporin:5:2 | Fig4 a/b joint stars 27 and 44 only; S .46/.52, gₘ .59/.55. Conditional series model 1/S=1/gₘ+.328. E44−E27≈22.167207pp. Correct μbar/mol conversion, PEPC HCO₃⁻ substrate, no claim of direct alternate flux. | B keep |
+| realplant191-astaxanthin-psii:5:2 | Xu et al eLife 58984 Fig4S2, Table3; isolated antenna 3.54/0.87 ns, WT .82, Asta .43. Conditional single-pool Φ≈.52821, +9.82097pp. No claim measured leaf rate/active center fraction. | B keep |
+| realplant195-hkt1-salt:3:1 | An et al PLOS Genetics 10.1371/journal.pgen.1007086 Fig5; distinguish GUS promoter, expression dual axes, currents in oocytes, no tissue-local ionic flux measurement; key [1,0,0,1,1]. | B keep |
+| realplant205-ammonium-endodermis:5:1 | Duan et al PLOS Biology 10.1371/journal.pbio.2006024 Fig2+S1 Data; additive interaction 14.275→−2.961, difference −17.236 µmol N/(g root DW·h), not statistical contrast significance or free NH₄⁺. | B keep |
+
+**Presentation repair:** h3690 already licensed CC BY 4.0 with exact 8 primary crop records. Original PLOS Fig1/6/7 freshly retrieved, SHA256 matches all three manifest values, composite 2100×2040 and SHA f13fbfdb4466208063691cecd6d7041f5373891d8dbb62c4d87a97d66c61f840 unchanged. Native zoom didn't expose any panel buttons for this square composite; P7/8 labels/data were tiny on phone. Add native P1–8 jump metadata (P7 split into photo and chlorophyll, P8 into Fe/Zn/Mn) mapped to original border positions and graph areas, not source image changes. No task count/key/answer changes; independent source and calibration audit passed by colleague.

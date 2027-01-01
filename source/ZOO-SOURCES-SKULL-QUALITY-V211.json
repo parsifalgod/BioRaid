@@ -1,0 +1,460 @@
+{
+  "assets": [
+    {
+      "file": "skulls/v211-boar-front.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sus_scrofa_01_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg",
+      "institution": "Museum Wiesbaden",
+      "voucher": "MWNH 404d",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSHA256": "35fed038af371c00cc87f778796935287d5accf90c050f0ffa0dfa8779d8df77",
+      "rawSize": [
+        4288,
+        2848
+      ],
+      "crop": [
+        1418,
+        134,
+        3015,
+        2781
+      ],
+      "size": [
+        965,
+        1600
+      ],
+      "sha256": "0ae20b0464a0a09fc9342155fda744cf6a65aa5e845c3f2a1e897ac8f566c059",
+      "bytes": 191798,
+      "rawMetadata": {
+        "wikiPageId": 35062674,
+        "wikiSHA1": "46bbb7e88bc419c1ada38b154e89500b18bb1534"
+      }
+    },
+    {
+      "file": "skulls/v211-boar-side.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sus_scrofa_02_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_02_MWNH_404d.jpg",
+      "institution": "Museum Wiesbaden",
+      "voucher": "MWNH 404d",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSHA256": "5ee3a02685a0dd3c7d538fbe2f722e1d389a3a0d3bd6e2074a06fe856f57bcaa",
+      "rawSize": [
+        4288,
+        2848
+      ],
+      "crop": [
+        89,
+        145,
+        4176,
+        2747
+      ],
+      "size": [
+        1800,
+        1146
+      ],
+      "sha256": "524ef74bca656113047fa466889a4e3519f63508d94d3acff24c21d62c71f96b",
+      "bytes": 259944,
+      "rawMetadata": {
+        "wikiPageId": 35062707,
+        "wikiSHA1": "e3d51eaa95c0c770db8052f74ba8ab537e73f21e"
+      }
+    },
+    {
+      "file": "skulls/v211-boar-upper.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sus_scrofa_03_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_03_MWNH_404d.jpg",
+      "institution": "Museum Wiesbaden",
+      "voucher": "MWNH 404d",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSHA256": "07a464a83c9d8cd3169f6ce1d1d5efebb67d7c646f1b8b484eab1eb589a205f9",
+      "rawSize": [
+        4288,
+        2848
+      ],
+      "crop": [
+        0,
+        268,
+        4288,
+        2814
+      ],
+      "size": [
+        1800,
+        1069
+      ],
+      "sha256": "011544087dbb980b69eacd12e2d63c4cf739565277f5d950f644c00e7476e21d",
+      "bytes": 242928,
+      "rawMetadata": {
+        "wikiPageId": 35062733,
+        "wikiSHA1": "ed03abb08e763526c6754315b2309265f88c1c71"
+      }
+    },
+    {
+      "file": "skulls/v211-boar-lower.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sus_scrofa_04_MWNH_404d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_04_MWNH_404d.jpg",
+      "institution": "Museum Wiesbaden",
+      "voucher": "MWNH 404d",
+      "author": "Klaus Rassinger и Gerhard Cammerer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rawSHA256": "95f740ae418a2f07022e97ca114b1d7a83e434438c2e5cc2a6d919b0eee22a38",
+      "rawSize": [
+        4288,
+        2848
+      ],
+      "crop": [
+        89,
+        313,
+        4288,
+        2803
+      ],
+      "size": [
+        1800,
+        1067
+      ],
+      "sha256": "094c41fabb505aaddff5a94eb0dd5aa7d82a35b4e393c3ffc074a5a1eda9d164",
+      "bytes": 231760,
+      "rawMetadata": {
+        "wikiPageId": 35062762,
+        "wikiSHA1": "2e9205ea25617fe56b5019072213c5b77f0c7fe9"
+      }
+    },
+    {
+      "file": "skulls/v211-badger-teeth.webp",
+      "source": "https://medialib.naturalis.nl/file/id/ZMA.MAM.23316.a_pal/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432527018",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "ZMA.MAM.23316.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "af5f876a322b41751aac9abb8ec85aa37c11f52414416973ae78235906f84990",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        15,
+        82,
+        890,
+        1215
+      ],
+      "size": [
+        875,
+        1133
+      ],
+      "sha256": "d891ddff4185cbfccdcbcf6dffceac19ef283f8485c1947d050c4bd53dbc765c",
+      "bytes": 255132,
+      "rawMetadata": {
+        "gbifOccurrence": 2432527018,
+        "mediaDescription": "ZMA.MAM.23316.a_pal",
+        "preparations": "skull (loose bones)",
+        "catalogueScientificName": "Meles meles (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-badger-side.webp",
+      "source": "https://medialib.naturalis.nl/file/id/ZMA.MAM.23316.a_lat/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432527018",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "ZMA.MAM.23316.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "24a96ff481790cc736f6e86fd9ae1105122a70a042f108329127dd32259b2745",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        42,
+        125,
+        882,
+        1010
+      ],
+      "size": [
+        840,
+        885
+      ],
+      "sha256": "e1c6096e21b686130b38ad7a5e5b196691afcc1d29ecac1aba0b5e69d62853ad",
+      "bytes": 159632,
+      "rawMetadata": {
+        "gbifOccurrence": 2432527018,
+        "mediaDescription": "ZMA.MAM.23316.a_lat",
+        "preparations": "skull (loose bones)",
+        "catalogueScientificName": "Meles meles (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-otter-upper.webp",
+      "source": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_pal/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432516505",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "RMNH.5069913.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "678f00a827f00aae8bf110a651fc3a532326c67ae1a6cc4162f1f448e2704991",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        430,
+        8,
+        1615,
+        690
+      ],
+      "size": [
+        1185,
+        682
+      ],
+      "sha256": "864b8b9de89e7385c90d8559e53865f9503f4bb02900c34fbbc9856a9ed9e14c",
+      "bytes": 173618,
+      "rawMetadata": {
+        "gbifOccurrence": 2432516505,
+        "mediaDescription": "RMNH.5069913.a_pal",
+        "preparations": "skeleton (whole) (loose bones)",
+        "catalogueScientificName": "Lutra lutra (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-otter-side.webp",
+      "source": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_lat/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432516505",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "RMNH.5069913.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "29043a5c6ecf5ccc1ccdfb3e3a8f494a5a1805b65cc637da5ada0f60cfa0ca8f",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        430,
+        155,
+        1775,
+        700
+      ],
+      "size": [
+        1345,
+        545
+      ],
+      "sha256": "b818e467b0601f12e2d35f726ce7389c3eb20273f8975378840a3b3c647e649f",
+      "bytes": 132870,
+      "rawMetadata": {
+        "gbifOccurrence": 2432516505,
+        "mediaDescription": "RMNH.5069913.a_lat",
+        "preparations": "skeleton (whole) (loose bones)",
+        "catalogueScientificName": "Lutra lutra (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-otter-dorsal.webp",
+      "source": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_dor/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432516505",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "RMNH.5069913.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "2388dfe6a9cd865ec9e03c26c3098eae5f6156af9b3721cc12ba37d83107a561",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        290,
+        60,
+        1515,
+        806
+      ],
+      "size": [
+        1225,
+        746
+      ],
+      "sha256": "0f5547f5b80e6efa212ee47b6451f3b82be2d520d748f592f8d10a7fe35405ca",
+      "bytes": 156188,
+      "rawMetadata": {
+        "gbifOccurrence": 2432516505,
+        "mediaDescription": "RMNH.5069913.a_dor",
+        "preparations": "skeleton (whole) (loose bones)",
+        "catalogueScientificName": "Lutra lutra (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-otter-lower.webp",
+      "source": "https://medialib.naturalis.nl/file/id/RMNH.5069913.a_dor/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432516505",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "RMNH.5069913.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "2388dfe6a9cd865ec9e03c26c3098eae5f6156af9b3721cc12ba37d83107a561",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        910,
+        620,
+        1710,
+        1282
+      ],
+      "size": [
+        800,
+        662
+      ],
+      "sha256": "5b4081521ad5597ebfd56624d3367495e35c64a824edbfe39328987cd9ea5165",
+      "bytes": 107468,
+      "rawMetadata": {
+        "gbifOccurrence": 2432516505,
+        "mediaDescription": "RMNH.5069913.a_dor",
+        "preparations": "skeleton (whole) (loose bones)",
+        "catalogueScientificName": "Lutra lutra (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-marten-upper.webp",
+      "source": "https://medialib.naturalis.nl/file/id/RMNH.MAM.7643.a_pal/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432560474",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "RMNH.MAM.7643.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "48e7d2b2a8023398c452b51da83c2fdbc9ec41d50388baa3bca7c22f6ba9e262",
+      "rawSize": [
+        1920,
+        1124
+      ],
+      "crop": [
+        0,
+        0,
+        1100,
+        690
+      ],
+      "size": [
+        1100,
+        690
+      ],
+      "sha256": "b005d9943b36ea793a41c9191bc7d9c723ca33ef658b20a85085e5e526baf9bc",
+      "bytes": 98526,
+      "rawMetadata": {
+        "gbifOccurrence": 2432560474,
+        "mediaDescription": "RMNH.MAM.7643.a_pal",
+        "preparations": "skeleton (partial) (loose bones)",
+        "catalogueScientificName": "Martes martes martes (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-marten-lower.webp",
+      "source": "https://medialib.naturalis.nl/file/id/RMNH.MAM.7643.a_pal/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432560474",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "RMNH.MAM.7643.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "48e7d2b2a8023398c452b51da83c2fdbc9ec41d50388baa3bca7c22f6ba9e262",
+      "rawSize": [
+        1920,
+        1124
+      ],
+      "crop": [
+        0,
+        560,
+        780,
+        1124
+      ],
+      "size": [
+        780,
+        564
+      ],
+      "sha256": "473d5123b40816f96afc9bdc963571bbfc704b3273d9386bb5707af403cb7a1b",
+      "bytes": 41516,
+      "rawMetadata": {
+        "gbifOccurrence": 2432560474,
+        "mediaDescription": "RMNH.MAM.7643.a_pal",
+        "preparations": "skeleton (partial) (loose bones)",
+        "catalogueScientificName": "Martes martes martes (Linnaeus, 1758)"
+      }
+    },
+    {
+      "file": "skulls/v211-marten-side.webp",
+      "source": "https://medialib.naturalis.nl/file/id/RMNH.MAM.7643.a_lat/format/large",
+      "sourcePage": "https://www.gbif.org/occurrence/2432560474",
+      "institution": "Naturalis Biodiversity Center",
+      "voucher": "RMNH.MAM.7643.a",
+      "author": "Naturalis Biodiversity Center (индивидуальный автор не указан в GBIF)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rawSHA256": "acc4ef538bd8762cdf1c2e5380fecebe47277222a3da635868ec436be3821445",
+      "rawSize": [
+        1920,
+        1124
+      ],
+      "crop": [
+        0,
+        0,
+        1025,
+        690
+      ],
+      "size": [
+        1025,
+        690
+      ],
+      "sha256": "ec7a4e0e7b239afccfa3f88360c7701a972be2cfc4495ee2963970781b09fbcf",
+      "bytes": 94600,
+      "rawMetadata": {
+        "gbifOccurrence": 2432560474,
+        "mediaDescription": "RMNH.MAM.7643.a_lat",
+        "preparations": "skeleton (partial) (loose bones)",
+        "catalogueScientificName": "Martes martes martes (Linnaeus, 1758)"
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "oldID": "skull-40",
+      "newID": "skull-40-v211",
+      "historicalName": "Sus scrofa",
+      "page": 170,
+      "rank": "genus"
+    },
+    {
+      "oldID": "skull-05",
+      "newID": "skull-05-v211",
+      "historicalName": "Meles meles",
+      "page": 146,
+      "rank": "genus"
+    },
+    {
+      "oldID": "skull-kuz-02-v2",
+      "newID": "skull-kuz-02-v211",
+      "historicalName": "Lutra lutra",
+      "page": 146,
+      "rank": "genus"
+    },
+    {
+      "oldID": "skull-kuz-04-v2",
+      "newID": "skull-kuz-04-v211",
+      "historicalName": "Martes martes",
+      "page": 149,
+      "rank": "genus"
+    }
+  ],
+  "strictCoverageIncrement": 0,
+  "exactHistoricalContrasts": [
+    "skull-contrast-wave27-09",
+    "skull-contrast-wave31-03"
+  ]
+}

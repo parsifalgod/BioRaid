@@ -1,0 +1,7 @@
+# Wave 199 — metamorphosis, xylem and RNA recognition
+Three independently audited primary-source cases: 17 fields,12 timed (2 A,10 B),3 camp lessons. Named panel jumps and exact source attribution.
+- `invnewb25-real158-quality199` h4090: Ureña PLOS Genetics 1006020 CC BY4, original SEM and phenotypes of Tribolium/Blattella, single and double RNAi as observationally reported, qPCR and exact S1–5 outcomes. 5 fields,4 B timed,1377 checks. Wingtissue and stage-specific interpretation, morphology vs molt completion separated; old version/keys archived.
+- `realbotany199-cereal-xylem` h4091: Degraeve Frontiers 599824 CC BY4 real wheat internode micro-CT and dyed section, acoustic embolism and desorption data; exact Table2/3 mean/letters. 6 fields,3 B timed,369 checks. Caption B/C/D fractions treated exactly as author annotation not computed from ambiguous count denominator. AE proxy not direct PLC; bundles not individual vessels, gas vs histology distinguished.
+- `realdna199-u1-checkpoint` h4092: Hansen eLife70534 CC BY4 cryo-EM, single-molecule CoSMoS traces, gel and functional splicing controls. 6 fields,5 timed B/A/B/A/B; 7863 checks. Independent A for kinetic hidden-state occupancy and two-RNA competition, clear two-step discrimination separate from simple stability. 40× event density not count, RNaseH only 5′ recognition-end ablation, methods frame-rate contextual practice. Check exact source model limits.
+
+Deferred separate Peverini 5-HT3 case to next wave to preserve full-resolution source panels and Worker limit.

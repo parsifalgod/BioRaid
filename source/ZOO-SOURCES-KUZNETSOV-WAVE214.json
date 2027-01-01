@@ -1,0 +1,1247 @@
+{
+  "birds/zoo-b876-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.58532_2/format/large",
+    "catalog": "RMNH.AVES.58532",
+    "occurrence": 2434155311,
+    "scientificName": "Phoenicurus auroreus auroreus (Pallas, 1776)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "23f8079c7aa490cb52b8986790d56be4f6a57ec013badd17a8dd195385699aaa",
+    "sha256": "9646f1ad11f4f827c031fe4405adee59065d896eb18e34c4d26b0b720d7c4f6e",
+    "size": [
+      1200,
+      970
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      25,
+      18,
+      280,
+      224
+    ],
+    "maskPreview": [
+      [
+        [
+          10,
+          9
+        ],
+        [
+          154,
+          9
+        ],
+        [
+          154,
+          40
+        ],
+        [
+          10,
+          40
+        ]
+      ],
+      [
+        [
+          182,
+          61
+        ],
+        [
+          370,
+          61
+        ],
+        [
+          370,
+          108
+        ],
+        [
+          182,
+          108
+        ]
+      ],
+      [
+        [
+          175,
+          133
+        ],
+        [
+          310,
+          133
+        ],
+        [
+          310,
+          164
+        ],
+        [
+          175,
+          164
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b876-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.58532_1/format/large",
+    "catalog": "RMNH.AVES.58532",
+    "occurrence": 2434155311,
+    "scientificName": "Phoenicurus auroreus auroreus (Pallas, 1776)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "4a51a727edea4be411f17cdbd49db8580b9cfeebac84fdc135a7dea9c75806af",
+    "sha256": "ddd32863f84e4305877be8341a0bd7cd229f6c9cfc03a19a9db61d153099b239",
+    "size": [
+      1200,
+      1010
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      21,
+      16,
+      273,
+      228
+    ],
+    "maskPreview": [
+      [
+        [
+          10,
+          9
+        ],
+        [
+          154,
+          9
+        ],
+        [
+          154,
+          40
+        ],
+        [
+          10,
+          40
+        ]
+      ],
+      [
+        [
+          199,
+          89
+        ],
+        [
+          385,
+          89
+        ],
+        [
+          385,
+          132
+        ],
+        [
+          199,
+          132
+        ]
+      ],
+      [
+        [
+          166,
+          146
+        ],
+        [
+          304,
+          146
+        ],
+        [
+          304,
+          175
+        ],
+        [
+          166,
+          175
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b877-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.124145_2/format/large",
+    "catalog": "RMNH.AVES.124145",
+    "occurrence": 2433882703,
+    "scientificName": "Pericrocotus divaricatus divaricatus",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "54ec669fef4504ee70543937a10a204f1351d29aec0f8db4956ab2b54222c89b",
+    "sha256": "f8690fbefc774c8632f5c353b82d85e411d16b5639ac4d8f86778c8ff56c8c90",
+    "size": [
+      1200,
+      1011
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      28,
+      5,
+      333,
+      262
+    ],
+    "maskPreview": [
+      [
+        [
+          10,
+          8
+        ],
+        [
+          148,
+          8
+        ],
+        [
+          148,
+          45
+        ],
+        [
+          10,
+          45
+        ]
+      ],
+      [
+        [
+          38,
+          54
+        ],
+        [
+          170,
+          54
+        ],
+        [
+          170,
+          92
+        ],
+        [
+          38,
+          92
+        ]
+      ],
+      [
+        [
+          239,
+          54
+        ],
+        [
+          370,
+          54
+        ],
+        [
+          370,
+          94
+        ],
+        [
+          239,
+          94
+        ]
+      ],
+      [
+        [
+          244,
+          103
+        ],
+        [
+          276,
+          101
+        ],
+        [
+          289,
+          120
+        ],
+        [
+          286,
+          128
+        ],
+        [
+          246,
+          126
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b877-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.124145_1/format/large",
+    "catalog": "RMNH.AVES.124145",
+    "occurrence": 2433882703,
+    "scientificName": "Pericrocotus divaricatus divaricatus",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "3365691c97f815559ff13a1ec88c6152fd4ca3722f3acf597d5e6c3edf641de7",
+    "sha256": "5c46c656b873e82b455a48d6ee05b65a7c1a6afd72e6e672ef0dc870380a2471",
+    "size": [
+      1075,
+      1100
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      32,
+      0,
+      292,
+      266
+    ],
+    "maskPreview": [
+      [
+        [
+          9,
+          8
+        ],
+        [
+          148,
+          8
+        ],
+        [
+          148,
+          44
+        ],
+        [
+          9,
+          44
+        ]
+      ],
+      [
+        [
+          205,
+          116
+        ],
+        [
+          361,
+          116
+        ],
+        [
+          361,
+          150
+        ],
+        [
+          205,
+          150
+        ]
+      ],
+      [
+        [
+          170,
+          154
+        ],
+        [
+          230,
+          154
+        ],
+        [
+          230,
+          182
+        ],
+        [
+          170,
+          182
+        ]
+      ],
+      [
+        [
+          164,
+          184
+        ],
+        [
+          304,
+          184
+        ],
+        [
+          304,
+          224
+        ],
+        [
+          164,
+          224
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b878-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.101668_2/format/large",
+    "catalog": "RMNH.AVES.101668",
+    "occurrence": 2433862508,
+    "scientificName": "Podoces panderi Fischer von Waldheim, 1821",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "901537b11558b7cd1acb799beba0c27b259065191758552bc0f8439575297873",
+    "sha256": "3d00431e0f45e7235bc5a72a4c93f868d1c2487aa72d0b85c08128317300d5e3",
+    "size": [
+      1200,
+      1012
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      13,
+      40,
+      275,
+      261
+    ],
+    "maskPreview": [
+      [
+        [
+          108,
+          7
+        ],
+        [
+          229,
+          7
+        ],
+        [
+          229,
+          40
+        ],
+        [
+          108,
+          40
+        ]
+      ],
+      [
+        [
+          55,
+          180
+        ],
+        [
+          178,
+          180
+        ],
+        [
+          178,
+          210
+        ],
+        [
+          55,
+          210
+        ]
+      ],
+      [
+        [
+          275,
+          137
+        ],
+        [
+          383,
+          137
+        ],
+        [
+          383,
+          198
+        ],
+        [
+          275,
+          198
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b878-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.101668_1/format/large",
+    "catalog": "RMNH.AVES.101668",
+    "occurrence": 2433862508,
+    "scientificName": "Podoces panderi Fischer von Waldheim, 1821",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "f482bafe226aee9bae88946b78f8dff274694bc2a08bcbef46356936e31b1426",
+    "sha256": "dea81d64f9a73eb3e3e329cde8fd894676a790e3ea53595140eaa5befcc2b80a",
+    "size": [
+      1200,
+      1072
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      9,
+      7,
+      299,
+      266
+    ],
+    "maskPreview": [
+      [
+        [
+          112,
+          6
+        ],
+        [
+          229,
+          6
+        ],
+        [
+          229,
+          40
+        ],
+        [
+          112,
+          40
+        ]
+      ],
+      [
+        [
+          249,
+          103
+        ],
+        [
+          397,
+          103
+        ],
+        [
+          397,
+          131
+        ],
+        [
+          249,
+          131
+        ]
+      ],
+      [
+        [
+          271,
+          132
+        ],
+        [
+          397,
+          132
+        ],
+        [
+          397,
+          178
+        ],
+        [
+          271,
+          178
+        ]
+      ],
+      [
+        [
+          275,
+          178
+        ],
+        [
+          397,
+          178
+        ],
+        [
+          397,
+          202
+        ],
+        [
+          275,
+          202
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b879-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.101669_2/format/large",
+    "catalog": "RMNH.AVES.101669",
+    "occurrence": 2433862976,
+    "scientificName": "Podoces hendersoni Hume, 1871",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "db4f51af99486c46bcc392d213faa72ed8d347b183556d2e333a25e876a75919",
+    "sha256": "df19a448baf9a0379996af820ad6a81c4e9074f3b9ad3e11912af810fb802435",
+    "size": [
+      1200,
+      740
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      17,
+      48,
+      350,
+      253
+    ],
+    "maskPreview": [
+      [
+        [
+          80,
+          10
+        ],
+        [
+          196,
+          10
+        ],
+        [
+          196,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      [
+        [
+          245,
+          97
+        ],
+        [
+          366,
+          97
+        ],
+        [
+          366,
+          155
+        ],
+        [
+          245,
+          155
+        ]
+      ],
+      [
+        [
+          116,
+          181
+        ],
+        [
+          249,
+          181
+        ],
+        [
+          249,
+          212
+        ],
+        [
+          116,
+          212
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b879-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.101669_1/format/large",
+    "catalog": "RMNH.AVES.101669",
+    "occurrence": 2433862976,
+    "scientificName": "Podoces hendersoni Hume, 1871",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "cee07c98636164730e760de52b2226d7c33e7eec00231ba8433d23a815327d99",
+    "sha256": "651a991dd228c04882fd7c975d8e9ee01eb6d0fe32bc876a882322f2b48a7ad0",
+    "size": [
+      1200,
+      939
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      10,
+      32,
+      309,
+      266
+    ],
+    "maskPreview": [
+      [
+        [
+          70,
+          9
+        ],
+        [
+          187,
+          9
+        ],
+        [
+          187,
+          40
+        ],
+        [
+          70,
+          40
+        ]
+      ],
+      [
+        [
+          254,
+          85
+        ],
+        [
+          376,
+          85
+        ],
+        [
+          376,
+          144
+        ],
+        [
+          254,
+          144
+        ]
+      ],
+      [
+        [
+          235,
+          143
+        ],
+        [
+          396,
+          143
+        ],
+        [
+          396,
+          174
+        ],
+        [
+          235,
+          174
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b880-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.140251_2/format/large",
+    "catalog": "RMNH.AVES.140251",
+    "occurrence": 2433920147,
+    "scientificName": "Cyanopica cyanus swinhoei Hartert, 1903",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "ecff46d18fe5e1d9646f0c9803d0f54f2b2eeff16b62bd267c0df2277663c3a7",
+    "sha256": "65bd78542ecf57cd31a886ab9c702835e0af4cacdb882fb41a7865ccf863a023",
+    "size": [
+      1200,
+      770
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      12,
+      17,
+      400,
+      266
+    ],
+    "maskPreview": [
+      [
+        [
+          124,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          36
+        ],
+        [
+          124,
+          36
+        ]
+      ],
+      [
+        [
+          241,
+          114
+        ],
+        [
+          277,
+          114
+        ],
+        [
+          277,
+          140
+        ],
+        [
+          241,
+          140
+        ]
+      ],
+      [
+        [
+          249,
+          147
+        ],
+        [
+          358,
+          147
+        ],
+        [
+          358,
+          201
+        ],
+        [
+          249,
+          201
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b880-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.140251_1/format/large",
+    "catalog": "RMNH.AVES.140251",
+    "occurrence": 2433920147,
+    "scientificName": "Cyanopica cyanus swinhoei Hartert, 1903",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "6d92f0df6a4ad950e71fda3da2e14c56d43c4d392fbcc245fa205116215a8b02",
+    "sha256": "069a7c725ce4cd50e5683a9b3d282703f19d77c513ad905e8b58436cbcaa40f8",
+    "size": [
+      1200,
+      840
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      20,
+      0,
+      400,
+      266
+    ],
+    "maskPreview": [
+      [
+        [
+          125,
+          3
+        ],
+        [
+          255,
+          3
+        ],
+        [
+          255,
+          40
+        ],
+        [
+          125,
+          40
+        ]
+      ],
+      [
+        [
+          223,
+          76
+        ],
+        [
+          267,
+          76
+        ],
+        [
+          270,
+          104
+        ],
+        [
+          234,
+          108
+        ],
+        [
+          219,
+          101
+        ]
+      ],
+      [
+        [
+          237,
+          103
+        ],
+        [
+          347,
+          103
+        ],
+        [
+          347,
+          158
+        ],
+        [
+          237,
+          158
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b881-a.webp": {
+    "source": "https://bellatlas-images.s3.msi.umn.edu/MMNH_Birds/00042/042627_D_lg.jpg",
+    "catalog": "042627",
+    "occurrence": 2265969178,
+    "scientificName": "Catharus minimus (Lafresnaye, 1848)",
+    "rightsHolder": "bellbirds",
+    "creator": null,
+    "institution": "Bell Museum, University of Minnesota",
+    "originalSha256": "03ffa7b9221f1d5776f4ddf00de4ac9cbc0a323a6f4456afb919add0b4ca52f1",
+    "sha256": "bc6a868f13629d9f126c907b11091882c212a57a7f7d42a7291379ccf0def630",
+    "size": [
+      1200,
+      426
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "round skin, partial skeleton, tissue - 1",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      65,
+      64,
+      335,
+      160
+    ],
+    "maskPreview": [
+      [
+        [
+          30,
+          111
+        ],
+        [
+          85,
+          111
+        ],
+        [
+          85,
+          138
+        ],
+        [
+          30,
+          138
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      267
+    ]
+  },
+  "birds/zoo-b881-b.webp": {
+    "source": "https://bellatlas-images.s3.msi.umn.edu/MMNH_Birds/00042/042627_S_lg.jpg",
+    "catalog": "042627",
+    "occurrence": 2265969178,
+    "scientificName": "Catharus minimus (Lafresnaye, 1848)",
+    "rightsHolder": "bellbirds",
+    "creator": null,
+    "institution": "Bell Museum, University of Minnesota",
+    "originalSha256": "a2da8f7f7be53c314db9f76206b833ec117c78ae2a3574d7d7c7f4fca3c206a5",
+    "sha256": "b9b78517a44affc0a3ec6c17e21a6d57cfd58ac0570205d1f0345401e8c8ec9f",
+    "size": [
+      1200,
+      414
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "round skin, partial skeleton, tissue - 1",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      60,
+      70,
+      335,
+      165
+    ],
+    "maskPreview": [
+      [
+        [
+          38,
+          114
+        ],
+        [
+          109,
+          114
+        ],
+        [
+          109,
+          137
+        ],
+        [
+          38,
+          137
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      267
+    ]
+  },
+  "birds/zoo-b881-c.webp": {
+    "source": "https://bellatlas-images.s3.msi.umn.edu/MMNH_Birds/00042/042627_V_lg.jpg",
+    "catalog": "042627",
+    "occurrence": 2265969178,
+    "scientificName": "Catharus minimus (Lafresnaye, 1848)",
+    "rightsHolder": "bellbirds",
+    "creator": null,
+    "institution": "Bell Museum, University of Minnesota",
+    "originalSha256": "1bfaee81f2efeebcaec97150e9b05bde8c08ebbcd6d02aaaeb73ac9e05a07d96",
+    "sha256": "f77859c36331c4bec6349c86b7302b4f2a257135607e789adfb1e312c05a83e8",
+    "size": [
+      1200,
+      426
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "round skin, partial skeleton, tissue - 1",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      61,
+      69,
+      334,
+      166
+    ],
+    "maskPreview": [
+      [
+        [
+          23,
+          78
+        ],
+        [
+          105,
+          77
+        ],
+        [
+          107,
+          101
+        ],
+        [
+          86,
+          107
+        ],
+        [
+          22,
+          100
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      267
+    ]
+  },
+  "birds/zoo-b882-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.136885_2/format/large",
+    "catalog": "RMNH.AVES.136885",
+    "occurrence": 2433910989,
+    "scientificName": "Acrocephalus aedon (Pallas, 1776)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "b9970bfb708807fd126de9a0dc54f2b80ed72c264877b255da9f3a8efaa13867",
+    "sha256": "574f2f45f64e29bcee0af3d4086068304f31edb1d0289761e8fee5b80ff2486f",
+    "size": [
+      1200,
+      829
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      20,
+      13,
+      343,
+      236
+    ],
+    "maskPreview": [
+      [
+        [
+          4,
+          0
+        ],
+        [
+          151,
+          0
+        ],
+        [
+          151,
+          35
+        ],
+        [
+          4,
+          35
+        ]
+      ],
+      [
+        [
+          106,
+          62
+        ],
+        [
+          151,
+          62
+        ],
+        [
+          151,
+          95
+        ],
+        [
+          106,
+          95
+        ]
+      ],
+      [
+        [
+          120,
+          167
+        ],
+        [
+          144,
+          165
+        ],
+        [
+          239,
+          174
+        ],
+        [
+          241,
+          204
+        ],
+        [
+          122,
+          208
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b882-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.136885_1/format/large",
+    "catalog": "RMNH.AVES.136885",
+    "occurrence": 2433910989,
+    "scientificName": "Acrocephalus aedon (Pallas, 1776)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "creator": null,
+    "institution": "Naturalis Biodiversity Center",
+    "originalSha256": "b8588ce9ed08fc7add3e0b0192c224332fe6fff671ad238b878f5defc57d7ef7",
+    "sha256": "b014595f14b3449e11fe97813047753f94d0e12c87eb6f7d1a182bb9584c6f9b",
+    "size": [
+      1200,
+      848
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      21,
+      13,
+      351,
+      246
+    ],
+    "maskPreview": [
+      [
+        [
+          4,
+          0
+        ],
+        [
+          151,
+          0
+        ],
+        [
+          151,
+          35
+        ],
+        [
+          4,
+          35
+        ]
+      ],
+      [
+        [
+          215,
+          145
+        ],
+        [
+          272,
+          145
+        ],
+        [
+          272,
+          186
+        ],
+        [
+          215,
+          186
+        ]
+      ],
+      [
+        [
+          119,
+          185
+        ],
+        [
+          145,
+          176
+        ],
+        [
+          236,
+          229
+        ],
+        [
+          218,
+          266
+        ],
+        [
+          166,
+          266
+        ],
+        [
+          125,
+          228
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  }
+}

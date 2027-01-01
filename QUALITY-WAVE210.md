@@ -1,0 +1,5 @@
+# Wave 210 — photorespiration and morphology with evidence
+- Timm et al. PLOS ONE e42809: true photos, fluorescence maps and measured gas exchange/molecular data, separate conditional photon/ATP budget 336 photons. 6 fields, 4 timed B, camp.
+- Basso-Alves et al. Plants 2023 12:247: real longitudinal sections and SEM stages across three Rhamnaceae species; upper, inferior and half-inferior ovaries from actual topology plus development, not bud silhouettes. Neutral gh/ph masks, true scales retained, model serial volume separately labelled. 5 fields, 4 timed B, camp; previous weak diagnostic case archived.
+- Bird, von Dassow & Maslakova EvoDevo 2014 5:13: original juvenile pilidium stages, GFP/dextran pulse, BrdU and SEM, exact scale comparisons and two explicitly conditional lineage constraints (minimum 12, maximum 38). 5 fields, 4 timed B, camp; prior evidence-weak case archived. Source CC BY 2.0, other source CC BY4.0.
+All source and keys independently reviewed, source/crop adaptations recorded, panel navigation. No official-task attribution, exact original histories retained.

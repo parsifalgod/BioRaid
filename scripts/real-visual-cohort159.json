@@ -1,0 +1,1921 @@
+{
+  "sourceCommit": "ecac81c81bf71c38d485455426eff4ff6d701992",
+  "historicalSourceSha256": "a8f2814d7f68a2578afbc0e24ed700d8294bf8d53146774672c467ba475831ce",
+  "historicalChapterTitles": [
+    "Основы расчётов",
+    "Кинетика ферментов",
+    "Гликолиз и ЦТК",
+    "Дыхательная цепь",
+    "Белки и pH",
+    "Липиды и азот",
+    "Термодинамика",
+    "Потенциалы и транспорт",
+    "Физиология растений",
+    "Физиология человека",
+    "Зоология беспозвоночных",
+    "Зоология позвоночных",
+    "Ботаника и анатомия растений",
+    "Гистология",
+    "Молекулярная биология",
+    "Генетика",
+    "Цитология и развитие",
+    "Микробиология",
+    "Экология и эволюция"
+  ],
+  "historicalCampChapterTitles": {
+    "inv": "Зоология беспозвоночных",
+    "zoo": "Зоология позвоночных",
+    "botany": "Ботаника и анатомия растений",
+    "histo": "Гистология",
+    "dna": "Молекулярная биология",
+    "gen": "Генетика",
+    "cell": "Цитология и развитие",
+    "micro": "Микробиология",
+    "eco": "Экология и эволюция",
+    "human": "Физиология человека",
+    "photo": "Физиология растений",
+    "plant": "Физиология растений",
+    "carbon": "Гликолиз и ЦТК"
+  },
+  "lessons": [
+    {
+      "key": "camp-carbon-ppp-flux165",
+      "track": "carbon",
+      "chapter": "Гликолиз и ЦТК",
+      "ids": [
+        "realcarbon165-ppp1",
+        "realcarbon165-cool1"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pbio.1000514",
+        "https://doi.org/10.1371/journal.pbio.3000988",
+        "https://doi.org/10.1371/journal.pbio.3000988.s012"
+      ]
+    },
+    {
+      "key": "photo-starch-label175",
+      "track": "photo",
+      "chapter": "Физиология растений",
+      "ids": [
+        "realphoto175-starch-cycle"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0171245",
+        "https://doi.org/10.1371/journal.pone.0171245.g001",
+        "https://doi.org/10.1371/journal.pone.0171245.g004",
+        "https://doi.org/10.1371/journal.pone.0171245.s004",
+        "https://doi.org/10.1371/journal.pone.0171245.g005",
+        "https://doi.org/10.1371/journal.pone.0171245.g006"
+      ]
+    },
+    {
+      "key": "camp-human-gaba-lti165",
+      "track": "human",
+      "chapter": "Физиология человека",
+      "ids": [
+        "realneuro165-gaba",
+        "realneuro165-lti"
+      ],
+      "sourceUrls": [
+        "https://elifesciences.org/articles/55729",
+        "https://elifesciences.org/articles/54940"
+      ]
+    },
+    {
+      "key": "human-hcn-gating175",
+      "track": "human",
+      "chapter": "Физиология человека",
+      "ids": [
+        "realhuman175-hcn-coupling"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.7554/eLife.49672",
+        "https://cdn.elifesciences.org/articles/49672/elife-49672-fig6-v2.jpg",
+        "https://cdn.elifesciences.org/articles/49672/elife-49672-fig6-figsupp1-v2.jpg",
+        "https://cdn.elifesciences.org/articles/49672/elife-49672-supp1-v2.docx"
+      ]
+    },
+    {
+      "key": "inv-spider-bimodal47",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "qualityinv31-01"
+      ],
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11815656/",
+        "https://pubmed.ncbi.nlm.nih.gov/18088909/"
+      ]
+    },
+    {
+      "key": "inv-crab-gill47",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "qualityinv31-02"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0179036",
+        "https://pubmed.ncbi.nlm.nih.gov/17321769/"
+      ]
+    },
+    {
+      "key": "camp-inv-biomechanics162",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "realinv29-radula1",
+        "realinv29-trachea1"
+      ],
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689628/",
+        "https://elifesciences.org/articles/84621",
+        "https://cdn.elifesciences.org/articles/84621/elife-84621-fig2-data1-v1.xlsx"
+      ]
+    },
+    {
+      "key": "camp-inv-filtration162",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "invnew06-realv1"
+      ],
+      "sourceUrls": [
+        "https://elifesciences.org/articles/07405",
+        "https://elifesciences.org/articles/07405/figures#fig4"
+      ]
+    },
+    {
+      "key": "inv-silk-geometry167",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "invnewb20-real158-quality166"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pbio.2004405",
+        "https://doi.org/10.1371/journal.pbio.2004405.g009",
+        "https://doi.org/10.1371/journal.pbio.2004405.s007"
+      ]
+    },
+    {
+      "key": "inv-placozoa-feeding171",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "invnewb01-realv1-quality171"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0136098"
+      ]
+    },
+    {
+      "key": "inv-mussel-matrix172",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "invnew10-realv1-quality172"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0133913"
+      ]
+    },
+    {
+      "key": "inv-sponge-pore172",
+      "track": "inv",
+      "chapter": "Зоология беспозвоночных",
+      "ids": [
+        "invnew01-real172"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0113153"
+      ]
+    },
+    {
+      "key": "zoo-root-effect47",
+      "track": "zoo",
+      "chapter": "Зоология позвоночных",
+      "ids": [
+        "qualityvert43-01"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0139477",
+        "https://doi.org/10.1126/science.1233692"
+      ]
+    },
+    {
+      "key": "zoo-jaw-ear47",
+      "track": "zoo",
+      "chapter": "Зоология позвоночных",
+      "ids": [
+        "qualityvert31-02"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1098/rspb.2016.2416",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405799/"
+      ]
+    },
+    {
+      "key": "bot-root-barrier47",
+      "track": "botany",
+      "chapter": "Ботаника и анатомия растений",
+      "ids": [
+        "anphoto206",
+        "anphoto05-roi28",
+        "anphoto205-finalv2"
+      ],
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/22665765/",
+        "https://commons.wikimedia.org/wiki/File:Monocot_Root_Smilax_(35165045414).jpg",
+        "https://pubmed.ncbi.nlm.nih.gov/22645115/"
+      ]
+    },
+    {
+      "key": "bot-lycopod-spore47",
+      "track": "botany",
+      "chapter": "Ботаника и анатомия растений",
+      "ids": [
+        "qualityhistobot31-03",
+        "anphoto202"
+      ],
+      "sourceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Lycopodium_strobilus.jpg",
+        "https://pubmed.ncbi.nlm.nih.gov/24912358/",
+        "https://pubmed.ncbi.nlm.nih.gov/20073340/"
+      ]
+    },
+    {
+      "key": "botany-root-barrier167",
+      "track": "botany",
+      "chapter": "Ботаника и анатомия растений",
+      "ids": [
+        "qualityanat18-01-quality167"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.3390/plants9070880"
+      ]
+    },
+    {
+      "key": "botany-mycorrhiza-interface170",
+      "track": "botany",
+      "chapter": "Ботаника и анатомия растений",
+      "ids": [
+        "anlab6-04-real170"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0114672"
+      ]
+    },
+    {
+      "key": "botany-ovule-huapep174",
+      "track": "botany",
+      "chapter": "Ботаника и анатомия растений",
+      "ids": [
+        "realbot174-ovule-huapep"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pgen.1007182",
+        "https://doi.org/10.1371/journal.pgen.1007182.s011"
+      ]
+    },
+    {
+      "key": "botany-pollen-intine176",
+      "track": "botany",
+      "chapter": "Ботаника и анатомия растений",
+      "ids": [
+        "anlab6-08-real176"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pgen.1004384",
+        "https://doi.org/10.1371/journal.pgen.1004384.g005",
+        "https://doi.org/10.1371/journal.pgen.1004384.g006",
+        "https://doi.org/10.1371/journal.pgen.1004384.g007"
+      ]
+    },
+    {
+      "key": "histo-smooth-calcium47",
+      "track": "histo",
+      "chapter": "Гистология",
+      "ids": [
+        "qualityhisto39-01"
+      ],
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2212616/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269572/",
+        "https://commons.wikimedia.org/wiki/File:Smooth_muscle_-_histology.jpg"
+      ]
+    },
+    {
+      "key": "histo-parietal-k47",
+      "track": "histo",
+      "chapter": "Гистология",
+      "ids": [
+        "qualityhisto39-02"
+      ],
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2746622/",
+        "https://commons.wikimedia.org/wiki/File:Histology_of_normal_fundic_mucosa.png"
+      ]
+    },
+    {
+      "key": "histo-brush-border170",
+      "track": "histo",
+      "chapter": "Гистология",
+      "ids": [
+        "realhisto170-eps8"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0009468"
+      ]
+    },
+    {
+      "key": "camp-dna-nmd46",
+      "track": "dna",
+      "chapter": "Молекулярная биология",
+      "ids": [
+        "brxnmd1",
+        "dnanew07-real162",
+        "realm01"
+      ],
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC305905/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC109113/",
+        "https://doi.org/10.1016/S0968-0004(98)01208-0"
+      ]
+    },
+    {
+      "key": "camp-gen-map46",
+      "track": "gen",
+      "chapter": "Генетика",
+      "ids": [
+        "gen01",
+        "gennew17",
+        "gennew16"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1002/jez.1400140104",
+        "https://tglab.princeton.edu/wp-content/uploads/2011/09/SturtevantMapPaper.pdf"
+      ]
+    },
+    {
+      "key": "camp-cell-golgi46",
+      "track": "cell",
+      "chapter": "Цитология и развитие",
+      "ids": [
+        "celint5-05",
+        "celnew01",
+        "celdeep01"
+      ],
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16699524/",
+        "https://doi.org/10.1038/nature04737"
+      ]
+    },
+    {
+      "key": "camp-micro-15n46",
+      "track": "micro",
+      "chapter": "Микробиология",
+      "ids": [
+        "final104mic02",
+        "micnew06",
+        "micro02"
+      ],
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC123779/",
+        "https://pubmed.ncbi.nlm.nih.gov/12147475/"
+      ]
+    },
+    {
+      "key": "camp-micro-pr162",
+      "track": "micro",
+      "chapter": "Микробиология",
+      "ids": [
+        "final104mic06",
+        "qualitymiccell31-01",
+        "micnew13"
+      ],
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1838496/",
+        "https://pubmed.ncbi.nlm.nih.gov/17277079/"
+      ]
+    },
+    {
+      "key": "micro-chemo-feedback167",
+      "track": "micro",
+      "chapter": "Микробиология",
+      "ids": [
+        "realmicro167-chemo"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pgen.1011784"
+      ]
+    },
+    {
+      "key": "camp-eco-cascade46",
+      "track": "eco",
+      "chapter": "Экология и эволюция",
+      "ids": [
+        "qualityw12-05",
+        "econew09",
+        "eco06"
+      ],
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11038581/",
+        "https://pubmed.ncbi.nlm.nih.gov/17040327/",
+        "https://esajournals.onlinelibrary.wiley.com/doi/10.1890/0012-9658%281997%29078%5B1388%3ABMTCEO%5D2.0.CO%3B2"
+      ]
+    },
+    {
+      "key": "eco-seagrass-interactions172",
+      "track": "eco",
+      "chapter": "Экология и эволюция",
+      "ids": [
+        "realeco172-seagrass"
+      ],
+      "sourceUrls": [
+        "https://doi.org/10.1371/journal.pone.0289174"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "annew02-real46",
+      "predecessor": "annew02",
+      "photoId": "h144",
+      "photoSource": {
+        "author": "Oleroux1983",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Orchid_aerial_root_anatomy_showing_the_velamen.jpg"
+      }
+    },
+    {
+      "id": "annew03-real46",
+      "predecessor": "annew03",
+      "photoId": "h75",
+      "photoSource": {
+        "author": "Norbert Nagel",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Mitosis_in_a_longitudinal_section_of_an_onion_root_tip_(Allium_cepa).jpg"
+      }
+    },
+    {
+      "id": "annew06-real46",
+      "predecessor": "annew06",
+      "photoId": "h61",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Monocot_Root_Smilax_(35165045414).jpg"
+      }
+    },
+    {
+      "id": "annew07-real46",
+      "predecessor": "annew07",
+      "photoId": "h66",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Closed_Collateral_Vascular_Bundle_in_Monocot_Stem_(35995829090).jpg"
+      }
+    },
+    {
+      "id": "annew09-real46",
+      "predecessor": "annew09",
+      "photoId": "h65",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Cross_Section_Quercus_Wood_40x_(34991087693).jpg"
+      }
+    },
+    {
+      "id": "annew10-real46",
+      "predecessor": "annew10",
+      "photoId": "h148",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Tangential_Section_Quercus_100x_(35760482536).jpg"
+      }
+    },
+    {
+      "id": "annew11-real46",
+      "predecessor": "annew11",
+      "photoId": "h63",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Stem-_Periderm_and_Cortex_in_Two_Year_Pinus_-_35486474114.jpg"
+      }
+    },
+    {
+      "id": "annew13-real46",
+      "predecessor": "annew13",
+      "photoId": "h27",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Leaf_The_Hydrophytic_Dicotyledonous_Leaf_of_Nymphaea_(37531065536).jpg"
+      }
+    },
+    {
+      "id": "annew15-real46",
+      "predecessor": "annew15",
+      "photoId": "h30",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_The_Monocotyledonous_Leaf_of_Zea_(37473345581).jpg"
+      }
+    },
+    {
+      "id": "annew16-real46",
+      "predecessor": "annew16",
+      "photoId": "h29",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library (bccoer)",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ammophila_arenaria_leaf_cross_section.jpg"
+      }
+    },
+    {
+      "id": "annew17-real46",
+      "predecessor": "annew17",
+      "photoId": "h72",
+      "photoSource": {
+        "author": "ChrisInMilton",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_Leaf_epidermis_print_with_stomata_400x.jpg"
+      }
+    },
+    {
+      "id": "annew18-real46",
+      "predecessor": "annew18",
+      "photoId": "h149",
+      "photoSource": {
+        "author": "Berkshire Community College  Bioscience Image Library",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Peltate_Trichome_in_Syringa_Epidermis_(36840977652).jpg"
+      }
+    },
+    {
+      "id": "annew20-real46",
+      "predecessor": "annew20",
+      "photoId": "h64",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Stem_Resin_Ducts_in_Three_Year_Pinus_(36323194845).jpg"
+      }
+    },
+    {
+      "id": "annewb01-real46",
+      "predecessor": "annewb01",
+      "photoId": "h19",
+      "photoSource": {
+        "author": "Doc. RNDr. Josef Reischig, CSc.",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rhizome_(255_02)_Male_fern_(Dryopteris_filix-mas);_cross-section.jpg"
+      }
+    },
+    {
+      "id": "annewb02-real46",
+      "predecessor": "annewb02",
+      "photoId": "h181",
+      "photoSource": {
+        "author": "Ito Y., Fujinami R., Imaichi R. & Yamada T. (2022), Frontiers in Ecology and Evolution · Figure 3A",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fevo.2022.930167"
+      }
+    },
+    {
+      "id": "annewb03-real46",
+      "predecessor": "annewb03",
+      "photoId": "h21",
+      "photoSource": {
+        "author": "Jon Houseman and Matthew Ford",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Equisetum_aerial_stem.jpg"
+      }
+    },
+    {
+      "id": "annewb13-real46",
+      "predecessor": "annewb13",
+      "photoId": "h62",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Root_Quercus_(36248754875).jpg"
+      }
+    },
+    {
+      "id": "invnew26-real46",
+      "predecessor": "invnew26",
+      "photoId": "h3301",
+      "photoSource": {
+        "author": "Hans Hillewaert (A, B); Bernard Picton (C)",
+        "license": "CC BY-SA 4.0 (панель; C — CC BY 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg"
+      }
+    },
+    {
+      "id": "annewb05-real159",
+      "predecessor": "annewb05",
+      "photoId": "h350",
+      "photoSource": {
+        "author": "Doc. RNDr. Josef Reischig, CSc.",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Sporangium_(255_33)_Male_fern_(Dryopteris_filix-mas);_total_preparation.jpg"
+      }
+    },
+    {
+      "id": "annewb08-real159",
+      "predecessor": "annewb08",
+      "photoId": "h351",
+      "photoSource": {
+        "author": "Jon Houseman",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bryo1007.jpg"
+      }
+    },
+    {
+      "id": "annewb09-real159",
+      "predecessor": "annewb09",
+      "photoId": "h352",
+      "photoSource": {
+        "author": "Jon Houseman",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pter1025_Fern_gametophytes.jpg"
+      }
+    },
+    {
+      "id": "annewb10-real159",
+      "predecessor": "annewb10",
+      "photoId": "h56",
+      "photoSource": {
+        "author": "Curtis Clark",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Selaginella_strobilus_LS.jpg"
+      }
+    },
+    {
+      "id": "annewb18-real159",
+      "predecessor": "annewb18",
+      "photoId": "h365",
+      "photoSource": {
+        "author": "Автор иллюстраций не указан; Encyclopaedia Britannica, 11-е изд. (1911).",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:EB1911_Flower_-_anatropous_ovule_of_Taraxacum.jpg"
+      }
+    },
+    {
+      "id": "annewb19-real159",
+      "predecessor": "annewb19",
+      "photoId": "h353",
+      "photoSource": {
+        "author": "G Lens Microscopist, Nina Bravo-Chan",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pollinated_Tomato_Pistil.jpg"
+      }
+    },
+    {
+      "id": "annewb20-real159",
+      "predecessor": "annewb20",
+      "photoId": "h355",
+      "photoSource": {
+        "author": "Jack Dykinga, USDA",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
+      }
+    },
+    {
+      "id": "annewb21-real159",
+      "predecessor": "annewb21",
+      "photoId": "h358",
+      "photoSource": {
+        "author": "RoRo",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Cucurbita_maxima_Zapallo_Plomo_semiller%C3%ADa_Costanzi_-_flowers_detail_(feminine)_-_female_flower_bud_and_longitudinal_section.jpg"
+      }
+    },
+    {
+      "id": "annewb22-real159",
+      "predecessor": "annewb22",
+      "photoId": "h367",
+      "photoSource": {
+        "author": "Tingting Dong, Lixuan Wang, Rui Wang, Xi Yang, Wenjie Jia, Mingfang Yi, Xiaofeng Zhou, Junna He (2023), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fpls.2023.1128911"
+      }
+    },
+    {
+      "id": "bot04-real159",
+      "predecessor": "bot04",
+      "photoId": "h369",
+      "photoSource": {
+        "author": "Jon Houseman; Zhang Y., Cao F. & Qiang S. (2022), Plants · Figure 4",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lilium_8_nucleate_stage.jpg"
+      }
+    },
+    {
+      "id": "bot07-real159",
+      "predecessor": "bot07",
+      "photoId": "h321",
+      "photoSource": {
+        "author": "Sofia D. Koblova, Paula J. Rudall, Dmitry D. Sokoloff, Dennis W. Stevenson, Margarita V. Remizowa (2022), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fpls.2021.813915"
+      }
+    },
+    {
+      "id": "bot3-08-real159",
+      "predecessor": "bot3-08",
+      "photoId": "h189",
+      "photoSource": {
+        "author": "Zhang Y., Cao F. & Qiang S. (2022), Plants · Figure 3",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/plants11152073"
+      }
+    },
+    {
+      "id": "invnewb01-realv1",
+      "predecessor": "invnewb01",
+      "photoId": "h3201",
+      "photoSource": {
+        "author": "Michael Eitel, Warren R. Francis, Frédérique Varoqueaux, Jean Daraspe, Hans-Jürgen Osigus, Stefan Krebs, Sergio Vargas, Helmut Blum, Gray A. Williams, Bernd Schierwater, Gert Wörheide",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Trichoplax_structure.jpg"
+      }
+    },
+    {
+      "id": "invnewb02-realv1",
+      "predecessor": "invnewb02",
+      "photoId": "h3202",
+      "photoSource": {
+        "author": "Claudia Zenkert, Toshio Takahashi, Mark-Oliver Diesner, Suat Özbek (2011)",
+        "license": "CC BY 2.5",
+        "url": "https://doi.org/10.1371/journal.pone.0022725.g001"
+      }
+    },
+    {
+      "id": "invnewb03-realv1",
+      "predecessor": "invnewb03",
+      "photoId": "h3203",
+      "photoSource": {
+        "author": "Matan Oren, Itzchak Brikner, Lior Appelbaum, Oren Levy (2014)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0093832.g001"
+      }
+    },
+    {
+      "id": "invnewb05-realv1",
+      "predecessor": "invnewb05",
+      "photoId": "h3205",
+      "photoSource": {
+        "author": "Doc. RNDr. Josef Reischig, CSc.",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Giant_roundworm_(265_11)_Cross-section.jpg"
+      }
+    },
+    {
+      "id": "invnewb08-realv1",
+      "predecessor": "invnewb08",
+      "photoId": "h3208",
+      "photoSource": {
+        "author": "CDC",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Fasciola_LifeCycle_2013.png"
+      }
+    },
+    {
+      "id": "invnewb09-realv1",
+      "predecessor": "invnewb09",
+      "photoId": "h3209",
+      "photoSource": {
+        "author": "Omar M. Amin, Richard A. Heckmann, and Majid A. Bannai",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parasite170122_Figs_8-13_Cavisoma_magnum_(Acanthocephala).png"
+      }
+    },
+    {
+      "id": "invnewb10-realv1",
+      "predecessor": "invnewb10",
+      "photoId": "h3210",
+      "photoSource": {
+        "author": "Daniel A. Felix, A. Aziz Aboobaker (2010)",
+        "license": "CC BY 2.5",
+        "url": "https://doi.org/10.1371/journal.pgen.1000915.g002"
+      }
+    },
+    {
+      "id": "invnewb11-realv1",
+      "predecessor": "invnewb11",
+      "photoId": "h3211",
+      "photoSource": {
+        "author": "Johann Wilhelm Spengel (1893), совместно с O. Peters, E. Selenka, Merculiako, Charles S. Minot",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Enteropneusta.png"
+      }
+    },
+    {
+      "id": "invnewb12-realv1",
+      "predecessor": "invnewb12",
+      "photoId": "h3212",
+      "photoSource": {
+        "author": "Mamiko Suzuki, Tetsuya Kimura, Hiroto Ogawa, Kohji Hotta, Kotaro Oka (2011)",
+        "license": "CC BY 2.5",
+        "url": "https://doi.org/10.1371/journal.pone.0018244.g001"
+      }
+    },
+    {
+      "id": "invnewb14-realv1",
+      "predecessor": "invnewb14",
+      "photoId": "h3214",
+      "photoSource": {
+        "author": "Doc. RNDr. Josef Reischig, CSc.",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Common_earthworm_(26_2_18)_Cross-section.jpg"
+      }
+    },
+    {
+      "id": "invnewb15-realv1",
+      "predecessor": "invnewb15",
+      "photoId": "h3215",
+      "photoSource": {
+        "author": "Tulio F. Villalobos-Guerrero, Sonja Huč, Ekin Tilic, Avery S. Hiley, Greg W. Rouse (2024); фотографии A,D — Tulio F. Villalobos, B,C,E–G — Greg Rouse",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0297961.g008"
+      }
+    },
+    {
+      "id": "invnewb16-real158",
+      "predecessor": "invnewb16",
+      "photoId": "h3241",
+      "photoSource": {
+        "author": "U. Kutschera, J. Elliott (2014), Figure 4",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hirudo_medicinalis_(10.3897-zse.90.8715)_Figure_4.jpg"
+      }
+    },
+    {
+      "id": "invnewb18-real158",
+      "predecessor": "invnewb18",
+      "photoId": "h3243",
+      "photoSource": {
+        "author": "Pinetreella",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Crystatella_mucedo_colony.jpg"
+      }
+    },
+    {
+      "id": "invnewb19-real158",
+      "predecessor": "invnewb19",
+      "photoId": "h3244",
+      "photoSource": {
+        "author": "John Henry Comstock, The Spider Book",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Comstock-book-lungs.png"
+      }
+    },
+    {
+      "id": "invnewb20-real158",
+      "predecessor": "invnewb20",
+      "photoId": "h3245",
+      "photoSource": {
+        "author": "GlenPeterson",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Spinnerets.jpg"
+      }
+    },
+    {
+      "id": "invnewb21-real158",
+      "predecessor": "invnewb21",
+      "photoId": "h3246",
+      "photoSource": {
+        "author": "N. Tresnakova et al. (2022), Biology 11:927, Fig. 4",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/biology11060927"
+      }
+    },
+    {
+      "id": "invnewb22-real158",
+      "predecessor": "invnewb22",
+      "photoId": "h3247",
+      "photoSource": {
+        "author": "George P. Sartiano, M.D.",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Cyclopoid_nauplius.png"
+      }
+    },
+    {
+      "id": "invnewb24-real158",
+      "predecessor": "invnewb24",
+      "photoId": "h3249",
+      "photoSource": {
+        "author": "Adrian J Hunter",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Malphigian_tubules_of_a_dissected_cockroach.tif"
+      }
+    },
+    {
+      "id": "invnewb26-real158",
+      "predecessor": "invnewb26",
+      "photoId": "h3251",
+      "photoSource": {
+        "author": "Pinzo (English Wikipedia)",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Crane_fly_halteres.jpg"
+      }
+    },
+    {
+      "id": "invnewb27-real158",
+      "predecessor": "invnewb27",
+      "photoId": "h3252",
+      "photoSource": {
+        "author": "Alessandro Allievi (illustrations); C. Ferrario, M. Sugni, I.M.L. Somorjai, L. Ballarin (2020)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fcell.2020.587320"
+      }
+    },
+    {
+      "id": "invnewb29-real158",
+      "predecessor": "invnewb29",
+      "photoId": "h3254",
+      "photoSource": {
+        "author": "Alessandro Allievi (illustrations); C. Ferrario, M. Sugni, I.M.L. Somorjai, L. Ballarin (2020)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fcell.2020.587320"
+      }
+    },
+    {
+      "id": "invnewb17-real158",
+      "predecessor": "invnewb17",
+      "photoId": "h3242",
+      "photoSource": {
+        "author": "The Other 95% (Wikimedia Commons)",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Earthworm_cross_section.jpg"
+      }
+    },
+    {
+      "id": "invnewb25-real158",
+      "predecessor": "invnewb25",
+      "photoId": "h3250",
+      "photoSource": {
+        "author": "Emerton (рисунок), воспроизведён в Karl Escherich, Die Forstinsekten Mitteleuropas (1914), p.154",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Grasshopper_growth.png"
+      }
+    },
+    {
+      "id": "invnewb30-real158",
+      "predecessor": "invnewb30",
+      "photoId": "h3255",
+      "photoSource": {
+        "author": "Bruno C. Vellutini",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Skeleton_of_a_pluteus_larva.jpg"
+      }
+    },
+    {
+      "id": "invnewb28-real158",
+      "predecessor": "invnewb28",
+      "photoId": "h3253",
+      "photoSource": {
+        "author": "Muhammad F. Muhsin et al. (2023), PeerJ 11:e16252, Figure 3",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.7717/peerj.16252"
+      }
+    },
+    {
+      "id": "invnewb23-real158",
+      "predecessor": "invnewb23",
+      "photoId": "h3248",
+      "photoSource": {
+        "author": "D. Lee, J.S. Nah, J. Yoon, W. Kim, K. Rhee (2019), PLOS ONE 14:e0224388, Figure 1",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0224388"
+      }
+    },
+    {
+      "id": "celnew07-real29",
+      "predecessor": "celnew07",
+      "photoId": "h3001",
+      "photoSource": {
+        "author": "Louisa Howard, Dartmouth Electron Microscope Facility",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Desmosome_-_epithelial_cell_from_mammalian_lung_tissue_-_TEM.jpg"
+      }
+    },
+    {
+      "id": "celnew09-real29",
+      "predecessor": "celnew09",
+      "photoId": "h3002",
+      "photoSource": {
+        "author": "Louisa Howard, Michael Binder, Dartmouth Electron Microscope Facility",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bronchiolar_area_cilia_cross-sections_2.jpg"
+      }
+    },
+    {
+      "id": "celnew10-real29",
+      "predecessor": "celnew10",
+      "photoId": "h3003",
+      "photoSource": {
+        "author": "National Institutes of Health (NIH)",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg"
+      }
+    },
+    {
+      "id": "celnew19-real29",
+      "predecessor": "celnew19",
+      "photoId": "h3004",
+      "photoSource": {
+        "author": "Laurent Formery, Axel Wakefield, Maeva Gesson, Ludovic Toisoul, Guy Lhomond, Laurent Gilletta, Régis Lasbleiz, Michael Schubert, Jenifer C. Croce (2022)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fcell.2022.966408"
+      }
+    },
+    {
+      "id": "qualityw14-03-real29",
+      "predecessor": "qualityw14-03",
+      "photoId": "h55",
+      "photoSource": {
+        "author": "Jpogi at English Wikipedia",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Central_vein.JPG"
+      }
+    },
+    {
+      "id": "qualityw15-02-real29",
+      "predecessor": "qualityw15-02",
+      "photoId": "h39",
+      "photoSource": {
+        "author": "Yale Rosen from USA",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Normal_bronchus_(7471756698).jpg"
+      }
+    },
+    {
+      "id": "qualityw20-03-real29",
+      "predecessor": "qualityw20-03",
+      "photoId": "h3005",
+      "photoSource": {
+        "author": "R. R. Taylor, D. J. Jagger, A. Forge (2012)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0030577"
+      }
+    },
+    {
+      "id": "qualityhisto21-02-real29",
+      "predecessor": "qualityhisto21-02",
+      "photoId": "h3006",
+      "photoSource": {
+        "author": "Ana Catarina Costa, Blanca R Murillo, Rita Bessa, Ricardo Ribeiro, Tiago Ferreira da Silva, Patrícia Porfírio-Rodrigues, Gabriel G Martins, Pedro Brites, Matthias Kneussel, Thomas Misgeld, Monika S Brill, Monica M Sousa (2025)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.7554/eLife.104069"
+      }
+    },
+    {
+      "id": "celnew18-real29",
+      "predecessor": "celnew18",
+      "photoId": "h3007",
+      "photoSource": {
+        "author": "Hilde Mangold; published by Hans Spemann and Hilde Mangold (1924)",
+        "license": "Public domain",
+        "url": "https://dl.ub.uni-freiburg.de/diglit/spemann1924"
+      }
+    },
+    {
+      "id": "invnewb07-realv1",
+      "predecessor": "invnewb07",
+      "photoId": "h3207",
+      "photoSource": {
+        "author": "Carolina De Marco Verissimo, Heather L. Jewhurst, József Dobó, Péter Gál, John P. Dalton, Krystyna Cwiklinski (2022)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.ppat.1010226.g002"
+      }
+    },
+    {
+      "id": "invnewb13-realv1",
+      "predecessor": "invnewb13",
+      "photoId": "h3213",
+      "photoSource": {
+        "author": "Marta Solé, Marc Lenoir, Mercè Durfort, Manel López-Bejar, Antoni Lombarte, Michel André (2013)",
+        "license": "CC BY 2.5",
+        "url": "https://doi.org/10.1371/journal.pone.0078825.g001"
+      }
+    },
+    {
+      "id": "invnew02-realv1",
+      "predecessor": "invnew02",
+      "photoId": "h3312",
+      "photoSource": {
+        "author": "Eve Gazave, Pascal Lapébie, Emmanuelle Renard, Jean Vacelet, Caroline Rocher, Alexander V. Ereskovsky, Dennis V. Lavrov, Carole Borchiellini (2010)",
+        "license": "CC BY (PLOS)",
+        "url": "https://doi.org/10.1371/journal.pone.0014290.g001"
+      }
+    },
+    {
+      "id": "invnew03-realv1",
+      "predecessor": "invnew03",
+      "photoId": "h3313",
+      "photoSource": {
+        "author": "Peter J. Bryant, Timothy E. Arehart (2019)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0218848.g012"
+      }
+    },
+    {
+      "id": "invnew07-realv1",
+      "predecessor": "invnew07",
+      "photoId": "h3317",
+      "photoSource": {
+        "author": "CDC / Dr. Mae Melvin (1977), Public Health Image Library ID 30622",
+        "license": "Public domain (CDC PHIL)",
+        "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=30622"
+      }
+    },
+    {
+      "id": "invnew08-realv1",
+      "predecessor": "invnew08",
+      "photoId": "h3318",
+      "photoSource": {
+        "author": "Patrick Beckers, Rudi Loesel, Thomas Bartolomaeus (2013)",
+        "license": "CC BY (PLOS)",
+        "url": "https://doi.org/10.1371/journal.pone.0066137.g005"
+      }
+    },
+    {
+      "id": "invnew10-realv1",
+      "predecessor": "invnew10",
+      "photoId": "h3320",
+      "photoSource": {
+        "author": "Peng Gao, Zhi Liao, Xin-xing Wang, Lin-fei Bao, Mei-hua Fan, Xiao-min Li, Chang-wen Wu, Shu-wei Xia (2015)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0133913.g001"
+      }
+    },
+    {
+      "id": "invnew11-realv1",
+      "predecessor": "invnew11",
+      "photoId": "h3321",
+      "photoSource": {
+        "author": "Devis Montroni, Xiaolin Zhang, Janet Leonard, Murat Kaya, Chris Amemiya, Giuseppe Falini, Marco Rolandi (2019)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0212249.g004"
+      }
+    },
+    {
+      "id": "invnew06-realv1",
+      "predecessor": "invnew06",
+      "photoId": "h3361",
+      "photoSource": {
+        "author": "Hanh Thi-Kim Vu, Jochen C. Rink, Sean A. McKinney, Melainia McClain, Naharajan Lakshmanaperumal, Richard Alexander, Alejandro Sánchez Alvarado (2015)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.7554/eLife.07405.027"
+      }
+    },
+    {
+      "id": "invnew15-realv1",
+      "predecessor": "invnew15",
+      "photoId": "h3325",
+      "photoSource": {
+        "author": "Rosa Fernández, Sebastian Kvist, Jennifer Lenihan, Gonzalo Giribet, Alexander Ziegler (2014)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0096617.g002"
+      }
+    },
+    {
+      "id": "invnew17-real158",
+      "predecessor": "invnew17",
+      "photoId": "h3331",
+      "photoSource": {
+        "author": "Céline Meriaux et al. (2011), PLOS ONE 6:e18359, Figure 2",
+        "license": "CC BY 2.5",
+        "url": "https://doi.org/10.1371/journal.pone.0018359"
+      }
+    },
+    {
+      "id": "invnew21-real158",
+      "predecessor": "invnew21",
+      "photoId": "h3335",
+      "photoSource": {
+        "author": "A — Louisa Howard (modified and uploaded by gian_d) (Public domain); B — Louisa Howard (modified and uploaded by gian_d) (Public domain); C — Louisa Howard (uploaded by gian_d) (Public domain)",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Chrysomelidae_mouthparts_SEM.jpg"
+      }
+    },
+    {
+      "id": "invnew22-real158",
+      "predecessor": "invnew22",
+      "photoId": "h3336",
+      "photoSource": {
+        "author": "Jonas G. King, Julián F. Hillyer (2012), PLOS Pathogens 8:e1003058, Figure 2",
+        "license": "CC BY 2.5",
+        "url": "https://doi.org/10.1371/journal.ppat.1003058"
+      }
+    },
+    {
+      "id": "invnew24-real158",
+      "predecessor": "invnew24",
+      "photoId": "h3338",
+      "photoSource": {
+        "author": "A — João P. Burini (CC BY-SA 4.0); B — Didier Descouens (CC BY-SA 4.0); C — Yash raina (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ctenus_sp_-_PE_Chandless_-_Techuser(001).jpg"
+      }
+    },
+    {
+      "id": "invnew27-real158",
+      "predecessor": "invnew27",
+      "photoId": "h3341",
+      "photoSource": {
+        "author": "A1 — H. Zell (CC BY-SA 3.0); A2 — H. Zell (CC BY-SA 3.0); B — James St. John (CC BY 2.0)",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Unio_pictorum_01.jpg"
+      }
+    },
+    {
+      "id": "invnew29-real158",
+      "predecessor": "invnew29",
+      "photoId": "h3343",
+      "photoSource": {
+        "author": "A — Bruno C. Vellutini (CC BY-SA 3.0); B — Paul VanDerWerf from Brunswick, Maine, USA (CC BY 2.0)",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Comb_jelly_2.jpg"
+      }
+    },
+    {
+      "id": "micnew16-realv1",
+      "predecessor": "micnew16",
+      "photoId": "h3610",
+      "photoSource": {
+        "author": "Kanika Khanna, Javier Lopez-Garrido, Ziyi Zhao, Reika Watanabe, Yuan Yuan, Joseph Sugie, Kit Pogliano, Elizabeth Villa (2019)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.7554/eLife.45257.003"
+      }
+    },
+    {
+      "id": "mic5-01-realv1",
+      "predecessor": "mic5-01",
+      "photoId": "h3611",
+      "photoSource": {
+        "author": "H. C. Lim, J. W. Sher, F. P. Rodriguez-Rivera, C. Fumeaux, C. R. Bertozzi, T. G. Bernhardt (2019)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pgen.1008284.g007"
+      }
+    },
+    {
+      "id": "mic5-04-realv1",
+      "predecessor": "mic5-04",
+      "photoId": "h3612",
+      "photoSource": {
+        "author": "S. S. Kalirai, D. A. Bazylinski, A. P. Hitchcock (2013)",
+        "license": "CC BY (PLOS)",
+        "url": "https://doi.org/10.1371/journal.pone.0053368.g002"
+      }
+    },
+    {
+      "id": "mic5-05-realv1",
+      "predecessor": "mic5-05",
+      "photoId": "h3613",
+      "photoSource": {
+        "author": "C. Bird, K. F. Darling, A. D. Russell, J. S. Fehrenbacher, C. V. Davis, A. Free et al. (2018)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0191653.g006"
+      }
+    },
+    {
+      "id": "mic5-08-realv1",
+      "predecessor": "mic5-08",
+      "photoId": "h3614",
+      "photoSource": {
+        "author": "Liang Ran, John Larsson, Theoden Vigil-Stenman, Johan A. A. Nylander, Karolina Ininbergs, Wei-Wen Zheng, Alla Lapidus, Stephen Lowry, Robert Haselkorn, Birgitta Bergman (2010)",
+        "license": "CC BY (PLOS)",
+        "url": "https://doi.org/10.1371/journal.pone.0011486.g001"
+      }
+    },
+    {
+      "id": "mic5-23-realv1",
+      "predecessor": "mic5-23",
+      "photoId": "h3615",
+      "photoSource": {
+        "author": "Josef Loidl (2021)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pgen.1009627.g002"
+      }
+    },
+    {
+      "id": "invnewb04-realv1",
+      "predecessor": "invnewb04",
+      "photoId": "h3616",
+      "photoSource": {
+        "author": "А. О. Ковалевский (оригинал рисунка); Encyclopædia Britannica, 9-е изд., редакторы Thomas Spencer Baynes, William Robertson Smith (1888)",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:EB9_Polyzoa_Fig_16.png"
+      }
+    },
+    {
+      "id": "renal03-real161",
+      "predecessor": "renal03",
+      "photoId": "h3622",
+      "photoSource": {
+        "author": "Yuen Fei Wong, Jeffrey B. Kopp, Catherine Roberts, Peter J. Scambler, Yoshifusa Abe, Alexandra C. Rankin, Neelanjana Dutt, Bruce M. Hendry, Qihe Xu (2011)",
+        "license": "Public domain (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pone.0016770"
+      }
+    },
+    {
+      "id": "hunew02-real161",
+      "predecessor": "hunew02",
+      "photoId": "h3620",
+      "photoSource": {
+        "author": "Ed Uthman, врач-патолог (2009)",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Renal_corpuscle.jpg"
+      }
+    },
+    {
+      "id": "hunew06-real161",
+      "predecessor": "hunew06",
+      "photoId": "h3621",
+      "photoSource": {
+        "author": "M-J-G (2015)",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Macula_densa_im_Glomerulum_einer_Schweineniere.jpg"
+      }
+    },
+    {
+      "id": "hunew22-real161",
+      "predecessor": "hunew22",
+      "photoId": "h3624",
+      "photoSource": {
+        "author": "Herizora (2014), immunohistochemistry according to Felizola et al.",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:L-type_D-subtype_CaV1.3_calcium_channel_CACNA1D_in_human_adrenal_zona_glomerulosa.jpg"
+      }
+    },
+    {
+      "id": "qualityw20-01-real161",
+      "predecessor": "qualityw20-01",
+      "photoId": "h3623",
+      "photoSource": {
+        "author": "Yuen Fei Wong, Jeffrey B. Kopp, Catherine Roberts, Peter J. Scambler, Yoshifusa Abe, Alexandra C. Rankin, Neelanjana Dutt, Bruce M. Hendry, Qihe Xu (2011)",
+        "license": "Public domain (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pone.0016770"
+      }
+    },
+    {
+      "id": "qualityw12-02-real161",
+      "predecessor": "qualityw12-02",
+      "photoId": "h3625",
+      "photoSource": {
+        "author": "Nephron (2009)",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Small_intestine_low_mag.jpg"
+      }
+    },
+    {
+      "id": "annew04-real161",
+      "predecessor": "annew04",
+      "photoId": "h3600",
+      "photoSource": {
+        "author": "Berkshire Community College  Bioscience Image Library",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lateral_Root_Origin_(36223436805).jpg"
+      }
+    },
+    {
+      "id": "annew05-real161",
+      "predecessor": "annew05",
+      "photoId": "h3601",
+      "photoSource": {
+        "author": "M. R. Momayezi, A. R. Zaharah, M. M. Hanafi",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Deposition-of-suberin-lamellae-in-endodermis-of-two-rice-genotypes-roots.jpg"
+      }
+    },
+    {
+      "id": "annew08-real161",
+      "predecessor": "annew08",
+      "photoId": "h3606",
+      "photoSource": {
+        "author": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Col%C3%A9nquima_con_c%C3%A9lulas_engrosadas_en_corte_transversal_de_peciolo_de_Begonia.jpg"
+      }
+    },
+    {
+      "id": "annew12-real161",
+      "predecessor": "annew12",
+      "photoId": "h3602",
+      "photoSource": {
+        "author": "Berkshire Community College  Bioscience Image Library",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Mature_Lenticel_in_Sambucus_(35083077774).jpg"
+      }
+    },
+    {
+      "id": "annew14-real161",
+      "predecessor": "annew14",
+      "photoId": "h3607",
+      "photoSource": {
+        "author": "Juan Carlos Fonseca Mata",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg"
+      }
+    },
+    {
+      "id": "annew19-real161",
+      "predecessor": "annew19",
+      "photoId": "h3605",
+      "photoSource": {
+        "author": "Alain Jauneau, Aude Cerutti, Marie-Christine Auriac, Laurent D. Noël (2020)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0232566.g002"
+      }
+    },
+    {
+      "id": "annewb04-real161",
+      "predecessor": "annewb04",
+      "photoId": "h3603",
+      "photoSource": {
+        "author": "Jon Houseman (source: Jon Houseman and Matthew Ford)",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Salaginella_stem.jpg"
+      }
+    },
+    {
+      "id": "annewb06-real161",
+      "predecessor": "annewb06",
+      "photoId": "h3604",
+      "photoSource": {
+        "author": "Carlos Brais Carballeira",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Sphagnum_cells.jpg"
+      }
+    },
+    {
+      "id": "annewb07-real161",
+      "predecessor": "annewb07",
+      "photoId": "h275",
+      "photoSource": {
+        "author": "Ulf Lagercrantz, Anna Billhardt, Sabine N. Rousku, Katarina Landberg, Mattias Thelander, D. Magnus Eklund (2022), PLOS ONE",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0269984"
+      }
+    },
+    {
+      "id": "annewb11-real161",
+      "predecessor": "annewb11",
+      "photoId": "h183",
+      "photoSource": {
+        "author": "Bákonyi N., Kisvarga S., Barna D. et al. (2020), Agronomy · Figure 5",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/agronomy10020247"
+      }
+    },
+    {
+      "id": "annewb12-real161",
+      "predecessor": "annewb12",
+      "photoId": "h184",
+      "photoSource": {
+        "author": "Maděra P., Forrest A., Hanáček P. et al. (2020), Forests · Figure 3",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/f11020236"
+      }
+    },
+    {
+      "id": "annewb15-real161",
+      "predecessor": "annewb15",
+      "photoId": "h3609",
+      "photoSource": {
+        "author": "H. Marshall Ward",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Oak_(Marshall_Ward)_Fig_16.jpg"
+      }
+    },
+    {
+      "id": "molvis05-real162",
+      "predecessor": "molvis05",
+      "photoId": "h3637",
+      "photoSource": {
+        "author": "Masayo Kagami, Maureen J. O'Sullivan, Andrew J. Green, Yoshiyuki Watabe, Osamu Arisaka, Nobuhide Masawa, Kentarou Matsuoka, Maki Fukami, Keiko Matsubara, Fumiko Kato, Anne C. Ferguson-Smith, Tsutomu Ogata (2010), PLOS Genetics",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pgen.1000992.g005"
+      }
+    },
+    {
+      "id": "molvis06-real162",
+      "predecessor": "molvis06",
+      "photoId": "h3636",
+      "photoSource": {
+        "author": "Zachary Lippman, Bruce May, Cristy Yordan, Tatjana Singer, Rob Martienssen (2003), PLOS Biology",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pbio.0000067.g002"
+      }
+    },
+    {
+      "id": "dnanew07-real162",
+      "predecessor": "dnanew07",
+      "photoId": "h3630",
+      "photoSource": {
+        "author": "Ping An, Paula J. Grabowski (2007), PLOS Biology",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pbio.0050036.g001"
+      }
+    },
+    {
+      "id": "dnanew19-real162",
+      "predecessor": "dnanew19",
+      "photoId": "h3635",
+      "photoSource": {
+        "author": "Angelo A. Cardoso, Yanlin Jiang, Meihua Luo, April M. Reed, Safi Shahda, Ying He, Anirban Maitra, Mark R. Kelley, Melissa L. Fishel (2012), PLOS ONE",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0047462.g001"
+      }
+    },
+    {
+      "id": "dnadeep03-real162",
+      "predecessor": "dnadeep03",
+      "photoId": "h3631",
+      "photoSource": {
+        "author": "Anat Gafter-Gvili, Boris Zingerman, Benaya Rozen-Zvi, Yaacov Ori, Hefziba Green, Ido Lubin, Tsipora Malachi, Uzi Gafter, Michal Herman-Edelstein (2013), PLOS ONE",
+        "license": "CC BY (версия в статье не указана)",
+        "url": "https://doi.org/10.1371/journal.pone.0068341.g007"
+      }
+    },
+    {
+      "id": "vnew11-real162",
+      "predecessor": "vnew11",
+      "photoId": "h3640",
+      "photoSource": {
+        "author": "Marshall (рисунок), в C.W. Prentiss, A Laboratory Manual and Text-Book of Embryology (1915), Fig. 68",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Aves_Diagram_of_a_chick_embryo_of_the_fifth_day_showing_amnion,_chorion_and_allantois.jpg"
+      }
+    },
+    {
+      "id": "vnew307-real162",
+      "predecessor": "vnew307",
+      "photoId": "h3641",
+      "photoSource": {
+        "author": "Luc Pardanaud, Anne Eichmann (2011), PLOS ONE e25889, Figure 5F",
+        "license": "CC BY 2.5",
+        "url": "https://doi.org/10.1371/journal.pone.0025889"
+      }
+    },
+    {
+      "id": "vnew311-real162",
+      "predecessor": "vnew311",
+      "photoId": "h3642",
+      "photoSource": {
+        "author": "A.M. Clement, J. Nysjö, R. Strand, P.E. Ahlberg (2015), PLOS ONE e0141277, Figure 4",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0141277"
+      }
+    },
+    {
+      "id": "vnew316-real162",
+      "predecessor": "vnew316",
+      "photoId": "h3643",
+      "photoSource": {
+        "author": "Bjferstern",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Digestion_of_Chicken.JPG"
+      }
+    },
+    {
+      "id": "vnew325-real162",
+      "predecessor": "vnew325",
+      "photoId": "h3644",
+      "photoSource": {
+        "author": "Oliver Perry Hay (1846–1930), Fig. 251 (исторический остеологический рисунок)",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:P.gigas_forelimb.jpg"
+      }
+    },
+    {
+      "id": "zoo6-20-real162",
+      "predecessor": "zoo6-20",
+      "photoId": "h3645",
+      "photoSource": {
+        "author": "L. Shyamal (2012); anatomical illustration cited in Edmond Hui et al., Science in School (2017)",
+        "license": "CC BY-SA 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Wing_Muscles,_color.svg"
+      }
+    },
+    {
+      "id": "zoo6-22-real162",
+      "predecessor": "zoo6-22",
+      "photoId": "h3646",
+      "photoSource": {
+        "author": "UC San Diego Jacobs School of Engineering; image credits T.N. Sullivan, B. Wang, H.D. Espinosa, M.A. Meyers (2017)",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Barb_and_Barbule_Images.012.jpg"
+      }
+    },
+    {
+      "id": "zoo6-32-real162",
+      "predecessor": "zoo6-32",
+      "photoId": "h3647",
+      "photoSource": {
+        "author": "C.A. Sidor, N.J. Tabor, R.M.H. Smith (2021), published holotype illustration",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Isengops_luangwensis_(holotype,_NHCC_LB363).jpg"
+      }
+    },
+    {
+      "id": "bot3-01-real163",
+      "predecessor": "bot3-01",
+      "photoId": "h3650",
+      "photoSource": {
+        "author": "Aurélie C. M. Vialette-Guiraud, Aurélie Chauvet, Juliana Gutierrez-Mazariegos, Alexis Eschstruth, Pascal Ratet, Charles P. Scutt (2016), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fpls.2015.01239"
+      }
+    },
+    {
+      "id": "bot3-02-real163",
+      "predecessor": "bot3-02",
+      "photoId": "h3651",
+      "photoSource": {
+        "author": "Margarita V. Remizowa, Dmitry D. Sokoloff (2023), Plants",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/plants12244138"
+      }
+    },
+    {
+      "id": "bot3-03-real163",
+      "predecessor": "bot3-03",
+      "photoId": "h3654",
+      "photoSource": {
+        "author": "Stefan.lefnaer (A, CC BY-SA 4.0); Gaiacoyote (B,C, CC0); составной материал BioRaid",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Prunus_cerasifera_(subsp._cerasifera)_sl23.jpg"
+      }
+    },
+    {
+      "id": "bot3-04-real163",
+      "predecessor": "bot3-04",
+      "photoId": "h3652",
+      "photoSource": {
+        "author": "Patricia Gonçalves Sbais, Nayara Carreira Machado, Karinne Sampaio Valdemarin, Marcela Thadeo, Fiorella Fernanda Mazine, Káthia Socorro Mathias Mourão (2022), Frontiers in Plant Science",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fpls.2022.981884"
+      }
+    },
+    {
+      "id": "bot3-05-real163",
+      "predecessor": "bot3-05",
+      "photoId": "h3653",
+      "photoSource": {
+        "author": "Margarita V. Remizowa, Dmitry D. Sokoloff (2023), Plants",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/plants12244138"
+      }
+    },
+    {
+      "id": "bot6-07-real163",
+      "predecessor": "bot6-07",
+      "photoId": "h3656",
+      "photoSource": {
+        "author": "Mark A. Chapman, Shunxue Tang, Dörthe Draeger, Savithri Nambeesan, Hunter Shaffer, Jessica G. Barb, Steven J. Knapp, John M. Burke (2012), PLOS Genetics",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pgen.1002628.g001"
+      }
+    },
+    {
+      "id": "bot6-08-real163",
+      "predecessor": "bot6-08",
+      "photoId": "h3658",
+      "photoSource": {
+        "author": "Valentina Lucia Astrid Laface, Carmelo Maria Musarella, Gianmarco Tavilla, Salvatore Cambria, Gina Maruca, Gianpietro Giusso del Galdo, Giovanni Spampinato (2023), Plants",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/plants12051083"
+      }
+    },
+    {
+      "id": "bot6-10-real163",
+      "predecessor": "bot6-10",
+      "photoId": "h3657",
+      "photoSource": {
+        "author": "Otto Wilhelm Thomé (табл. 472, издание 1903 г.; скан Kurt Stüber)",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Illustration_Primula_veris0.jpg"
+      }
+    },
+    {
+      "id": "gen5new01-real163",
+      "predecessor": "gen5new01",
+      "photoId": "h3670",
+      "photoSource": {
+        "author": "Feuk et al. (2005)",
+        "license": "CC BY (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pgen.0010056"
+      }
+    },
+    {
+      "id": "chr03-real163",
+      "predecessor": "chr03",
+      "photoId": "h3671",
+      "photoSource": {
+        "author": "Qing, Xia, Zheng & Zeng (2012)",
+        "license": "CC BY (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pone.0046163"
+      }
+    },
+    {
+      "id": "gen5new02-real163",
+      "predecessor": "gen5new02",
+      "photoId": "h3672",
+      "photoSource": {
+        "author": "Manterola et al. (2009)",
+        "license": "CC BY (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pgen.1000625"
+      }
+    },
+    {
+      "id": "gen5new03-real163",
+      "predecessor": "gen5new03",
+      "photoId": "h3673",
+      "photoSource": {
+        "author": "Xing-Mei Xie & Qiaoyi Liang (2014)",
+        "license": "CC BY (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pone.0106307"
+      }
+    },
+    {
+      "id": "gen5new19-real163",
+      "predecessor": "gen5new19",
+      "photoId": "h3674",
+      "photoSource": {
+        "author": "Chen et al. (2012)",
+        "license": "CC BY (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pone.0029735"
+      }
+    },
+    {
+      "id": "celmore31-real163",
+      "predecessor": "celmore31",
+      "photoId": "h3675",
+      "photoSource": {
+        "author": "Homem, Reichardt, Berger, Lendl & Knoblich (2013)",
+        "license": "CC BY (PLOS declaration)",
+        "url": "https://doi.org/10.1371/journal.pone.0079588"
+      }
+    },
+    {
+      "id": "annewb14-real163",
+      "predecessor": "annewb14",
+      "photoId": "h3700",
+      "photoSource": {
+        "author": "Tomohiro Hatano, Satoshi Nakaba, Yoshiki Horikawa, Ryo Funada (2022)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1038/s41598-022-13122-3"
+      }
+    },
+    {
+      "id": "annewb16-real163",
+      "predecessor": "annewb16",
+      "photoId": "h3701",
+      "photoSource": {
+        "author": "Berkshire Community College  Bioscience Image Library",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Tangential_Section_Sieve_Tubes_in_Cucurbita_(35207524520).jpg"
+      }
+    },
+    {
+      "id": "annewb17-real163",
+      "predecessor": "annewb17",
+      "photoId": "h3702",
+      "photoSource": {
+        "author": "A: Permaboy (CC BY-SA 4.0); B: H. Zell (CC BY-SA 3.0)",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Potato_growing.jpg"
+      }
+    },
+    {
+      "id": "anatlab07-real163",
+      "predecessor": "anatlab07",
+      "photoId": "h3704",
+      "photoSource": {
+        "author": "Berkshire Community College Bioscience Image Library (both panels)",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gymnosperm_Leaves_Conjoint_Vascular_Bundles_in_Single_Needled_Pinus_(35656815884).jpg"
+      }
+    },
+    {
+      "id": "anatlab08-real163",
+      "predecessor": "anatlab08",
+      "photoId": "h3705",
+      "photoSource": {
+        "author": "Jon Houseman",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ranunculus_root_2.jpg"
+      }
+    },
+    {
+      "id": "qualityanat18-01-quality167",
+      "predecessor": "qualityanat18-01",
+      "photoId": "h3760",
+      "photoSource": {
+        "author": "Masato Ejiri, Yuto Sawazaki, Katsuhiro Shiono (2020)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3390/plants9070880"
+      }
+    },
+    {
+      "id": "anatlab09-real167",
+      "predecessor": "anatlab09",
+      "photoId": "h3740",
+      "photoSource": {
+        "author": "Juan Du, Eriko Miura, Marcel Robischon, Ciera Martinez, Andrew Groover (2011)",
+        "license": "Creative Commons Public Domain declaration",
+        "url": "https://doi.org/10.1371/journal.pone.0017458.g006"
+      }
+    },
+    {
+      "id": "anlab6-01-real167",
+      "predecessor": "anlab6-01",
+      "photoId": "h3741",
+      "photoSource": {
+        "author": "Audia Brito Rodrigues de Almeida, Eric de Camargo Smidt, Erika Amano (2019)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0212677.g003"
+      }
+    },
+    {
+      "id": "anlab6-03-real169",
+      "predecessor": "anlab6-03",
+      "photoId": "h3761",
+      "photoSource": {
+        "author": "Mingwei Du, Yi Li, Xiaoli Tian, Liusheng Duan, Mingcai Zhang, Weiming Tan, Dongyong Xu, Zhaohu Li (2014)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0097652"
+      }
+    },
+    {
+      "id": "anlab6-04-real170",
+      "predecessor": "anlab6-04",
+      "photoId": "h3790",
+      "photoSource": {
+        "author": "Jasmin Seven, Andrea Polle (2014)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0114672"
+      }
+    },
+    {
+      "id": "anlab6-02-real170",
+      "predecessor": "anlab6-02",
+      "photoId": "h3791",
+      "photoSource": {
+        "author": "Deguan Tan, Xiaowen Hu, Lili Fu, Anuwat Kumpeangkeaw, Zehong Ding, Xuepiao Sun, Jiaming Zhang (2017)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1038/s41598-017-03083-3"
+      }
+    },
+    {
+      "id": "annew21-real170",
+      "predecessor": "annew21",
+      "photoId": "h3770",
+      "photoSource": {
+        "author": "Rosana López, Ricard Brossa, Luis Gil, Pilar Pita (2015)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.3389/fpls.2015.00285"
+      }
+    },
+    {
+      "id": "invnew01-real172",
+      "predecessor": "invnew01",
+      "photoId": "h3811",
+      "photoSource": {
+        "author": "Jörg U. Hammel, Michael Nickel (2014)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pone.0113153"
+      }
+    },
+    {
+      "id": "anlab6-08-real176",
+      "predecessor": "anlab6-08",
+      "photoId": "h3850",
+      "photoSource": {
+        "author": "Guan Y, Meng X, Khanna R, LaMontagne E, Liu Y, Zhang S (2014)",
+        "license": "CC BY 4.0",
+        "url": "https://doi.org/10.1371/journal.pgen.1004384"
+      }
+    }
+  ],
+  "lessonRevisions": [
+    {
+      "lessonKey": "photo-starch-label175",
+      "from": "realphoto175-starch-cycle",
+      "to": "realphoto175-starch-cycle-quality218",
+      "sourceCommit": "91206676a19687b48d7809dc2f40420c4683eb63",
+      "sourceSha256": "886f5228c233fc14cc576cd047ba03d4891efacf9341b42fb91969c9b927431f"
+    }
+  ]
+}

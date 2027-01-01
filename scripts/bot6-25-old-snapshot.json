@@ -1,0 +1,74 @@
+{
+  "id": "bot6-25",
+  "track": "botany",
+  "title": "Лестница соединяет нити",
+  "topic": "Лестничная конъюгация Spirogyra",
+  "text": "Авторский учебный кейс; объекты и численные данные условные, если не указано иное. На условных последовательных стадиях две параллельные гаплоидные нити спирогиры образуют выросты клеток навстречу друг другу. Выросты соединяются в конъюгационные каналы, протопласт одной клетки переходит к другой; после слияния формируется толстостенная зигоспора.",
+  "fields": [
+    {
+      "type": "diagram",
+      "label": "Изучи авторскую схему и выполни соответствие",
+      "left": [
+        "Параллельные нити",
+        "Конъюгационный канал",
+        "Зигоспора",
+        "Прорастание после редукции"
+      ],
+      "right": [
+        "2n, продукт слияния",
+        "Восстановление гаплоидной фазы",
+        "Путь переноса нежгутикового гамета-протопласта",
+        "n, вегетативные гаплоидные стадии"
+      ],
+      "answer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "explanation": "Конъюгация у зигнематофицевых происходит без плавающих жгутиковых гамет; зигоспора диплоидна; редукция связана с прорастанием.",
+      "responseType": "match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\"><rect width=\"360\" height=\"200\" rx=\"8\" fill=\"#142238\"/><text x=\"115\" y=\"20\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#f8fafc\" text-anchor=\"middle\">Клетки двух нитей</text><text x=\"275\" y=\"20\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#f8fafc\" text-anchor=\"middle\">После слияния</text><rect x=\"35\" y=\"36\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M40 44Q60 53 40 62Q60 66 58 71\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"35\" y=\"82\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M40 90Q60 99 40 108Q60 112 58 117\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"35\" y=\"128\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M40 136Q60 145 40 154Q60 158 58 163\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"125\" y=\"36\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M130 44Q150 53 130 62Q150 66 148 71\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"125\" y=\"82\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M130 90Q150 99 130 108Q150 112 148 117\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"125\" y=\"128\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M130 136Q150 145 130 154Q150 158 148 163\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"235\" y=\"36\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M240 44Q260 53 240 62Q260 66 258 71\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"235\" y=\"82\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M240 90Q260 99 240 108Q260 112 258 117\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"235\" y=\"128\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M240 136Q260 145 240 154Q260 158 258 163\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"305\" y=\"36\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M310 44Q330 53 310 62Q330 66 328 71\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"305\" y=\"82\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M310 90Q330 99 310 108Q330 112 328 117\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"305\" y=\"128\" width=\"30\" height=\"40\" rx=\"7\" fill=\"#284f55\" stroke=\"#6ee7b7\" stroke-width=\"2\"/><path d=\"M310 136Q330 145 310 154Q330 158 328 163\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M65 54H125\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M89 54H112l-5 -3m5 3l-5 3\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M65 100H125\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M89 100H112l-5 -3m5 3l-5 3\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M65 146H125\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M89 146H112l-5 -3m5 3l-5 3\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"320\" cy=\"56\" rx=\"10\" ry=\"15\" fill=\"#866149\" stroke=\"#fde68a\" stroke-width=\"2\"/><ellipse cx=\"320\" cy=\"102\" rx=\"10\" ry=\"15\" fill=\"#866149\" stroke=\"#fde68a\" stroke-width=\"2\"/><ellipse cx=\"320\" cy=\"148\" rx=\"10\" ry=\"15\" fill=\"#866149\" stroke=\"#fde68a\" stroke-width=\"2\"/><text x=\"115\" y=\"189\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#f8fafc\" text-anchor=\"middle\">Каналы</text><text x=\"285\" y=\"189\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#f8fafc\" text-anchor=\"middle\">Зигоспоры</text></svg>",
+      "alt": "Авторская условная схема. Две нити соединяются поперечными каналами, затем в клетках одной нити формируются толстостенные зигоспоры."
+    },
+    {
+      "type": "tf",
+      "label": "Матрица В/Н · Оцени выводы независимо",
+      "options": [
+        "Толстостенная зигоспора возникает после слияния.",
+        "Особенности зигоспор и репродуктивных структур могут иметь диагностическое значение.",
+        "Конъюгационный канал соединяет соседние клетки.",
+        "Две соединённые нити автоматически образуют диплоидный многоклеточный спорофит.",
+        "Спирогира образует жгутиковые гаметы, которые свободно плавают к архегониям."
+      ],
+      "answer": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "explanation": "1,3 — да; 2 — да; 4 — диплоидна зигоспора; 5 — нежгутиковые гаметы и каналы.",
+      "olympPart": 2
+    },
+    {
+      "type": "choice",
+      "label": "Какие дополнительные наблюдения отличат конъюгацию от двух нитей, случайно лежащих рядом?",
+      "options": [
+        "Размер спирального хлоропласта",
+        "Формирование соединительных каналов, перемещение протопластов и образование зигоспор",
+        "Только одинаковая окраска",
+        "Лишь соседство в одном водоёме"
+      ],
+      "answer": 1,
+      "explanation": "Последовательность событий подтверждает половой процесс."
+    }
+  ],
+  "why": "Специфический способ полового процесса у Spirogyra. Визуализация — авторская условная схема, размеры и масштаб не реальные.",
+  "sources": [
+    {
+      "title": "Identification of Spirogyra species by traits of sexual reproduction",
+      "url": "https://www.nature.com/articles/s41598-019-43454-6"
+    }
+  ]
+}

@@ -1,0 +1,1875 @@
+{
+  "title": "Wave39 — 10 skull rank candidates, 19 existing views; 10 rank holds with concrete comparative criteria",
+  "scope": "Targeted previously unreviewed historical skull specimens, no new images or coverage. All photos seen, asset bytes SHA and dimensions verified. Strict species requires independently visible discriminants, not passport.",
+  "imageCount": 19,
+  "strictSpeciesAdded": 0,
+  "actualLabelLeaks": 0,
+  "confirmedWrongDiet": 0,
+  "absoluteWrongFormula": 0,
+  "formulaMutationCount": 0,
+  "versionCount": 0,
+  "sameKeyPatchCount": 20,
+  "rows": [
+    {
+      "id": "skull-kuz-10",
+      "latin": "Hyaena hyaena",
+      "historic": "Hyaena hyaena",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 3,
+      "actualVisible": "Три ракурса UMMZ 168360: мощная скуловая дуга и затылочно-сагиттальная область, оба ряда крупных дробящих премоляров, маленький верхний P1 и поперечно вытянутый последний M1; внизу по одному моляру и трём премолярам. На увеличении из исходного WebP видна неодинаковая перспективная степень вытянутости M1: приблизительно 2.3× против P1 на первой стороне, около 1.6× на второй. Мелкий метаконид нижнего m1 из-за стирания/света неразличим уверенно; заднего ортогонального ракурса нет.",
+      "alternativesConsidered": "Hyaena hyaena против Parahyaena brunnea (исторически Hyaena brunnea), Crocuta crocuta (тот же клыково-премолярный морфотип, обычно сильно редуцированный M1; нижний m1 без малого метаконида) и Proteles cristatus (резко редуцированные щёчные зубы).",
+      "decision": "Сохраняем genus: наличие заметного M1 помогает против Crocuta, однако M1:P1 около границы и разнится на двух перспективах; малый метаконид и крыловидная область не диагностированы.",
+      "normalFormulaTotal": 34,
+      "normalFormula": {
+        "upper": [
+          3,
+          1,
+          4,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          3,
+          1
+        ]
+      },
+      "formulaAlternatives": [],
+      "diet": "Хищное",
+      "sources": [
+        {
+          "title": "Rieger 1981, первичный видовой очерк: верхний M1/P1 и нижний m1",
+          "url": "https://doi.org/10.2307/41353899"
+        },
+        {
+          "title": "Mills 1982, видовой очерк бурой гиены: сравнительная краниология",
+          "url": "https://www.science.smith.edu/departments/biology/VHAYSSEN/msi/pdf/i0076-3519-194-01-0001.pdf#page=1"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-20",
+      "latin": "Nyctereutes procyonoides",
+      "historic": "Nyctereutes procyonoides",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 2,
+      "actualVisible": "Два профиля UMMZ 115808 со шкалами: компактный череп, короткий рострум и заметная округлая подугловая лопасть на задне-нижней стороне нижней челюсти, сглаженная режущая часть щёчных зубов. Вентрального и дорсального ракурса нет; видимые стороны не проверяют симметричный M3.",
+      "alternativesConsidered": "Nyctereutes против Canis/Vulpes (также 42, без характерной округлой подугловой лопасти), Procyon (40, иная формула). N. procyonoides против отдельного N. viverrinus; опубликованная краниометрия разделяет популяции статистически.",
+      "decision": "Сохраняем genus: сочетание челюстной лопасти и компактного черепа сильное, но один боковой экземпляр неизвестного происхождения не позволяет отличить японский вид.",
+      "normalFormulaTotal": 42,
+      "normalFormula": {
+        "upper": [
+          3,
+          1,
+          4,
+          2
+        ],
+        "lower": [
+          3,
+          1,
+          4,
+          3
+        ]
+      },
+      "formulaAlternatives": [
+        {
+          "upper": [
+            3,
+            1,
+            4,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        }
+      ],
+      "diet": "Всеядное",
+      "sources": [
+        {
+          "title": "UT DigiMorph: диагностическая подугловая лопасть Nyctereutes",
+          "url": "https://digimorph.ctlab.geo.utexas.edu/specimens/Nyctereutes_procyonoides/male/"
+        },
+        {
+          "title": "Первичная краниометрия российских, китайских, корейских и японских выборок Nyctereutes",
+          "url": "https://doi.org/10.1111/bij.12629"
+        },
+        {
+          "title": "Исследование морфологической изменчивости черепов и нижнего хищнического зуба",
+          "url": "https://doi.org/10.2108/zsj.30.205"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-40",
+      "latin": "Sus scrofa",
+      "historic": "Sus scrofa",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 1,
+      "actualVisible": "Один передне-дорсальный косой ракурс: удлинённый клиновидный рострум, развитые клыки по сторонам носового отверстия направлены вверх и вбок; щёчные ряды, затылок сбоку и поперечник нижнего клыка скрыты.",
+      "alternativesConsidered": "Sus scrofa против азиатских S. verrucosus, S. barbatus, S. celebensis; сходные клыки у других Suidae. Домашняя свинья — форма того же вида, а породность/дикий статус не диагностируются по данному переднему виду.",
+      "decision": "Сохраняем genus: фото даёт морфотип свиньи; различия внутри Sus требуют формы поперечника нижнего клыка, зубных рядов и краниометрии, отсутствующих в кадре.",
+      "normalFormulaTotal": 44,
+      "normalFormula": {
+        "upper": [
+          3,
+          1,
+          4,
+          3
+        ],
+        "lower": [
+          3,
+          1,
+          4,
+          3
+        ]
+      },
+      "formulaAlternatives": [],
+      "diet": "Всеядное",
+      "sources": [
+        {
+          "title": "Первичная сравнительная краниодентальная морфология Sus, включая 7 ныне живущих Suinae",
+          "url": "https://doi.org/10.1002/jmor.70057"
+        },
+        {
+          "title": "Genov 2004: сравнительная краниометрия и вариативность формы черепа подрода Sus",
+          "url": "https://www.researchgate.net/publication/28203118_Craniometric_characteristics_of_the_subgenus_Sus_Linnaeus_1758_and_a_systematic_conclusion"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-16",
+      "latin": "Lynx lynx",
+      "historic": "Felis lynx",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 2,
+      "actualVisible": "Два ракурса MSU 34837: очень широкий передний краниум и разнесённые скуловые дуги; одна скуловая дуга сломана. На нёбном снимке короткий верхний щёчный ряд и крупные клыки. Нижняя челюсть и боковой профиль не представлены, часть базикраниума неровна/повреждена. Шкала вдоль края не заменяет измерения в плоскости зуба.",
+      "alternativesConsidered": "Lynx lynx против L. pardinus, L. canadensis и L. rufus; широкая краниальная форма общая первым трём, формула 28 также у других Lynx. Некоторые Felidae редуцируют P2.",
+      "decision": "Сохраняем genus: массивный широкий лоб/морда и редукция P2 полезны, но не разделяют всех живых Lynx.",
+      "normalFormulaTotal": 28,
+      "normalFormula": {
+        "upper": [
+          3,
+          1,
+          2,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          2,
+          1
+        ]
+      },
+      "formulaAlternatives": [],
+      "diet": "Хищное",
+      "sources": [
+        {
+          "title": "Сравнительная первичная краниология живых и ископаемых Lynx (2022), Fig.7",
+          "url": "https://academic.oup.com/biolinnean/article/136/4/536/6596635"
+        },
+        {
+          "title": "Mammalian Species Lynx canadensis: морфометрия и базикраниальные отверстия сравнительно с L. rufus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149466/"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-06",
+      "latin": "Ursus arctos",
+      "historic": "Ursus arctos",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 2,
+      "actualVisible": "Два ракурса UMMZ 75500: отчётливый переход от высокого мозгового отдела к лицевому, крепкие широкие скуловые дуги и крупный вытянутый верхний M2 с задней жевательной площадкой. На нёбном ракурсе масштаб в стороне от зубов; оценка M2 по изображению порядка 39 мм, но не калибрована по его плоскости. Часть рельефа коронок сглажена, нижней челюсти нет.",
+      "alternativesConsidered": "Ursus arctos vs U. maritimus (менее вогнутый профиль, более редуцированный талон M2), U. thibetanus и U. americanus (также 42, отличаются пропорциями, высотой/структурой коронок).",
+      "decision": "Сохраняем genus: сильный морфотип бурого медведя, но фотография не подтверждает одновременно измеряемую длину M2, нижний m1 и шесть микроморфотипов.",
+      "normalFormulaTotal": 42,
+      "normalFormula": {
+        "upper": [
+          3,
+          1,
+          4,
+          2
+        ],
+        "lower": [
+          3,
+          1,
+          4,
+          3
+        ]
+      },
+      "formulaAlternatives": [
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        }
+      ],
+      "diet": "Всеядное",
+      "sources": [
+        {
+          "title": "Mammalian Species 439: вогнутый профиль и краниодентальные различия",
+          "url": "https://doi.org/10.2307/3504138"
+        },
+        {
+          "title": "Гимранов 2024: первичный анализ 732 бурых медведей и белых медведей, 9 признаков M2",
+          "url": "https://journals.rcsi.science/0044-5134/article/view/273129"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-55",
+      "latin": "Ursus maritimus",
+      "historic": "Ursus maritimus",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 2,
+      "actualVisible": "Два боковых ракурса: низкий вытянутый череп, длинный и более плавно переходящий рострум, нижняя челюсть с относительно мелкими задними зубами и небольшим местом их прикрепления. На снимках есть шкала и инвентарный номер; полного нёбного вида и сомкнутых челюстей нет.",
+      "alternativesConsidered": "Ursus maritimus против U. arctos, U. thibetanus, U. americanus: низкая вытянутая форма сильный сравнительный признак, но размер и форма могут варьировать.",
+      "decision": "Сохраняем genus: для строгого отделения полезен сравнительный размер верхних M1+M2 к ширине нёба или морфотипы M2, а верхняя окклюзионная поверхность не показана.",
+      "normalFormulaTotal": 42,
+      "normalFormula": {
+        "upper": [
+          3,
+          1,
+          4,
+          2
+        ],
+        "lower": [
+          3,
+          1,
+          4,
+          3
+        ]
+      },
+      "formulaAlternatives": [
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            4,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "upper": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        }
+      ],
+      "diet": "Хищное",
+      "sources": [
+        {
+          "title": "Sasaki et al. 2000, первичная сравнительная анатомия белого и бурого медведей",
+          "url": "https://doi.org/10.1292/jvms.62.7"
+        },
+        {
+          "title": "Mammalian Species 647: в том числе сравнительное отношение верхних моляров к ширине нёба",
+          "url": "https://doi.org/10.2307/0.647.1"
+        },
+        {
+          "title": "Гимранов 2024: морфотипы верхнего M2",
+          "url": "https://journals.rcsi.science/0044-5134/article/view/273129"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-44",
+      "latin": "Bison bonasus",
+      "historic": "Bison bonasus",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 1,
+      "actualVisible": "Один косой профиль MWNH 1527: мощная лобно-затылочная часть, наружные короткие роговые чехлы с сохранённой костью позади основания, крупная нижняя челюсть. По боку виден щёчный ряд, верхние передние зубы отсутствуют. Нет фронтального, дорсального и затылочного вида, нет шкалы; роговой чехол скрывает контур костного стержня.",
+      "alternativesConsidered": "Bos/Bison bonasus vs B. bison и Bos taurus; у них обычная формула 32 и развитые роговые стержни. У молодых и самок размеры/кривизна значительно меняются.",
+      "decision": "Сохраняем genus традиционного Bison: форма заднерогового отдела помогает отличить от коров, но для разграничения двух современных бизонов нужны полный фронтальный/затылочный вид и морфометрия.",
+      "normalFormulaTotal": 32,
+      "normalFormula": {
+        "upper": [
+          0,
+          0,
+          3,
+          3
+        ],
+        "lower": [
+          3,
+          1,
+          3,
+          3
+        ]
+      },
+      "formulaAlternatives": [
+        {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            4,
+            0,
+            3,
+            3
+          ]
+        }
+      ],
+      "diet": "Растительноядное",
+      "sources": [
+        {
+          "title": "Первичное исследование сравнительной остеологии зубра, форма заднерогового отдела относительно Bos",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7981210/"
+        },
+        {
+          "title": "Первичная 3D-морфометрия черепов зубра и других Bovidae, индивидуальная изменчивость",
+          "url": "https://doi.org/10.1038/s41598-025-85654-3"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-33",
+      "latin": "Castor fiber",
+      "historic": "Castor fiber",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 1,
+      "actualVisible": "Один боковой снимок MWNH 1717: мощные окрашенные резцы и длинная диастема, развитая нижнечелюстная ветвь; видно четыре щёчных зуба на доступной стороне. Верхний/нижний виды черепа и затылок отсутствуют.",
+      "alternativesConsidered": "Castor fiber vs Castor canadensis (интродуцированный в том числе на северо-западе РФ), Myocastor (другая конструкция большого подглазничного отверстия), Ondatra (3 щёчных).",
+      "decision": "Сохраняем genus: полная формула 20 является родовой/не уникальна; четыре проверенных краниальных признака для двух бобров в данном ракурсе отсутствуют.",
+      "normalFormulaTotal": 20,
+      "normalFormula": {
+        "upper": [
+          1,
+          0,
+          1,
+          3
+        ],
+        "lower": [
+          1,
+          0,
+          1,
+          3
+        ]
+      },
+      "formulaAlternatives": [],
+      "diet": "Растительноядное",
+      "sources": [
+        {
+          "title": "Сравнение черепов евразийского и канадского бобров, интродуцированных на северо-западе России (2009)",
+          "url": "https://www.researchgate.net/publication/297772939_Differences_in_the_skull_structure_of_European_Castor_fiber_and_Canadian_Castor_canadensis_beavers_introduced_in_the_Russian_North-West"
+        },
+        {
+          "title": "Первичная сравнительная краниология Castor, Fig. сопоставления C. canadensis и C. fiber",
+          "url": "https://palaeo-electronica.org/content/2023/3946-fossil-beaver-morphology-figures"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-kuz-11",
+      "latin": "Hystrix indica",
+      "historic": "Hystrix leucura",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 3,
+      "actualVisible": "Три ракурса UMMZ 122384 с масштабом: высокий вздутый носолобный свод, огромное подглазничное отверстие, длинные резцы и четыре сложные складчатые коронки на каждой стороне верхнего и нижнего ряда. Нет ортогонального дорсального снимка носолобных швов; край носовых костей в профиль частично повреждён.",
+      "alternativesConsidered": "Hystrix indica vs H. cristata и H. africaeaustralis (тоже 20, сходная гипертрофия рострума/отверстия), Myocastor (тоже 20 и большое отверстие; другая архитектура высокого носолобного отдела).",
+      "decision": "Сохраняем genus: характерный морфотип Hystrix, но возрастное/географическое перекрытие пропорций и отсутствие полного носолобного вида не позволяют строго разделять близких дикобразов.",
+      "normalFormulaTotal": 20,
+      "normalFormula": {
+        "upper": [
+          1,
+          0,
+          1,
+          3
+        ],
+        "lower": [
+          1,
+          0,
+          1,
+          3
+        ]
+      },
+      "formulaAlternatives": [],
+      "diet": "Растительноядное",
+      "sources": [
+        {
+          "title": "Angelici et al. 2003: первичная географическая краниометрия 46 взрослых H. cristata",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1616504704700683"
+        },
+        {
+          "title": "Первичное сравнение H. indica и H. cristata (таблица 1), Турция и Передняя Азия",
+          "url": "https://scialert.net/fulltext/?doi=pjbs.2008.315.317"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    },
+    {
+      "id": "skull-kuz-27",
+      "latin": "Martes foina",
+      "historic": "Martes foina",
+      "priorRank": "genus",
+      "proposedRank": "genus",
+      "oldStatus": "genus-only",
+      "newStatus": "genus-only",
+      "imageCount": 2,
+      "actualVisible": "Боковой и нёбный кадры Naturalis RMNH.MAM.51691.a: видны широкие поперечные верхние M1, малые P1 и окклюзионная форма P3; внутренний край третьего премоляра плавно выпуклый без выраженного выступа. На увеличении оба слуховых барабана видны, но точный край вентральной крышки костного слухового прохода затенён/перспективен; дорсального вида посторбитального сужения нет.",
+      "alternativesConsidered": "Martes foina vs M. martes, M. zibellina, M. flavigula; основная формула 38 общая. Выпуклый внутренний P3 очень характерен, но встречается и у лесных куниц.",
+      "decision": "Сохраняем genus: вид вероятен, однако выпуклый P3 не исключает лесную куницу, а два наиболее надёжных признака нельзя уверенно оценить в этих кадрах.",
+      "normalFormulaTotal": 38,
+      "normalFormula": {
+        "upper": [
+          3,
+          1,
+          4,
+          1
+        ],
+        "lower": [
+          3,
+          1,
+          4,
+          2
+        ]
+      },
+      "formulaAlternatives": [],
+      "diet": "Всеядное",
+      "sources": [
+        {
+          "title": "Steiner & Steiner 1986: 498 черепов; табл. 10–11 и рис. 1 по P3/костному слуховому проходу",
+          "url": "https://verlag.nhm-wien.ac.at/pdfs/088B089B_267280_Steiner.pdf#page=10"
+        }
+      ],
+      "referencePhotosUnchanged": true
+    }
+  ],
+  "versionedPatches": [],
+  "sameKeyPatches": [
+    {
+      "id": "skull-kuz-10",
+      "path": [
+        "explanation"
+      ],
+      "old": "Экземпляр UMMZ 168360 (зоопарк Детройта). Короткий массивный череп, широкая скуловая область, сильные премоляры и очень короткий ряд моляров характерны для гиен. В отличие от волка, доля дробящих зубов велика, а нижних моляров на стороне только один. Питается преимущественно тушами и иной животной пищей, включая кости; растительная пища второстепенна. Нормальная взрослая формула даёт 34 зуба. Род Hyaena засчитывается; различение близких гиен по одной формуле не гарантировано.",
+      "new": "Экземпляр UMMZ 168360 (зоопарк Детройта). Короткий массивный череп, широкая скуловая область, сильные премоляры и очень короткий ряд моляров характерны для гиен. В отличие от волка, доля дробящих зубов велика, а нижних моляров на стороне только один. Питается преимущественно тушами и иной животной пищей, включая кости; растительная пища второстепенна. Нормальная взрослая формула даёт 34 зуба. Род Hyaena засчитывается; различение близких гиен по одной формуле не гарантировано.\nЗдесь видны массивные премоляры и маленький, но сохранённый верхний M1 позади P4. Ключ Rieger сравнивает наибольшие размеры коронок M1 и P1: у полосатой гиены M1 не менее чем вдвое крупнее P1, а у бурой — относительно меньше. На двух сторонах перспективного кадра отношение выглядит неодинаково, и надёжно измерить порог нельзя. У пятнистой гиены верхний M1 резко уменьшен, а нижний m1 лишён малого метаконида; здесь тонкий рельеф стёртых коронок неразличим. Все три фото подтверждают гиеновый морфотип и нормативные 34, но не полный видовой диагноз.",
+      "reason": "Сохраняем genus: наличие заметного M1 помогает против Crocuta, однако M1:P1 около границы и разнится на двух перспективах; малый метаконид и крыловидная область не диагностированы.",
+      "recordSha256": "155738aa3bc70c62917960fb54a1d6337e7adcc0e884c4c9e21113f6122b5a88"
+    },
+    {
+      "id": "skull-kuz-10",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 156 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "EAZA, Striped hyena best practice guidelines, с. 14: формула и череп",
+          "url": "https://media.eaza.net/uploads/202501_Striped_hyena_EAZA_Best_Practice_Guidelines_3bba334908.pdf#page=14"
+        },
+        {
+          "title": "Источник фотографии: Череп сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Hyaenidae/Hyaena_hyaena/lateral/"
+        },
+        {
+          "title": "Источник фотографии: Нёбная сторона",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Hyaenidae/Hyaena_hyaena/ventral/"
+        },
+        {
+          "title": "Источник фотографии: Нижняя челюсть, зубные дуги",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Hyaenidae/Hyaena_hyaena/lower_dorsal/"
+        }
+      ],
+      "new": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 156 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "EAZA, Striped hyena best practice guidelines, с. 14: формула и череп",
+          "url": "https://media.eaza.net/uploads/202501_Striped_hyena_EAZA_Best_Practice_Guidelines_3bba334908.pdf#page=14"
+        },
+        {
+          "title": "Источник фотографии: Череп сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Hyaenidae/Hyaena_hyaena/lateral/"
+        },
+        {
+          "title": "Источник фотографии: Нёбная сторона",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Hyaenidae/Hyaena_hyaena/ventral/"
+        },
+        {
+          "title": "Источник фотографии: Нижняя челюсть, зубные дуги",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Hyaenidae/Hyaena_hyaena/lower_dorsal/"
+        },
+        {
+          "title": "Rieger 1981, первичный видовой очерк: верхний M1/P1 и нижний m1",
+          "url": "https://doi.org/10.2307/41353899"
+        },
+        {
+          "title": "Mills 1982, видовой очерк бурой гиены: сравнительная краниология",
+          "url": "https://www.science.smith.edu/departments/biology/VHAYSSEN/msi/pdf/i0076-3519-194-01-0001.pdf#page=1"
+        }
+      ],
+      "reason": "Сохраняем genus: наличие заметного M1 помогает против Crocuta, однако M1:P1 около границы и разнится на двух перспективах; малый метаконид и крыловидная область не диагностированы.",
+      "recordSha256": "155738aa3bc70c62917960fb54a1d6337e7adcc0e884c4c9e21113f6122b5a88"
+    },
+    {
+      "id": "skull-20",
+      "path": [
+        "explanation"
+      ],
+      "old": "Обычно 42 зуба — формула семейства псовых, а не енотов. В видовом очерке описан дополнительный верхний моляр. Если M3 присутствует с обеих сторон, симметричная формула даёт 44 зуба; основная формула 42, а дополнительная допускается как документированный вариант, не норма для каждого животного. Лицевая часть относительно короткая, краниум массивный; сохранены клыки и хищнические зубы, при этом задние коренные пригодны для раздавливания пищи. Поедает плоды и другие растения, беспозвоночных, амфибий и мелких млекопитающих. Внешнее сходство с енотом не свидетельствует о близком родстве.\nМузейный экземпляр UMMZ 115808 из зоопарка; география происхождения не установлена. После выделения N. viverrinus по этим фотографиям надёжен только род Nyctereutes. Дополнительный M3 указывается только если симметричная формула предполагается, норма — 42.",
+      "new": "Обычно 42 зуба — формула семейства псовых, а не енотов. В видовом очерке описан дополнительный верхний моляр. Если M3 присутствует с обеих сторон, симметричная формула даёт 44 зуба; основная формула 42, а дополнительная допускается как документированный вариант, не норма для каждого животного. Лицевая часть относительно короткая, краниум массивный; сохранены клыки и хищнические зубы, при этом задние коренные пригодны для раздавливания пищи. Поедает плоды и другие растения, беспозвоночных, амфибий и мелких млекопитающих. Внешнее сходство с енотом не свидетельствует о близком родстве.\nМузейный экземпляр UMMZ 115808 из зоопарка; география происхождения не установлена. После выделения N. viverrinus по этим фотографиям надёжен только род Nyctereutes. Дополнительный M3 указывается только если симметричная формула предполагается, норма — 42.\nНа отдельной нижней челюсти обрати внимание на округлый выступ у заднего нижнего края — подугловую лопасть, важную при сравнении с лисицей/собакой. В сочетании с компактной мордой и редуцированными режущими лезвиями она поддерживает Nyctereutes. Но популяционная краниометрия различает материковых и японских енотовидных собак по комплексу измерений, а не только по этой лопасти. У живых животных есть индивидуальная изменчивость дорсовентрального изгиба черепа. Поэтому паспорт зоопарка не заменяет видовой диагноз.",
+      "reason": "Сохраняем genus: сочетание челюстной лопасти и компактного черепа сильное, но один боковой экземпляр неизвестного происхождения не позволяет отличить японский вид.",
+      "recordSha256": "6aa2ba9283d6cb6b6694f4ae807384c5275868d6d7fd050cc434c84244be0a2b"
+    },
+    {
+      "id": "skull-20",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Animal Diversity Web: описание вида",
+          "url": "https://animaldiversity.org/accounts/Nyctereutes_procyonoides/"
+        },
+        {
+          "title": "Университет Ливерпуля: сравнительное исследование черепов хищных",
+          "url": "https://livrepository.liverpool.ac.uk/3039196/2/200719421_Dec2018_Vol2.pdf#page=236"
+        },
+        {
+          "title": "Источник фотографий: Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Nyctereutes_procyonoides/lateral/"
+        },
+        {
+          "title": "Источник фотографий: Нижняя челюсть сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Nyctereutes_procyonoides/lower_lateral/"
+        },
+        {
+          "title": "Mammalian Species: Nyctereutes procyonoides, обычная формула и добавочный верхний моляр",
+          "url": "https://academic.oup.com/mspecies/article-pdf/doi/10.2307/3504213/8070240/358-1.pdf#page=1"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 160 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Mammal Diversity Database: самостоятельный вид Nyctereutes viverrinus",
+          "url": "https://www.mammaldiversity.org/taxon/1005962/"
+        },
+        {
+          "title": "Animal Diversity Web: 42 или 44 зуба в широком историческом понимании вида",
+          "url": "https://animaldiversity.org/accounts/Nyctereutes_procyonoides/"
+        }
+      ],
+      "new": [
+        {
+          "title": "Animal Diversity Web: описание вида",
+          "url": "https://animaldiversity.org/accounts/Nyctereutes_procyonoides/"
+        },
+        {
+          "title": "Университет Ливерпуля: сравнительное исследование черепов хищных",
+          "url": "https://livrepository.liverpool.ac.uk/3039196/2/200719421_Dec2018_Vol2.pdf#page=236"
+        },
+        {
+          "title": "Источник фотографий: Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Nyctereutes_procyonoides/lateral/"
+        },
+        {
+          "title": "Источник фотографий: Нижняя челюсть сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Canidae/Nyctereutes_procyonoides/lower_lateral/"
+        },
+        {
+          "title": "Mammalian Species: Nyctereutes procyonoides, обычная формула и добавочный верхний моляр",
+          "url": "https://academic.oup.com/mspecies/article-pdf/doi/10.2307/3504213/8070240/358-1.pdf#page=1"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 160 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Mammal Diversity Database: самостоятельный вид Nyctereutes viverrinus",
+          "url": "https://www.mammaldiversity.org/taxon/1005962/"
+        },
+        {
+          "title": "Animal Diversity Web: 42 или 44 зуба в широком историческом понимании вида",
+          "url": "https://animaldiversity.org/accounts/Nyctereutes_procyonoides/"
+        },
+        {
+          "title": "UT DigiMorph: диагностическая подугловая лопасть Nyctereutes",
+          "url": "https://digimorph.ctlab.geo.utexas.edu/specimens/Nyctereutes_procyonoides/male/"
+        },
+        {
+          "title": "Первичная краниометрия российских, китайских, корейских и японских выборок Nyctereutes",
+          "url": "https://doi.org/10.1111/bij.12629"
+        },
+        {
+          "title": "Исследование морфологической изменчивости черепов и нижнего хищнического зуба",
+          "url": "https://doi.org/10.2108/zsj.30.205"
+        }
+      ],
+      "reason": "Сохраняем genus: сочетание челюстной лопасти и компактного черепа сильное, но один боковой экземпляр неизвестного происхождения не позволяет отличить японский вид.",
+      "recordSha256": "6aa2ba9283d6cb6b6694f4ae807384c5275868d6d7fd050cc434c84244be0a2b"
+    },
+    {
+      "id": "skull-40",
+      "path": [
+        "explanation"
+      ],
+      "old": "44 постоянных зубов. Полный зубной ряд: клыки могут образовывать бивни, особенно у самцов; бугорчатые коренные приспособлены к дроблению разнообразной пищи. В отличие от жвачных, кабан сохраняет верхние резцы. Это всеядное копытное.\nНа фотографии не видна вся зубная дуга. Требуется указать типичную формулу взрослого животного по памяти; подсчёт всех зубов по этому ракурсу невозможен.",
+      "new": "44 постоянных зубов. Полный зубной ряд: клыки могут образовывать бивни, особенно у самцов; бугорчатые коренные приспособлены к дроблению разнообразной пищи. В отличие от жвачных, кабан сохраняет верхние резцы. Это всеядное копытное.\nНа фотографии не видна вся зубная дуга. Требуется указать типичную формулу взрослого животного по памяти; подсчёт всех зубов по этому ракурсу невозможен.\nФронтальный вид хорошо демонстрирует удлинённый рострум и выступающие по сторонам носового отдела клыки, но не жевательные поверхности. Разные виды Sus отличаются, в частности, формой поперечного сечения мужского нижнего клыка у альвеолы. Такие признаки нельзя проверить по целому черепу спереди. Сходная полная формула 44 встречается у других свинообразных; статус дикого или домашнего животного одного вида тоже не определяем по этому кадру.",
+      "reason": "Сохраняем genus: фото даёт морфотип свиньи; различия внутри Sus требуют формы поперечника нижнего клыка, зубных рядов и краниометрии, отсутствующих в кадре.",
+      "recordSha256": "76fe52fd6216edc45f9b7712d22558ec929a3e04878cc517b9aa6b0b4ad05487"
+    },
+    {
+      "id": "skull-40",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Sus_scrofa/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        },
+        {
+          "title": "Источник фотографии: Сверху и спереди",
+          "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 170 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        }
+      ],
+      "new": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Sus_scrofa/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        },
+        {
+          "title": "Источник фотографии: Сверху и спереди",
+          "url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_01_MWNH_404d.jpg"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 170 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://www.msdvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals"
+        },
+        {
+          "title": "Первичная сравнительная краниодентальная морфология Sus, включая 7 ныне живущих Suinae",
+          "url": "https://doi.org/10.1002/jmor.70057"
+        },
+        {
+          "title": "Genov 2004: сравнительная краниометрия и вариативность формы черепа подрода Sus",
+          "url": "https://www.researchgate.net/publication/28203118_Craniometric_characteristics_of_the_subgenus_Sus_Linnaeus_1758_and_a_systematic_conclusion"
+        }
+      ],
+      "reason": "Сохраняем genus: фото даёт морфотип свиньи; различия внутри Sus требуют формы поперечника нижнего клыка, зубных рядов и краниометрии, отсутствующих в кадре.",
+      "recordSha256": "76fe52fd6216edc45f9b7712d22558ec929a3e04878cc517b9aa6b0b4ad05487"
+    },
+    {
+      "id": "skull-16",
+      "path": [
+        "explanation"
+      ],
+      "old": "28 зубов. Короткий рострум и широко разнесённые скуловые дуги, мощные клыки, очень короткий ряд щёчных зубов. У рыси обычно два верхних премоляра, в отличие от трёх у домашней кошки; это важное различие в формуле. Режущие P4 и M1 обеспечивают питание животной пищей. По одному ракурсу определять близкие виды без сравнительной базы сложно; «кошачьи» также принимается. Описаны редкие добавочные зубы и индивидуальная вариативность; в задании требуется типичная взрослая формула.\nЧереп MSU Museum 34837 показан сверху и снизу; нижняя челюсть не представлена, часть зубов может быть утрачена. Вводится нормативная формула 28, а не количество сохранившихся зубов. Род Lynx принимается.",
+      "new": "28 зубов. Короткий рострум и широко разнесённые скуловые дуги, мощные клыки, очень короткий ряд щёчных зубов. У рыси обычно два верхних премоляра, в отличие от трёх у домашней кошки; это важное различие в формуле. Режущие P4 и M1 обеспечивают питание животной пищей. По одному ракурсу определять близкие виды без сравнительной базы сложно; «кошачьи» также принимается. Описаны редкие добавочные зубы и индивидуальная вариативность; в задании требуется типичная взрослая формула.\nЧереп MSU Museum 34837 показан сверху и снизу; нижняя челюсть не представлена, часть зубов может быть утрачена. Вводится нормативная формула 28, а не количество сохранившихся зубов. Род Lynx принимается.\nШирокая морда, лоб и скуловая область действительно поддерживают типичный Lynx, но сравнительное исследование показывает тот же комплекс у евразийской, пиренейской и канадской рысей. У североамериканских видов дополнительно используют ширину пресфеноида, взаимное положение отверстий основания черепа и длину хищнического зуба; даже эти признаки не заменяют полного сравнительного ключа. На фото одна скуловая дуга обломана и нет нижней челюсти. Отличай число, видимое на препарате, от нормативных 28 зубов.",
+      "reason": "Сохраняем genus: массивный широкий лоб/морда и редукция P2 полезны, но не разделяют всех живых Lynx.",
+      "recordSha256": "d3683b3a825135908fc846b4446bfb9573bdb656f8785a256b290f2ab33780ba"
+    },
+    {
+      "id": "skull-16",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Animal Diversity Web: описание вида",
+          "url": "https://animaldiversity.org/accounts/Lynx_lynx/"
+        },
+        {
+          "title": "Музейное исследование зубов рыси",
+          "url": "https://www.pms-lj.si/app/uploads/2022/11/Scopolia_95_komplet_kot_v_tisku.pdf#page=102"
+        },
+        {
+          "title": "Источник фотографий: Снизу (верхний зубной ряд)",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Felidae/Lynx_lynx/ventral5460/"
+        },
+        {
+          "title": "Источник фотографий: Сверху",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Felidae/Lynx_lynx/dorsal5459/"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 161 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка нормативной зубной формулы / морфологии",
+          "url": "https://link.springer.com/article/10.1007/s10344-018-1198-6"
+        }
+      ],
+      "new": [
+        {
+          "title": "Animal Diversity Web: описание вида",
+          "url": "https://animaldiversity.org/accounts/Lynx_lynx/"
+        },
+        {
+          "title": "Музейное исследование зубов рыси",
+          "url": "https://www.pms-lj.si/app/uploads/2022/11/Scopolia_95_komplet_kot_v_tisku.pdf#page=102"
+        },
+        {
+          "title": "Источник фотографий: Снизу (верхний зубной ряд)",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Felidae/Lynx_lynx/ventral5460/"
+        },
+        {
+          "title": "Источник фотографий: Сверху",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Felidae/Lynx_lynx/dorsal5459/"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 161 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка нормативной зубной формулы / морфологии",
+          "url": "https://link.springer.com/article/10.1007/s10344-018-1198-6"
+        },
+        {
+          "title": "Сравнительная первичная краниология живых и ископаемых Lynx (2022), Fig.7",
+          "url": "https://academic.oup.com/biolinnean/article/136/4/536/6596635"
+        },
+        {
+          "title": "Mammalian Species Lynx canadensis: морфометрия и базикраниальные отверстия сравнительно с L. rufus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149466/"
+        }
+      ],
+      "reason": "Сохраняем genus: массивный широкий лоб/морда и редукция P2 полезны, но не разделяют всех живых Lynx.",
+      "recordSha256": "d3683b3a825135908fc846b4446bfb9573bdb656f8785a256b290f2ab33780ba"
+    },
+    {
+      "id": "skull-06",
+      "path": [
+        "explanation"
+      ],
+      "old": "Полная анатомическая формула — 42 зуба. Передние небольшие премоляры могут не развиваться или выпадать, поэтому у реального экземпляра их меньше. Массивная морда, широкие скуловые дуги, мощные клыки сочетаются с широкими бугорчатыми молярами, которые помогают перетирать растительные корма наряду с животными. Принимаются симметричные формулы с редукцией передних премоляров.\nUMMZ 75500, Аляска. Нормативная полная формула 42; передние премоляры могут отсутствовать, в том числе асимметрично. Старый тренажёр допускает симметричные сокращения, но каждый такой набор не утверждается как частотный или подтверждённый для данного фото. Род Ursus принимается.",
+      "new": "Полная анатомическая формула — 42 зуба. Передние небольшие премоляры могут не развиваться или выпадать, поэтому у реального экземпляра их меньше. Массивная морда, широкие скуловые дуги, мощные клыки сочетаются с широкими бугорчатыми молярами, которые помогают перетирать растительные корма наряду с животными. Принимаются симметричные формулы с редукцией передних премоляров.\nUMMZ 75500, Аляска. Нормативная полная формула 42; передние премоляры могут отсутствовать, в том числе асимметрично. Старый тренажёр допускает симметричные сокращения, но каждый такой набор не утверждается как частотный или подтверждённый для данного фото. Род Ursus принимается.\nСравни с белым медведем: здесь заметнее носолобная впадина, объёмная мозговая область и выраженная задняя жевательная площадка верхнего M2. В видовом очерке диагностическая длина верхнего M2 бурого медведя больше 31 мм, но рулетка в кадре не лежит в плоскости коронки. Современная работа Гимранова выделяет шесть особенно полезных признаков M2, включая сложный гребнебугорковый рельеф, развитый внутренний цингулюм и талон; тонкие детали на данном фото сглажены и не подтверждены. Поэтому не повышаем ранг по одной выпуклости профиля или приблизительной длине зуба.",
+      "reason": "Сохраняем genus: сильный морфотип бурого медведя, но фотография не подтверждает одновременно измеряемую длину M2, нижний m1 и шесть микроморфотипов.",
+      "recordSha256": "87985378de148f4ab6311abb823a947383451cf72b8c002957e959e5b10684b1"
+    },
+    {
+      "id": "skull-06",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Animal Diversity Web: описание вида",
+          "url": "https://animaldiversity.org/accounts/Ursus_arctos/"
+        },
+        {
+          "title": "Исследование зубной системы бурого медведя",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021997517301366"
+        },
+        {
+          "title": "Источник фотографий: Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_arctos/lateral/"
+        },
+        {
+          "title": "Источник фотографий: Снизу (верхний зубной ряд)",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_arctos/ventral/"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 156 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка нормативной зубной формулы / морфологии",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021997517301366"
+        }
+      ],
+      "new": [
+        {
+          "title": "Animal Diversity Web: описание вида",
+          "url": "https://animaldiversity.org/accounts/Ursus_arctos/"
+        },
+        {
+          "title": "Исследование зубной системы бурого медведя",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021997517301366"
+        },
+        {
+          "title": "Источник фотографий: Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_arctos/lateral/"
+        },
+        {
+          "title": "Источник фотографий: Снизу (верхний зубной ряд)",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_arctos/ventral/"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 156 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка нормативной зубной формулы / морфологии",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021997517301366"
+        },
+        {
+          "title": "Mammalian Species 439: вогнутый профиль и краниодентальные различия",
+          "url": "https://doi.org/10.2307/3504138"
+        },
+        {
+          "title": "Гимранов 2024: первичный анализ 732 бурых медведей и белых медведей, 9 признаков M2",
+          "url": "https://journals.rcsi.science/0044-5134/article/view/273129"
+        }
+      ],
+      "reason": "Сохраняем genus: сильный морфотип бурого медведя, но фотография не подтверждает одновременно измеряемую длину M2, нижний m1 и шесть микроморфотипов.",
+      "recordSha256": "87985378de148f4ab6311abb823a947383451cf72b8c002957e959e5b10684b1"
+    },
+    {
+      "id": "skull-55",
+      "path": [
+        "explanation"
+      ],
+      "old": "42 постоянных зубов. Полная формула 42 зуба, но передние премоляры часто отсутствуют. Череп относительно вытянут, жевательная площадь коренных уменьшена по сравнению с более всеядным бурым медведем. Хищнические зубы белого медведя при этом не имеют типичных хорошо развитых режущих лезвий других гиперплотоядных. Белый медведь преимущественно охотится на тюленей.\nБелый медведь имеет низкий вытянутый череп. Полная формула 42, рудиментарные премоляры нередко отсутствуют асимметрично. Старый ключ допускает несколько упрощённых симметричных формул, но фотография не доказывает каждый вариант.",
+      "new": "42 постоянных зубов. Полная формула 42 зуба, но передние премоляры часто отсутствуют. Череп относительно вытянут, жевательная площадь коренных уменьшена по сравнению с более всеядным бурым медведем. Хищнические зубы белого медведя при этом не имеют типичных хорошо развитых режущих лезвий других гиперплотоядных. Белый медведь преимущественно охотится на тюленей.\nБелый медведь имеет низкий вытянутый череп. Полная формула 42, рудиментарные премоляры нередко отсутствуют асимметрично. Старый ключ допускает несколько упрощённых симметричных формул, но фотография не доказывает каждый вариант.\nВ профиль видна характерная для белого медведя более длинная и низкая голова по сравнению с бурым. В сравнительном ключе полезно также отношение суммарной длины M1+M2 к ширине нёба; у белого она меньше ширины. Российская работа 2024 года подтверждает упрощение бугорков и редукцию талона M2. Но нёбного кадра здесь нет, а череп и нижняя челюсть показаны отдельно, поэтому эти критерии не измеряем и не повышаем ранг. Редукция задней жевательной площадки не означает превращения всех коренных в режущие лезвия.",
+      "reason": "Сохраняем genus: для строгого отделения полезен сравнительный размер верхних M1+M2 к ширине нёба или морфотипы M2, а верхняя окклюзионная поверхность не показана.",
+      "recordSha256": "bcf003ac4ce93e12f1bc2f5d74a2b3ccc145f2d8cc0b35210525851017471915"
+    },
+    {
+      "id": "skull-55",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ursus_maritimus/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://animaldiversity.org/accounts/Ursus_maritimus/"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_maritimus/lateral/"
+        },
+        {
+          "title": "Источник фотографии: Нижняя челюсть сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_maritimus/lower_lateral/"
+        },
+        {
+          "title": "Winer et al. Dental and Temporomandibular Joint Pathology of the Polar Bear",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021997516300937"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 155 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27481648/"
+        },
+        {
+          "title": "Сравнительное исследование плоского черепа Ursus maritimus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10676883/"
+        },
+        {
+          "title": "Winer et al., полный текст",
+          "url": "https://web.corral.tacc.utexas.edu/UAF/arctos/mediaUploads2018/kkmills/Winer_et_al_2016_Dental_pathologies_in_polar_bears.pdf"
+        }
+      ],
+      "new": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ursus_maritimus/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://animaldiversity.org/accounts/Ursus_maritimus/"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_maritimus/lateral/"
+        },
+        {
+          "title": "Источник фотографии: Нижняя челюсть сбоку",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Carnivora/Ursidae/Ursus_maritimus/lower_lateral/"
+        },
+        {
+          "title": "Winer et al. Dental and Temporomandibular Joint Pathology of the Polar Bear",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021997516300937"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 155 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27481648/"
+        },
+        {
+          "title": "Сравнительное исследование плоского черепа Ursus maritimus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10676883/"
+        },
+        {
+          "title": "Winer et al., полный текст",
+          "url": "https://web.corral.tacc.utexas.edu/UAF/arctos/mediaUploads2018/kkmills/Winer_et_al_2016_Dental_pathologies_in_polar_bears.pdf"
+        },
+        {
+          "title": "Sasaki et al. 2000, первичная сравнительная анатомия белого и бурого медведей",
+          "url": "https://doi.org/10.1292/jvms.62.7"
+        },
+        {
+          "title": "Mammalian Species 647: в том числе сравнительное отношение верхних моляров к ширине нёба",
+          "url": "https://doi.org/10.2307/0.647.1"
+        },
+        {
+          "title": "Гимранов 2024: морфотипы верхнего M2",
+          "url": "https://journals.rcsi.science/0044-5134/article/view/273129"
+        }
+      ],
+      "reason": "Сохраняем genus: для строгого отделения полезен сравнительный размер верхних M1+M2 к ширине нёба или морфотипы M2, а верхняя окклюзионная поверхность не показана.",
+      "recordSha256": "bcf003ac4ce93e12f1bc2f5d74a2b3ccc145f2d8cc0b35210525851017471915"
+    },
+    {
+      "id": "skull-44",
+      "path": [
+        "explanation"
+      ],
+      "old": "32 постоянных зубов. Массивный череп полорогих, широкая лобная часть, развитый жевательный аппарат. Как у других жвачных, нет верхних резцов и клыков, но нижний резцевидный клык входит в передний ряд. Стачивающиеся коренные перетирают траву.\nВ современной Mammal Diversity Database зубр Bos bonasus, традиционное сочетание Bison bonasus по-прежнему узнаваемо. Принимаются оба полных биномина; голое Bos не специфично для зубра.",
+      "new": "32 постоянных зубов. Массивный череп полорогих, широкая лобная часть, развитый жевательный аппарат. Как у других жвачных, нет верхних резцов и клыков, но нижний резцевидный клык входит в передний ряд. Стачивающиеся коренные перетирают траву.\nВ современной Mammal Diversity Database зубр Bos bonasus, традиционное сочетание Bison bonasus по-прежнему узнаваемо. Принимаются оба полных биномина; голое Bos не специфично для зубра.\nВ отличие от многих домашних коров, у бизонов заднероговой участок черепа относительно заметен позади роговых оснований; у Bos в традиционном узком смысле он сильнее редуцирован, и угол между затылочной и лобной поверхностями острее. Здесь это полезная сравнительная подсказка. Но наружные роговые чехлы закрывают костные стержни, а фронтального и затылочного видов нет, так что точные пропорции нельзя использовать для различения европейского и американского бизонов. В норме 32 зуба, эта формула общая многим полорогим.",
+      "reason": "Сохраняем genus традиционного Bison: форма заднерогового отдела помогает отличить от коров, но для разграничения двух современных бизонов нужны полный фронтальный/затылочный вид и морфометрия.",
+      "recordSha256": "98d5772d015e89c43e34046763168ab8725110b6a31243f2ebaa55789279abcc"
+    },
+    {
+      "id": "skull-44",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Bison_bonasus/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://animaldiversity.org/accounts/Bovidae/"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://commons.wikimedia.org/wiki/File:Bison_bonasus_02_MWNH_1527.jpg"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 177 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://www.mammaldiversity.org/taxon/1006257/"
+        }
+      ],
+      "new": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Bison_bonasus/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://animaldiversity.org/accounts/Bovidae/"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://commons.wikimedia.org/wiki/File:Bison_bonasus_02_MWNH_1527.jpg"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 177 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://www.mammaldiversity.org/taxon/1006257/"
+        },
+        {
+          "title": "Первичное исследование сравнительной остеологии зубра, форма заднерогового отдела относительно Bos",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7981210/"
+        },
+        {
+          "title": "Первичная 3D-морфометрия черепов зубра и других Bovidae, индивидуальная изменчивость",
+          "url": "https://doi.org/10.1038/s41598-025-85654-3"
+        }
+      ],
+      "reason": "Сохраняем genus традиционного Bison: форма заднерогового отдела помогает отличить от коров, но для разграничения двух современных бизонов нужны полный фронтальный/затылочный вид и морфометрия.",
+      "recordSha256": "98d5772d015e89c43e34046763168ab8725110b6a31243f2ebaa55789279abcc"
+    },
+    {
+      "id": "skull-33",
+      "path": [
+        "explanation"
+      ],
+      "old": "20 постоянных зубов. Массивный череп, чрезвычайно крупные резцы с окрашенной эмалью, широкие скуловые дуги. Один премоляр и три моляра на половину каждой челюсти. Резцы обрабатывают древесину, щёчные зубы измельчают кору и растительный корм.\nЕвразийский и канадский бобры имеют одинаковую типичную формулу; для вида требуются сравнительные измерения и дополнительные ракурсы.",
+      "new": "20 постоянных зубов. Массивный череп, чрезвычайно крупные резцы с окрашенной эмалью, широкие скуловые дуги. Один премоляр и три моляра на половину каждой челюсти. Резцы обрабатывают древесину, щёчные зубы измельчают кору и растительный корм.\nЕвразийский и канадский бобры имеют одинаковую типичную формулу; для вида требуются сравнительные измерения и дополнительные ракурсы.\nОранжевые резцы и четыре щёчных зуба помогают отличать бобра от ондатры, у которой три. Но канадский бобр встречается как интродуцент в том числе на северо-западе России и имеет ту же формулу. Исследование двух видов проверило 20 предложенных признаков; для видовой диагностики особенно полезны задние границы носовых костей, форма носового отверстия, углубление между слуховыми барабанами и строение сосцевидной области. Эти поверхности в единственном боковом кадре не показаны полностью, поэтому вид не определяется строго.",
+      "reason": "Сохраняем genus: полная формула 20 является родовой/не уникальна; четыре проверенных краниальных признака для двух бобров в данном ракурсе отсутствуют.",
+      "recordSha256": "339dd7d760b389fbd8b8b1aa91481d0508f4487fafbf965659d83e1aab924c9f"
+    },
+    {
+      "id": "skull-33",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://animaldiversity.org/accounts/Castoridae/"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://commons.wikimedia.org/wiki/File:Castor_fiber_02_MWNH_1717.jpg"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 76 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://animaldiversity.org/accounts/Castoridae/"
+        }
+      ],
+      "new": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://animaldiversity.org/accounts/Castoridae/"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://commons.wikimedia.org/wiki/File:Castor_fiber_02_MWNH_1717.jpg"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 76 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://animaldiversity.org/accounts/Castoridae/"
+        },
+        {
+          "title": "Сравнение черепов евразийского и канадского бобров, интродуцированных на северо-западе России (2009)",
+          "url": "https://www.researchgate.net/publication/297772939_Differences_in_the_skull_structure_of_European_Castor_fiber_and_Canadian_Castor_canadensis_beavers_introduced_in_the_Russian_North-West"
+        },
+        {
+          "title": "Первичная сравнительная краниология Castor, Fig. сопоставления C. canadensis и C. fiber",
+          "url": "https://palaeo-electronica.org/content/2023/3946-fossil-beaver-morphology-figures"
+        }
+      ],
+      "reason": "Сохраняем genus: полная формула 20 является родовой/не уникальна; четыре проверенных краниальных признака для двух бобров в данном ракурсе отсутствуют.",
+      "recordSha256": "339dd7d760b389fbd8b8b1aa91481d0508f4487fafbf965659d83e1aab924c9f"
+    },
+    {
+      "id": "skull-kuz-11",
+      "path": [
+        "explanation"
+      ],
+      "old": "Экземпляр UMMZ 122384 из Хузестана, Иран. Видна очень массивная лицевая область, большое подглазничное отверстие (у гистрикоморфных грызунов через него проходит часть жевательной мускулатуры), длинные резцы и четыре щёчных зуба в каждом квадранте. Это один премоляр и три моляра; всего 20 зубов. В основном кормится корнями, плодами, клубнями и другими частями растений. Род Hystrix достаточен: черепа разных дикобразов сходны. Кузнецов применял имя H. leucura, ныне синоним H. indica.",
+      "new": "Экземпляр UMMZ 122384 из Хузестана, Иран. Видна очень массивная лицевая область, большое подглазничное отверстие (у гистрикоморфных грызунов через него проходит часть жевательной мускулатуры), длинные резцы и четыре щёчных зуба в каждом квадранте. Это один премоляр и три моляра; всего 20 зубов. В основном кормится корнями, плодами, клубнями и другими частями растений. Род Hystrix достаточен: черепа разных дикобразов сходны. Кузнецов применял имя H. leucura, ныне синоним H. indica.\nНа боковом ракурсе видно огромную полость перед глазницей, через которую у гистрикоморфных грызунов проходит часть жевательной мышцы, и высокий вздутый носолобный свод. На двух зубных дугах по четыре щёчных зуба со складчатой эмалью. Сравнение индийского и североафриканского дикобразов использует кондилобазальную длину, длину носовых и лобных костей и другие размеры, изменчивые внутри вида. Здесь нет строго дорсального ракурса швов, а передний край частично повреждён. Поэтому коллекционный Иран подтверждает эталон, но не добавляет фотографически доказанный вид.",
+      "reason": "Сохраняем genus: характерный морфотип Hystrix, но возрастное/географическое перекрытие пропорций и отсутствие полного носолобного вида не позволяют строго разделять близких дикобразов.",
+      "recordSha256": "7eb92917b7e56397b8eff152571316ef085470a7e3becae6100dfa5ce6a1b758"
+    },
+    {
+      "id": "skull-kuz-11",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 76 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Первичное морфометрическое исследование Hystrix indica в Турции; зубная формула",
+          "url": "https://scialert.net/fulltext/?doi=pjbs.2008.315.317"
+        },
+        {
+          "title": "Mammal Diversity Database: синонимия Hystrix",
+          "url": "https://www.mammaldiversity.org/taxon/1001287/"
+        },
+        {
+          "title": "Источник фотографии: Череп сбоку, масштаб",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lateral6337/"
+        },
+        {
+          "title": "Источник фотографии: Верхняя зубная дуга, масштаб",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/ventral6338/"
+        },
+        {
+          "title": "Источник фотографии: Нижняя зубная дуга, масштаб",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lower_dorsal6341/"
+        }
+      ],
+      "new": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 76 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Первичное морфометрическое исследование Hystrix indica в Турции; зубная формула",
+          "url": "https://scialert.net/fulltext/?doi=pjbs.2008.315.317"
+        },
+        {
+          "title": "Mammal Diversity Database: синонимия Hystrix",
+          "url": "https://www.mammaldiversity.org/taxon/1001287/"
+        },
+        {
+          "title": "Источник фотографии: Череп сбоку, масштаб",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lateral6337/"
+        },
+        {
+          "title": "Источник фотографии: Верхняя зубная дуга, масштаб",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/ventral6338/"
+        },
+        {
+          "title": "Источник фотографии: Нижняя зубная дуга, масштаб",
+          "url": "https://animaldiversity.org/collections/contributors/phil_myers/ADW_mammals/specimens/Rodentia/Hystricidae/Hystrix_indica/lower_dorsal6341/"
+        },
+        {
+          "title": "Angelici et al. 2003: первичная географическая краниометрия 46 взрослых H. cristata",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1616504704700683"
+        }
+      ],
+      "reason": "Сохраняем genus: характерный морфотип Hystrix, но возрастное/географическое перекрытие пропорций и отсутствие полного носолобного вида не позволяют строго разделять близких дикобразов.",
+      "recordSha256": "7eb92917b7e56397b8eff152571316ef085470a7e3becae6100dfa5ce6a1b758"
+    },
+    {
+      "id": "skull-kuz-27",
+      "path": [
+        "explanation"
+      ],
+      "old": "Naturalis RMNH.MAM.51691.a, взрослая самка из Нидерландов. Обратите внимание на широкий верхний M1 за хищнической парой и четыре премоляра на стороне: 38 зубов. По Кузнецову каменную и лесную куниц различают в том числе по форме внутренней стороны третьего верхнего премоляра и строению слуховых барабанов, но одна формула не отличает их. Каменная куница — оппортунистический всеядный зверь с выраженной долей сезонных плодов и ягод наряду с животной добычей. Принимается род Martes; рацион объясняется для эталонного вида.",
+      "new": "Naturalis RMNH.MAM.51691.a, взрослая самка из Нидерландов. Обратите внимание на широкий верхний M1 за хищнической парой и четыре премоляра на стороне: 38 зубов. По Кузнецову каменную и лесную куниц различают в том числе по форме внутренней стороны третьего верхнего премоляра и строению слуховых барабанов, но одна формула не отличает их. Каменная куница — оппортунистический всеядный зверь с выраженной долей сезонных плодов и ягод наряду с животной добычей. Принимается род Martes; рацион объясняется для эталонного вида.\nНа нёбном фото внутренний край P3 кажется плавно выпуклым. В выборке Steiner такой тип отмечен у 98,4% каменных и 5,6% лесных куниц, то есть это сильный, но не уникальный признак. Более надёжна комбинация формы костного слухового прохода (длинный передний край и выраженный почти прямой угол) и посторбитального сужения; в этом нёбном кадре точная граница прохода затенена, дорсального вида нет. Выступ заднего края нёба имеет полное перекрытие между видами, несмотря на разницу средних, и не подходит как единственный критерий. Норматив 38 и рацион остаются за эталоном, а оценка до рода честнее строгого вида.",
+      "reason": "Сохраняем genus: вид вероятен, однако выпуклый P3 не исключает лесную куницу, а два наиболее надёжных признака нельзя уверенно оценить в этих кадрах.",
+      "recordSha256": "b9827abb776b4ec139adab49f36bf5093962a03f142ab86648ee93ca4ad78532"
+    },
+    {
+      "id": "skull-kuz-27",
+      "path": [
+        "sources"
+      ],
+      "old": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 148 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Музей естественных наук Барселоны: череп и формула 38, всеядность",
+          "url": "https://www.bioexplora.cat/en/osteologic-atlas/mzb_2008-0186/880"
+        },
+        {
+          "title": "Сравнительное исследование трофики лесной и каменной куниц",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2305240/"
+        },
+        {
+          "title": "Источник фотографии: Череп с нижней челюстью сбоку, шкала",
+          "url": "https://www.gbif.org/occurrence/2432539138"
+        },
+        {
+          "title": "Источник фотографии: Верхняя и нижняя зубные дуги, шкала",
+          "url": "https://www.gbif.org/occurrence/2432539138"
+        }
+      ],
+      "new": [
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 148 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Музей естественных наук Барселоны: череп и формула 38, всеядность",
+          "url": "https://www.bioexplora.cat/en/osteologic-atlas/mzb_2008-0186/880"
+        },
+        {
+          "title": "Сравнительное исследование трофики лесной и каменной куниц",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2305240/"
+        },
+        {
+          "title": "Источник фотографии: Череп с нижней челюстью сбоку, шкала",
+          "url": "https://www.gbif.org/occurrence/2432539138"
+        },
+        {
+          "title": "Источник фотографии: Верхняя и нижняя зубные дуги, шкала",
+          "url": "https://www.gbif.org/occurrence/2432539138"
+        },
+        {
+          "title": "Steiner & Steiner 1986: 498 черепов; табл. 10–11 и рис. 1 по P3/костному слуховому проходу",
+          "url": "https://verlag.nhm-wien.ac.at/pdfs/088B089B_267280_Steiner.pdf#page=10"
+        }
+      ],
+      "reason": "Сохраняем genus: вид вероятен, однако выпуклый P3 не исключает лесную куницу, а два наиболее надёжных признака нельзя уверенно оценить в этих кадрах.",
+      "recordSha256": "b9827abb776b4ec139adab49f36bf5093962a03f142ab86648ee93ca4ad78532"
+    }
+  ],
+  "coveragePatches": [
+    {
+      "stationId": "skull-kuz-10",
+      "old": {
+        "stationId": "skull-kuz-10",
+        "historicalName": "Hyaena hyaena",
+        "modernName": "Hyaena hyaena",
+        "page": 156,
+        "status": "genus-only"
+      },
+      "new": {
+        "stationId": "skull-kuz-10",
+        "historicalName": "Hyaena hyaena",
+        "modernName": "Hyaena hyaena",
+        "page": 156,
+        "status": "genus-only",
+        "reviewNote": "Wave39: три ракурса показывают мощный зубной аппарат; сравнительные признаки M1:P1 и метаконида не проверяются однозначно, вид не повышен."
+      },
+      "reason": "Сохраняем genus: наличие заметного M1 помогает против Crocuta, однако M1:P1 около границы и разнится на двух перспективах; малый метаконид и крыловидная область не диагностированы."
+    },
+    {
+      "stationId": "skull-20",
+      "old": {
+        "stationId": "skull-20",
+        "modernName": "Nyctereutes procyonoides",
+        "status": "genus-only",
+        "historicalName": "Nyctereutes procyonoides",
+        "page": 160,
+        "reviewNote": "Род Nyctereutes; историческая N. procyonoides sensu lato включает ныне выделяемую N. viverrinus."
+      },
+      "new": {
+        "stationId": "skull-20",
+        "modernName": "Nyctereutes procyonoides",
+        "status": "genus-only",
+        "historicalName": "Nyctereutes procyonoides",
+        "page": 160,
+        "reviewNote": "Wave39: подугловая лопасть нижней челюсти помогает против лисиц и собак; для материкового и японского видов нужны многомерные измерения."
+      },
+      "reason": "Сохраняем genus: сочетание челюстной лопасти и компактного черепа сильное, но один боковой экземпляр неизвестного происхождения не позволяет отличить японский вид."
+    },
+    {
+      "stationId": "skull-40",
+      "old": {
+        "stationId": "skull-40",
+        "modernName": "Sus scrofa",
+        "status": "genus-only",
+        "historicalName": "Sus scrofa",
+        "page": 170,
+        "reviewNote": "Род Sus / свинья."
+      },
+      "new": {
+        "stationId": "skull-40",
+        "modernName": "Sus scrofa",
+        "status": "genus-only",
+        "historicalName": "Sus scrofa",
+        "page": 170,
+        "reviewNote": "Wave39: различия по scrofic/ verrucosic типу нижнего клыка требуют его поперечника и бокового/нёбного вида; по косому переднему ракурсу строгий вид не засчитывается."
+      },
+      "reason": "Сохраняем genus: фото даёт морфотип свиньи; различия внутри Sus требуют формы поперечника нижнего клыка, зубных рядов и краниометрии, отсутствующих в кадре."
+    },
+    {
+      "stationId": "skull-16",
+      "old": {
+        "stationId": "skull-16",
+        "modernName": "Lynx lynx",
+        "status": "genus-only",
+        "historicalName": "Felis lynx",
+        "page": 161,
+        "reviewNote": "Род Lynx, который распознаётся по 28 зубам и форме черепа; прежний «кошачьи» сохраняется, строгого вида нет."
+      },
+      "new": {
+        "stationId": "skull-16",
+        "modernName": "Lynx lynx",
+        "status": "genus-only",
+        "historicalName": "Felis lynx",
+        "page": 161,
+        "reviewNote": "Wave39: широкий краниум общий L. lynx, L. pardinus и L. canadensis; повреждённая дуга и отсутствие нижнего ракурса не дают точного вида."
+      },
+      "reason": "Сохраняем genus: массивный широкий лоб/морда и редукция P2 полезны, но не разделяют всех живых Lynx."
+    },
+    {
+      "stationId": "skull-06",
+      "old": {
+        "stationId": "skull-06",
+        "modernName": "Ursus arctos",
+        "status": "genus-only",
+        "historicalName": "Ursus arctos",
+        "page": 156,
+        "reviewNote": "Род Ursus, не строгий вид; старое широкое название медведь оставлено."
+      },
+      "new": {
+        "stationId": "skull-06",
+        "modernName": "Ursus arctos",
+        "status": "genus-only",
+        "historicalName": "Ursus arctos",
+        "page": 156,
+        "reviewNote": "Wave39: вогнутый носолобный профиль и длинный M2 поддерживают бурого медведя; порог длины и тонкие бугорки не измерены надёжно."
+      },
+      "reason": "Сохраняем genus: сильный морфотип бурого медведя, но фотография не подтверждает одновременно измеряемую длину M2, нижний m1 и шесть микроморфотипов."
+    },
+    {
+      "stationId": "skull-55",
+      "old": {
+        "stationId": "skull-55",
+        "modernName": "Ursus maritimus",
+        "status": "genus-only",
+        "historicalName": "Ursus maritimus",
+        "page": 155,
+        "reviewNote": "Ursus, музейный белый медведь; по форме весьма вероятен вид."
+      },
+      "new": {
+        "stationId": "skull-55",
+        "modernName": "Ursus maritimus",
+        "status": "genus-only",
+        "historicalName": "Ursus maritimus",
+        "page": 155,
+        "reviewNote": "Wave39: низкий череп и менее выраженная жевательная площадка помогают; сравнительный M2 и отношение M1+M2/ширина нёба недоступны на профиле."
+      },
+      "reason": "Сохраняем genus: для строгого отделения полезен сравнительный размер верхних M1+M2 к ширине нёба или морфотипы M2, а верхняя окклюзионная поверхность не показана."
+    },
+    {
+      "stationId": "skull-44",
+      "old": {
+        "stationId": "skull-44",
+        "modernName": "Bison bonasus",
+        "status": "genus-only",
+        "historicalName": "Bison bonasus",
+        "page": 177,
+        "reviewNote": "Традиционная группа Bison; современное имя Bos bonasus, не всякий Bos.",
+        "acceptedTaxon": {
+          "checklist": "Mammal Diversity Database",
+          "scientificName": "Bos bonasus"
+        }
+      },
+      "new": {
+        "stationId": "skull-44",
+        "modernName": "Bison bonasus",
+        "status": "genus-only",
+        "historicalName": "Bison bonasus",
+        "page": 177,
+        "reviewNote": "Wave39: видны основания рогов с заднероговым отделом, но чехлы скрывают стержни, сравнение европейского и американского бизонов недостоверно по одному профилю.",
+        "acceptedTaxon": {
+          "checklist": "Mammal Diversity Database",
+          "scientificName": "Bos bonasus"
+        }
+      },
+      "reason": "Сохраняем genus традиционного Bison: форма заднерогового отдела помогает отличить от коров, но для разграничения двух современных бизонов нужны полный фронтальный/затылочный вид и морфометрия."
+    },
+    {
+      "stationId": "skull-33",
+      "old": {
+        "stationId": "skull-33",
+        "modernName": "Castor fiber",
+        "status": "genus-only",
+        "historicalName": "Castor fiber",
+        "page": 76,
+        "reviewNote": "Род Castor / бобр."
+      },
+      "new": {
+        "stationId": "skull-33",
+        "modernName": "Castor fiber",
+        "status": "genus-only",
+        "historicalName": "Castor fiber",
+        "page": 76,
+        "reviewNote": "Wave39: четыре диагностических признака сравнения двух бобров из северо-запада РФ требуют фронтального, дорсального и базального видов; вид не повышен."
+      },
+      "reason": "Сохраняем genus: полная формула 20 является родовой/не уникальна; четыре проверенных краниальных признака для двух бобров в данном ракурсе отсутствуют."
+    },
+    {
+      "stationId": "skull-kuz-11",
+      "old": {
+        "stationId": "skull-kuz-11",
+        "historicalName": "Hystrix leucura",
+        "modernName": "Hystrix indica",
+        "page": 76,
+        "status": "genus-only"
+      },
+      "new": {
+        "stationId": "skull-kuz-11",
+        "historicalName": "Hystrix leucura",
+        "modernName": "Hystrix indica",
+        "page": 76,
+        "status": "genus-only",
+        "reviewNote": "Wave39: высокие носолобные кости и складчатые коронки хорошо видны, но для сравнения H. indica/H. cristata нужен дорсальный снимок и измерения длины носовых/лобных костей."
+      },
+      "reason": "Сохраняем genus: характерный морфотип Hystrix, но возрастное/географическое перекрытие пропорций и отсутствие полного носолобного вида не позволяют строго разделять близких дикобразов."
+    },
+    {
+      "stationId": "skull-kuz-27",
+      "old": {
+        "stationId": "skull-kuz-27",
+        "historicalName": "Martes foina",
+        "modernName": "Martes foina",
+        "page": 148,
+        "status": "genus-only",
+        "reviewNote": "Род Martes. Форма отдельных премоляров требует увеличения; видовой диагноз не утверждаем."
+      },
+      "new": {
+        "stationId": "skull-kuz-27",
+        "historicalName": "Martes foina",
+        "modernName": "Martes foina",
+        "page": 148,
+        "status": "genus-only",
+        "reviewNote": "Wave39: выпуклый внутренний P3 виден; Steiner (1986) 98.4% M. foina против 5.6% M. martes. Для строгого вида нужны форма слухового прохода и посторбитальное сужение."
+      },
+      "reason": "Сохраняем genus: вид вероятен, однако выпуклый P3 не исключает лесную куницу, а два наиболее надёжных признака нельзя уверенно оценить в этих кадрах."
+    }
+  ],
+  "contrastReferencePatches": [],
+  "strictCountBefore": 5,
+  "strictCountAfter": 5,
+  "activeSkullCountUnchanged": 140
+}

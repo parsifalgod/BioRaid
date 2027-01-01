@@ -1,0 +1,8 @@
+{
+  "d1": "DB",
+  "project_id": "REPLACE_WITH_YOUR_SITE_ID",
+  "capabilities": [
+    "mcp"
+  ],
+  "r2": "BUCKET"
+}

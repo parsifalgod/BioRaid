@@ -1,0 +1,26 @@
+import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict'; import crypto from 'node:crypto';
+const root=new URL('../',import.meta.url),h=fs.readFileSync(new URL('source/base.html',root),'utf8');const ids=['invnewb12-realv1-quality163-quality182'];const manifest=JSON.parse(fs.readFileSync(new URL('REAL-VISUAL-SOURCES-29DEC.json',root),'utf8')); 
+const clip=(a,b)=>{const i=h.indexOf(a), j=h.indexOf(b,i+a.length);assert(i>=0&&j>i,[a,b].join(' → '));return h.slice(i,j)};const d=JSON.parse(clip('const data22=',';\n').slice('const data22='.length));
+const {mark26,type26,olympCandidate73,olympExamQuestion73,olympScore73}=vm.runInNewContext([clip('const norm22=','function cofactor22('),clip('function realText22(','const tracks22='),clip('function type26(','function picture26('),clip('const olympBank73=','function startOlymp73('),'({mark26,type26,olympCandidate73,olympExamQuestion73,olympScore73})'].join('\n'),{isPlantCabinet88:q=>q.track==='botany'});
+const by=new Map(d.tasks.map(q=>[q.id,q]));const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const pack={newTasks:ids.map(id=>by.get(id)),newProjections:JSON.parse(clip('const olympBank73=',';\n').slice('const olympBank73='.length)).filter(x=>ids.includes(x.id))};let tests=0,fields=0;
+function cartesian(n,r,callback,prefix=[]){if(n===0){callback(prefix);return}for(let i=0;i<r;i++)cartesian(n-1,r,callback,[...prefix,i]);}
+for(const q of pack.newTasks){assert(q.realData&&q.photo?.license&&q.photo?.url);const m=manifest.find(a=>a.id===q.photo.id||a.photo?.id===q.photo.id);assert(m);assert.equal(sha(new URL(`source/histo/${q.photo.id}.jpg`,root)),m.outputSHA256||m.sha256);
+ for(const f of q.fields){fields++;assert(f.explanation);const t=type26(f);if(t==='num'){const vals=[String(f.value),String(f.value).replace('.',','),f.value.toFixed(2),f.value.toExponential(3)];for(const v of vals){assert(mark26(f,v,f.unit),q.id+': '+v);tests++;}assert(!mark26(f,String(-100000),f.unit));tests++;}
+ else if(t==='tf'||t==='match'){assert(t!=='tf'||f.options.length===5&&f.answer.length===5);const n=f.answer.length,r=t==='match'?f.right.length:2;cartesian(n,r,x=>{assert.equal(mark26(f,x),x.every((v,i)=>v===f.answer[i]),q.id);tests++;});assert(!mark26(f,f.answer.slice(1)));tests++;}
+ else if(t==='choice'){assert(mark26(f,f.answer));tests++;}else throw Error('unhandled '+t);
+ }}
+for(const c of pack.newProjections){assert(olympCandidate73(by,c),JSON.stringify(c));const q=by.get(c.id),ex=olympExamQuestion73(q,{ids:[q.id],selection73:{[q.id]:c},tfBank95:true,tfBank98:true});assert.equal(ex.title,'Задание 1');assert.equal(ex.fields.length,1);assert.equal(ex.photo.id,q.photo.id);assert.equal(ex.table,q.table);assert.equal(olympScore73(c.part,ex.fields[0],ex.fields[0].answer??String(ex.fields[0].value)).score,olympScore73(c.part,ex.fields[0],ex.fields[0].answer??String(ex.fields[0].value)).max);tests++;}
+console.log(`PASS ${pack.newTasks.length} actual-image cases, ${fields} fields, ${tests} grader checks, ${pack.newProjections.length} timed projections; local asset SHA verified.`);
+const q=by.get(ids[0]),old=by.get(q.qualityRevisionOf),first=by.get(old.qualityRevisionOf),original=by.get('invnewb12');assert.equal(old.id,'invnewb12-realv1-quality163');assert(old.legacyAmbiguous132&&first.legacyAmbiguous132&&original.legacyAmbiguous132);assert.equal(old.correctedVersion135,q.id);assert.equal(first.correctedVersion135,old.id);assert.equal(original.correctedVersion135,first.id);assert(!q.legacyAmbiguous132);assert.equal(old.fields[2].value,25);assert.equal(old.fields[3].value,100);assert.equal(first.fields[2].value,1.9);assert.equal(original.fields[2].value,6.25);
+for(const [i,a] of [[0,[1,2,0,3]],[1,[1,0,1,0,1]],[4,[1,1,0,1,0]]])assert.deepEqual([...q.fields[i].answer],a);
+const bk=JSON.parse(clip('const olympBank73=',';\n').slice('const olympBank73='.length));const grd=JSON.parse(clip('const olympProjectedGrades154=',';\n').slice('const olympProjectedGrades154='.length));assert(!bk.some(x=>x.id===old.id));assert.equal(bk.filter(x=>x.id===q.id).length,3);assert(!bk.some(x=>x.id===q.id&&[0,4].includes(x.index)));assert.equal(grd[q.id+':5:2'],'B');
+// Digitization independent of rounded displayed values: Fig.5C left histogram y=523 at 0%; 3.23 pixels per percentage point.
+// Three rightmost bars tops at 381, 505, and 487. Rounded counts from n=36 are 16,2,4. The right histogram ends below 1.5 Hz.
+const counts=[381,505,487].map(y=>Math.round((523-y)/3.23/100*36));assert.deepEqual(counts,[16,2,4]);
+const rate=(counts.reduce((a,b)=>a+b)/36+43/43)/2*100;assert(Math.abs(rate-80.55555555555556)<1e-8);
+assert(mark26(q.fields[2],String(rate),''));assert(!mark26(q.fields[2],String(65/79*100),''));assert(!mark26(q.fields[2],String(22/36*100),''));
+// Fig.4A line: (338,189)-(410,162) on reduced chart, x=233 at N=10, x=338 at N=20.
+// Y=334 at area zero; the ratio of heights above the baseline is the ratio of areas.
+const y10=189+(338-233)*27/72;const r=Math.sqrt((334-189)/(334-y10));assert(1.16<r&&r<1.19);assert(mark26(q.fields[3],String(r),''));assert(!mark26(q.fields[3],String((334-189)/(334-y10)),''));
+console.log('PASS independent Fig.5C histogram counts, Fig.4A regression/circular estimate, old grading keys and three-level archive chain.');

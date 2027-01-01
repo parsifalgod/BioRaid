@@ -1,0 +1,475 @@
+[
+  {
+    "oldId": "zoo-b404",
+    "newId": "zoo-b404-v2",
+    "historicalName": "Melanitta nigra",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b404",
+      "group": "bird",
+      "name": "Синьга",
+      "latin": "Melanitta nigra",
+      "order": "Гусеобразные — Anseriformes",
+      "family": "Утиные — Anatidae",
+      "genus": "Турпаны — Melanitta",
+      "species": "Синьга — Melanitta nigra",
+      "images": [
+        {
+          "file": "birds/zoo-b404-a.webp",
+          "view": "Чучело — профиль",
+          "credit": "NTNU University Museum / Per Gätzschmann; BIRD-DRY-8055; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/1810014428",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b404-b.webp",
+          "view": "Другой музейный экземпляр — профиль",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0138; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/858407401",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "Клюв взрослого самца с заметным вздутием основания и жёлтым участком",
+          "explanation": "Рисунок клюва важен для отделения от близкой американской синьги."
+        },
+        {
+          "correct": true,
+          "label": "Туловище плотное и округлое, относительно короткий хвост",
+          "explanation": "Характерный облик морской нырковой утки."
+        },
+        {
+          "correct": false,
+          "label": "Голова имеет две большие белые круглые щеки",
+          "explanation": "У гоголя есть светлые отметины, у синьги самец тёмный."
+        },
+        {
+          "correct": false,
+          "label": "На сложенном крыле крупное белое зеркало",
+          "explanation": "Характерно турпану."
+        },
+        {
+          "correct": true,
+          "label": "У брачного селезня чёрное оперение без белых крыловых полей",
+          "explanation": "От турпанов отличается отсутствием белого зеркала."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Северные популяции совершают сезонные перемещения",
+          "explanation": "Размножаются в том числе на пресноводных водоёмах."
+        },
+        {
+          "correct": true,
+          "label": "Часто кормится донными морскими беспозвоночными",
+          "explanation": "Моллюски и другие животные добываются нырянием."
+        },
+        {
+          "correct": false,
+          "label": "Основной корм — наземные насекомые, пойманные в полёте",
+          "explanation": "Нырковая утка."
+        },
+        {
+          "correct": false,
+          "label": "Гнездится только на высоких ветвях",
+          "explanation": "Обычно устраивает наземное гнездо."
+        }
+      ],
+      "explanation": "Синьгу определяют по тёмному крылу и рисунку клюва взрослого самца. Из-за различий возраста, пола и утраты окраски мягких тканей определение конкретного вида рода требует осторожности.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 51",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог BIRD-DRY-8055 (GBIF occurrence 1810014428)",
+          "url": "https://www.gbif.org/occurrence/1810014428"
+        },
+        {
+          "title": "Музейный каталог MZB 87-0138 (GBIF occurrence 858407401)",
+          "url": "https://www.gbif.org/occurrence/858407401"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Род Melanitta, синьга: музейный цвет клюва частично утрачен; без детального ракурса основания клюва нельзя надёжно исключить американскую синьгу.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b404",
+      "historicalName": "Melanitta nigra",
+      "modernName": "Melanitta nigra",
+      "page": 51,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Род Melanitta, синьга: музейный цвет клюва частично утрачен; без детального ракурса основания клюва нельзя надёжно исключить американскую синьгу."
+    },
+    "canonicalOldSha256": "e0c4b9ee0282ada158396653adf1ae36189ddecf95f7fd086c7afed54ea117c3",
+    "reason": "На первом чучеле взрослого самцового типа различимы полностью тёмный корпус и профиль клюва: объёмный бугор основания чёрный, жёлтый участок небольшой и лежит впереди бугра вокруг ноздри. У американской синьги M. americana соответствующий бугор самца значительно ярче и жёлто-оранжевый, а форма основания клюва отличается; это независимое от цвета пера морфологическое различие. У турпанов белое поле крыла или белые пятна лица, которых у данного препарата не видно. Первое фото предоставляет крупный достаточный комплекс; второе отдельное старое чучело выцветшее и лишь вспомогательное. Цвет мягких частей мог быть восстановлен, поэтому не определяем вид по одному оттенку, а сопоставляем форму клюва, положение бугра и участок пигментации. Точный возраст/сезон не определяем."
+  },
+  {
+    "oldId": "zoo-b561",
+    "newId": "zoo-b561-v2",
+    "historicalName": "Prunella collaris",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b561",
+      "group": "bird",
+      "name": "Альпийская завирушка",
+      "latin": "Prunella collaris",
+      "order": "Воробьинообразные — Passeriformes",
+      "family": "Завирушковые — Prunellidae",
+      "genus": "Завирушки — Prunella",
+      "species": "Альпийская завирушка — Prunella collaris",
+      "images": [
+        {
+          "file": "birds/zoo-b561-a.webp",
+          "view": "Тушка, сбоку",
+          "credit": "Natural History Museum Rotterdam; NMR998900000122; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/2570355817",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b561-b.webp",
+          "view": "Чучело, сбоку",
+          "credit": "Vidal Fugardo, Jordi; ©MCNB; Museu de Ciències Naturals de Barcelona; MZB 87-0331; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/858407580",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "Клюв тонкий, сравнительно короткий и заострённый",
+          "explanation": "Характерная форма у завирушек."
+        },
+        {
+          "correct": false,
+          "label": "Клюв толстый, конический зерноядный",
+          "explanation": "Тонкий клюв завирушек отличается от овсянок и вьюрков."
+        },
+        {
+          "correct": true,
+          "label": "Сероватая голова контрастирует с бурым пёстрым верхом",
+          "explanation": "Характерный наряд завирушки."
+        },
+        {
+          "correct": true,
+          "label": "На боках заметны рыжеватые продольные поля с контрастными краями",
+          "explanation": "У альпийской завирушки этот рисунок выражен особенно хорошо."
+        },
+        {
+          "correct": false,
+          "label": "Низ чисто-белый без рыжих или пёстрых областей",
+          "explanation": "На фото заметны цветные участки."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Населяет каменистые горные районы",
+          "explanation": "Один из характерных высокогорных воробьиных."
+        },
+        {
+          "correct": false,
+          "label": "Подвиды завирушек отличаются исключительно формой хвоста",
+          "explanation": "Необходимо сравнить наряд и размеры."
+        },
+        {
+          "correct": false,
+          "label": "Типично образует колонии в гнездовых норах песчаных обрывов",
+          "explanation": "Не стратегия альпийской завирушки."
+        },
+        {
+          "correct": true,
+          "label": "Питается беспозвоночными и семенами",
+          "explanation": "В холодный сезон доля растительного корма растёт."
+        }
+      ],
+      "explanation": "Альпийская завирушка отличается сочетанием серой головы, светлого пятнистого горла и рыжих штрихов боков. Для отделения близких высокогорных видов нужны мерки.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 192",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог NMR998900000122 (GBIF occurrence 2570355817)",
+          "url": "https://www.gbif.org/occurrence/2570355817"
+        },
+        {
+          "title": "Музейный каталог MZB 87-0331 (GBIF occurrence 858407580)",
+          "url": "https://www.gbif.org/occurrence/858407580"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Горловой рисунок и мерки видны неполно.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b561",
+      "historicalName": "Prunella collaris",
+      "modernName": "Prunella collaris",
+      "page": 192,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Горловой рисунок и мерки видны неполно."
+    },
+    "canonicalOldSha256": "621c8fdd48f5ad2f81dbcc2dd9803eb45c2ca9aa3e49183d7b9fe6791e330377",
+    "reason": "Первый препарат показывает характерные рыжие участки с узкими тёмными перьевыми штрихами на боках. Второе, отдельное чучело дополнительно ясно предъявляет однотонную серую голову и серую грудь, беловатое пятнистое горло и тёмные кроющие с небольшими светлыми кончиками. Комплекс, а не только рыжие бока, отделяет альпийскую от гималайской/алтайской завирушки P. himalayana, у которой обычно более контрастный лицевой/головной рисунок и отсутствует такой тёмный участок кроющих с белыми кончиками. Домовая и сибирская завирушки не показывают одновременно этот набор горла, боков и крыла. Не измеряем длину тела по частично закрытому масштабу, пол и точный возраст не определяем. Остатки ярлыка первой тушки и номер на подставке второго чучела скрываются до ответа."
+  },
+  {
+    "oldId": "zoo-b596",
+    "newId": "zoo-b596-v2",
+    "historicalName": "Motacilla citreola",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b596",
+      "group": "bird",
+      "name": "Желтоголовая трясогузка",
+      "latin": "Motacilla citreola",
+      "order": "Воробьинообразные — Passeriformes",
+      "family": "Трясогузковые — Motacillidae",
+      "genus": "Трясогузки — Motacilla",
+      "species": "Желтоголовая трясогузка — Motacilla citreola",
+      "images": [
+        {
+          "file": "birds/zoo-b596-a.webp",
+          "view": "Тушка, снизу",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.122622; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2433880150",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b596-b.webp",
+          "view": "Та же тушка, сверху",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.122622; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2433880150",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": false,
+          "label": "Хвост ярко-рыжий и чёрный, как у горихвостки",
+          "explanation": "Рисунок другой."
+        },
+        {
+          "correct": true,
+          "label": "Хвост длинный, узкий",
+          "explanation": "Облик трясогузки."
+        },
+        {
+          "correct": true,
+          "label": "У яркого экземпляра голова и низ жёлтые",
+          "explanation": "Окраска головы помогает сравнить с жёлтой трясогузкой."
+        },
+        {
+          "correct": true,
+          "label": "Спина темнее головы",
+          "explanation": "Характерный контраст взрослого самца."
+        },
+        {
+          "correct": false,
+          "label": "Клюв короткий и сильно вздутый",
+          "explanation": "Не соответствует насекомоядному клюву."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Связана с влажными лугами, болотами, берегами водоёмов",
+          "explanation": "Типичные места кормления и размножения."
+        },
+        {
+          "correct": false,
+          "label": "Жёлтая нижняя сторона сама по себе подтверждает конкретный вид трясогузки",
+          "explanation": "Близкие формы имеют сходные участки окраски."
+        },
+        {
+          "correct": false,
+          "label": "Гнездится исключительно высоко в кронах деревьев",
+          "explanation": "Обычно устраивает наземное гнездо."
+        },
+        {
+          "correct": true,
+          "label": "Добывает наземных и околоводных беспозвоночных",
+          "explanation": "Кормовой спектр включает насекомых."
+        }
+      ],
+      "explanation": "Сочетание жёлтой головы с тёмной спиной и длинным хвостом помогает отличить этот препарат от других трясогузок. Для переходных нарядов нужны рисунок кроющих крыла и формула маховых.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 168",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог RMNH.AVES.122622 (GBIF occurrence 2433880150)",
+          "url": "https://www.gbif.org/occurrence/2433880150"
+        },
+        {
+          "title": "Музейный каталог RMNH.AVES.122622 (GBIF occurrence 2433880150)",
+          "url": "https://www.gbif.org/occurrence/2433880150"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "На препарате жёлтая голова и тёмная спина, но у близких форм похожие наряды. Нужна формула маховых.",
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b596",
+      "historicalName": "Motacilla citreola",
+      "modernName": "Motacilla citreola",
+      "page": 168,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "На препарате жёлтая голова и тёмная спина, но у близких форм похожие наряды. Нужна формула маховых."
+    },
+    "canonicalOldSha256": "117fe26bc0f640e2a3768b3f2cb15b1e0c498b1abd28c3ba672132d51c0753b3",
+    "reason": "Оба снимка — одна тушка. На верхне-боковом ракурсе ярко-жёлтая голова контрастирует с серо-буровато-тёмной спиной и тёмной областью затылка; на сложенном крыле заметны два светлых пояса, образованных светлыми краями кроющих, и беловатые края третьестепенных. Снизу видны жёлтая грудь, более светлая задняя область брюха и беловатые перья у основания хвоста. Клюв узкий и тёмный. Комплекс соответствует яркому самцовому типу желтоголовой трясогузки: у жёлтых трясогузок M. flava/M. tschutschensis также бывают жёлтые головы, но обычно спина зеленоватая, светлые края крыла уже и область подхвостья желтее. У горной трясогузки обычно сероватая голова и иные пропорции хвоста. Не выводим подвид из потемневшего серого, и точный возраст и сезон по тушке не устанавливаем. Доказательство не сводится к одной жёлтой голове."
+  },
+  {
+    "oldId": "zoo-b673",
+    "newId": "zoo-b673-v2",
+    "historicalName": "Squatarola squatarola",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "strictDelta": 1,
+    "oldSnapshot": {
+      "id": "zoo-b673",
+      "group": "bird",
+      "name": "Тулес",
+      "latin": "Pluvialis squatarola",
+      "order": "Ржанкообразные — Charadriiformes",
+      "family": "Ржанковые — Charadriidae",
+      "genus": "Ржанки — Pluvialis",
+      "species": "Тулес — Pluvialis squatarola",
+      "images": [
+        {
+          "file": "birds/zoo-b673-a.webp",
+          "view": "Чучело в брачном наряде",
+          "credit": "James St. John; Yakutsk Public Unified Museum of History & Northern Folk Culture; Pluvialis squatarola (black-bellied plover).jpg; кадрирование/маскировка этикеток, WebP",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pluvialis_squatarola_(black-bellied_plover).jpg",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "Голова и низ чёрные, с контрастной белой каймой",
+          "explanation": "Взрослый брачный наряд."
+        },
+        {
+          "correct": false,
+          "label": "Подмышечные перья целиком и раздельно видны на данном сложенном крыле",
+          "explanation": "Для этого нужен разворот крыла."
+        },
+        {
+          "correct": true,
+          "label": "Спина и кроющие выглядят серебристо-пёстрыми",
+          "explanation": "Светлая кайма перьев создаёт рисунок."
+        },
+        {
+          "correct": true,
+          "label": "Клюв относительно массивный и короткий",
+          "explanation": "Профиль полезен при сравнении с золотистыми ржанками."
+        },
+        {
+          "correct": false,
+          "label": "Ноги несут широкие плавательные перепонки",
+          "explanation": "У ржанок такого нет."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "У тулеса имеется маленький задний палец",
+          "explanation": "У сходных золотистых ржанок он отсутствует."
+        },
+        {
+          "correct": true,
+          "label": "Гнездится в арктических тундрах",
+          "explanation": "Большую часть года можно встретить на морских побережьях."
+        },
+        {
+          "correct": false,
+          "label": "Чёрные участки низа одинаковы у всех птиц круглый год",
+          "explanation": "Оперение сезонно меняется."
+        },
+        {
+          "correct": true,
+          "label": "Тулесу свойственны чёрные подмышечные перья",
+          "explanation": "Нужно смотреть снизу на развёрнутое крыло."
+        }
+      ],
+      "explanation": "Чёрный низ и серебристая спина характерны для брачного тулеса. Строгие признаки — чёрные подмышечные перья и небольшой задний палец — на этом снимке скрыты.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 85",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный фотообъект: Yakutsk Public Unified Museum of History & Northern Folk Culture",
+          "url": "https://commons.wikimedia.org/wiki/File:Pluvialis_squatarola_(black-bellied_plover).jpg"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Не видны задний палец и подмышечные перья; вид установлен по музейной записи, не только по внешнему ракурсу.",
+      "rankAliases": {
+        "species": [
+          "Тулес — Squatarola squatarola",
+          "Squatarola squatarola",
+          "Pluvialis squatarola"
+        ],
+        "genus": [
+          "Squatarola"
+        ]
+      },
+      "kuznetsovPack": true
+    },
+    "oldCoverage": {
+      "stationId": "zoo-b673",
+      "historicalName": "Squatarola squatarola",
+      "modernName": "Pluvialis squatarola",
+      "page": 85,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Не видны задний палец и подмышечные перья; вид установлен по музейной записи, не только по внешнему ракурсу."
+    },
+    "canonicalOldSha256": "ece0780e5d0f7763cc23d37e2ab259da026fbae9445f18b73a84618022c17fce",
+    "reason": "На одном чучеле отчётлива белая не только бровь, но всё темя и затылочная область; одновременно верх серебристо-белый с чёрными пестринами, лицо и грудь/брюхо чёрные, корпус плотный, клюв относительно короткий и крепкий. У золотистых ржанок брачного типа темя обычно тёмное с золотистой пестротой, светлая полоса идёт главным образом сбоку головы, а клюв тоньше; важно сопоставлять рисунок и форму, а не оттенок старого препарата. Для небрачной или неполной линьки этих признаков может не хватить. Здесь мужской брачный тип хорош для видового определения тулеса, хотя чёрные подмышечные перья, задний палец и надхвостье на фото не предъявлены. Не используем цвет искусственного глаза, точный возраст не определяем."
+  }
+]

@@ -1,0 +1,1172 @@
+{
+  "audit": "difficulty-calibration-wave7",
+  "scope": {
+    "snapshot_sha256": "518aa4c3beb4265cb6e352db1f43752ab254e8df06e2c5dac7f87b31a350876f",
+    "task_count": 1568,
+    "quality_total": 110,
+    "exclusions": 154,
+    "method": "Each track: 2 text + 1 visual, plus 1 visual for 6 priority tracks; if insufficient text, replace by visual. SHA-256 wave7-20261228|ID ascending per type. Excludes wave6 plus exact IDs named in four previous independent narrow audits; not all earlier broad audit passes."
+  },
+  "rubric": [
+    "evidence_inference",
+    "novel_transfer",
+    "multi_step_reasoning",
+    "distractor_quality",
+    "partial_scoring_fit",
+    "no_answer_leak"
+  ],
+  "reference": "Same wave6 six 0–2 rubric and strict A threshold. A: E=2,L=2,total>=10,R/D/P>=1; C guided/foundation; B advanced training. No extrapolation. Snapshot before patch.",
+  "labels": [
+    {
+      "id": "bot6-13",
+      "track": "botany",
+      "visual": false,
+      "record_sha256": "2dcfdd2b69a884b31aff26f2fab68407ac142595e9082aa0b3a4c24b5b0bf3b6",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Parental genotype and somatic nucellus disclosed; three offspring immediately classify, no independent data.",
+      "observedExamProjections": [
+        {
+          "index": 2,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "bot6-01",
+      "track": "botany",
+      "visual": false,
+      "record_sha256": "e354fa433378dc907d25b09ea5c5f19f716d949e008bc5c9653d37a259e8db70",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "T type, P same species, V different explicitly assigned. Extreme distractors.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "bot5-03",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "8f44ecbda94bde133af78df5308ab13471af2ad3982601536047399b13f63316",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "H2 result and uncertainty explicitly given; schematic redundant and absurd options.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "anphoto202",
+      "track": "botany",
+      "visual": true,
+      "record_sha256": "a3d2248dbbd790a610489e24823fe3915f86446cd4adcc4ea684abf058123c63",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 0,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 3,
+      "label": "C",
+      "evidence": "Photo labelled lycopod and strobilus; questions do not require looking, even though genuine preparation.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "plmore09",
+      "track": "plant",
+      "visual": false,
+      "record_sha256": "47acdd36d8572e038134f3e973b160efa1e4a6aa257fb775094c313bd165356b",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Charge/electron accounting, nitrate 8×8=64. Text model, no independent evidence, but matching and quantitative scaffold.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "plmore01",
+      "track": "plant",
+      "visual": false,
+      "record_sha256": "e7be3e0aeda111741225e16257f8045414759bdd0b4a09b17430ad8f35c2f671",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Water potential −0.4, turgor 0.6, directions; correct conditional model, no observed data.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "plnew29",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "0f532a0cd78938b02bf609f292c3f88625faca112e10a9d27c0d9678f696945a",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Four unknown lines, gene induction, auxin, growth and exogenous rescue distinguish signal synthesis/action. Some TF basic.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "pf-ion-3",
+      "track": "plant",
+      "visual": true,
+      "record_sha256": "ffde5183bd2b0b5bab211a091a2b96b39f7bd5f07cd89632a9f8dc63c1bf73f0",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "Independent pH and Fe²⁺ rescue measurements localize three steps; concentration/rate calculation. Code has limited partial credit.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "phnew22",
+      "track": "photo",
+      "visual": false,
+      "record_sha256": "e29c6ceebfe8a722f503ced96dac2db2178381ded1812c3e0bf6d1268cc43ec8",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Primary QA/PQ/P700 states given verbally; matching repeats consequences. No measurement.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "ph3new03",
+      "track": "photo",
+      "visual": false,
+      "record_sha256": "2c97e0d707786f6f3f0e43cb225dcb40b8d4b35fa26f147fa5961c98a09c2fd3",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Layer-specific flux and quantum yield 0.108; match gives intermediate numbers, all input given.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "ph3new01",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "ac496306648aa59039c3edc36694c012c7d9e7895b0ca0fd9543b0079549105e",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Saturating response and alternating light 1000 e loss; graph reproduces explicit formula.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 3
+        },
+        {
+          "index": 2,
+          "part": 5
+        }
+      ]
+    },
+    {
+      "id": "ph4new08",
+      "track": "photo",
+      "visual": true,
+      "record_sha256": "5c5682e8abbd018f355beefbea59a529bc3f5d5dc87b04a833ff69f629f64d10",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Self-consistent J vs p requires quadratic and proton balance; match displays p/J solutions, graph redundant with equation.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 3
+        },
+        {
+          "index": 2,
+          "part": 5
+        }
+      ]
+    },
+    {
+      "id": "carbnew21",
+      "track": "carbon",
+      "visual": false,
+      "record_sha256": "5f6876080cb4ccc105391aeb1b8f3f6bd1c81637bd7a439e39de5aa37e965fc7",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "C1 carrier functions primarily factual, no empirical data.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "mito03",
+      "track": "carbon",
+      "visual": false,
+      "record_sha256": "87e2092078896cb80904da27c300ddc5f86d58e4f96777b9705db598aad66337",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "RET threshold 182.5 mV, energetic coupling and mechanistic alternate route; numerical inputs explicit text, not data inference III.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 5
+        }
+      ]
+    },
+    {
+      "id": "carbexp30",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "4a7f6b0d462513010f400d8b6209fd8af077f93bbfa3f01dc2c295f578550b0c",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Plot needed for 45/30 but stem specifies branch chemistry, numeric label reveals 45 nM. Remove number and require readout.",
+      "observedExamProjections": [
+        {
+          "index": 2,
+          "part": 5
+        },
+        {
+          "index": 3,
+          "part": 5
+        }
+      ]
+    },
+    {
+      "id": "carbexp13",
+      "track": "carbon",
+      "visual": true,
+      "record_sha256": "19c79a7a48de71c7e1e16dd94dc3c817153416a4a403447b57654f29238d4996",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "Three acetyl, two NADPH, three ATP and CO2 already stated; TF repeats, both numerical keys 36.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 2,
+          "part": 5
+        },
+        {
+          "index": 3,
+          "part": 5
+        }
+      ]
+    },
+    {
+      "id": "dnadeep24",
+      "track": "dna",
+      "visual": false,
+      "record_sha256": "4f06f49610a8cf5e51bb0a95eb4dc76c41f1140c51a8f01c6690cb8be656ad1f",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Conceptual sequencing pitfalls; no actual reads/alignments, basic TF recognition.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "dnadeep30",
+      "track": "dna",
+      "visual": false,
+      "record_sha256": "686c5a9b052349d69aa9f841214b9d8ce3f78867f43dfc77b2c449519d9d5ea8",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 4,
+      "label": "C",
+      "evidence": "CCA and RNase P facts supplied; no independent RNA processing data.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "dnadeep01",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "e8ab1f5d07f774d662e68df52313c397fc9958380521c531fc4676ef745cc3f5",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Pulse labels enable rates, but exact lengths duplicated; after removing repeats diagram mandatory.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "dnanew19",
+      "track": "dna",
+      "visual": true,
+      "record_sha256": "b17add87079484f43bd27061e7b4a8d03b052b7272edd6dd40b97dd05d9acdb0",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 11,
+      "label": "A",
+      "evidence": "EMSA bands with competition and antibody distinguish specific binding, need diagram; matching has independent grading.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "gen3new18",
+      "track": "gen",
+      "visual": false,
+      "record_sha256": "bbf397400b09ac4415c3282c34528e758c3ea0ccf2a34b0e5063a92f55919d76",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Assortative mating recurrences, conservation of allele frequency and heterozygosity; no independent measurements.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "gen07",
+      "track": "gen",
+      "visual": false,
+      "record_sha256": "fb9e914fd095afecd235f068937407df4cc1c0c3d4c7b307a15807a9a2637399",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Wahlund mixture and HW restoration, four linked calculations; pure textual model.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "gen5new19",
+      "track": "gen",
+      "visual": true,
+      "record_sha256": "427a7573b9d87699b1e5e14c856cd3e5cff96411d82638b96b80c5a9c6b06bdb",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Sex-specific drive, genotype probabilities; diagram decorative, plot x-axis lacks mate C/c versus c/c context.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "celdeep23",
+      "track": "cell",
+      "visual": false,
+      "record_sha256": "baab560b7e63886589f25858872c421821488a156e4eb80e493ddf7ed57245f9",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 5,
+      "label": "C",
+      "evidence": "GPX4 and iron-dependent death spelled out; TF low discrimination, no rescue data.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "celmore12",
+      "track": "cell",
+      "visual": false,
+      "record_sha256": "b71960925c1e3cbe6d5fb1655656725017fd7400846e45a01879d0cf4c25a4e2",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Rayleigh limit and digital zoom; formula/parameters given, matching independently assessable.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "celdeep25",
+      "track": "cell",
+      "visual": true,
+      "record_sha256": "70faa892c9d15ab37eb34805b6243e1d6d215e7efa7ca83e78a199a4b1049e85",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Nonlinear MSD distinguishes diffusion, confinement and drift, exact point values duplicated. Can remove duplicate data.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 5
+        },
+        {
+          "index": 2,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "histe06",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "89ddaabdfd09cda066c311013897f2d99cdac200edf0833c5bae66cb8b2df6a3",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 4,
+      "label": "C",
+      "evidence": "Identity/origin explicitly indicated; match hormones/lineages and TF broadly factual; microphoto dispensable.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "histe13",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "87250a8cbbcced3c0393c0dee7cd9c0c0d4a440f539d884f1ea8eb16a9d97d59",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Photo margin position useful, but most items are cell adhesion facts and one static-vs-motion warning directly stated.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "histc16",
+      "track": "histo",
+      "visual": true,
+      "record_sha256": "789d5d8cae700d17b437442a225f3b1cd5dfadd9460d42c7a4f6089cf4f0530f",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Morphology and marker specificity caution are useful, but actual photo named and most questions could be answered from stem.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "huinteg10",
+      "track": "human",
+      "visual": false,
+      "record_sha256": "c56a0edfc1c5d7ad176f668f6b6bbf1d61d24c86da8504763ad4db65f5dee675",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 6,
+      "label": "C",
+      "evidence": "Six associations in ovarian axis; feedback fact given, no data, legitimate IV reinforcement.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "phys19",
+      "track": "human",
+      "visual": false,
+      "record_sha256": "0f5c080ca98f91aef6acfefdc7a789ec90cb282e33c9ba807ccf168c54a50cd9",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 2,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 2,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 10,
+      "label": "B",
+      "evidence": "Nernst voltages, driving force sign for Cl⁻, multiple calculations; textual model, good V.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "humore05",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "8959fffd47e6df98fcc873b93e93ba76af8000c15652ca4ee0b248a64f7a8eaf",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Ligand/voltage controls and NMDA ratio 16, exact points duplicated in stem. Move exact points into figure only.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 2
+        }
+      ]
+    },
+    {
+      "id": "human05",
+      "track": "human",
+      "visual": true,
+      "record_sha256": "443e7b6b039c4187e17712d15652f980bd2370e24b0621780758f742f05cb2f1",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 2,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Fick balance table necessary, cardiac output/rest/load, stroke volume, extraction—not only one formula. Four separate numeric fields, valid advanced V.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "mic3-24",
+      "track": "micro",
+      "visual": false,
+      "record_sha256": "6458ba60774708cf4c60ebf5d0c59ed92fba2c3011da20f41e736d39b00a63ec",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 0,
+        "novel_transfer": 0,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 0
+      },
+      "score": 4,
+      "label": "C",
+      "evidence": "Boolean expression explicitly stated, trivial four states and one number.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 2,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "mic5-28",
+      "track": "micro",
+      "visual": false,
+      "record_sha256": "202526ff178a860bbe54fab8e3532d01a1c4b9a5603c82f14fc795b401f95ef6",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Overlap vs amino-acid count 390 unique nt, 150 aa; textual model, constraints useful.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 2
+        },
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "mic5-07",
+      "track": "micro",
+      "visual": true,
+      "record_sha256": "f582781f6c8a02424395ba1f7e7032ff899c647d76c5710e42e0095dfb40f6fd",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Buoyancy threshold 8 via density formula; graph exactly duplicates model.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 3
+        },
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "eco01",
+      "track": "eco",
+      "visual": false,
+      "record_sha256": "c2c9bf1eb0b160ab0ee28e9c1905e788b7387436eead0685d3edf711bf2b39b0",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Trophic carbon flow chain NPP1560, consumer93.6, predator4.68, 0.3%; pure analytic V.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "eco6new20",
+      "track": "eco",
+      "visual": false,
+      "record_sha256": "2604834fe611315a8afd394e465c12f3728e2dc3d2b510f3548b97cf6cb6f7d0",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Independent allometric exponents and scale cancellation; no actual observations.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 3
+        },
+        {
+          "index": 2,
+          "part": 5
+        }
+      ]
+    },
+    {
+      "id": "eco6new07",
+      "track": "eco",
+      "visual": true,
+      "record_sha256": "37cb8d278d103be5df3fdf8e4559824ae555be68325a2e081f1cb8c0dd934d9b",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Fragment geometry and edge area, exact dimensions duplicated diagram; 43.75% core loss.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 3
+        },
+        {
+          "index": 2,
+          "part": 5
+        }
+      ]
+    },
+    {
+      "id": "zoo6-15",
+      "track": "zoo",
+      "visual": false,
+      "record_sha256": "4c0d233c94102a6b7d90799fff9ccb72a71a5815f1ff84915a2eeaaa8d94da95",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "UCP1 budget and scaling with total oxidation; numbers directly supplied, matching largely repeats.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 3
+        }
+      ]
+    },
+    {
+      "id": "zoo6-13",
+      "track": "zoo",
+      "visual": false,
+      "record_sha256": "d6da58b010603a0b3b3a32ddb7a7ce34705f29b7bced96dedbab04054d99bebb",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 2,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 9,
+      "label": "B",
+      "evidence": "Ice-growth hysteresis distinct from equilibrium freezing/ nucleation; textual data, meaningful causal distinction.",
+      "observedExamProjections": [
+        {
+          "index": 1,
+          "part": 3
+        },
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "zoo07",
+      "track": "zoo",
+      "visual": true,
+      "record_sha256": "a7edcc9f7b60859e2ae4e3ef1dcb51ccd17dd4226f13094d31eda8a721d1c0cc",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 1
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Ionocyte pathways explicitly described then named, schematic labels insufficient independently; causal consequences useful.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "inv08",
+      "track": "inv",
+      "visual": false,
+      "record_sha256": "87c65750ac8fb71dcda8cc9697f847e2d0643a00671826f80ca1fe099179fc91",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Textual larval traits identify taxa; single-trait phylogenetic limits, multi all-or-none.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        }
+      ]
+    },
+    {
+      "id": "inv03",
+      "track": "inv",
+      "visual": false,
+      "record_sha256": "166ac9a2715585699b8e99b3270289bd3aa821cd57a9d79854b8918f71656029",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 1,
+        "no_answer_leak": 2
+      },
+      "score": 7,
+      "label": "B",
+      "evidence": "Hydrostatic geometry 18.75 mm and56.25% increase; no biological measurements.",
+      "observedExamProjections": []
+    },
+    {
+      "id": "inv6new09",
+      "track": "inv",
+      "visual": true,
+      "record_sha256": "7e9afa080b2de1a77089a305b5a10bd75203ed39aa01391095f93d3e8613ca95",
+      "cohort": "old",
+      "dimensionScores": {
+        "evidence_inference": 1,
+        "novel_transfer": 1,
+        "multi_step_reasoning": 1,
+        "distractor_quality": 1,
+        "partial_scoring_fit": 2,
+        "no_answer_leak": 2
+      },
+      "score": 8,
+      "label": "B",
+      "evidence": "Fe and abrasion graph supports comparisons and limits correlation-to-causation; matching mostly recall, ratio simple. Do not equate illustration with final difficulty.",
+      "observedExamProjections": [
+        {
+          "index": 0,
+          "part": 4
+        },
+        {
+          "index": 1,
+          "part": 3
+        },
+        {
+          "index": 2,
+          "part": 5
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "n": 45,
+    "levels": {
+      "C": 13,
+      "B": 29,
+      "A": 3
+    },
+    "meanScore": 7.38,
+    "dimensionMeans": {
+      "evidence_inference": 0.82,
+      "novel_transfer": 0.96,
+      "multi_step_reasoning": 1.44,
+      "distractor_quality": 1.09,
+      "partial_scoring_fit": 1.82,
+      "no_answer_leak": 1.24
+    },
+    "visualCount": 21
+  }
+}

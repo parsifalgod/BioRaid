@@ -1,0 +1,287 @@
+{
+  "revision": {
+    "oldID": "skull-kuz-44",
+    "newID": "skull-kuz-44-v231"
+  },
+  "oldSnapshot": {
+    "id": "skull-kuz-44",
+    "group": "skull",
+    "name": "Нутрия",
+    "latin": "Myocastor coypus",
+    "acceptedNames": [
+      "нутрия",
+      "койпу",
+      "болотный бобр",
+      "Myocastor",
+      "Myocastor coypus"
+    ],
+    "formula": {
+      "upper": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "lower": [
+        1,
+        0,
+        1,
+        3
+      ]
+    },
+    "diet": "Растительноядное",
+    "dietOptions": [
+      "Растительноядное",
+      "Хищное",
+      "Всеядное",
+      "Преимущественно беспозвоночные",
+      "Нектар и пыльца",
+      "Питание кровью позвоночных"
+    ],
+    "images": [
+      {
+        "file": "skulls/kuz-44a.webp",
+        "view": "Череп с нижней челюстью, MUSE",
+        "url": "https://commons.wikimedia.org/wiki/File:Myocastor_coypus_skull_-_MUSE.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Myocastor_coypus_skull_-_MUSE.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "credit": "Matteo De Stefano / MUSE – Museo delle Scienze, Trento; изменён размер, WebP",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "skulls/kuz-44b.webp",
+        "view": "Отдельный музейный препарат FMVZ USP со шкалой",
+        "url": "https://commons.wikimedia.org/wiki/File:Nutria_skull._Myocastor_coypus.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Nutria_skull._Myocastor_coypus.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "credit": "Wagner Souza e Silva / Museum of Veterinary Anatomy FMVZ USP; изменён размер, WebP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "traits": [
+      {
+        "label": "Большое подглазничное отверстие выражено",
+        "correct": true,
+        "explanation": "Это один из признаков гистрикоморфной организации жевательной мускулатуры."
+      },
+      {
+        "label": "В каждой половине челюсти по четыре щёчных зуба",
+        "correct": true,
+        "explanation": "Один премоляр и три моляра; общее число 20."
+      },
+      {
+        "label": "Резцы сменяются новыми после каждого сезона",
+        "correct": false,
+        "explanation": "Грызуновые резцы непрерывно растут, а не регулярно сменяются."
+      }
+    ],
+    "features": [],
+    "explanation": "Два независимых музейных экземпляра, а не два ракурса одного: MUSE – Museo delle Scienze, Trento и FMVZ USP (São Paulo). У нутрии в каждой половине челюсти один резец, один премоляр и три моляра, всего 20. Крупные резцы часто окрашены железосодержащей эмалью. Сравните с крысой: мощный рострум, крупное подглазничное отверстие, четырёхзубный щёчный ряд. Рацион преимущественно из водных и прибрежных растений. Включена Кузнецовым как акклиматизированный вид. В обеих челюстях у нутрии в норме четыре щёчных зуба на сторону; боковые фото не дают полного независимого подсчёта противоположных рядов. Видовой норматив верен.\nОт бобра полезно отличать большое подглазничное отверстие, от ондатры — четыре щёчных зуба вместо трёх. Но большое отверстие и 20 зубов есть также у дикобразов Hystrix; для строгого разграничения нужны форма глубокого рострума, параокципитального отростка и окклюзионный рисунок зубов. Крупные резцы и масштаб двух разных препаратов нельзя объединять в измерения одного черепа.",
+    "sources": [
+      {
+        "title": "Кузнецов Б.А., 1975, ч. 3, с. 77",
+        "url": "https://djvu.online/file/aZdkwwToJekqf"
+      },
+      {
+        "title": "Mammals of Turkey and Cyprus, 2009, формула 20",
+        "url": "https://www.pms-lj.si/app/uploads/2022/11/Mammals-of-Turkey-and-Cyprus-2009.pdf#page=300"
+      },
+      {
+        "title": "University of Michigan: морфология и питание нутрии",
+        "url": "https://animaldiversity.org/accounts/Myocastor_coypus/"
+      },
+      {
+        "title": "Источник фотографии: Череп с нижней челюстью, MUSE",
+        "url": "https://commons.wikimedia.org/wiki/File:Myocastor_coypus_skull_-_MUSE.JPG"
+      },
+      {
+        "title": "Источник фотографии: Отдельный музейный препарат FMVZ USP со шкалой",
+        "url": "https://commons.wikimedia.org/wiki/File:Nutria_skull._Myocastor_coypus.jpg"
+      },
+      {
+        "title": "USGS species profile: vegetation primary; occasional animal intake",
+        "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=1089"
+      },
+      {
+        "title": "HMW, Myocastor coypus: краниальная и мандибулярная морфология",
+        "url": "https://tb.plazi.org/GgServer/html/03C5A071FFE3FFD6FAC555005D02F6AC"
+      },
+      {
+        "title": "Naturalis: у Hystrix высокое вздутое носолобное отделение",
+        "url": "https://repository.naturalis.nl/pub/317541/SG1994106003.pdf#page=9"
+      },
+      {
+        "title": "MDD: современное название и семейство Echimyidae",
+        "url": "https://www.mammaldiversity.org/taxon/1001446/"
+      }
+    ],
+    "identificationRank": "genus",
+    "referenceSpecies": "Myocastor coypus",
+    "kuznetsovPack": true
+  },
+  "priorLedger": {
+    "stationId": "skull-kuz-44",
+    "historicalName": "Myocastor coypus",
+    "modernName": "Myocastor coypus",
+    "page": 77,
+    "status": "genus-only",
+    "reviewNote": "Wave37: два разных образца, большая infraorbital и развитый жевательный аппарат; для строгого вида нужен вентральный вид и форма зубных коронок/параокципитальных отростков."
+  },
+  "strictCoverageIncrement": 1,
+  "assets": [
+    {
+      "file": "skulls/v231-44-a-side.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии)",
+      "provenance": "Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны.",
+      "specimenGroup": "A",
+      "originalSHA1": "fa91573d61d7ffc34b5bf5497b1d64c16655603c",
+      "originalSha256": "3db939638aed5c20d8033c1321969e91346f4e895e7cdcc690aaf9facc9c3ac4",
+      "sha256": "b18fd1c8c3d69653b13d633e29daeb214b8d1cb0a8618e851cb5a31d3ed8abd3",
+      "bytes": 103160,
+      "sourceSize": [
+        1600,
+        1298
+      ],
+      "size": [
+        816,
+        526
+      ],
+      "cropSource": [
+        784,
+        0,
+        1600,
+        526
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v231-44-a-base.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии)",
+      "provenance": "Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны.",
+      "specimenGroup": "A",
+      "originalSHA1": "fa91573d61d7ffc34b5bf5497b1d64c16655603c",
+      "originalSha256": "3db939638aed5c20d8033c1321969e91346f4e895e7cdcc690aaf9facc9c3ac4",
+      "sha256": "d08b26d371f4e39e511ac09e9cad2ebac64ec037e4e2b4c749114a8ffdb97e94",
+      "bytes": 151584,
+      "sourceSize": [
+        1600,
+        1298
+      ],
+      "size": [
+        816,
+        762
+      ],
+      "cropSource": [
+        784,
+        536,
+        1600,
+        1298
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v231-44-a-teeth.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии)",
+      "provenance": "Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны.",
+      "specimenGroup": "A",
+      "originalSHA1": "fa91573d61d7ffc34b5bf5497b1d64c16655603c",
+      "originalSha256": "3db939638aed5c20d8033c1321969e91346f4e895e7cdcc690aaf9facc9c3ac4",
+      "sha256": "2758eba7d460c1bfc7564dd924144bb31ca087bf678e069450216b3384a80b00",
+      "bytes": 48954,
+      "sourceSize": [
+        1600,
+        1298
+      ],
+      "size": [
+        563,
+        256
+      ],
+      "cropSource": [
+        931,
+        840,
+        1494,
+        1096
+      ],
+      "detailOf": "skulls/v231-44-a-base.webp",
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v231-44-a-above.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nutriasch%C3%A4del.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nutriasch%C3%A4del.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Soebe (фото); Gregr (коррекция баланса белого исходной фотографии)",
+      "provenance": "Учебный препарат автора, подготовлен в 1990-х; фото 2004 года. Музейный номер и учреждение не указаны.",
+      "specimenGroup": "A",
+      "originalSHA1": "fa91573d61d7ffc34b5bf5497b1d64c16655603c",
+      "originalSha256": "3db939638aed5c20d8033c1321969e91346f4e895e7cdcc690aaf9facc9c3ac4",
+      "sha256": "d869435a9b4fccb703b4e23a0db0c2ccd81311b1dcb555360286854ac37c417f",
+      "bytes": 100368,
+      "sourceSize": [
+        1600,
+        1298
+      ],
+      "size": [
+        780,
+        584
+      ],
+      "cropSource": [
+        0,
+        0,
+        780,
+        584
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    },
+    {
+      "file": "skulls/v231-44-b-front.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Em_-_Myocastor_coypus_-_1.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Em_-_Myocastor_coypus_-_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Emőke Dénes",
+      "provenance": "University Museum of Zoology, Cambridge; отдельный экспонат, номер в подписи не опубликован.",
+      "specimenGroup": "B",
+      "originalSHA1": "b7ba36cb659015b4f4d5540e0341d41757ea8a11",
+      "originalSha256": "f104f75499f27448c13afd318fa0726bf1e9f052705c015d3ca5d155015d395f",
+      "sha256": "7354cc57b62aac07c2d3aac14435682f5d761e5668733286cb6ab1edbf0a3f60",
+      "bytes": 298326,
+      "sourceSize": [
+        4379,
+        2920
+      ],
+      "size": [
+        1500,
+        1162
+      ],
+      "cropSource": [
+        447,
+        65,
+        4120,
+        2910
+      ],
+      "detailOf": null,
+      "masksBeforeAnswer": []
+    }
+  ],
+  "archivedAssets": {
+    "skulls/kuz-44a.webp": "af85789fc854b327764246f42e00172c71242a46a4346777ef2ee652127c154d",
+    "skulls/kuz-44b.webp": "7add24825caf69824a7a9ef63875b2a4aab5e777566f685bc856ca7b99984e80"
+  }
+}

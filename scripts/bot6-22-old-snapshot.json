@@ -1,0 +1,74 @@
+{
+  "id": "bot6-22",
+  "track": "botany",
+  "title": "Две похожие окаменелости из райниевых кремней",
+  "topic": "Палеоботаника и эволюция проводящих тканей",
+  "text": "Авторский учебный кейс; объекты и численные данные условные, если не указано иное. В реальной раннедевонской флоре Rhynie chert найдены сходные по общему облику безлистные раздваивающиеся оси. У Rhynia gwynne-vaughanii описаны характерные трахеиды, у Aglaophyton major — водопроводящие клетки без типичных трахеидных утолщений. У Asteroxylon имеются листоподобные энации.",
+  "fields": [
+    {
+      "type": "diagram",
+      "label": "Изучи авторскую схему и выполни соответствие",
+      "left": [
+        "Rhynia",
+        "Aglaophyton",
+        "Asteroxylon",
+        "Диагностический уровень"
+      ],
+      "right": [
+        "Проводящие клетки без типичных трахеидных утолщений",
+        "Листоподобные энации",
+        "Тканевое строение и организация оси",
+        "Характерные трахеидные элементы"
+      ],
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "explanation": "Внешний облик может быть сходным, различия проводящих клеток и энаций важны для реконструкции ранней эволюции растений.",
+      "responseType": "match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\"><rect width=\"360\" height=\"200\" rx=\"8\" fill=\"#142238\"/><text x=\"60\" y=\"22\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#f8fafc\" text-anchor=\"middle\">Rhynia</text><text x=\"180\" y=\"22\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#f8fafc\" text-anchor=\"middle\">Aglaophyton</text><text x=\"300\" y=\"22\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#f8fafc\" text-anchor=\"middle\">Asteroxylon</text><path d=\"M60 170V110L38 80L32 43 M60 110L82 80L88 43\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"32\" cy=\"41\" rx=\"7\" ry=\"14\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"2\"/><ellipse cx=\"88\" cy=\"41\" rx=\"7\" ry=\"14\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"2\"/><path d=\"M180 170V110L158 80L152 43 M180 110L202 80L208 43\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"152\" cy=\"41\" rx=\"7\" ry=\"14\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"2\"/><ellipse cx=\"208\" cy=\"41\" rx=\"7\" ry=\"14\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"2\"/><path d=\"M300 170V110L278 80L272 43 M300 110L322 80L328 43\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"272\" cy=\"41\" rx=\"7\" ry=\"14\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"2\"/><ellipse cx=\"328\" cy=\"41\" rx=\"7\" ry=\"14\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"2\"/><path d=\"M300 125l-16 -9 M300 125l16 -9\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M300 140l-16 -9 M300 140l16 -9\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M300 155l-16 -9 M300 155l16 -9\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"188\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#f8fafc\" text-anchor=\"middle\">Трахеиды</text><text x=\"180\" y=\"188\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#f8fafc\" text-anchor=\"middle\">Иные проводящие клетки</text><text x=\"300\" y=\"188\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#f8fafc\" text-anchor=\"middle\">Энации</text></svg>",
+      "alt": "Авторская условная схема. Упрощённые силуэты Rhynia/Aglaophyton с раздваивающимися безлистными осями и Asteroxylon с энациями; тканевой диагноз дан по источнику, не по силуэту."
+    },
+    {
+      "type": "tf",
+      "label": "Матрица В/Н · Оцени выводы независимо",
+      "options": [
+        "Современные растения с простым строением автоматически являются сохранившимися прямыми предками древних форм.",
+        "Окаменелости Rhynie помогают реконструировать переходные варианты проводящих тканей.",
+        "Rhynia и Aglaophyton можно различать по структуре водопроводящих элементов.",
+        "Aglaophyton обязателен как прямой предок любой современной сосны.",
+        "Отсутствие крупных листьев доказывает одинаковое тканевое строение всех образцов."
+      ],
+      "answer": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "explanation": "1,4 — филогенетическое родство не равно прямому предку; 2,3 — да; 5 — тканевые различия существуют.",
+      "olympPart": 2
+    },
+    {
+      "type": "choice",
+      "label": "Что нужнее для проверки гипотезы о наличии трахеид в ископаемом образце?",
+      "options": [
+        "Наличие рядом окаменевшего насекомого",
+        "Только силуэт общей оси",
+        "Только возраст окружающего слоя",
+        "Анатомически сохранённые клеточные стенки и анализ характера их утолщений"
+      ],
+      "answer": 3,
+      "explanation": "Клеточные признаки нужны для вывода о конкретном типе проводящих элементов."
+    }
+  ],
+  "why": "Палеоботаника Rhynie chert по конкретным таксонам, не обобщённая лестница прогресса. Визуализация — авторская условная схема, размеры и масштаб не реальные.",
+  "sources": [
+    {
+      "title": "Organs and tissues of Rhynie chert plants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5745331/"
+    }
+  ]
+}

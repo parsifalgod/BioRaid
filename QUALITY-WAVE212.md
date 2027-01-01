@@ -1,0 +1,3 @@
+# Wave 212 — biomechanics and cells with authentic primary research
+- Krishnan et al. eLife 70278: 10 published panels on STIM1, BK/RyR2 and TRPM4/IP3R microdomains, genuine SIM-derived reconstructions, calcium sparks, patch-clamp, pressure-diameter and experimental controls. 5 timed B fields, camp; exact cell/vessel mean models independently reviewed, no clinical or in vivo flow claim.
+- Tobin et al. eLife 43473: primary SEM of cochlear stereocilia, mechanical fluid-jet calibration, current and force recordings, EDTA timed response and morphological geometry. 5 timed B fields, camp, raw XLSX exact recalculation and inference limitations checked independently. Both CC BY4.0; original scales and named panels retained.

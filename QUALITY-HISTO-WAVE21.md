@@ -1,0 +1,29 @@
+# Wave21 — two targeted C-histology revisions
+
+Two C-rated original records from stratified wave19: histe25 and histb02. Both replaced by new unique IDs, with old source records and SHA-256 frozen. No live source changes, no hidden key migration; user's old history remains keyed to old IDs. 11 graded fields: two localization tasks (7 accepted spatial regions), two 5-row matching matrices (IV), two 5-statement TF (III), five numeric (V). Nine curated exam projections; point localization remains in native practical mode. All experimental numbers and diagrams are explicitly author-created, not actual measurements or verbatim source tasks.
+
+## qualityhisto21-01 — unknown surface lining and inference limits
+Authentic h138 H&E, Mikael Häggström, M.D., CC0 (source confirms peritoneal mesothelial lining with underlying fibrous stroma). Source image preserved exactly, original credit/link/license intact. No scale bar or physical spatial calibration: no absolute size inference. Learner initially sees unnamed lining and must localize any of six verified dark superficial nuclear profiles in the specified 20–35% width segment, then a different lower pink fibrous region. Geometric overlay reviewed against genuine image; independent pixel-color check accepted all six purple nucleus centers, and pink stromal ROI distinct from nuclei. No claims of exact collagen, organ diagnosis, malignancy, molecular expression or disease identification from H&E.
+
+Separate independent hypothetical marker table on 100 registered cells per group: CK, calretinin, CD31. Student compares U/V profiles relative to serosal vs vascular lining, W as uncertain mixture, and must derive intersections from marginal counts instead of assuming colocalization. Correct lower triple bound CK+Cal+CD31−=56; independently constructed a realizable assignment attaining it. Upper joint bound CK+Cal+=76; independently constructed nested sets. Detailed explanations distinguish a lineage-supporting profile from clinical certainty. CK/calretinin and CD31 are not claimed infallibly specific.
+
+Primary checked:
+- Original CC0 source photograph and H&E description: https://commons.wikimedia.org/wiki/File:Histology_of_the_mesothelial_lining_of_a_hernia_sac.jpg
+- Calretinin normal mesothelial-cell original study, limited specificity: https://pubmed.ncbi.nlm.nih.gov/9390137/
+- Pusztaszeri et al. systematic normal endothelial marker immunohistochemistry: https://pubmed.ncbi.nlm.nih.gov/16234507/
+- Normal mesothelium CK/calretinin immunoprofile case study: https://pmc.ncbi.nlm.nih.gov/articles/PMC3160615/
+
+## qualityhisto21-02 — T-junction morphology, microtubule growth and cargo transport
+Old histb02 original h79 photographer's file page remained inaccessible during new check; Commons category confirms filename/category but not all source license/specimen details. Do not copy uncertain photo into this new version. Instead draw a new educational schematic with mature pseudounipolar sensory cell, soma connected via short common stem to T, peripheral branch toward skin and central branch toward spinal cord. Diagram clearly marked not microphotograph; anatomical cartoon dimensions not to scale. Original h79 and its credit remain in the untouched old record. 
+Two original calibrated-in-model kymographs of selected EB3-growing plus-end trajectories are plotted x from T increasing right, t increasing downward, five lines per branch with four outward and one inward. Crossing tracks made distinguishable by dashed line and endpoints, not color-coded motor identity. This is a sample of dynamic tips, not all microtubules; it does not prove axonal conduction or synaptic identity. Independent cargo counts in control/X/Y (20 per branch) separate loss of outward and inward transport and predict motor mechanism only within stated model. Three numeric keys independently computed from exact SVG trajectory coordinates and table: B1/A1 growth speed=1.25, reduction of outward cargo in X=76.923…%, change in pooled signed displacement under separate explicit assumptions=1.0 μm. Distinguishes length of drawn line in pixels from model time/space slope, and movement of cargos from conduction of an impulse.
+Primary checked:
+- Shorey et al., sensory neuron microtubule polarity and EB3-based trajectories in vivo: https://pmc.ncbi.nlm.nih.gov/articles/PMC8364508/
+- Sensory axon-specific microtubule regulation (2025 primary investigation): https://pmc.ncbi.nlm.nih.gov/articles/PMC11850000/
+- MAP2-defined filtering zone and coordinated motor activities in sensory neurons: https://pubmed.ncbi.nlm.nih.gov/28426968/
+- DRG anatomy and T-junction reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC10115609/
+
+## Verification
+- python qualityhisto21-check.py PASS: frozen old SHA, both C provenance, disjoint revisions; source photo metadata exact; 6 actual nucleus colors and one pink stromal center independently verified plus full visual ROI overlay; 10 trajectory endpoints from SVG coordinates and 6 cargo-count rows independently reconstructed; 5 scalar answer keys recomputed, with constructive set-bound checks.
+- node qualityhisto21-test.mjs PASS: actual grading across 11 fields; all 7 ROI center positives and cross-target/background negatives; all 64 TF binary vectors with partial points and shuffled explanations; all 240 matching permutations with partial points; 5 numeric keys incl decimal comma and rounding; 9 curated projection references. 
+- qualityhisto21-photo-regions-review.jpg is a QA overlay only, NOT learner image; qualityhisto21-drg-review.png rendered educational schematic. 
+- Main package qualityhisto21.json, qualityhisto21-revisions.json, qualityhisto21-curation.json, qualityhisto21-old-snapshot.json, qualityhisto21.py, check/test, SVG and review artifacts. No source/live bank changes.

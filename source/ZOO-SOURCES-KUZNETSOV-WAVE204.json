@@ -1,0 +1,1096 @@
+{
+  "birds/zoo-b855-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.8953_2/format/large",
+    "catalog": "RMNH.AVES.8953",
+    "occurrence": 2434195740,
+    "scientificName": "Euphagus carolinus carolinus (Statius Muller, 1776)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "296b42cafc42c73a613a6405544eaeaad2307173ccbb8b219bce07d2cdada26a",
+    "sha256": "3a3b0bdc705649b7254b5751e31f8f787bc615b1a57f405be3473058393ecd07",
+    "size": [
+      1100,
+      548
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (study skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      40,
+      92,
+      293,
+      218
+    ],
+    "maskPreview": [
+      [
+        [
+          213,
+          134
+        ],
+        [
+          325,
+          115
+        ],
+        [
+          331,
+          145
+        ],
+        [
+          224,
+          159
+        ]
+      ],
+      [
+        [
+          219,
+          187
+        ],
+        [
+          296,
+          183
+        ],
+        [
+          298,
+          202
+        ],
+        [
+          219,
+          204
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b855-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.8953_1/format/large",
+    "catalog": "RMNH.AVES.8953",
+    "occurrence": 2434195740,
+    "scientificName": "Euphagus carolinus carolinus (Statius Muller, 1776)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "d6903ca3fca6d63447615333f14642e284aab6597eabe1f92f68f4e6c0eda2ef",
+    "sha256": "85adfc5f6d739cc44714674b5bbbfe3cf255f7a488007eb1803841152b076136",
+    "size": [
+      773,
+      975
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (study skin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      64,
+      39,
+      225,
+      242
+    ],
+    "maskPreview": [
+      [
+        [
+          195,
+          133
+        ],
+        [
+          310,
+          87
+        ],
+        [
+          315,
+          125
+        ],
+        [
+          203,
+          162
+        ]
+      ],
+      [
+        [
+          219,
+          171
+        ],
+        [
+          284,
+          140
+        ],
+        [
+          291,
+          161
+        ],
+        [
+          225,
+          196
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b856-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.27275_2/format/large",
+    "catalog": "RMNH.AVES.27275",
+    "occurrence": 2434116708,
+    "scientificName": "Pycnonotus leucogenys (J.E.Gray, 1835)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "cb9528bcbc2f372167d1b4e5846a33d6bd9e0e4f04e4e09a432a4d2643e3a672",
+    "sha256": "bed390871f5a2e4fbfb61b3e7b451cf07b21e3557d91b3901fcef3d13c7dd2a0",
+    "size": [
+      975,
+      1000
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      2,
+      0,
+      241,
+      245
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          138,
+          0
+        ],
+        [
+          138,
+          33
+        ],
+        [
+          0,
+          33
+        ]
+      ],
+      [
+        [
+          213,
+          37
+        ],
+        [
+          225,
+          22
+        ],
+        [
+          366,
+          22
+        ],
+        [
+          365,
+          61
+        ],
+        [
+          216,
+          62
+        ]
+      ],
+      [
+        [
+          210,
+          94
+        ],
+        [
+          374,
+          94
+        ],
+        [
+          374,
+          171
+        ],
+        [
+          210,
+          171
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b856-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.27275_1/format/large",
+    "catalog": "RMNH.AVES.27275",
+    "occurrence": 2434116708,
+    "scientificName": "Pycnonotus leucogenys (J.E.Gray, 1835)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "688199380d3913721d9d810939fc322cb9925b6fdd7b7dd559b92751560d2e88",
+    "sha256": "d8b1bda41801ce80d5dcf76a43c2650fe3f99f69125566eb39d9958234179de2",
+    "size": [
+      1077,
+      1000
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      27,
+      3,
+      259,
+      218
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          10
+        ],
+        [
+          143,
+          10
+        ],
+        [
+          143,
+          45
+        ],
+        [
+          0,
+          45
+        ]
+      ],
+      [
+        [
+          208,
+          42
+        ],
+        [
+          358,
+          42
+        ],
+        [
+          358,
+          79
+        ],
+        [
+          208,
+          79
+        ]
+      ],
+      [
+        [
+          180,
+          117
+        ],
+        [
+          251,
+          117
+        ],
+        [
+          251,
+          260
+        ],
+        [
+          180,
+          260
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b857-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.148965_2/format/large",
+    "catalog": "RMNH.AVES.148965",
+    "occurrence": 2433938446,
+    "scientificName": "Emberiza caesia Cretzschmar, 1827",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "3a82120017f5cea910a2b005ff6edb522edb0e080a3747da2908de5b7905c54c",
+    "sha256": "25cd99cba7e82cfb93cf476fd57e1dabc3103c94ca9f545950807e3a345d3071",
+    "size": [
+      874,
+      701
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      50,
+      85,
+      232,
+      231
+    ],
+    "maskPreview": [
+      [
+        [
+          183,
+          154
+        ],
+        [
+          221,
+          119
+        ],
+        [
+          231,
+          128
+        ],
+        [
+          194,
+          173
+        ]
+      ],
+      [
+        [
+          181,
+          183
+        ],
+        [
+          189,
+          170
+        ],
+        [
+          323,
+          154
+        ],
+        [
+          327,
+          190
+        ],
+        [
+          201,
+          201
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b857-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.148965_1/format/large",
+    "catalog": "RMNH.AVES.148965",
+    "occurrence": 2433938446,
+    "scientificName": "Emberiza caesia Cretzschmar, 1827",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "8674eaaf8d060b90a01380054a1d40eab98eb3e21715304fee27deef0a9baada",
+    "sha256": "e290928aa9365c813096bc1de76476bc5c5133600e2be6ad2567714aa95f1e36",
+    "size": [
+      773,
+      883
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      68,
+      77,
+      229,
+      261
+    ],
+    "maskPreview": [
+      [
+        [
+          164,
+          150
+        ],
+        [
+          232,
+          150
+        ],
+        [
+          232,
+          172
+        ],
+        [
+          164,
+          172
+        ]
+      ],
+      [
+        [
+          166,
+          212
+        ],
+        [
+          281,
+          176
+        ],
+        [
+          294,
+          214
+        ],
+        [
+          182,
+          245
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b858-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.137945_2/format/large",
+    "catalog": "RMNH.AVES.137945",
+    "occurrence": 2433912018,
+    "scientificName": "Phylloscopus inornatus (Blyth, 1842)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "1d09246a398f175c24706ea2f3716fd9f087f285bfd1432ec622a5169aa86701",
+    "sha256": "d26e865c59d8c43627476dd21540f2309836e112eeb9b3944aa75628873719e0",
+    "size": [
+      1003,
+      600
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      81,
+      24,
+      290,
+      149
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          170,
+          0
+        ],
+        [
+          170,
+          36
+        ],
+        [
+          0,
+          36
+        ]
+      ],
+      [
+        [
+          48,
+          112
+        ],
+        [
+          90,
+          112
+        ],
+        [
+          90,
+          237
+        ],
+        [
+          48,
+          237
+        ]
+      ],
+      [
+        [
+          103,
+          174
+        ],
+        [
+          120,
+          153
+        ],
+        [
+          335,
+          153
+        ],
+        [
+          336,
+          208
+        ],
+        [
+          118,
+          208
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b858-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.137945_1/format/large",
+    "catalog": "RMNH.AVES.137945",
+    "occurrence": 2433912018,
+    "scientificName": "Phylloscopus inornatus (Blyth, 1842)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "6167bfeede51b4d33b9421e502456961f6861a1bb98252555ba4f49b505cc988",
+    "sha256": "c031ce37e0da5f6e00e40cab1b04f83a5470a1860b55bb2b57e1ff7f1bc2d3c2",
+    "size": [
+      989,
+      648
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      96,
+      62,
+      302,
+      197
+    ],
+    "maskPreview": [
+      [
+        [
+          18,
+          97
+        ],
+        [
+          139,
+          97
+        ],
+        [
+          139,
+          145
+        ],
+        [
+          18,
+          145
+        ]
+      ],
+      [
+        [
+          105,
+          204
+        ],
+        [
+          124,
+          182
+        ],
+        [
+          327,
+          181
+        ],
+        [
+          329,
+          234
+        ],
+        [
+          117,
+          237
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b859-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.138023_2/format/large",
+    "catalog": "RMNH.AVES.138023",
+    "occurrence": 2433917987,
+    "scientificName": "Phylloscopus occipitalis (Blyth, 1845)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "4031654df09616d0cf31dd578eed27a6ac89328e91079d42f167acf20157bd92",
+    "sha256": "b5beae59b0a7104e52e3919c728ab395f4bed53e0d993c4bb33eb1887bc30cb3",
+    "size": [
+      1100,
+      428
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      75,
+      25,
+      355,
+      134
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          164,
+          40
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      [
+        [
+          271,
+          126
+        ],
+        [
+          336,
+          126
+        ],
+        [
+          336,
+          180
+        ],
+        [
+          271,
+          180
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b859-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.138023_1/format/large",
+    "catalog": "RMNH.AVES.138023",
+    "occurrence": 2433917987,
+    "scientificName": "Phylloscopus occipitalis (Blyth, 1845)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "3e35cb4f7c8828a0fcbfd37585d711f950891b6ca0492c26ffb1bcedd5353283",
+    "sha256": "71b58189b3a51a2456dd6446abf9977d4804d0bf09dc7b57f735b391e229dda2",
+    "size": [
+      863,
+      1000
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      106,
+      23,
+      302,
+      250
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          164,
+          37
+        ],
+        [
+          0,
+          37
+        ]
+      ],
+      [
+        [
+          306,
+          119
+        ],
+        [
+          370,
+          119
+        ],
+        [
+          370,
+          165
+        ],
+        [
+          306,
+          165
+        ]
+      ],
+      [
+        [
+          179,
+          191
+        ],
+        [
+          199,
+          179
+        ],
+        [
+          371,
+          182
+        ],
+        [
+          369,
+          234
+        ],
+        [
+          193,
+          234
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b860-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.92873_2/format/large",
+    "catalog": "RMNH.AVES.92873",
+    "occurrence": 2434198249,
+    "scientificName": "Phylloscopus borealis (J.H.Blasius, 1858)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "3893efd132bb8d02aeca3f415f9ecb86949864a160382f5e1444985b7957c784",
+    "sha256": "70ce9eeefaa1951ded68b5aa4715b38fb550fe492ae52ba8cd05d01edb6bfd47",
+    "size": [
+      665,
+      1000
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      201,
+      3,
+      358,
+      239
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          153,
+          0
+        ],
+        [
+          153,
+          29
+        ],
+        [
+          0,
+          29
+        ]
+      ],
+      [
+        [
+          88,
+          160
+        ],
+        [
+          98,
+          121
+        ],
+        [
+          238,
+          121
+        ],
+        [
+          236,
+          146
+        ],
+        [
+          207,
+          165
+        ]
+      ],
+      [
+        [
+          53,
+          188
+        ],
+        [
+          245,
+          186
+        ],
+        [
+          272,
+          194
+        ],
+        [
+          274,
+          238
+        ],
+        [
+          53,
+          238
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b860-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.92873_1/format/large",
+    "catalog": "RMNH.AVES.92873",
+    "occurrence": 2434198249,
+    "scientificName": "Phylloscopus borealis (J.H.Blasius, 1858)",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "52d83c0b786df14fdec9123e76b1be497e6f9a2d1ed10759563eecfacbdbd487",
+    "sha256": "49d0c92b3072cd37853357da525d550d588e21ff2a38f66ffacdf40405d946ca",
+    "size": [
+      1100,
+      814
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      62,
+      13,
+      292,
+      183
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          171,
+          0
+        ],
+        [
+          171,
+          31
+        ],
+        [
+          0,
+          31
+        ]
+      ],
+      [
+        [
+          177,
+          137
+        ],
+        [
+          190,
+          122
+        ],
+        [
+          342,
+          124
+        ],
+        [
+          347,
+          166
+        ],
+        [
+          190,
+          166
+        ]
+      ],
+      [
+        [
+          103,
+          180
+        ],
+        [
+          180,
+          164
+        ],
+        [
+          339,
+          170
+        ],
+        [
+          375,
+          185
+        ],
+        [
+          375,
+          224
+        ],
+        [
+          108,
+          225
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b861-a.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.137931_2/format/large",
+    "catalog": "RMNH.AVES.137931",
+    "occurrence": 2433913941,
+    "scientificName": "Phylloscopus griseolus Blyth, 1847",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "fa75d94fcda57d32554e300b0f8968943fec26cea4d7b21a3858989eb6fcb37a",
+    "sha256": "64fac479238107bca459bb29b6db8a60c3addd2f57f31d2289e9e79305a8128d",
+    "size": [
+      996,
+      1000
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      35,
+      11,
+      266,
+      243
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          168,
+          0
+        ],
+        [
+          168,
+          34
+        ],
+        [
+          0,
+          34
+        ]
+      ],
+      [
+        [
+          233,
+          114
+        ],
+        [
+          293,
+          114
+        ],
+        [
+          293,
+          158
+        ],
+        [
+          233,
+          158
+        ]
+      ],
+      [
+        [
+          143,
+          168
+        ],
+        [
+          315,
+          168
+        ],
+        [
+          315,
+          239
+        ],
+        [
+          143,
+          239
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  },
+  "birds/zoo-b861-b.webp": {
+    "source": "https://medialib.naturalis.nl/file/id/RMNH.AVES.137931_1/format/large",
+    "catalog": "RMNH.AVES.137931",
+    "occurrence": 2433913941,
+    "scientificName": "Phylloscopus griseolus Blyth, 1847",
+    "rightsHolder": "Naturalis Biodiversity Center",
+    "originalSha256": "d127c2329435cca42947e390fe884d412fc0c4d07c7e784ff6cba5dfe7a2541e",
+    "sha256": "e0a9144138ec3e702c5bfb6b7168f4fbc5fec8fc3348c1a9afc5f7eef01ce5c4",
+    "size": [
+      687,
+      1000
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "preparations": "skin (air dried)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "cropPreview": [
+      98,
+      8,
+      260,
+      244
+    ],
+    "maskPreview": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          169,
+          0
+        ],
+        [
+          169,
+          34
+        ],
+        [
+          0,
+          34
+        ]
+      ],
+      [
+        [
+          229,
+          115
+        ],
+        [
+          284,
+          115
+        ],
+        [
+          284,
+          156
+        ],
+        [
+          229,
+          156
+        ]
+      ],
+      [
+        [
+          171,
+          166
+        ],
+        [
+          345,
+          166
+        ],
+        [
+          345,
+          244
+        ],
+        [
+          171,
+          244
+        ]
+      ]
+    ],
+    "previewSize": [
+      400,
+      266
+    ]
+  }
+}

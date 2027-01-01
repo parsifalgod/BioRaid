@@ -1,0 +1,78 @@
+{
+  "id": "bot5-08",
+  "track": "botany",
+  "title": "Лист или отдельный листочек?",
+  "topic": "Морфология сложного листа",
+  "text": "Авторский учебный кейс; объекты и численные данные условные, если не указано иное. У объекта A несколько пластинок соединены с одним рахисом, пазушная почка есть только в общей пазухе у стебля; у B несколько отдельных листьев расположены на укороченной оси, у основания каждого имеется собственная пазушная почка. У C одна листовая пластинка глубоко рассечена, но ткань между долями сохраняется.",
+  "fields": [
+    {
+      "type": "diagram",
+      "label": "Изучи авторскую схему и выполни соответствие",
+      "left": [
+        "A",
+        "B",
+        "C",
+        "Наиболее надёжный признак A/B"
+      ],
+      "right": [
+        "Сложный лист",
+        "Укороченный побег с листьями",
+        "Положение пазушных почек",
+        "Простой рассечённый лист"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "explanation": "Листочки сложного листа обычно не имеют своих пазушных почек; у листьев побега есть почки в пазухах.",
+      "responseType": "match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\"><rect width=\"360\" height=\"200\" rx=\"8\" fill=\"#142238\"/><text x=\"60\" y=\"22\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">A</text><text x=\"180\" y=\"22\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">B</text><text x=\"300\" y=\"22\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f8fafc\" text-anchor=\"middle\">C</text><path d=\"M15 157H48L60 42\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"154\" r=\"5\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><path d=\"M60 59l-25 -14 M60 59l25 -14\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"34\" cy=\"44\" rx=\"13\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><ellipse cx=\"86\" cy=\"44\" rx=\"13\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><path d=\"M60 88l-25 -14 M60 88l25 -14\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"34\" cy=\"73\" rx=\"13\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><ellipse cx=\"86\" cy=\"73\" rx=\"13\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><path d=\"M60 117l-25 -14 M60 117l25 -14\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"34\" cy=\"102\" rx=\"13\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><ellipse cx=\"86\" cy=\"102\" rx=\"13\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><path d=\"M180 160V41\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 58L155 43\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"155\" cy=\"43\" rx=\"15\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"53\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><path d=\"M180 88L206 73\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"206\" cy=\"73\" rx=\"15\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"83\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><path d=\"M180 118L155 103\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"155\" cy=\"103\" rx=\"15\" ry=\"7\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"113\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><path d=\"M300 156V134\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M300 137Q248 111 275 91L260 67L287 70L278 40L300 54L322 40L313 70L340 67L325 91Q350 111 300 137Z\" fill=\"#2f765c\" stroke=\"#6ee7b7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M300 135V56\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"300\" cy=\"152\" r=\"4\" fill=\"#f9a8d4\" stroke=\"#f9a8d4\" stroke-width=\"1\"/><text x=\"180\" y=\"188\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#f8fafc\" text-anchor=\"middle\">Розовые круги — пазушные почки</text></svg>",
+      "alt": "Авторская условная схема. A — общий рахис с листочками и одной почкой, B — ось с отдельными листьями и почками, C — единая рассечённая пластинка."
+    },
+    {
+      "type": "tf",
+      "label": "Матрица В/Н · Оцени выводы независимо",
+      "options": [
+        "У A почка у основания всего сложного листа.",
+        "Листочек сложного листа обычно несёт собственную настоящую пазушную почку.",
+        "Совокупность положения точки роста, узлов и почек помогает определить орган.",
+        "Рассечённость простой пластинки не делает лист автоматически сложным.",
+        "Сложный лист и побег могут иметь внешне сходную форму."
+      ],
+      "answer": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "explanation": "1,3,4,5 — да; 2 — нет, у настоящего листа почка в пазухе.",
+      "olympPart": 2
+    },
+    {
+      "type": "choice",
+      "label": "Если на каждой пластинке найдено по настоящей пазушной почке, наиболее вероятно, что это:",
+      "options": [
+        "Клетки камбия",
+        "Спорангии",
+        "Отдельные листья на побеге",
+        "Листочки одного сложного листа"
+      ],
+      "answer": 2,
+      "explanation": "Пазушная почка соответствует узлу стебля и настоящему листу."
+    }
+  ],
+  "why": "Положение почек и границы листа на побеге. Визуализация — авторская условная схема, размеры и масштаб не реальные.",
+  "sources": [
+    {
+      "title": "OpenStax Biology 2e · Stems",
+      "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+    },
+    {
+      "title": "OpenStax Biology 2e · Leaves",
+      "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+    }
+  ]
+}

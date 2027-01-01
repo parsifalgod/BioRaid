@@ -1,0 +1,471 @@
+{
+  "assets": [
+    {
+      "file": "skulls/v221-skull43-1.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_01_MWNH_148.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rangifer_tarandus_01_MWNH_148.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 148",
+      "originalView": 1,
+      "detailOf": null,
+      "originalSha1": "1adfeecb10cd3b945bb85f499a328a7cfd9762a0",
+      "originalSha256": "57a9acd227b91172ff5f1b3f9728e931c24c39c56a1b1484e7a5eca9d2d84f13",
+      "sha256": "cf43487a06d1ab8ae1abf80b28bdef2e533850c058377c121a5e32607d2ed9ab",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1700,
+        820
+      ],
+      "bytes": 134520,
+      "cropSource": [
+        216,
+        424,
+        4270,
+        2379
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Rangifer tarandus 01 MWNH 148.jpg",
+        "id": 34957896,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rangifer_tarandus_01_MWNH_148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "1adfeecb10cd3b945bb85f499a328a7cfd9762a0",
+        "info": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_01_MWNH_148.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "reindeer <i>Rangifer tarandus 01 </i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Rangifer-tarandus"
+      }
+    },
+    {
+      "file": "skulls/v221-skull43-2.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_02_MWNH_148.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/Rangifer_tarandus_02_MWNH_148.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 148",
+      "originalView": 2,
+      "detailOf": null,
+      "originalSha1": "ec40d48048691aea56a8a3dce9a90d52a3a512a3",
+      "originalSha256": "083a1576a5d82c9787c31b0e728be6a4406000d895165b0069f0228a41355a28",
+      "sha256": "e3858c7a7edebc68cca67f7516bf015d8b85f13c2b6c94cbb09d0e17d1219760",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1172,
+        1350
+      ],
+      "bytes": 119950,
+      "cropSource": [
+        739,
+        54,
+        3063,
+        2731
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Rangifer tarandus 02 MWNH 148.jpg",
+        "id": 34957930,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/Rangifer_tarandus_02_MWNH_148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "ec40d48048691aea56a8a3dce9a90d52a3a512a3",
+        "info": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_02_MWNH_148.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "reindeer <i>Rangifer tarandus 01 </i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Rangifer-tarandus"
+      }
+    },
+    {
+      "file": "skulls/v221-skull43-3.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_03_MWNH_148.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Rangifer_tarandus_03_MWNH_148.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 148",
+      "originalView": 3,
+      "detailOf": null,
+      "originalSha1": "6dc5f83c4c7dd04b688b65f4ec836ed985a6ca57",
+      "originalSha256": "026cc4faadc1583832f3606f884bd108ba950dd75bbb6144e9d3805349204cb5",
+      "sha256": "055992264472b3333de696e09207ea4a9b23a3398579b868a47226fc8167da5f",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1700,
+        896
+      ],
+      "bytes": 131082,
+      "cropSource": [
+        144,
+        342,
+        4252,
+        2506
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Rangifer tarandus 03 MWNH 148.jpg",
+        "id": 34957958,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Rangifer_tarandus_03_MWNH_148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "6dc5f83c4c7dd04b688b65f4ec836ed985a6ca57",
+        "info": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_03_MWNH_148.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "reindeer <i>Rangifer tarandus 01 </i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Rangifer-tarandus"
+      }
+    },
+    {
+      "file": "skulls/v221-skull43-4.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_04_MWNH_148.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Rangifer_tarandus_04_MWNH_148.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 148",
+      "originalView": 4,
+      "detailOf": null,
+      "originalSha1": "169c5d56dda78c8dd0fdd829d1e20b24f6d55120",
+      "originalSha256": "fafe5cdd5372c114db934fb6c5ac984038c808edd28cc1c0e0b05391b9f0c2e2",
+      "sha256": "63c28bef338863674cfb35b166f540816e93197f35e78719b34517a8d99a783b",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1700,
+        1188
+      ],
+      "bytes": 186718,
+      "cropSource": [
+        559,
+        126,
+        4198,
+        2668
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Rangifer tarandus 04 MWNH 148.jpg",
+        "id": 34957987,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Rangifer_tarandus_04_MWNH_148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "169c5d56dda78c8dd0fdd829d1e20b24f6d55120",
+        "info": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_04_MWNH_148.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "reindeer <i>Rangifer tarandus 01 </i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Rangifer-tarandus"
+      }
+    },
+    {
+      "file": "skulls/v221-skull43-5.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rangifer_tarandus_05_MWNH_148.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 148",
+      "originalView": 5,
+      "detailOf": null,
+      "originalSha1": "d80e8d184861ab6db95ac7319fc64e5ad954c1bf",
+      "originalSha256": "8b69c7a622be19f2eaec2ca606382fb6b40883b0294a26df58474c938de2f197",
+      "sha256": "60a545f49483c487ac2a31ce18f6710d5cfb2ba739b70a2b0369f8c7947c5494",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1700,
+        826
+      ],
+      "bytes": 135692,
+      "cropSource": [
+        216,
+        234,
+        4279,
+        2208
+      ],
+      "maskSource": [
+        [
+          856,
+          964,
+          1027,
+          1145
+        ]
+      ],
+      "masksBeforeAnswer": [
+        [
+          15.7519,
+          36.9807,
+          4.2088,
+          9.1693
+        ]
+      ],
+      "sourceMetadata": {
+        "title": "File:Rangifer tarandus 05 MWNH 148.jpg",
+        "id": 34958002,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rangifer_tarandus_05_MWNH_148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "d80e8d184861ab6db95ac7319fc64e5ad954c1bf",
+        "info": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "reindeer <i>Rangifer tarandus 01 </i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Rangifer-tarandus"
+      }
+    },
+    {
+      "file": "skulls/v221-skull43-6.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rangifer_tarandus_05_MWNH_148.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "institution": "Museum Wiesbaden",
+      "author": "Klaus Rassinger und Gerhard Cammerer",
+      "catalog": "MWNH 148",
+      "originalView": 5,
+      "detailOf": "skulls/v221-skull43-5.webp",
+      "originalSha1": "d80e8d184861ab6db95ac7319fc64e5ad954c1bf",
+      "originalSha256": "8b69c7a622be19f2eaec2ca606382fb6b40883b0294a26df58474c938de2f197",
+      "sha256": "411dd9e0c39503971412ffa83fe14c1dfe9f8b26ddac0d072c4bbe77d2a6ee9a",
+      "sourceSize": [
+        4288,
+        2848
+      ],
+      "size": [
+        1153,
+        1117
+      ],
+      "bytes": 115662,
+      "cropSource": [
+        3117,
+        1091,
+        4270,
+        2208
+      ],
+      "maskSource": [],
+      "masksBeforeAnswer": [],
+      "sourceMetadata": {
+        "title": "File:Rangifer tarandus 05 MWNH 148.jpg",
+        "id": 34958002,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rangifer_tarandus_05_MWNH_148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSHA1": "d80e8d184861ab6db95ac7319fc64e5ad954c1bf",
+        "info": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_05_MWNH_148.jpg",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Klausrassinger\" title=\"User:Klausrassinger\">Klaus Rassinger</a> und <a href=\"//commons.wikimedia.org/wiki/User:Gerhardcammerer\" title=\"User:Gerhardcammerer\">Gerhard Cammerer</a>, Museum Wiesbaden",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "description": "reindeer <i>Rangifer tarandus 01 </i>, skull, Coll. <a href=\"https://en.wikipedia.org/wiki/de:Museum_Wiesbaden\" class=\"extiw\" title=\"w:de:Museum Wiesbaden\">Museum Wiesbaden</a>",
+        "taxon": "Rangifer-tarandus"
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "oldID": "skull-43-v2",
+      "newID": "skull-43-v221",
+      "historicalName": "Rangifer tarandus",
+      "page": 172,
+      "rank": "genus"
+    }
+  ],
+  "strictCoverageIncrement": 0,
+  "exactHistoricalContrasts": [],
+  "oldSnapshots": [
+    {
+      "id": "skull-43-v2",
+      "group": "skull",
+      "name": "Северный олень",
+      "latin": "Rangifer tarandus",
+      "acceptedNames": [
+        "северный олень",
+        "карибу",
+        "rangifer",
+        "Rangifer tarandus",
+        "Rangifer",
+        "оленевые",
+        "Cervidae"
+      ],
+      "formula": {
+        "upper": [
+          0,
+          1,
+          3,
+          3
+        ],
+        "lower": [
+          3,
+          1,
+          3,
+          3
+        ]
+      },
+      "diet": "Растительноядное",
+      "dietOptions": [
+        "Растительноядное",
+        "Хищное",
+        "Всеядное",
+        "Преимущественно беспозвоночные",
+        "Нектар и пыльца",
+        "Питание кровью позвоночных"
+      ],
+      "images": [
+        {
+          "file": "skulls/x43a-v66.webp",
+          "view": "Сбоку",
+          "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_01_MWNH_148.jpg",
+          "credit": "Klaus Rassinger и Gerhard Cammerer / Museum Wiesbaden; перекодировано в WebP для тренажёра",
+          "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); уменьшен размер, возможна обрезка фона",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "traits": [
+        {
+          "label": "Верхние резцы отсутствуют",
+          "correct": true,
+          "explanation": "Растение прикусывается нижними зубами к зубной подушке."
+        },
+        {
+          "label": "Щёчные зубы с эмалевыми гребнями",
+          "correct": true,
+          "explanation": "Гребни перетирают растительные ткани."
+        },
+        {
+          "label": "Хищническая пара P4/M1",
+          "correct": false,
+          "explanation": "Жевательная поверхность предназначена для измельчения растительных кормов."
+        }
+      ],
+      "features": [],
+      "explanation": "34 постоянных зубов. Типичный череп жвачного оленевого. Верхних резцов нет; небольшие верхние клыки изменчивы и часто отсутствуют. Нижний клык включён в передний ряд. Щёчные зубы перетирают растения и лишайники. Принимаются варианты с отсутствующим верхним клыком и запись нижнего клыка как четвёртого резца.\nДля строгого определения без рогов нужны черепное основание, хоаны и контакты костей. Нижний клык — резцевидный, функционально четвёртый передний зуб. В данном боковом изображении не видно диагностической формы хоан и других структур, поэтому современный род Rangifer не требуется. Нормальный вариант с верхними клыками 34, их отсутствие известно; прежние 32 сохранены. Редкие отклонения конкретного экземпляра не следует подменять нормативом. Слепой ответ принимается до семейства; вопросы о нормативе и рационе относятся к раскрытому конкретному эталону.",
+      "sources": [
+        {
+          "title": "Описание вида: Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Rangifer_tarandus/"
+        },
+        {
+          "title": "Справка по зубной формуле и морфологии",
+          "url": "https://www.arlis.org/docs/vol2/Susitna-temp/APA/22/APA2249.pdf#page=5"
+        },
+        {
+          "title": "Источник фотографии: Сбоку",
+          "url": "https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_01_MWNH_148.jpg"
+        },
+        {
+          "title": "Кузнецов Б.А., 1975, ч. 3, с. 172 (исторический таксон)",
+          "url": "https://djvu.online/file/aZdkwwToJekqf"
+        },
+        {
+          "title": "Проверка формулы, морфологии либо номенклатуры",
+          "url": "https://www.zoology.ubc.ca/~goheen/mammalogy%20course/diganostic%20characters_Perissodactyla%20and%20%20Artiodactyla_28-oct-07.pdf#page=3"
+        },
+        {
+          "title": "MDD: Rangifer tarandus",
+          "url": "https://www.mammaldiversity.org/taxon/1006306/"
+        },
+        {
+          "title": "Cervidae skull and dental morphology, total-evidence systematics",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034380/"
+        },
+        {
+          "title": "Alaska Dept Fish & Game museum skull guide: 34 typical, upper canines sometimes absent",
+          "url": "https://www.adfg.alaska.gov/static-f/education/educators/curricula/pdfs/skulls.pdf#page=57"
+        },
+        {
+          "title": "Primary Canadian dental study: vestigial upper and rare missing lower pair",
+          "url": "https://publications.gc.ca/collections/collection_2018/eccc/cw69-13/CW69-13-1-eng.pdf#page=10"
+        }
+      ],
+      "formulaAlternatives": [
+        {
+          "upper": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "lower": [
+            4,
+            0,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            3,
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "upper": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "lower": [
+            4,
+            0,
+            3,
+            3
+          ]
+        }
+      ],
+      "dietExplanation": "Типичный череп жвачного оленевого. Верхних резцов нет; небольшие верхние клыки изменчивы и часто отсутствуют. Нижний клык включён в передний ряд. Щёчные зубы перетирают растения и лишайники. Принимаются варианты с отсутствующим верхним клыком и запись нижнего клыка как четвёртого резца.",
+      "identificationRank": "family",
+      "referenceSpecies": "Rangifer tarandus",
+      "studyOnly": true,
+      "referenceAfterIdentity": true,
+      "showPhotoContext": true,
+      "revisionOf": "skull-43"
+    }
+  ],
+  "priorLedger": [
+    {
+      "stationId": "skull-43-v2",
+      "modernName": "Rangifer tarandus",
+      "status": "family-only",
+      "historicalName": "Rangifer tarandus",
+      "page": 172,
+      "reviewNote": "Wave19; ном боковом изображении не видно диагностической формы хоан и других структур, поэтому современный род Rangifer не требуется. Нормальный вариант с верхними клыками 34, их отсутствие известно; прежние 32 сохранены. Редкие отклонения конкретного экземпляра не следует подменять нормативом. Слепой ответ принимается до семейства; вопросы о нормативе и рационе относятся к раскрытому конкретному эталону."
+    }
+  ],
+  "contrastFlags": [],
+  "archivedAssetHashes": {
+    "skulls/x43a-v66.webp": "998fefc4757aabb10bd2ff6768931e835a30e8eb3f66d1a3ca501c0fc5ab177d"
+  }
+}

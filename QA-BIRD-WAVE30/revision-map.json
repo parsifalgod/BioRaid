@@ -1,0 +1,520 @@
+[
+  {
+    "oldId": "zoo-b263",
+    "newId": "zoo-b263-v2",
+    "historicalName": "Glaucidium passerinum",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "oldSnapshot": {
+      "id": "zoo-b263",
+      "group": "bird",
+      "name": "Воробьиный сыч",
+      "latin": "Glaucidium passerinum",
+      "order": "Совообразные — Strigiformes",
+      "family": "Совиные — Strigidaе",
+      "genus": "Воробьиные сычи — Glaucidium",
+      "species": "Воробьиный сыч — Glaucidium passerinum",
+      "images": [
+        {
+          "file": "birds/zoo-b263-a.webp",
+          "view": "Чучело — брюшная сторона",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.257422; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2434113986",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b263-b.webp",
+          "view": "То же чучело — боковая сторона",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.257422; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2434113986",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b263-c.webp",
+          "view": "Другой музейный экземпляр — рисунок спины",
+          "credit": "Natural History Museum Rotterdam; NMR998900001999; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/2570358152",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "Голова небольшая и лицевой диск слабо выражен",
+          "explanation": "Меньше контрастной лицевой каймы, чем у мохноногого сыча."
+        },
+        {
+          "correct": true,
+          "label": "Светлые крапины на буром верху",
+          "explanation": "Пятнистость типична."
+        },
+        {
+          "correct": false,
+          "label": "Огромный круглый диск лица занимает почти всю переднюю поверхность головы",
+          "explanation": "Такой вид скорее напоминает неясыть."
+        },
+        {
+          "correct": false,
+          "label": "На голове массивные перьевые уши",
+          "explanation": "Отсутствуют."
+        },
+        {
+          "correct": true,
+          "label": "Светлые крапины различимы и на спинной стороне",
+          "explanation": "Видны на экземпляре, поставленном спиной."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Может охотиться на мелких птиц и грызунов",
+          "explanation": "Небольшие размеры не исключают позвоночной добычи."
+        },
+        {
+          "correct": true,
+          "label": "Мелкие лесные птицы иногда реагируют на сыча коллективным беспокойством",
+          "explanation": "Такое поведение уменьшает опасность внезапной атаки."
+        },
+        {
+          "correct": false,
+          "label": "Гнездится только на открытом грунте",
+          "explanation": "Обычно использует дупла."
+        },
+        {
+          "correct": false,
+          "label": "Охотится лишь в полной темноте, не проявляет дневной активности",
+          "explanation": "Может быть активен на рассвете и днём."
+        },
+        {
+          "correct": true,
+          "label": "Делает запасы пищи в укрытиях",
+          "explanation": "Это особенно полезно зимой."
+        }
+      ],
+      "explanation": "Небольшой компактный сыч с относительно слабым лицевым диском и характерным рисунком хвоста; сравните с домовым и мохноногим сычами.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 140",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог RMNH.AVES.257422 (GBIF occurrence 2434113986)",
+          "url": "https://www.gbif.org/occurrence/2434113986"
+        },
+        {
+          "title": "Музейный каталог NMR998900001999 (GBIF occurrence 2570358152)",
+          "url": "https://www.gbif.org/occurrence/2570358152"
+        }
+      ],
+      "kuznetsovPack": true
+    },
+    "coverageExpected": {
+      "stationId": "zoo-b263",
+      "historicalName": "Glaucidium passerinum",
+      "modernName": "Glaucidium passerinum",
+      "page": 140,
+      "speciesIdentification": "verified-species",
+      "reviewNote": "Историческое название и страница сверены; музейная запись и фотография проверены."
+    },
+    "retireOldOnlyAfterIntegration": {
+      "retired": true,
+      "supersededBy": "zoo-b263-v2",
+      "legacyRoundSafe": true
+    }
+  },
+  {
+    "oldId": "zoo-b413",
+    "newId": "zoo-b413-v2",
+    "historicalName": "Phalaropus lobatus",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "oldSnapshot": {
+      "id": "zoo-b413",
+      "group": "bird",
+      "name": "Круглоносый плавунчик",
+      "latin": "Phalaropus lobatus",
+      "order": "Ржанкообразные — Charadriiformes",
+      "family": "Бекасовые — Scolopacidae",
+      "genus": "Плавунчики — Phalaropus",
+      "species": "Круглоносый плавунчик — Phalaropus lobatus",
+      "images": [
+        {
+          "file": "birds/zoo-b413-a.webp",
+          "view": "Чучело — брачный наряд",
+          "credit": "Biologiska museet, Skansen / DigitaltMuseum; SKABM0269; кадрирование/маскировка этикеток, WebP",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://digitaltmuseum.se/0210216558550/",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "Светлое горло и рыжеватые участки по бокам шеи контрастируют с тёмной головой",
+          "explanation": "Особенно полезно у брачной птицы."
+        },
+        {
+          "correct": false,
+          "label": "Взрослая птица имеет очень длинные ноги как у ходулочника",
+          "explanation": "Плавунчик значительно компактнее."
+        },
+        {
+          "correct": true,
+          "label": "Клюв очень тонкий и остроконечный",
+          "explanation": "От плосконосого плавунчика отличается формой клюва."
+        },
+        {
+          "correct": true,
+          "label": "Тёмно-буроватый верх и рыжеватая боковая область шеи",
+          "explanation": "Окраска зависит от пола, наряда и сохранности музейного экземпляра."
+        },
+        {
+          "correct": false,
+          "label": "У взрослого клюв широкий и уплощённый по всей длине",
+          "explanation": "Таков плосконосый плавунчик."
+        }
+      ],
+      "features": [
+        {
+          "correct": false,
+          "label": "В брачном наряде самец всегда ярче самки",
+          "explanation": "У плавунчиков часто ярче самка."
+        },
+        {
+          "correct": true,
+          "label": "Многие популяции проводят зиму в морских водах",
+          "explanation": "На пролёте и зимовках встречаются далеко от гнездовых водоёмов."
+        },
+        {
+          "correct": true,
+          "label": "Роли полов часто отличаются от типичных: самец насиживает и заботится о выводке",
+          "explanation": "Самки могут конкурировать за самцов."
+        },
+        {
+          "correct": true,
+          "label": "Может собирать мелкую добычу с поверхности воды, вращаясь на месте",
+          "explanation": "Вращение создаёт поток, облегчающий доступ к мелким организмам."
+        }
+      ],
+      "explanation": "Очень тонкий клюв в сочетании с рыжей боковой зоной шеи даёт диагноз брачного круглоносого плавунчика. Зимой цветовые различия ослабевают.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2. Птицы (1974), с. 101",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог SKABM0269 (GBIF occurrence 6248264343)",
+          "url": "https://www.gbif.org/occurrence/6248264343"
+        }
+      ],
+      "kuznetsovPack": true
+    },
+    "coverageExpected": {
+      "stationId": "zoo-b413",
+      "historicalName": "Phalaropus lobatus",
+      "modernName": "Phalaropus lobatus",
+      "page": 101,
+      "speciesIdentification": "verified-species",
+      "reviewNote": "Историческое название и страница сверены; музейная запись, фотография и диагностика проверены."
+    },
+    "retireOldOnlyAfterIntegration": {
+      "retired": true,
+      "supersededBy": "zoo-b413-v2",
+      "legacyRoundSafe": true
+    }
+  },
+  {
+    "oldId": "zoo-b387",
+    "newId": "zoo-b387-v2",
+    "historicalName": "Emberiza schoeniclus",
+    "scope": "verified-species",
+    "coverageDelta": 0,
+    "oldSnapshot": {
+      "id": "zoo-b387",
+      "group": "bird",
+      "name": "Камышовая овсянка",
+      "latin": "Schoeniclus schoeniclus",
+      "order": "Воробьинообразные — Passeriformes",
+      "family": "Овсянковые — Emberizidae",
+      "genus": "Овсянки — Schoeniclus",
+      "species": "Камышовая овсянка — Schoeniclus schoeniclus",
+      "images": [
+        {
+          "file": "birds/zoo-b387-a.webp",
+          "view": "Тушка — яркий самец",
+          "credit": "Natural History Museum Rotterdam; NMR998900001851; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/2570356806",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b387-b.webp",
+          "view": "Другая тушка — тусклый наряд",
+          "credit": "Natural History Museum Rotterdam; NMR998900001855; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gbif.org/occurrence/2570357119",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": false,
+          "label": "Хвост глубоко вилочковый",
+          "explanation": "Не характерно."
+        },
+        {
+          "correct": true,
+          "label": "Клюв короткий, конический",
+          "explanation": "Приспособлен для семян."
+        },
+        {
+          "correct": true,
+          "label": "У яркого самца тёмная голова с белыми участками шеи и усами",
+          "explanation": "Контрастный рисунок отличает от других овсянок."
+        },
+        {
+          "correct": true,
+          "label": "Бурая спина с пестринностью",
+          "explanation": "Типична группе."
+        },
+        {
+          "correct": false,
+          "label": "На голове яркая жёлтая маска без тёмных полей",
+          "explanation": "Не типичный яркий самец."
+        }
+      ],
+      "features": [
+        {
+          "correct": false,
+          "label": "Охотится только на рыбу в прыжке",
+          "explanation": "Не водный хищник."
+        },
+        {
+          "correct": true,
+          "label": "Гнездится низко или на земле",
+          "explanation": "Гнездо скрыто растительностью."
+        },
+        {
+          "correct": true,
+          "label": "Самки и молодые значительно менее контрастны",
+          "explanation": "Диагноз требует нескольких признаков."
+        },
+        {
+          "correct": true,
+          "label": "Связана с прибрежной травой и кустарниками",
+          "explanation": "Использует влажные открытые сообщества."
+        },
+        {
+          "correct": false,
+          "label": "Гнездится исключительно высоко в кронах хвойных деревьев",
+          "explanation": "Камышовая овсянка связана с низкой растительностью."
+        }
+      ],
+      "explanation": "У яркого самца контраст тёмной головы, светлых усов и воротника; самка сходна с другими овсянками. В AviList v2026 принят род Schoeniclus; историческое Emberiza schoeniclus остаётся допустимым.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 233",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог NMR998900001851 (GBIF occurrence 2570356806)",
+          "url": "https://www.gbif.org/occurrence/2570356806"
+        },
+        {
+          "title": "Музейный каталог NMR998900001855 (GBIF occurrence 2570357119)",
+          "url": "https://www.gbif.org/occurrence/2570357119"
+        },
+        {
+          "title": "Cornell/Clements: решение AviList TaxCom 2026",
+          "url": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/"
+        }
+      ],
+      "rankAliases": {
+        "genus": [
+          "Schoeniclus",
+          "Овсянки — Emberiza",
+          "Emberiza"
+        ],
+        "species": [
+          "Schoeniclus schoeniclus",
+          "Камышовая овсянка — Emberiza schoeniclus",
+          "Emberiza schoeniclus"
+        ]
+      },
+      "kuznetsovPack": true
+    },
+    "coverageExpected": {
+      "stationId": "zoo-b387",
+      "historicalName": "Emberiza schoeniclus",
+      "modernName": "Schoeniclus schoeniclus",
+      "page": 233,
+      "speciesIdentification": "verified-species",
+      "reviewNote": "Историческое название и страница сверены; музейная запись и фотография проверены."
+    },
+    "retireOldOnlyAfterIntegration": {
+      "retired": true,
+      "supersededBy": "zoo-b387-v2",
+      "legacyRoundSafe": true
+    }
+  },
+  {
+    "oldId": "zoo-b388",
+    "newId": "zoo-b388-v2",
+    "historicalName": "Emberiza pusilla",
+    "scope": "genus-only",
+    "coverageDelta": 0,
+    "oldSnapshot": {
+      "id": "zoo-b388",
+      "group": "bird",
+      "name": "Овсянка-крошка",
+      "latin": "Schoeniclus pusillus",
+      "order": "Воробьинообразные — Passeriformes",
+      "family": "Овсянковые — Emberizidae",
+      "genus": "Овсянки — Schoeniclus",
+      "species": "Овсянка-крошка — Schoeniclus pusillus",
+      "images": [
+        {
+          "file": "birds/zoo-b388-a.webp",
+          "view": "Тушка — спинная сторона",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.33294; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2434123942",
+          "specimen": true
+        },
+        {
+          "file": "birds/zoo-b388-b.webp",
+          "view": "Та же тушка — брюхо",
+          "credit": "Naturalis Biodiversity Center; RMNH.AVES.33294; кадрирование/маскировка этикеток, WebP; цвета и анатомия не изменены",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.gbif.org/occurrence/2434123942",
+          "specimen": true
+        }
+      ],
+      "traits": [
+        {
+          "correct": true,
+          "label": "На голове тушки буро-рыжеватые и тёмные участки",
+          "explanation": "Полосы плохо выражены у старой кожи."
+        },
+        {
+          "correct": true,
+          "label": "Небольшая овсянка с контрастным рисунком головы",
+          "explanation": "Размер важен при наличии шкалы."
+        },
+        {
+          "correct": false,
+          "label": "Сплошная ярко-жёлтая грудь",
+          "explanation": "Не характерный рисунок."
+        },
+        {
+          "correct": false,
+          "label": "Загнутый длинный клюв, как у пищухи",
+          "explanation": "Клюв конический."
+        },
+        {
+          "correct": false,
+          "label": "На голове длинный хохол, как у хохлатого жаворонка",
+          "explanation": "Не наблюдается."
+        },
+        {
+          "correct": true,
+          "label": "Светлый низ с тёмными продольными штрихами",
+          "explanation": "Типичен группе."
+        }
+      ],
+      "features": [
+        {
+          "correct": true,
+          "label": "Питается семенами и членистоногими",
+          "explanation": "Сезонность выражена."
+        },
+        {
+          "correct": true,
+          "label": "Населяет северные кустарниковые и лесные местообитания",
+          "explanation": "Гнездование связано с низкой растительностью."
+        },
+        {
+          "correct": true,
+          "label": "Ширина полос головы и размеры помогают отличить от других мелких овсянок",
+          "explanation": "Комплекс признаков надёжнее одного пятна."
+        },
+        {
+          "correct": false,
+          "label": "Выдалбливает полости в древесине",
+          "explanation": "Не дятел."
+        }
+      ],
+      "explanation": "Мелкий размер и рыжеватая лицевая область с тёмным обрамлением информативны; тусклые формы сравнивают по промерам. В AviList v2026 принят род Schoeniclus; историческое Emberiza pusilla остаётся допустимым.",
+      "sources": [
+        {
+          "title": "Б. А. Кузнецов. Определитель позвоночных животных фауны СССР. Ч. 2 (1974), с. 234",
+          "url": "https://djvu.online/file/Rpusx662FHi9B"
+        },
+        {
+          "title": "AviList v2026 — современная систематика птиц",
+          "url": "https://www.avilist.org/checklist/v2026/"
+        },
+        {
+          "title": "Музейный каталог RMNH.AVES.33294 (GBIF occurrence 2434123942)",
+          "url": "https://www.gbif.org/occurrence/2434123942"
+        },
+        {
+          "title": "Cornell/Clements: решение AviList TaxCom 2026",
+          "url": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026-page-2/"
+        }
+      ],
+      "speciesUncertain": true,
+      "speciesUncertaintyNote": "Рисунок головы старых тушек неоднозначен, крошка сходна с другими мелкими овсянками. Род Emberiza засчитывается.",
+      "rankAliases": {
+        "genus": [
+          "Schoeniclus",
+          "Овсянки — Emberiza",
+          "Emberiza"
+        ],
+        "species": [
+          "Schoeniclus pusillus",
+          "Овсянка-крошка — Emberiza pusilla",
+          "Emberiza pusilla",
+          "Emberiza pusillus"
+        ]
+      },
+      "kuznetsovPack": true
+    },
+    "coverageExpected": {
+      "stationId": "zoo-b388",
+      "historicalName": "Emberiza pusilla",
+      "modernName": "Schoeniclus pusillus",
+      "page": 234,
+      "speciesIdentification": "genus-only",
+      "reviewNote": "Рисунок головы старых тушек неоднозначен, крошка сходна с другими мелкими овсянками. Род Emberiza засчитывается."
+    },
+    "retireOldOnlyAfterIntegration": {
+      "retired": true,
+      "supersededBy": "zoo-b388-v2",
+      "legacyRoundSafe": true
+    }
+  }
+]

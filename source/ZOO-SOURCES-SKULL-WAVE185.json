@@ -1,0 +1,243 @@
+{
+  "stations": [
+    "skull-kuz-123",
+    "skull-kuz-124",
+    "skull-kuz-125"
+  ],
+  "assets": [
+    {
+      "file": "skulls/kuz-123a.webp",
+      "rawSource": "https://archive.org/download/proceedingsofuni451913unit/page/n630.jpg",
+      "rawSHA256": "141d43a18c892351ffda81d21d6a866a484d12263ec096e44f37bf9a3cc15ae4",
+      "rawSize": [
+        2030,
+        3375
+      ],
+      "crop": [
+        65,
+        380,
+        1880,
+        1530
+      ],
+      "outputSize": [
+        1815,
+        1150
+      ],
+      "sha256": "c4dd77086614dc9e5cb0dcb828072e1f42e306473820e98800ac0d6fbc5b094b",
+      "bytes": 274086,
+      "license": "Public domain (1913; NoC-US)",
+      "licenseUrl": "https://rightsstatements.org/page/NoC-US/1.0/"
+    },
+    {
+      "file": "skulls/kuz-123b.webp",
+      "rawSource": "https://archive.org/download/proceedingsofuni451913unit/page/n630.jpg",
+      "rawSHA256": "141d43a18c892351ffda81d21d6a866a484d12263ec096e44f37bf9a3cc15ae4",
+      "rawSize": [
+        2030,
+        3375
+      ],
+      "crop": [
+        65,
+        1720,
+        1890,
+        2895
+      ],
+      "outputSize": [
+        1825,
+        1175
+      ],
+      "sha256": "0320d2e996cc5776fd542478c2f2cc454221e018f8306fac7175c1b4d420678d",
+      "bytes": 305060,
+      "license": "Public domain (1913; NoC-US)",
+      "licenseUrl": "https://rightsstatements.org/page/NoC-US/1.0/"
+    },
+    {
+      "file": "skulls/kuz-123c.webp",
+      "rawSource": "https://archive.org/download/proceedingsofuni451913unit/page/n630.jpg",
+      "rawSHA256": "141d43a18c892351ffda81d21d6a866a484d12263ec096e44f37bf9a3cc15ae4",
+      "rawSize": [
+        2030,
+        3375
+      ],
+      "crop": [
+        855,
+        1765,
+        1150,
+        2240
+      ],
+      "outputSize": [
+        295,
+        475
+      ],
+      "sha256": "2666ab964a927090c8dcf3b867b4d6bcca5689c84c7eced8b59220924192842f",
+      "bytes": 29956,
+      "license": "Public domain (1913; NoC-US)",
+      "licenseUrl": "https://rightsstatements.org/page/NoC-US/1.0/"
+    },
+    {
+      "file": "skulls/kuz-124a.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.5069904.a_pal/format/large",
+      "rawSHA256": "a51b938b29e652dd245aa132578cf8ce0537512aa44a3e63e17dd6e2017e30c2",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        405,
+        102,
+        1070,
+        513
+      ],
+      "outputSize": [
+        665,
+        411
+      ],
+      "sha256": "e5eb59a18c6367344f37d8dcc766b62a9715f8c1bc59b3322cc4729399111606",
+      "bytes": 51040,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-124b.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.5069904.a_dor/format/large",
+      "rawSHA256": "6e480c641687926e3b26927efc8972929f945c6b08d8ed649c81c988df0c2043",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        407,
+        86,
+        1030,
+        485
+      ],
+      "outputSize": [
+        623,
+        399
+      ],
+      "sha256": "2f77da1791a9b6a683e6bce55e803baf09d6f6ba3aab21d39385374a836b1690",
+      "bytes": 45626,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-124c.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/RMNH.MAM.18873.a_ven/format/large",
+      "rawSHA256": "82d4a2526991f7d745ccc894be01c94f38bd032574254ef73fe471eb1070c53b",
+      "rawSize": [
+        1920,
+        1282
+      ],
+      "crop": [
+        272,
+        414,
+        765,
+        730
+      ],
+      "outputSize": [
+        493,
+        316
+      ],
+      "sha256": "0d5e3cff3841fab045eaa2106b83f4056d15c4052c5d6a8e984d84caa6dc0a11",
+      "bytes": 12194,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-124d.webp",
+      "rawSource": "https://upload.wikimedia.org/wikipedia/commons/0/04/Microtus_oeconomus_teeth.jpg",
+      "rawSHA256": "d26d320eb3bc7fbfebe910c434c4daab37211ee9f1766fc2a086273ba96753b5",
+      "rawSize": [
+        2560,
+        1920
+      ],
+      "crop": [
+        260,
+        250,
+        2310,
+        1310
+      ],
+      "outputSize": [
+        1600,
+        827
+      ],
+      "sha256": "dac75c9d703e5224d2fa5dc880b641b7c3461037003768197f9702e4df2ef702",
+      "bytes": 193592,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "file": "skulls/kuz-125a.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/ZMA.MAM.8490.a_lat/format/large",
+      "rawSHA256": "9c60ceb02089bf885764b5490a47426a1ba9eaf9b3f24fcd657661189a54f297",
+      "rawSize": [
+        1920,
+        1570
+      ],
+      "crop": [
+        350,
+        317,
+        775,
+        597
+      ],
+      "outputSize": [
+        425,
+        280
+      ],
+      "sha256": "91cff6914de6696da24ed9608b6f6fb34ca6d846b61b899be12a001b2ed0e409",
+      "bytes": 24142,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "skulls/kuz-125b.webp",
+      "rawSource": "https://medialib.naturalis.nl/file/id/ZMA.MAM.8490.a_pal/format/large",
+      "rawSHA256": "4d87afdd33c6790e2e791b8ece79fb498a76e5ce368beaa81c2a99ffd75e4db1",
+      "rawSize": [
+        1920,
+        1570
+      ],
+      "crop": [
+        640,
+        222,
+        1011,
+        590
+      ],
+      "outputSize": [
+        371,
+        368
+      ],
+      "sha256": "7935adf149e440063ac37e144544aec78ba5f49692af04c15f7677e3d4e6d99d",
+      "bytes": 29676,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "historicalAdditions": [
+    {
+      "stationId": "skull-kuz-123",
+      "historicalName": "Ovis ammon",
+      "modernName": "Ovis ammon",
+      "page": 177,
+      "status": "family-only",
+      "reviewNote": "Подлинная фототаблица USNM 175180 (1913, PD, NoC-US), взрослый самец Монгольского Алтая. Верхний череп виден с двух сторон; нижняя челюсть отсутствует. Не строгий диагноз вида/подвида."
+    },
+    {
+      "stationId": "skull-kuz-124",
+      "historicalName": "Microtus oeconomus",
+      "modernName": "Alexandromys oeconomus",
+      "page": 127,
+      "status": "family-only",
+      "reviewNote": "Два раздельно обозначенных экземпляра Naturalis CC0 и отдельная микрофотография коронки CC BY-SA 3.0. Повреждения препарата исключают строгий подсчёт/идентификацию вида; музейный таксон в каталоге."
+    },
+    {
+      "stationId": "skull-kuz-125",
+      "historicalName": "Miniopterus schreibersi (sensu lato)",
+      "modernName": "Miniopterus schreibersii",
+      "page": 54,
+      "status": "family-only",
+      "reviewNote": "Два CC0 ракурса ZMA.MAM.8490.a из Франции, современный европейский таксон одного широкого исторического концепта; прежнее семейство Vespertilionidae, современное Miniopteridae. Не доказывает тождество всех популяций СССР или строгий вид."
+    }
+  ],
+  "strictCoverageIncrement": 0
+}
