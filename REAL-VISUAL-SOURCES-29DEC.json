@@ -18069,5 +18069,58 @@
       },
       "paperCitation": "Bläsing et al. 2022, DOI 10.1371/journal.pone.0274994"
     }
+  },
+  {
+    "taskId": "anregion261-crypt",
+    "photo": {
+      "id": "h4301",
+      "kind": "micrograph",
+      "width": 1624,
+      "height": 1624,
+      "author": "Trương Minh Khải",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Stomatal_crypts_of_underside_oleander_leaf_(Nerium_oleander).jpg",
+      "alt": "Микрофотография поперечного среза: ткань вверху, светлая среда внизу; длинные тонкие выросты видны в двух глубоких выемках покрова."
+    },
+    "path": "source/histo/h4301.jpg",
+    "sha256": "ffb0274a8aefa2739099f5735c38627c6aff5f86386388546cfa991ef74f9024",
+    "size": 464610,
+    "sourceScope": "Unmodified CC BY 4.0 author micrograph, Nerium oleander. Quantitative data are published model outputs for a different species, Banksia ilicifolia. Author-created station, not an official problem or grading scale.",
+    "originals": [
+      {
+        "raw": "h4301.jpg",
+        "sha256": "ffb0274a8aefa2739099f5735c38627c6aff5f86386388546cfa991ef74f9024",
+        "source": "https://commons.wikimedia.org/wiki/File:Stomatal_crypts_of_underside_oleander_leaf_(Nerium_oleander).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Stomatal_crypts_of_underside_oleander_leaf_%28Nerium_oleander%29.jpg",
+        "author": "Trương Minh Khải",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenseEvidence": {
+      "url": "https://commons.wikimedia.org/wiki/File:Stomatal_crypts_of_underside_oleander_leaf_(Nerium_oleander).jpg",
+      "license": "CC BY 4.0"
+    },
+    "modelData": {
+      "url": "https://doi.org/10.1104/pp.109.146969",
+      "table": "I",
+      "independentCopy": "https://research-repository.uwa.edu.au/files/3224611/Hassiotou_Foteini_2009.pdf",
+      "RH_percent": 50,
+      "rateUnit": "mmol H2O m-2 s-1",
+      "rates": {
+        "A": 3.91,
+        "B": 3.97,
+        "C": 3.58,
+        "D": 4.22,
+        "largeCrypt": 11.7,
+        "largeSurface": 22.6
+      }
+    },
+    "regionalSource": [
+      {
+        "url": "https://zsfond.ru/wp-content/uploads/2023/02/10_pt-23_var.1_botanika_kriterii.pdf",
+        "sha256": "d44809628fd86440b81756acf492ccff8fa6d7b330a57c3bb67ce7db6a20413b"
+      }
+    ]
   }
 ]
