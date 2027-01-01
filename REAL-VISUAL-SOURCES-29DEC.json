@@ -18122,5 +18122,217 @@
         "sha256": "d44809628fd86440b81756acf492ccff8fa6d7b330a57c3bb67ce7db6a20413b"
       }
     ]
+  },
+  {
+    "taskId": "anregion262-section-qc",
+    "photo": {
+      "id": "h4302",
+      "kind": "micrograph",
+      "width": 1959,
+      "height": 651,
+      "author": "David J. Thomas, Jordan Rainbow, Laura E. Bartley (2023)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://link.springer.com/article/10.1186/s13007-023-00986-3#Fig2",
+      "alt": "Три поперечных среза междоузлий, слева направо A, B и C. В нижнем правом углу каждого поля своя линейка; на правой панели есть чёрные и белый указатели.",
+      "adaptation": "Опубликованная фигура 2 без изменений: исходные буквы, указатели и три масштабные линейки сохранены.",
+      "composite": true,
+      "panels": [
+        {
+          "label": "Поле A",
+          "x": 0.0,
+          "y": 0,
+          "w": 0.3328228688106177,
+          "h": 1
+        },
+        {
+          "label": "Поле B",
+          "x": 0.333843797856049,
+          "y": 0,
+          "w": 0.332312404287902,
+          "h": 1
+        },
+        {
+          "label": "Поле C",
+          "x": 0.6671771311893824,
+          "y": 0,
+          "w": 0.3328228688106177,
+          "h": 1
+        }
+      ]
+    },
+    "path": "source/histo/h4302.jpg",
+    "sha256": "81e38cf14abff025785d68857e5dbc0134c12fa4e25186b207092b761668068c",
+    "size": 308512,
+    "sourceScope": "Single unchanged Figure 2 JPEG. No synthesized defect or official slide image. Published A/B/C fields, scale 100 μm each. Physical-score scenario is invented and explicitly separate.",
+    "originals": [
+      {
+        "raw": "h4302.jpg",
+        "sha256": "81e38cf14abff025785d68857e5dbc0134c12fa4e25186b207092b761668068c",
+        "source": "https://link.springer.com/article/10.1186/s13007-023-00986-3#Fig2",
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13007-023-00986-3/MediaObjects/13007_2023_986_Fig2_HTML.jpg",
+        "author": "David J. Thomas, Jordan Rainbow, Laura E. Bartley (2023)",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenseEvidence": {
+      "url": "https://link.springer.com/article/10.1186/s13007-023-00986-3#rightslink",
+      "license": "CC BY 4.0",
+      "note": "Publisher article’s CC BY 4.0 includes images unless credited otherwise; Figure 2 has no separate credit line. Attribution and unmodified status retained."
+    },
+    "regionalSource": [
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/reg/biol/tasks-biol-10-prak-reg-25-26.pdf#page=1"
+      },
+      {
+        "url": "https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/reg/biol/krit-biol-10-prak-reg-25-26.pdf#page=5"
+      }
+    ],
+    "measurement": {
+      "unit": "µm",
+      "scaleBar": [
+        100,
+        100,
+        100
+      ],
+      "referenceBlackCorePx": {
+        "A": 75,
+        "B": 48
+      },
+      "pixelDimensions": [
+        1959,
+        651
+      ]
+    }
+  },
+  {
+    "taskId": "fruit262-cuticle-resistance",
+    "photo": {
+      "id": "h4322",
+      "kind": "micrograph",
+      "width": 1343,
+      "height": 1406,
+      "author": "Isabel Lara, Antonio Heredia, Eva Domínguez",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.00770/full#F1",
+      "alt": "Два изображения наружной части околоплодника томата: электронная микрофотография A и окрашенный срез B. На обеих панелях свои масштабные отрезки.",
+      "adaptation": "Перекодирование из WebP в JPEG; без кадрирования, дорисовки и изменения масштаба."
+    },
+    "path": "source/histo/h4322.jpg",
+    "sha256": "2ba6893b73a379dc60e3efa0bb6f48b6223a0f77bd25fe9f4e0986697d7052f3",
+    "size": 1056649,
+    "sourceScope": "Published two-panel figure of tomato fruit epicarp, not the experimental LeCER6 plants; converted from publisher WebP to JPEG at native dimensions, not otherwise modified. Stage VI data in Leide et al. are independent. Not an official VSOSh task.",
+    "originals": [
+      {
+        "raw": "fpls-10-00770-g001.webp",
+        "sha256": "b86a80f1cdeb025e259230e75a3f5ba16a0d1709bed8b105933a9fa1c175d66a",
+        "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.00770/full#F1",
+        "url": "https://www.frontiersin.org/files/Articles/460894/xml-images/fpls-10-00770-g001.webp",
+        "author": "Isabel Lara, Antonio Heredia, Eva Domínguez",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenseEvidence": {
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.00770/full#F1",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "taskId": "zoo262-desman-evidence",
+    "photo": {
+      "id": "h4372",
+      "kind": "specimen-photo",
+      "width": 1400,
+      "height": 842,
+      "author": "Conty (Evolutionsmuseet, Уппсала); кадрирование и компоновка: БиоРейд",
+      "adaptation": "Этикетка исключена кадрированием. А — общий вид, Б и В — увеличенные фрагменты того же кадра; добавлены подписи и изменён размер файла. Анатомические детали не дорисованы.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Desmana_moschata_skeleton.png",
+      "alt": "Один скелет в трёх полях: А — целиком сбоку, хвост направлен вправо; Б — голова крупнее; В — две ближние конечности с расправленными пальцами, позади частично видны дальние."
+    },
+    "path": "source/histo/h4372.jpg",
+    "sha256": "583b8dcf0e0c3a2a9cce61bb2ad8049e851c815c24514decda7836e5fe53c024",
+    "size": 278902,
+    "sourceScope": "Single photograph of Uppsala University Museum of Evolution exhibit, credited to Conty, 2013-02-27. No museum accession number given in the photograph metadata. Attribution and share-alike apply to derived montage (three crops of one original). Supports relative limb morphology, not complete dentition, allometric sizing, internal sutures, or strict species identification.",
+    "originals": [
+      {
+        "raw": "Desmana_moschata_skeleton.png",
+        "sha256": "8d88c186ec24866149aefc86fc00a2944f439fc4c832f0c8144a2a5abdf83e43",
+        "source": "https://commons.wikimedia.org/wiki/File:Desmana_moschata_skeleton.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Desmana_moschata_skeleton.png",
+        "author": "Conty",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "licenseEvidence": {
+      "url": "https://commons.wikimedia.org/wiki/File:Desmana_moschata_skeleton.png",
+      "license": "CC BY-SA 4.0"
+    },
+    "transform": {
+      "originalPx": [
+        2666,
+        1155
+      ],
+      "panels": [
+        {
+          "label": "А",
+          "cropXYXY": [
+            0,
+            0,
+            2666,
+            825
+          ]
+        },
+        {
+          "label": "Б",
+          "cropXYXY": [
+            15,
+            35,
+            530,
+            430
+          ]
+        },
+        {
+          "label": "В",
+          "cropXYXY": [
+            320,
+            345,
+            1380,
+            830
+          ]
+        }
+      ],
+      "modifications": "Cropped to omit identifying label; enlarged details, labelled panels, downsampled and JPEG-encoded. No anatomical retouching."
+    },
+    "strictCoverageIncrement": 0,
+    "distinctSourcePhotos": 1,
+    "regionalRubric": "Not a scored official cabinet.",
+    "primaryData": {
+      "source": "https://doi.org/10.3106/mammalstudy.27.107",
+      "table": "1",
+      "specimen7539": {
+        "headBodyMm": 215,
+        "hindFootMm": 51
+      },
+      "specimen7634": {
+        "headBodyMm": 197,
+        "hindFootMm": 48
+      },
+      "traditionalUpper": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "proposedUpper": [
+        2,
+        1,
+        5,
+        3
+      ],
+      "publishedCaution": "Lower proposed by occlusion, internal suture not established; totals not direct counts on photographed exhibit."
+    }
   }
 ]
